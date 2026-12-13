@@ -1,0 +1,7 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM7413020	GFP_MCAO-rep1	Mus musculus	stroke					brain				vehicle			
+GSM7413021	GFP_MCAO-rep2	Mus musculus	stroke					brain				vehicle			
+GSM7413022	GFP_MCAO-rep3	Mus musculus	stroke					brain				vehicle			
+GSM7413023	NeuroD1_MCAO-rep1	Mus musculus	stroke					brain				NeuroD1			
+GSM7413024	NeuroD1_MCAO-rep2	Mus musculus	stroke					brain				NeuroD1			
+GSM7413025	NeuroD1_MCAO-rep3	Mus musculus	stroke					brain				NeuroD1			

@@ -1,0 +1,22 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM3137215	Mg1	Rattus norvegicus	stroke	24h MCAO	24	acute	acute	brain			adult	none		microglia	
+GSM3137216	Mg2	Rattus norvegicus	stroke	24h MCAO	24	acute	acute	brain			adult	none		microglia	
+GSM3137217	Mg3	Rattus norvegicus	stroke	24h MCAO	24	acute	acute	brain			adult	none		microglia	
+GSM3137218	MO1	Rattus norvegicus	stroke	24h MCAO	24	acute	acute	brain			adult	none		macrophage	
+GSM3137219	MO2	Rattus norvegicus	stroke	24h MCAO	24	acute	acute	brain			adult	none		macrophage	
+GSM3137220	MO3	Rattus norvegicus	stroke	24h MCAO	24	acute	acute	brain			adult	none		macrophage	
+GSM3137221	SH1	Rattus norvegicus	sham	24h PBS injection	24	acute	acute	brain			adult	vehicle		microglia	
+GSM3137222	SH2	Rattus norvegicus	sham	24h PBS injection	24	acute	acute	brain			adult	vehicle		microglia	
+GSM3137223	SH3	Rattus norvegicus	sham	24h PBS injection	24	acute	acute	brain			adult	vehicle		microglia	
+GSM3137224	7D1_Mg	Rattus norvegicus	stroke	24h MCAO	24	acute	acute	brain			adult	none		microglia	
+GSM3137225	7D2_Mg	Rattus norvegicus	stroke	24h MCAO	24	acute	acute	brain			adult	none		microglia	
+GSM3137226	7D3_Mg	Rattus norvegicus	stroke	24h MCAO	24	acute	acute	brain			adult	none		microglia	
+GSM3137227	7D4_Mg	Rattus norvegicus	stroke	24h MCAO	24	acute	acute	brain			adult	none		microglia	
+GSM3137228	7D1_MO	Rattus norvegicus	stroke	24h MCAO	24	acute	acute	brain			adult	none		microglia	
+GSM3137229	7D2_MO	Rattus norvegicus	stroke	24h MCAO	24	acute	acute	brain			adult	none		microglia	
+GSM3137230	7D3_MO	Rattus norvegicus	stroke	24h MCAO	24	acute	acute	brain			adult	none		microglia	
+GSM3137231	7D4_MO	Rattus norvegicus	stroke	24h MCAO	24	acute	acute	brain			adult	none		microglia	
+GSM3137232	7D1_SH	Rattus norvegicus	sham	24h PBS injection	24	acute	acute	brain			adult	vehicle		microglia	
+GSM3137233	7D2_SH	Rattus norvegicus	sham	24h PBS injection	24	acute	acute	brain			adult	vehicle		microglia	
+GSM3137234	7D3_SH	Rattus norvegicus	sham	24h PBS injection	24	acute	acute	brain			adult	vehicle		microglia	
+GSM3137235	7D4_SH	Rattus norvegicus	sham	24h PBS injection	24	acute	acute	brain			adult	vehicle		microglia	

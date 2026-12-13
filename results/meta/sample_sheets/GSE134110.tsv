@@ -1,0 +1,6 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM3937409	Ctr	Mus musculus	sham	n/a				brain	caudate						
+GSM3937410	H4S	Mus musculus	stroke	4 hour after stroke	4	acute	acute	brain	caudate						
+GSM3937411	D1S	Mus musculus	stroke	1 day after stroke	24	acute	acute	brain	caudate						
+GSM3937412	D3S	Mus musculus	stroke	3 day after stroke	72	subacute	subacute	brain	caudate						
+GSM3937413	D10S	Mus musculus	stroke	10 day after stroke	240	chronic	subacute	brain	caudate						

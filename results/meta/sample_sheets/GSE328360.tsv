@@ -1,0 +1,13 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM9679929	Sham-operated mouse brain, replicate 1	Mus musculus	sham					brain				none			
+GSM9679930	Sham-operated mouse brain, replicate 2	Mus musculus	sham					brain				none			
+GSM9679931	Sham-operated mouse brain, replicate 3	Mus musculus	sham					brain				none			
+GSM9679932	Sham-operated mouse brain, replicate 4	Mus musculus	sham					brain				none			
+GSM9679933	Vehicle-treated I/R mouse brain, replicate 1	Mus musculus	stroke					brain				vehicle			
+GSM9679934	Vehicle-treated I/R mouse brain, replicate 2	Mus musculus	stroke					brain				vehicle			
+GSM9679935	Vehicle-treated I/R mouse brain, replicate 3	Mus musculus	stroke					brain				vehicle			
+GSM9679936	Vehicle-treated I/R mouse brain, replicate 4	Mus musculus	stroke					brain				vehicle			
+GSM9679937	LJP-treated I/R mouse brain, replicate 1	Mus musculus	stroke					brain				I/R + LJP			
+GSM9679938	LJP-treated I/R mouse brain, replicate 2	Mus musculus	stroke					brain				I/R + LJP			
+GSM9679939	LJP-treated I/R mouse brain, replicate 3	Mus musculus	stroke					brain				I/R + LJP			
+GSM9679940	LJP-treated I/R mouse brain, replicate 4	Mus musculus	stroke					brain				I/R + LJP			

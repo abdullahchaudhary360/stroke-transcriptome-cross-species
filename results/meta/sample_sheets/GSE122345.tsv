@@ -1,0 +1,17 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM3464399	A1_control ipsilateral	Mus musculus	stroke	72 h (series design)	72	subacute	subacute	brain	ipsilateral		14 weeks	none		endothelial	
+GSM3464400	A2_control contralateral	Mus musculus	stroke	72 h (series design)	72	subacute	subacute	brain	contralateral		14 weeks	none		endothelial	
+GSM3464401	B1_chronic stressed ipsilateral	Mus musculus	stroke	72 h (series design)	72	subacute	subacute	brain	ipsilateral		14 weeks	chronic stress		endothelial	
+GSM3464402	B2_chronic stressed contralateral	Mus musculus	stroke	72 h (series design)	72	subacute	subacute	brain	contralateral		14 weeks	chronic stress		endothelial	contralateral tissue of stroke animal
+GSM3464403	C1_chronic stressed ipsilateral	Mus musculus	stroke	72 h (series design)	72	subacute	subacute	brain	ipsilateral		14 weeks	chronic stress		endothelial	
+GSM3464404	C2_chronic stressed contralateral	Mus musculus	stroke	72 h (series design)	72	subacute	subacute	brain	contralateral		14 weeks	chronic stress		endothelial	contralateral tissue of stroke animal
+GSM3464405	D1_control ipsilateral	Mus musculus	stroke	72 h (series design)	72	subacute	subacute	brain	ipsilateral		14 weeks	none		endothelial	
+GSM3464406	D2_control contralateral	Mus musculus	stroke	72 h (series design)	72	subacute	subacute	brain	contralateral		14 weeks	none		endothelial	
+GSM3464407	E1_control ipsilateral	Mus musculus	stroke	72 h (series design)	72	subacute	subacute	brain	ipsilateral		14 weeks	none		endothelial	
+GSM3464408	E2_control contralateral	Mus musculus	stroke	72 h (series design)	72	subacute	subacute	brain	contralateral		14 weeks	none		endothelial	
+GSM3464409	F1_chronic stressed ipsilateral	Mus musculus	stroke	72 h (series design)	72	subacute	subacute	brain	ipsilateral		14 weeks	chronic stress		endothelial	
+GSM3464410	F2_chronic stressed contralateral	Mus musculus	stroke	72 h (series design)	72	subacute	subacute	brain	contralateral		14 weeks	chronic stress		endothelial	contralateral tissue of stroke animal
+GSM3464411	G1_chronic stressed ipsilateral	Mus musculus	stroke	72 h (series design)	72	subacute	subacute	brain	ipsilateral		14 weeks	chronic stress		endothelial	
+GSM3464412	G2_chronic stressed contralateral	Mus musculus	stroke	72 h (series design)	72	subacute	subacute	brain	contralateral		14 weeks	chronic stress		endothelial	contralateral tissue of stroke animal
+GSM3464413	H1_control ipsilateral	Mus musculus	stroke	72 h (series design)	72	subacute	subacute	brain	ipsilateral		14 weeks	none		endothelial	
+GSM3464414	H2_control contralateral	Mus musculus	stroke	72 h (series design)	72	subacute	subacute	brain	contralateral		14 weeks	none		endothelial	

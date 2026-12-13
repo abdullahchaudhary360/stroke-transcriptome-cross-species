@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the article and this repository."
+title: "Code and results: Species differences and failed stroke neuroprotection: a preregistered systematic review and meta-analysis of brain transcriptomes"
+type: software
+license: MIT
+repository-code: "https://github.com/abdullahchaudhary360/stroke-transcriptome-cross-species"
+authors:
+  - {family-names: Chaudhary, given-names: Abdullah}
+  - {family-names: Yang, given-names: Luxuan}
+  - {family-names: Jing, given-names: Zixuan}
+  - {family-names: Tao, given-names: Hui}
+  - {family-names: Ebrahimi Nezhad, given-names: Yasin}
+version: "1.0.0"

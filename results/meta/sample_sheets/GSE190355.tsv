@@ -1,0 +1,15 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM5720385	Physical exercise group_rep1	Rattus norvegicus	stroke					brain	ipsilateral striatum			Physical exercise			
+GSM5720386	Physical exercise group_rep2	Rattus norvegicus	stroke					brain	ipsilateral striatum			Physical exercise			
+GSM5720387	Physical exercise group_rep3	Rattus norvegicus	stroke					brain	ipsilateral striatum			Physical exercise			
+GSM5720388	Physical exercise group_rep4	Rattus norvegicus	stroke					brain	ipsilateral striatum			Physical exercise			
+GSM5720389	Culture medium injection group rep1	Rattus norvegicus	stroke					brain	ipsilateral striatum			vehicle			
+GSM5720390	Culture medium injection group_rep2	Rattus norvegicus	stroke					brain	ipsilateral striatum			vehicle			
+GSM5720391	Culture medium injection group_rep3	Rattus norvegicus	stroke					brain	ipsilateral striatum			vehicle			
+GSM5720392	Neural progenitor transplantation group_rep1	Rattus norvegicus	stroke					brain	ipsilateral striatum			Neural progenitor transplantation group		progenitor	
+GSM5720393	Neural progenitor transplantation group_rep2	Rattus norvegicus	stroke					brain	ipsilateral striatum			Neural progenitor transplantation group		progenitor	
+GSM5720394	Neural progenitor transplantation group_rep3	Rattus norvegicus	stroke					brain	ipsilateral striatum			Neural progenitor transplantation group		progenitor	
+GSM5720395	Physical exercise combine neural progenitor transplantation group_rep1	Rattus norvegicus	stroke					brain	ipsilateral striatum			Physical exercise combine neural progenitor transplantation group		progenitor	
+GSM5720396	Physical exercise combine neural progenitor transplantation group_rep2	Rattus norvegicus	stroke					brain	ipsilateral striatum			Physical exercise combine neural progenitor transplantation group		progenitor	
+GSM5720397	Physical exercise combine neural progenitor transplantation group_rep3	Rattus norvegicus	stroke					brain	ipsilateral striatum			Physical exercise combine neural progenitor transplantation group		progenitor	
+GSM5720398	Physical exercise combine neural progenitor transplantation group_rep4	Rattus norvegicus	stroke					brain	ipsilateral striatum			Physical exercise combine neural progenitor transplantation group		progenitor	

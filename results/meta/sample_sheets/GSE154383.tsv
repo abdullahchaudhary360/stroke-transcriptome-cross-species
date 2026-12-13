@@ -1,0 +1,5 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM4670176	FLOX-control_GCI_1 [Cont_GCI_20]	Mus musculus		20-minute CCA occlusion, followed by 24-hour reperfusion	24	acute	acute	brain	hippocampus			none			
+GSM4670177	FLOX-control_GCI_2 [Cont_GCI_21]	Mus musculus		20-minute CCA occlusion, followed by 24-hour reperfusion	24	acute	acute	brain	hippocampus			none			
+GSM4670178	GFAP-ARO-KO_GCI_1 [GF_KO_GCI_22]	Mus musculus	stroke	20-minute CCA occlusion, followed by 24-hour reperfusion	24	acute	acute	brain	hippocampus			none	GFAP-ARO-KO	Astrocyte	
+GSM4670179	GFAP-ARO-KO_GCI_2 [GF_KO_GCI_24]	Mus musculus	stroke	20-minute CCA occlusion, followed by 24-hour reperfusion	24	acute	acute	brain	hippocampus			none	GFAP-ARO-KO	Astrocyte	

@@ -1,0 +1,33 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM2867591	Ipsilateral_S1_rep1	Macaca mulatta	stroke					brain	ipsilateral hemisphere	male	12-13 years old				
+GSM2867592	Contralateral_S1_rep1	Macaca mulatta	stroke					brain	contralateral hemisphere	male	12-13 years old				contralateral tissue of stroke animal
+GSM2867593	Ipsilateral_S1_rep2	Macaca mulatta	stroke					brain	ipsilateral hemisphere	male	12-13 years old				
+GSM2867594	Contralateral_S1_rep2	Macaca mulatta	stroke					brain	contralateral hemisphere	male	12-13 years old				contralateral tissue of stroke animal
+GSM2867595	Ipsilateral_S1_rep3	Macaca mulatta	stroke					brain	ipsilateral hemisphere	male	12-13 years old				
+GSM2867596	Contralateral_S1_rep3	Macaca mulatta	stroke					brain	contralateral hemisphere	male	12-13 years old				contralateral tissue of stroke animal
+GSM2867597	Ipsilateral_S1_rep4	Macaca mulatta	stroke					brain	ipsilateral hemisphere	male	12-13 years old				
+GSM2867598	Contralateral_S1_rep4	Macaca mulatta	stroke					brain	contralateral hemisphere	male	12-13 years old				contralateral tissue of stroke animal
+GSM2867599	Ipsilateral_S1_rep5	Macaca mulatta	stroke					brain	ipsilateral hemisphere	male	12-13 years old				
+GSM2867600	Contralateral_S1_rep5	Macaca mulatta	stroke					brain	contralateral hemisphere	male	12-13 years old				contralateral tissue of stroke animal
+GSM2867601	Ipsilateral_S1_rep6	Macaca mulatta	stroke					brain	ipsilateral hemisphere	male	12-13 years old				
+GSM2867602	Contralateral_S1_rep6	Macaca mulatta	stroke					brain	contralateral hemisphere	male	12-13 years old				contralateral tissue of stroke animal
+GSM2867603	Ipsilateral_S2_rep1	Macaca mulatta	stroke					brain	ipsilateral hemisphere	male	12-13 years old				
+GSM2867604	Contralateral_S2_rep1	Macaca mulatta	stroke					brain	contralateral hemisphere	male	12-13 years old				contralateral tissue of stroke animal
+GSM2867605	Ipsilateral_S2_rep2	Macaca mulatta	stroke					brain	ipsilateral hemisphere	male	12-13 years old				
+GSM2867606	Contralateral_S2_rep2	Macaca mulatta	stroke					brain	contralateral hemisphere	male	12-13 years old				contralateral tissue of stroke animal
+GSM2867607	Ipsilateral_S2_rep5	Macaca mulatta	stroke					brain	ipsilateral hemisphere	male	12-13 years old				
+GSM2867608	Contralateral_S2_rep5	Macaca mulatta	stroke					brain	contralateral hemisphere	male	12-13 years old				contralateral tissue of stroke animal
+GSM2867609	Ipsilateral_S2_rep6	Macaca mulatta	stroke					brain	ipsilateral hemisphere	male	12-13 years old				
+GSM2867610	Contralateral_S2_rep6	Macaca mulatta	stroke					brain	contralateral hemisphere	male	12-13 years old				contralateral tissue of stroke animal
+GSM2867611	Ipsilateral_S2_rep3	Macaca mulatta	stroke					brain	ipsilateral hemisphere	male	12-13 years old				
+GSM2867612	Contralateral_S2_rep3	Macaca mulatta	stroke					brain	contralateral hemisphere	male	12-13 years old				contralateral tissue of stroke animal
+GSM2867613	Ipsilateral_S2_rep4	Macaca mulatta	stroke					brain	ipsilateral hemisphere	male	12-13 years old				
+GSM2867614	Contralateral_S2_rep4	Macaca mulatta	stroke					brain	contralateral hemisphere	male	12-13 years old				contralateral tissue of stroke animal
+GSM2867615	Blood_T0_rep1	Macaca mulatta	naive_control					blood		male	12-13 years old				
+GSM2867616	Blood_T2H_rep1	Macaca mulatta	stroke	Blood_T2H_rep1	2	acute	acute	blood		male	12-13 years old				
+GSM2867617	Blood_T3h30_rep1	Macaca mulatta	stroke	Blood_T3h30_rep1	3.5	acute	acute	blood		male	12-13 years old				
+GSM2867618	Blood_T4h30_rep1	Macaca mulatta	stroke	Blood_T4h30_rep1	4.5	acute	acute	blood		male	12-13 years old				
+GSM2867619	Blood_T0_rep2	Macaca mulatta	naive_control					blood		male	12-13 years old				
+GSM2867620	Blood_T2H_rep2	Macaca mulatta	stroke	Blood_T2H_rep2	2	acute	acute	blood		male	12-13 years old				
+GSM2867621	Blood_T3H30_rep2	Macaca mulatta	stroke	Blood_T3H30_rep2	3.5	acute	acute	blood		male	12-13 years old				
+GSM2867622	Blood_T4H30_rep2	Macaca mulatta	stroke	Blood_T4H30_rep2	4.5	acute	acute	blood		male	12-13 years old				

@@ -1,0 +1,6 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM8127405	Brain, Sham	Mus musculus	sham					brain		male		none		immune cells	
+GSM8127406	Brain, Chronic_contralateral	Mus musculus	stroke	Brain, Chronic_contralateral		chronic	chronic	brain	contralateral	male		none		immune cells	contralateral tissue of stroke animal
+GSM8127407	Brain, Chronic_ipsilateral	Mus musculus	stroke	Brain, Chronic_ipsilateral		chronic	chronic	brain	ipsilateral	male		none		immune cells	
+GSM8127408	Brain, Control acute	Mus musculus		Brain, Control acute		acute	acute	brain		male		none		immune cells	
+GSM8127409	Brain, Re-MCAO acute	Mus musculus	stroke	Brain, Re-MCAO acute		acute	acute	brain		male		none		immune cells	

@@ -1,0 +1,29 @@
+quantity,"MAIN: split fixed on 9 December, corrected values","same cut-off dates, added datasets placed by release date",split rule applied again to the final data set
+n_discovery_mouse,60,68,70
+n_validation_mouse,31,37,35
+n_discovery_rat,22,23,27
+n_validation_rat,12,18,14
+robust_genes_discovery,1111,1135,1893
+robust_genes_measured_in_both_validation,1111,1135,1893
+primary_same_sign_both_validation,0.9711971197119712,0.9859030837004406,0.9852086634970946
+ci_lo,0.8845807033363391,0.9312775330396476,0.9174929385810898
+ci_hi,0.9720972097209721,0.986784140969163,0.9841521394611727
+bootstrap_resamples,10000,10000,10000
+all_gene_proportion,0.6233600215299737,0.6422067131937521,0.6284403669724771
+all_genes_n,14863,15045,15042
+matched_null_p97_5,0.8946894689468947,0.9268722466960353,0.8874801901743264
+matched_null_mean,0.8779036903690368,0.9128670484581497,0.8757675118858955
+decision,not replicated,replicated,replicated
+spearman_discovery_vs_validation_mouse,0.8132222815002481,0.8349648764433605,0.8234856669117843
+spearman_discovery_vs_validation_rat,0.7313443718335678,0.7935926838948714,0.7751296263115625
+discovery_robust_genes_measured_in_human,1111,1135,1891
+same_sign_in_human,0.8820882088208821,0.8810572687224669,0.8556319407720783
+post hoc: label,"POST HOC, not registered",,"POST HOC, not registered"
+post hoc: robust_share_median,0.9414941494149415,,0.9646064447966192
+post hoc: random_share_median,0.8297297297297297,,0.8393234672304439
+post hoc: difference_median,0.11061579130886057,,0.12422226540643233
+post hoc: difference_ci_lo,0.07105497036190109,,0.09719999491840974
+post hoc: difference_ci_hi,0.17112488505570758,,0.16461660369309233
+post hoc: share_of_resamples_robust_above_random,1.0,,1.0
+post hoc: resamples,10000,,10000
+post hoc: seconds,240,,421

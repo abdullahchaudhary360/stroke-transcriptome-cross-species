@@ -1,0 +1,24 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM9487412	M1_Veh_Stroke_MG	Mus musculus	stroke	Vehicle 7 days - 8  weeks later stroke	168	subacute	subacute	brain	choroid plexus			Vehicle 7 days - 8  weeks later stroke		CD45intCD11b+CD206-	
+GSM9487413	M1_Veh_Stroke_tdT-	Mus musculus	stroke	Vehicle 7 days - 8  weeks later stroke	168	subacute	subacute	brain	choroid plexus			Vehicle 7 days - 8  weeks later stroke		CD45intCD11b+CD206int-high tdt-	
+GSM9487414	F1_Veh_Stroke_MG	Mus musculus	stroke	Vehicle 7 days - 8  weeks later stroke	168	subacute	subacute	brain	choroid plexus			Vehicle 7 days - 8  weeks later stroke		CD45intCD11b+CD206-	
+GSM9487415	F1_Veh_Stroke_tdT-	Mus musculus	stroke	Vehicle 7 days - 8  weeks later stroke	168	subacute	subacute	brain	choroid plexus			Vehicle 7 days - 8  weeks later stroke		CD45intCD11b+CD206int-high tdt-	
+GSM9487416	F2_Veh_Stroke_MG	Mus musculus	stroke	Vehicle 7 days - 8  weeks later stroke	168	subacute	subacute	brain	choroid plexus			Vehicle 7 days - 8  weeks later stroke		CD45intCD11b+CD206-	
+GSM9487417	F2_Veh_Stroke_tdT-	Mus musculus	stroke	Vehicle 7 days - 8  weeks later stroke	168	subacute	subacute	brain	choroid plexus			Vehicle 7 days - 8  weeks later stroke		CD45intCD11b+CD206int-high tdt-	
+GSM9487418	M2_Veh_Stroke_MG	Mus musculus	stroke	Vehicle 7 days - 8  weeks later stroke	168	subacute	subacute	brain	choroid plexus			Vehicle 7 days - 8  weeks later stroke		CD45intCD11b+CD206-	
+GSM9487419	M2_Veh_Stroke_tdT-	Mus musculus	stroke	Vehicle 7 days - 8  weeks later stroke	168	subacute	subacute	brain	choroid plexus			Vehicle 7 days - 8  weeks later stroke		CD45intCD11b+CD206int-high tdt-	
+GSM9487420	F3_Veh_Stroke_MG	Mus musculus	stroke	Vehicle 7 days - 8  weeks later stroke	168	subacute	subacute	brain	choroid plexus			Vehicle 7 days - 8  weeks later stroke		CD45intCD11b+CD206-	
+GSM9487421	F3_Veh_Stroke_tdT-	Mus musculus	stroke	Vehicle 7 days - 8  weeks later stroke	168	subacute	subacute	brain	choroid plexus			Vehicle 7 days - 8  weeks later stroke		CD45intCD11b+CD206int-high tdt-	
+GSM9487422	F1_BLZ_Stroke_MG	Mus musculus	stroke	BLZ 7 days - 8  weeks later stroke	168	subacute	subacute	brain	choroid plexus			none		CD45intCD11b+CD206-	
+GSM9487423	F1_BLZ_Stroke_tdT-	Mus musculus	stroke	BLZ 7 days - 8  weeks later stroke	168	subacute	subacute	brain	choroid plexus			none		CD45intCD11b+CD206int-high tdt-	
+GSM9487424	F2_BLZ_Stroke_MG	Mus musculus	stroke	BLZ 7 days - 8  weeks later stroke	168	subacute	subacute	brain	choroid plexus			none		CD45intCD11b+CD206-	
+GSM9487425	F2_BLZ_Stroke_tdT-	Mus musculus	stroke	BLZ 7 days - 8  weeks later stroke	168	subacute	subacute	brain	choroid plexus			none		CD45intCD11b+CD206int-high tdt-	
+GSM9487426	F2_BLZ_Stroke_tdT+	Mus musculus	stroke	BLZ 7 days - 8  weeks later stroke	168	subacute	subacute	brain	choroid plexus			none		CD45intCD11b+CD206int-high tdt+	
+GSM9487427	F3_BLZ_Stroke_MG	Mus musculus	stroke	BLZ 7 days - 8  weeks later stroke	168	subacute	subacute	brain	choroid plexus			none		CD45intCD11b+CD206-	
+GSM9487428	F3_BLZ_Stroke_tdT-	Mus musculus	stroke	BLZ 7 days - 8  weeks later stroke	168	subacute	subacute	brain	choroid plexus			none		CD45intCD11b+CD206int-high tdt-	
+GSM9487429	F3_BLZ_Stroke_tdT+	Mus musculus	stroke	BLZ 7 days - 8  weeks later stroke	168	subacute	subacute	brain	choroid plexus			none		CD45intCD11b+CD206int-high tdt+	
+GSM9487430	M1_BLZ_Stroke_MG	Mus musculus	stroke	BLZ 7 days - 8  weeks later stroke	168	subacute	subacute	brain	choroid plexus			none		CD45intCD11b+CD206-	
+GSM9487431	M1_BLZ_Stroke_tdT-	Mus musculus	stroke	BLZ 7 days - 8  weeks later stroke	168	subacute	subacute	brain	choroid plexus			none		CD45intCD11b+CD206int-high tdt-	
+GSM9487432	M2_BLZ_Stroke_MG	Mus musculus	stroke	BLZ 7 days - 8  weeks later stroke	168	subacute	subacute	brain	choroid plexus			none		CD45intCD11b+CD206-	
+GSM9487433	M2_BLZ_Stroke_tdT-	Mus musculus	stroke	BLZ 7 days - 8  weeks later stroke	168	subacute	subacute	brain	choroid plexus			none		CD45intCD11b+CD206int-high tdt-	
+GSM9487434	M2_BLZ_Stroke_tdT+	Mus musculus	stroke	BLZ 7 days - 8  weeks later stroke	168	subacute	subacute	brain	choroid plexus			none		CD45intCD11b+CD206int-high tdt+	

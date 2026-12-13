@@ -1,0 +1,9 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM5929213	24h_WT_Cont	Mus musculus	stroke	24h_WT_Cont	24	acute	acute	brain	contralateral hemisphere						contralateral tissue of stroke animal
+GSM5929214	24h_WT_Ipsil	Mus musculus	stroke	24h_WT_Ipsil	24	acute	acute	brain	ipsilateral hemisphere						
+GSM5929215	24h_KO_Cont	Mus musculus	stroke	24h_KO_Cont	24	acute	acute	brain	contralateral hemisphere				Prdx1 -/-		contralateral tissue of stroke animal
+GSM5929216	24h_KO_Ipsil	Mus musculus	stroke	24h_KO_Ipsil	24	acute	acute	brain	ipsilateral hemisphere				Prdx1 -/-		
+GSM5929217	48h_WT_Cont	Mus musculus	stroke	48h_WT_Cont	48	subacute	acute	brain	contralateral hemisphere						contralateral tissue of stroke animal
+GSM5929218	48h_WT_Ipsil	Mus musculus	stroke	48h_WT_Ipsil	48	subacute	acute	brain	ipsilateral hemisphere						
+GSM5929219	48h_KO_Cont	Mus musculus	stroke	48h_KO_Cont	48	subacute	acute	brain	contralateral hemisphere				Prdx1 -/-		contralateral tissue of stroke animal
+GSM5929220	48h_KO_Ipsil	Mus musculus	stroke	48h_KO_Ipsil	48	subacute	acute	brain	ipsilateral hemisphere				Prdx1 -/-		

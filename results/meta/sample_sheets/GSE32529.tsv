@@ -1,0 +1,225 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM805644	brain-LPS-3h-1	Mus musculus	other	brain-LPS-3h-1	3	acute	acute	brain	ipsilateral cortex			LPS treated 3h			
+GSM805645	brain-LPS-3h-2	Mus musculus	other	brain-LPS-3h-2	3	acute	acute	brain	ipsilateral cortex			LPS treated 3h			
+GSM805646	brain-LPS-3h-3	Mus musculus	other	brain-LPS-3h-3	3	acute	acute	brain	ipsilateral cortex			LPS treated 3h			
+GSM805647	brain-LPS-3h-4	Mus musculus	other	brain-LPS-3h-4	3	acute	acute	brain	ipsilateral cortex			LPS treated 3h			
+GSM805648	brain-saline-72h-1	Mus musculus	stroke	brain-saline-72h-1	72	subacute	subacute	brain	ipsilateral cortex			vehicle			
+GSM805649	brain-saline-72h-2	Mus musculus	stroke	brain-saline-72h-2	72	subacute	subacute	brain	ipsilateral cortex			vehicle			
+GSM805650	brain-saline-72h-3	Mus musculus	stroke	brain-saline-72h-3	72	subacute	subacute	brain	ipsilateral cortex			vehicle			
+GSM805651	brain-saline-72h-4	Mus musculus	stroke	brain-saline-72h-4	72	subacute	subacute	brain	ipsilateral cortex			vehicle			
+GSM805652	brain-LPS-24h-1	Mus musculus	other	brain-LPS-24h-1	24	acute	acute	brain	ipsilateral cortex			LPS treated 24h			
+GSM805653	brain-LPS-24h-2	Mus musculus	other	brain-LPS-24h-2	24	acute	acute	brain	ipsilateral cortex			LPS treated 24h			
+GSM805654	brain-LPS-24h-3	Mus musculus	other	brain-LPS-24h-3	24	acute	acute	brain	ipsilateral cortex			LPS treated 24h			
+GSM805655	brain-LPS-24h-4	Mus musculus	other	brain-LPS-24h-4	24	acute	acute	brain	ipsilateral cortex			LPS treated 24h			
+GSM805656	brain-saline+ischemic challenge-3h-1	Mus musculus	stroke	brain-saline+ischemic challenge-3h-1	3	acute	acute	brain	ipsilateral cortex			saline+ischemic challenge 3h			
+GSM805657	brain-saline+ischemic challenge-3h-2	Mus musculus	stroke	brain-saline+ischemic challenge-3h-2	3	acute	acute	brain	ipsilateral cortex			saline+ischemic challenge 3h			
+GSM805658	brain-saline+ischemic challenge-3h-3	Mus musculus	stroke	brain-saline+ischemic challenge-3h-3	3	acute	acute	brain	ipsilateral cortex			saline+ischemic challenge 3h			
+GSM805659	brain-saline+ischemic challenge-3h-4	Mus musculus	stroke	brain-saline+ischemic challenge-3h-4	3	acute	acute	brain	ipsilateral cortex			saline+ischemic challenge 3h			
+GSM805660	brain-unhandled-1	Mus musculus	naive_control					brain	ipsilateral cortex			none			
+GSM805661	brain-unhandled-2	Mus musculus	naive_control					brain	ipsilateral cortex			none			
+GSM805662	brain-unhandled-3	Mus musculus	naive_control					brain	ipsilateral cortex			none			
+GSM805663	brain-unhandled-4	Mus musculus	naive_control					brain	ipsilateral cortex			none			
+GSM805664	brain-unhandled-5	Mus musculus	naive_control					brain	ipsilateral cortex			none			
+GSM805665	brain-unhandled-6	Mus musculus	naive_control					brain	ipsilateral cortex			none			
+GSM805666	brain-saline+ischemic challenge-24h-1	Mus musculus	stroke	brain-saline+ischemic challenge-24h-1	24	acute	acute	brain	ipsilateral cortex			saline+ischemic challenge 24h			
+GSM805667	brain-saline+ischemic challenge-24h-2	Mus musculus	stroke	brain-saline+ischemic challenge-24h-2	24	acute	acute	brain	ipsilateral cortex			saline+ischemic challenge 24h			
+GSM805668	brain-saline+ischemic challenge-24h-3	Mus musculus	stroke	brain-saline+ischemic challenge-24h-3	24	acute	acute	brain	ipsilateral cortex			saline+ischemic challenge 24h			
+GSM805669	brain-saline+ischemic challenge-24h-4	Mus musculus	stroke	brain-saline+ischemic challenge-24h-4	24	acute	acute	brain	ipsilateral cortex			saline+ischemic challenge 24h			
+GSM805670	brain-LPS-72h-1	Mus musculus	other	brain-LPS-72h-1	72	subacute	subacute	brain	ipsilateral cortex			LPS treated 72h			
+GSM805671	brain-LPS-72h-2	Mus musculus	other	brain-LPS-72h-2	72	subacute	subacute	brain	ipsilateral cortex			LPS treated 72h			
+GSM805672	brain-LPS-72h-3	Mus musculus	other	brain-LPS-72h-3	72	subacute	subacute	brain	ipsilateral cortex			LPS treated 72h			
+GSM805673	brain-LPS-72h-4	Mus musculus	other	brain-LPS-72h-4	72	subacute	subacute	brain	ipsilateral cortex			LPS treated 72h			
+GSM805674	brain-LPS+ischemic challenge-3h-1	Mus musculus	other	brain-LPS+ischemic challenge-3h-1	3	acute	acute	brain	ipsilateral cortex			LPS+ischemic challenge 3h			
+GSM805675	brain-LPS+ischemic challenge-3h-2	Mus musculus	other	brain-LPS+ischemic challenge-3h-2	3	acute	acute	brain	ipsilateral cortex			LPS+ischemic challenge 3h			
+GSM805676	brain-LPS+ischemic challenge-3h-3	Mus musculus	other	brain-LPS+ischemic challenge-3h-3	3	acute	acute	brain	ipsilateral cortex			LPS+ischemic challenge 3h			
+GSM805677	brain-LPS+ischemic challenge-3h-4	Mus musculus	other	brain-LPS+ischemic challenge-3h-4	3	acute	acute	brain	ipsilateral cortex			LPS+ischemic challenge 3h			
+GSM805678	brain-LPS+ischemic challenge-24h-1	Mus musculus	other	brain-LPS+ischemic challenge-24h-1	24	acute	acute	brain	ipsilateral cortex			LPS+ischemic challenge 24h			
+GSM805679	brain-LPS+ischemic challenge-24h-2	Mus musculus	other	brain-LPS+ischemic challenge-24h-2	24	acute	acute	brain	ipsilateral cortex			LPS+ischemic challenge 24h			
+GSM805680	brain-LPS+ischemic challenge-24h-3	Mus musculus	other	brain-LPS+ischemic challenge-24h-3	24	acute	acute	brain	ipsilateral cortex			LPS+ischemic challenge 24h			
+GSM805681	brain-LPS+ischemic challenge-24h-4	Mus musculus	other	brain-LPS+ischemic challenge-24h-4	24	acute	acute	brain	ipsilateral cortex			LPS+ischemic challenge 24h			
+GSM805682	brain-CpG-3h-1	Mus musculus	stroke	brain-CpG-3h-1	3	acute	acute	brain	ipsilateral cortex			CpG 3h			
+GSM805683	brain-CpG-3h-2	Mus musculus	stroke	brain-CpG-3h-2	3	acute	acute	brain	ipsilateral cortex			CpG 3h			
+GSM805684	brain-CpG-3h-3	Mus musculus	stroke	brain-CpG-3h-3	3	acute	acute	brain	ipsilateral cortex			CpG 3h			
+GSM805685	brain-CpG-3h-4	Mus musculus	stroke	brain-CpG-3h-4	3	acute	acute	brain	ipsilateral cortex			CpG 3h			
+GSM805686	brain-CpG-24h-1	Mus musculus	stroke	brain-CpG-24h-1	24	acute	acute	brain	ipsilateral cortex			CpG 24h			
+GSM805687	brain-CpG-24h-2	Mus musculus	stroke	brain-CpG-24h-2	24	acute	acute	brain	ipsilateral cortex			CpG 24h			
+GSM805688	brain-CpG-24h-3	Mus musculus	stroke	brain-CpG-24h-3	24	acute	acute	brain	ipsilateral cortex			CpG 24h			
+GSM805689	brain-CpG-24h-4	Mus musculus	stroke	brain-CpG-24h-4	24	acute	acute	brain	ipsilateral cortex			CpG 24h			
+GSM805690	brain-CpG-72h-1	Mus musculus	stroke	brain-CpG-72h-1	72	subacute	subacute	brain	ipsilateral cortex			CpG 72h			
+GSM805691	brain-CpG-72h-2	Mus musculus	stroke	brain-CpG-72h-2	72	subacute	subacute	brain	ipsilateral cortex			CpG 72h			
+GSM805692	brain-CpG-72h-3	Mus musculus	stroke	brain-CpG-72h-3	72	subacute	subacute	brain	ipsilateral cortex			CpG 72h			
+GSM805693	brain-CpG-72h-4	Mus musculus	stroke	brain-CpG-72h-4	72	subacute	subacute	brain	ipsilateral cortex			CpG 72h			
+GSM805694	brain-CpG+ischemic challenge-3h-1	Mus musculus	stroke	brain-CpG+ischemic challenge-3h-1	3	acute	acute	brain	ipsilateral cortex			CpG+ischemic challenge 3h			
+GSM805695	brain-CpG+ischemic challenge-3h-2	Mus musculus	stroke	brain-CpG+ischemic challenge-3h-2	3	acute	acute	brain	ipsilateral cortex			CpG+ischemic challenge 3h			
+GSM805696	brain-CpG+ischemic challenge-3h-3	Mus musculus	stroke	brain-CpG+ischemic challenge-3h-3	3	acute	acute	brain	ipsilateral cortex			CpG+ischemic challenge 3h			
+GSM805697	brain-CpG+ischemic challenge-3h-4	Mus musculus	stroke	brain-CpG+ischemic challenge-3h-4	3	acute	acute	brain	ipsilateral cortex			CpG+ischemic challenge 3h			
+GSM805698	brain-CpG+ischemic challenge-24h-1	Mus musculus	stroke	brain-CpG+ischemic challenge-24h-1	24	acute	acute	brain	ipsilateral cortex			CpG+ischemic challenge 24h			
+GSM805699	brain-CpG+ischemic challenge-24h-2	Mus musculus	stroke	brain-CpG+ischemic challenge-24h-2	24	acute	acute	brain	ipsilateral cortex			CpG+ischemic challenge 24h			
+GSM805700	brain-CpG+ischemic challenge-24h-3	Mus musculus	stroke	brain-CpG+ischemic challenge-24h-3	24	acute	acute	brain	ipsilateral cortex			CpG+ischemic challenge 24h			
+GSM805701	brain-CpG+ischemic challenge-24h-4	Mus musculus	stroke	brain-CpG+ischemic challenge-24h-4	24	acute	acute	brain	ipsilateral cortex			CpG+ischemic challenge 24h			
+GSM805702	brain-brief ischemia-3h-1	Mus musculus	stroke	brain-brief ischemia-3h-1	3	acute	acute	brain	ipsilateral cortex			none			
+GSM805703	brain-brief ischemia-3h-2	Mus musculus	stroke	brain-brief ischemia-3h-2	3	acute	acute	brain	ipsilateral cortex			none			
+GSM805704	brain-brief ischemia-3h-3	Mus musculus	stroke	brain-brief ischemia-3h-3	3	acute	acute	brain	ipsilateral cortex			none			
+GSM805705	brain-brief ischemia-3h-4	Mus musculus	stroke	brain-brief ischemia-3h-4	3	acute	acute	brain	ipsilateral cortex			none			
+GSM805706	brain-sham-3h-1	Mus musculus	sham	brain-sham-3h-1	3	acute	acute	brain	ipsilateral cortex			none			
+GSM805707	brain-sham-3h-2	Mus musculus	sham	brain-sham-3h-2	3	acute	acute	brain	ipsilateral cortex			none			
+GSM805708	brain-sham-3h-3	Mus musculus	sham	brain-sham-3h-3	3	acute	acute	brain	ipsilateral cortex			none			
+GSM805709	brain-sham-3h-4	Mus musculus	sham	brain-sham-3h-4	3	acute	acute	brain	ipsilateral cortex			none			
+GSM805710	brain-brief ischemia+ischemic challenge-24h-1	Mus musculus	stroke	brain-brief ischemia+ischemic challenge-24h-1	24	acute	acute	brain	ipsilateral cortex			brief ischemia+ischemic challenge 24h			
+GSM805711	brain-brief ischemia+ischemic challenge-24h-2	Mus musculus	stroke	brain-brief ischemia+ischemic challenge-24h-2	24	acute	acute	brain	ipsilateral cortex			brief ischemia+ischemic challenge 24h			
+GSM805712	brain-brief ischemia+ischemic challenge-24h-3	Mus musculus	stroke	brain-brief ischemia+ischemic challenge-24h-3	24	acute	acute	brain	ipsilateral cortex			brief ischemia+ischemic challenge 24h			
+GSM805713	brain-brief ischemia+ischemic challenge-24h-4	Mus musculus	stroke	brain-brief ischemia+ischemic challenge-24h-4	24	acute	acute	brain	ipsilateral cortex			brief ischemia+ischemic challenge 24h			
+GSM805714	brain-sham-24h-1	Mus musculus	sham	brain-sham-24h-1	24	acute	acute	brain	ipsilateral cortex			none			
+GSM805715	brain-sham-24h-2	Mus musculus	sham	brain-sham-24h-2	24	acute	acute	brain	ipsilateral cortex			none			
+GSM805716	brain-sham-24h-3	Mus musculus	sham	brain-sham-24h-3	24	acute	acute	brain	ipsilateral cortex			none			
+GSM805717	brain-sham-24h-4	Mus musculus	sham	brain-sham-24h-4	24	acute	acute	brain	ipsilateral cortex			none			
+GSM805718	brain-brief ischemia-72h-1	Mus musculus	stroke	brain-brief ischemia-72h-1	72	subacute	subacute	brain	ipsilateral cortex			none			
+GSM805719	brain-brief ischemia-72h-2	Mus musculus	stroke	brain-brief ischemia-72h-2	72	subacute	subacute	brain	ipsilateral cortex			none			
+GSM805720	brain-brief ischemia-72h-3	Mus musculus	stroke	brain-brief ischemia-72h-3	72	subacute	subacute	brain	ipsilateral cortex			none			
+GSM805721	brain-brief ischemia-72h-4	Mus musculus	stroke	brain-brief ischemia-72h-4	72	subacute	subacute	brain	ipsilateral cortex			none			
+GSM805722	brain-sham-72h-1	Mus musculus	sham	brain-sham-72h-1	72	subacute	subacute	brain	ipsilateral cortex			none			
+GSM805723	brain-sham-72h-2	Mus musculus	sham	brain-sham-72h-2	72	subacute	subacute	brain	ipsilateral cortex			none			
+GSM805724	brain-sham-72h-3	Mus musculus	sham	brain-sham-72h-3	72	subacute	subacute	brain	ipsilateral cortex			none			
+GSM805725	brain-sham-72h-4	Mus musculus	sham	brain-sham-72h-4	72	subacute	subacute	brain	ipsilateral cortex			none			
+GSM805726	brain-brief ischemia+ischemic challenge-3h-1	Mus musculus	stroke	brain-brief ischemia+ischemic challenge-3h-1	3	acute	acute	brain	ipsilateral cortex			brief ischemia+ischemic challenge 3h			
+GSM805727	brain-brief ischemia+ischemic challenge-3h-2	Mus musculus	stroke	brain-brief ischemia+ischemic challenge-3h-2	3	acute	acute	brain	ipsilateral cortex			brief ischemia+ischemic challenge 3h			
+GSM805728	brain-brief ischemia+ischemic challenge-3h-3	Mus musculus	stroke	brain-brief ischemia+ischemic challenge-3h-3	3	acute	acute	brain	ipsilateral cortex			brief ischemia+ischemic challenge 3h			
+GSM805729	brain-brief ischemia+ischemic challenge-3h-4	Mus musculus	stroke	brain-brief ischemia+ischemic challenge-3h-4	3	acute	acute	brain	ipsilateral cortex			brief ischemia+ischemic challenge 3h			
+GSM805730	brain-ischemic challenge-3h-1	Mus musculus	stroke	brain-ischemic challenge-3h-1	3	acute	acute	brain	ipsilateral cortex			none			
+GSM805731	brain-ischemic challenge-3h-2	Mus musculus	stroke	brain-ischemic challenge-3h-2	3	acute	acute	brain	ipsilateral cortex			none			
+GSM805732	brain-ischemic challenge-3h-3	Mus musculus	stroke	brain-ischemic challenge-3h-3	3	acute	acute	brain	ipsilateral cortex			none			
+GSM805733	brain-ischemic challenge-3h-4	Mus musculus	stroke	brain-ischemic challenge-3h-4	3	acute	acute	brain	ipsilateral cortex			none			
+GSM805734	brain-sham+ischemic challenge-3h-1	Mus musculus	sham	brain-sham+ischemic challenge-3h-1	3	acute	acute	brain	ipsilateral cortex			sham+ischemic challenge 3h			
+GSM805735	brain-sham+ischemic challenge-3h-2	Mus musculus	sham	brain-sham+ischemic challenge-3h-2	3	acute	acute	brain	ipsilateral cortex			sham+ischemic challenge 3h			
+GSM805736	brain-sham+ischemic challenge-3h-3	Mus musculus	sham	brain-sham+ischemic challenge-3h-3	3	acute	acute	brain	ipsilateral cortex			sham+ischemic challenge 3h			
+GSM805737	brain-saline-3h-1	Mus musculus	stroke	brain-saline-3h-1	3	acute	acute	brain	ipsilateral cortex			vehicle			
+GSM805738	brain-saline-3h-2	Mus musculus	stroke	brain-saline-3h-2	3	acute	acute	brain	ipsilateral cortex			vehicle			
+GSM805739	brain-saline-3h-3	Mus musculus	stroke	brain-saline-3h-3	3	acute	acute	brain	ipsilateral cortex			vehicle			
+GSM805740	brain-saline-3h-4	Mus musculus	stroke	brain-saline-3h-4	3	acute	acute	brain	ipsilateral cortex			vehicle			
+GSM805741	brain-ischemic challenge-24h-1	Mus musculus	stroke	brain-ischemic challenge-24h-1	24	acute	acute	brain	ipsilateral cortex			none			
+GSM805742	brain-ischemic challenge-24h-2	Mus musculus	stroke	brain-ischemic challenge-24h-2	24	acute	acute	brain	ipsilateral cortex			none			
+GSM805743	brain-ischemic challenge-24h-3	Mus musculus	stroke	brain-ischemic challenge-24h-3	24	acute	acute	brain	ipsilateral cortex			none			
+GSM805744	brain-ischemic challenge-24h-4	Mus musculus	stroke	brain-ischemic challenge-24h-4	24	acute	acute	brain	ipsilateral cortex			none			
+GSM805745	brain-sham+ischemic challenge-24h-1	Mus musculus	sham	brain-sham+ischemic challenge-24h-1	24	acute	acute	brain	ipsilateral cortex			sham+ischemic challenge 24h			
+GSM805746	brain-sham+ischemic challenge-24h-2	Mus musculus	sham	brain-sham+ischemic challenge-24h-2	24	acute	acute	brain	ipsilateral cortex			sham+ischemic challenge 24h			
+GSM805747	brain-sham+ischemic challenge-24h-3	Mus musculus	sham	brain-sham+ischemic challenge-24h-3	24	acute	acute	brain	ipsilateral cortex			sham+ischemic challenge 24h			
+GSM805748	brain-brief ischemia-24h-1	Mus musculus	stroke	brain-brief ischemia-24h-1	24	acute	acute	brain	ipsilateral cortex			none			
+GSM805749	brain-brief ischemia-24h-2	Mus musculus	stroke	brain-brief ischemia-24h-2	24	acute	acute	brain	ipsilateral cortex			none			
+GSM805750	brain-brief ischemia-24h-3	Mus musculus	stroke	brain-brief ischemia-24h-3	24	acute	acute	brain	ipsilateral cortex			none			
+GSM805751	brain-brief ischemia-24h-4	Mus musculus	stroke	brain-brief ischemia-24h-4	24	acute	acute	brain	ipsilateral cortex			none			
+GSM805752	brain-saline-24h-1	Mus musculus	stroke	brain-saline-24h-1	24	acute	acute	brain	ipsilateral cortex			vehicle			
+GSM805753	brain-saline-24h-2	Mus musculus	stroke	brain-saline-24h-2	24	acute	acute	brain	ipsilateral cortex			vehicle			
+GSM805754	brain-saline-24h-3	Mus musculus	stroke	brain-saline-24h-3	24	acute	acute	brain	ipsilateral cortex			vehicle			
+GSM805755	brain-saline-24h-4	Mus musculus	stroke	brain-saline-24h-4	24	acute	acute	brain	ipsilateral cortex			vehicle			
+GSM805756	blood-LPS-3h-1	Mus musculus	other	blood-LPS-3h-1	3	acute	acute	blood				LPS treated 3h			
+GSM805757	blood-LPS-3h-2	Mus musculus	other	blood-LPS-3h-2	3	acute	acute	blood				LPS treated 3h			
+GSM805758	blood-LPS-3h-3	Mus musculus	other	blood-LPS-3h-3	3	acute	acute	blood				LPS treated 3h			
+GSM805759	blood-LPS-3h-4	Mus musculus	other	blood-LPS-3h-4	3	acute	acute	blood				LPS treated 3h			
+GSM805760	blood-saline-72h-1	Mus musculus	stroke	blood-saline-72h-1	72	subacute	subacute	blood				vehicle			stroke inferred: time-after label in a series with sham controls
+GSM805761	blood-saline-72h-2	Mus musculus	stroke	blood-saline-72h-2	72	subacute	subacute	blood				vehicle			stroke inferred: time-after label in a series with sham controls
+GSM805762	blood-saline-72h-3	Mus musculus	stroke	blood-saline-72h-3	72	subacute	subacute	blood				vehicle			stroke inferred: time-after label in a series with sham controls
+GSM805763	blood-saline-72h-4	Mus musculus	stroke	blood-saline-72h-4	72	subacute	subacute	blood				vehicle			stroke inferred: time-after label in a series with sham controls
+GSM805764	blood-LPS-24h-1	Mus musculus	other	blood-LPS-24h-1	24	acute	acute	blood				LPS treated 24h			
+GSM805765	blood-LPS-24h-2	Mus musculus	other	blood-LPS-24h-2	24	acute	acute	blood				LPS treated 24h			
+GSM805766	blood-LPS-24h-3	Mus musculus	other	blood-LPS-24h-3	24	acute	acute	blood				LPS treated 24h			
+GSM805767	blood-LPS-24h-4	Mus musculus	other	blood-LPS-24h-4	24	acute	acute	blood				LPS treated 24h			
+GSM805768	blood-saline+ischemic challenge-3h-1	Mus musculus	stroke	blood-saline+ischemic challenge-3h-1	3	acute	acute	blood				saline+ischemic challenge 3h			
+GSM805769	blood-saline+ischemic challenge-3h-2	Mus musculus	stroke	blood-saline+ischemic challenge-3h-2	3	acute	acute	blood				saline+ischemic challenge 3h			
+GSM805770	blood-saline+ischemic challenge-3h-3	Mus musculus	stroke	blood-saline+ischemic challenge-3h-3	3	acute	acute	blood				saline+ischemic challenge 3h			
+GSM805771	blood-saline+ischemic challenge-3h-4	Mus musculus	stroke	blood-saline+ischemic challenge-3h-4	3	acute	acute	blood				saline+ischemic challenge 3h			
+GSM805772	blood-unhandled-1	Mus musculus	naive_control					blood				none			
+GSM805773	blood-unhandled-2	Mus musculus	naive_control					blood				none			
+GSM805774	blood-unhandled-3	Mus musculus	naive_control					blood				none			
+GSM805775	blood-unhandled-4	Mus musculus	naive_control					blood				none			
+GSM805776	blood-unhandled-5	Mus musculus	naive_control					blood				none			
+GSM805777	blood-unhandled-6	Mus musculus	naive_control					blood				none			
+GSM805778	blood-saline+ischemic challenge-24h-1	Mus musculus	stroke	blood-saline+ischemic challenge-24h-1	24	acute	acute	blood				saline+ischemic challenge 24h			
+GSM805779	blood-saline+ischemic challenge-24h-2	Mus musculus	stroke	blood-saline+ischemic challenge-24h-2	24	acute	acute	blood				saline+ischemic challenge 24h			
+GSM805780	blood-saline+ischemic challenge-24h-3	Mus musculus	stroke	blood-saline+ischemic challenge-24h-3	24	acute	acute	blood				saline+ischemic challenge 24h			
+GSM805781	blood-saline+ischemic challenge-24h-4	Mus musculus	stroke	blood-saline+ischemic challenge-24h-4	24	acute	acute	blood				saline+ischemic challenge 24h			
+GSM805782	blood-LPS-72h-1	Mus musculus	other	blood-LPS-72h-1	72	subacute	subacute	blood				LPS treated 72h			
+GSM805783	blood-LPS-72h-2	Mus musculus	other	blood-LPS-72h-2	72	subacute	subacute	blood				LPS treated 72h			
+GSM805784	blood-LPS-72h-3	Mus musculus	other	blood-LPS-72h-3	72	subacute	subacute	blood				LPS treated 72h			
+GSM805785	blood-LPS-72h-4	Mus musculus	other	blood-LPS-72h-4	72	subacute	subacute	blood				LPS treated 72h			
+GSM805786	blood-LPS+ischemic challenge-3h-1	Mus musculus	other	blood-LPS+ischemic challenge-3h-1	3	acute	acute	blood				LPS+ischemic challenge 3h			
+GSM805787	blood-LPS+ischemic challenge-3h-2	Mus musculus	other	blood-LPS+ischemic challenge-3h-2	3	acute	acute	blood				LPS+ischemic challenge 3h			
+GSM805788	blood-LPS+ischemic challenge-3h-3	Mus musculus	other	blood-LPS+ischemic challenge-3h-3	3	acute	acute	blood				LPS+ischemic challenge 3h			
+GSM805789	blood-LPS+ischemic challenge-3h-4	Mus musculus	other	blood-LPS+ischemic challenge-3h-4	3	acute	acute	blood				LPS+ischemic challenge 3h			
+GSM805790	blood-LPS+ischemic challenge-24h-1	Mus musculus	other	blood-LPS+ischemic challenge-24h-1	24	acute	acute	blood				LPS+ischemic challenge 24h			
+GSM805791	blood-LPS+ischemic challenge-24h-2	Mus musculus	other	blood-LPS+ischemic challenge-24h-2	24	acute	acute	blood				LPS+ischemic challenge 24h			
+GSM805792	blood-LPS+ischemic challenge-24h-3	Mus musculus	other	blood-LPS+ischemic challenge-24h-3	24	acute	acute	blood				LPS+ischemic challenge 24h			
+GSM805793	blood-LPS+ischemic challenge-24h-4	Mus musculus	other	blood-LPS+ischemic challenge-24h-4	24	acute	acute	blood				LPS+ischemic challenge 24h			
+GSM805794	blood-CpG-3h-1	Mus musculus	stroke	blood-CpG-3h-1	3	acute	acute	blood				CpG 3h			stroke inferred: time-after label in a series with sham controls
+GSM805795	blood-CpG-3h-2	Mus musculus	stroke	blood-CpG-3h-2	3	acute	acute	blood				CpG 3h			stroke inferred: time-after label in a series with sham controls
+GSM805796	blood-CpG-3h-3	Mus musculus	stroke	blood-CpG-3h-3	3	acute	acute	blood				CpG 3h			stroke inferred: time-after label in a series with sham controls
+GSM805797	blood-CpG-3h-4	Mus musculus	stroke	blood-CpG-3h-4	3	acute	acute	blood				CpG 3h			stroke inferred: time-after label in a series with sham controls
+GSM805798	blood-CpG-24h-1	Mus musculus	stroke	blood-CpG-24h-1	24	acute	acute	blood				CpG 24h			stroke inferred: time-after label in a series with sham controls
+GSM805799	blood-CpG-24h-2	Mus musculus	stroke	blood-CpG-24h-2	24	acute	acute	blood				CpG 24h			stroke inferred: time-after label in a series with sham controls
+GSM805800	blood-CpG-24h-3	Mus musculus	stroke	blood-CpG-24h-3	24	acute	acute	blood				CpG 24h			stroke inferred: time-after label in a series with sham controls
+GSM805801	blood-CpG-24h-4	Mus musculus	stroke	blood-CpG-24h-4	24	acute	acute	blood				CpG 24h			stroke inferred: time-after label in a series with sham controls
+GSM805802	blood-CpG-72h-1	Mus musculus	stroke	blood-CpG-72h-1	72	subacute	subacute	blood				CpG 72h			stroke inferred: time-after label in a series with sham controls
+GSM805803	blood-CpG-72h-2	Mus musculus	stroke	blood-CpG-72h-2	72	subacute	subacute	blood				CpG 72h			stroke inferred: time-after label in a series with sham controls
+GSM805804	blood-CpG-72h-3	Mus musculus	stroke	blood-CpG-72h-3	72	subacute	subacute	blood				CpG 72h			stroke inferred: time-after label in a series with sham controls
+GSM805805	blood-CpG-72h-4	Mus musculus	stroke	blood-CpG-72h-4	72	subacute	subacute	blood				CpG 72h			stroke inferred: time-after label in a series with sham controls
+GSM805806	blood-CpG+ischemic challenge-3h-1	Mus musculus	stroke	blood-CpG+ischemic challenge-3h-1	3	acute	acute	blood				CpG+ischemic challenge 3h			
+GSM805807	blood-CpG+ischemic challenge-3h-2	Mus musculus	stroke	blood-CpG+ischemic challenge-3h-2	3	acute	acute	blood				CpG+ischemic challenge 3h			
+GSM805808	blood-CpG+ischemic challenge-3h-3	Mus musculus	stroke	blood-CpG+ischemic challenge-3h-3	3	acute	acute	blood				CpG+ischemic challenge 3h			
+GSM805809	blood-CpG+ischemic challenge-3h-4	Mus musculus	stroke	blood-CpG+ischemic challenge-3h-4	3	acute	acute	blood				CpG+ischemic challenge 3h			
+GSM805810	blood-CpG+ischemic challenge-24h-1	Mus musculus	stroke	blood-CpG+ischemic challenge-24h-1	24	acute	acute	blood				CpG+ischemic challenge 24h			
+GSM805811	blood-CpG+ischemic challenge-24h-2	Mus musculus	stroke	blood-CpG+ischemic challenge-24h-2	24	acute	acute	blood				CpG+ischemic challenge 24h			
+GSM805812	blood-CpG+ischemic challenge-24h-3	Mus musculus	stroke	blood-CpG+ischemic challenge-24h-3	24	acute	acute	blood				CpG+ischemic challenge 24h			
+GSM805813	blood-CpG+ischemic challenge-24h-4	Mus musculus	stroke	blood-CpG+ischemic challenge-24h-4	24	acute	acute	blood				CpG+ischemic challenge 24h			
+GSM805814	blood-brief ischemia-3h-1	Mus musculus	stroke	blood-brief ischemia-3h-1	3	acute	acute	blood				none			
+GSM805815	blood-brief ischemia-3h-2	Mus musculus	stroke	blood-brief ischemia-3h-2	3	acute	acute	blood				none			
+GSM805816	blood-brief ischemia-3h-3	Mus musculus	stroke	blood-brief ischemia-3h-3	3	acute	acute	blood				none			
+GSM805817	blood-brief ischemia-3h-4	Mus musculus	stroke	blood-brief ischemia-3h-4	3	acute	acute	blood				none			
+GSM805818	blood-sham-3h-1	Mus musculus	sham	blood-sham-3h-1	3	acute	acute	blood				none			
+GSM805819	blood-sham-3h-2	Mus musculus	sham	blood-sham-3h-2	3	acute	acute	blood				none			
+GSM805820	blood-sham-3h-3	Mus musculus	sham	blood-sham-3h-3	3	acute	acute	blood				none			
+GSM805821	blood-sham-3h-4	Mus musculus	sham	blood-sham-3h-4	3	acute	acute	blood				none			
+GSM805822	blood-brief ischemia+ischemic challenge-24h-1	Mus musculus	stroke	blood-brief ischemia+ischemic challenge-24h-1	24	acute	acute	blood				brief ischemia+ischemic challenge 24h			
+GSM805823	blood-brief ischemia+ischemic challenge-24h-2	Mus musculus	stroke	blood-brief ischemia+ischemic challenge-24h-2	24	acute	acute	blood				brief ischemia+ischemic challenge 24h			
+GSM805824	blood-brief ischemia+ischemic challenge-24h-3	Mus musculus	stroke	blood-brief ischemia+ischemic challenge-24h-3	24	acute	acute	blood				brief ischemia+ischemic challenge 24h			
+GSM805825	blood-brief ischemia+ischemic challenge-24h-4	Mus musculus	stroke	blood-brief ischemia+ischemic challenge-24h-4	24	acute	acute	blood				brief ischemia+ischemic challenge 24h			
+GSM805826	blood-sham-24h-1	Mus musculus	sham	blood-sham-24h-1	24	acute	acute	blood				none			
+GSM805827	blood-sham-24h-2	Mus musculus	sham	blood-sham-24h-2	24	acute	acute	blood				none			
+GSM805828	blood-sham-24h-3	Mus musculus	sham	blood-sham-24h-3	24	acute	acute	blood				none			
+GSM805829	blood-sham-24h-4	Mus musculus	sham	blood-sham-24h-4	24	acute	acute	blood				none			
+GSM805830	blood-brief ischemia-72h-1	Mus musculus	stroke	blood-brief ischemia-72h-1	72	subacute	subacute	blood				none			
+GSM805831	blood-brief ischemia-72h-2	Mus musculus	stroke	blood-brief ischemia-72h-2	72	subacute	subacute	blood				none			
+GSM805832	blood-brief ischemia-72h-3	Mus musculus	stroke	blood-brief ischemia-72h-3	72	subacute	subacute	blood				none			
+GSM805833	blood-brief ischemia-72h-4	Mus musculus	stroke	blood-brief ischemia-72h-4	72	subacute	subacute	blood				none			
+GSM805834	blood-sham-72h-1	Mus musculus	sham	blood-sham-72h-1	72	subacute	subacute	blood				none			
+GSM805835	blood-sham-72h-2	Mus musculus	sham	blood-sham-72h-2	72	subacute	subacute	blood				none			
+GSM805836	blood-sham-72h-3	Mus musculus	sham	blood-sham-72h-3	72	subacute	subacute	blood				none			
+GSM805837	blood-sham-72h-4	Mus musculus	sham	blood-sham-72h-4	72	subacute	subacute	blood				none			
+GSM805838	blood-brief ischemia+ischemic challenge-3h-1	Mus musculus	stroke	blood-brief ischemia+ischemic challenge-3h-1	3	acute	acute	blood				brief ischemia+ischemic challenge 3h			
+GSM805839	blood-brief ischemia+ischemic challenge-3h-2	Mus musculus	stroke	blood-brief ischemia+ischemic challenge-3h-2	3	acute	acute	blood				brief ischemia+ischemic challenge 3h			
+GSM805840	blood-brief ischemia+ischemic challenge-3h-3	Mus musculus	stroke	blood-brief ischemia+ischemic challenge-3h-3	3	acute	acute	blood				brief ischemia+ischemic challenge 3h			
+GSM805841	blood-brief ischemia+ischemic challenge-3h-4	Mus musculus	stroke	blood-brief ischemia+ischemic challenge-3h-4	3	acute	acute	blood				brief ischemia+ischemic challenge 3h			
+GSM805842	blood-ischemic challenge-3h-1	Mus musculus	stroke	blood-ischemic challenge-3h-1	3	acute	acute	blood				none			
+GSM805843	blood-ischemic challenge-3h-2	Mus musculus	stroke	blood-ischemic challenge-3h-2	3	acute	acute	blood				none			
+GSM805844	blood-ischemic challenge-3h-3	Mus musculus	stroke	blood-ischemic challenge-3h-3	3	acute	acute	blood				none			
+GSM805845	blood-ischemic challenge-3h-4	Mus musculus	stroke	blood-ischemic challenge-3h-4	3	acute	acute	blood				none			
+GSM805846	blood-sham+ischemic challenge-3h-1	Mus musculus	sham	blood-sham+ischemic challenge-3h-1	3	acute	acute	blood				sham+ischemic challenge 3h			
+GSM805847	blood-sham+ischemic challenge-3h-2	Mus musculus	sham	blood-sham+ischemic challenge-3h-2	3	acute	acute	blood				sham+ischemic challenge 3h			
+GSM805848	blood-sham+ischemic challenge-3h-3	Mus musculus	sham	blood-sham+ischemic challenge-3h-3	3	acute	acute	blood				sham+ischemic challenge 3h			
+GSM805849	blood-saline-3h-1	Mus musculus	stroke	blood-saline-3h-1	3	acute	acute	blood				vehicle			stroke inferred: time-after label in a series with sham controls
+GSM805850	blood-saline-3h-2	Mus musculus	stroke	blood-saline-3h-2	3	acute	acute	blood				vehicle			stroke inferred: time-after label in a series with sham controls
+GSM805851	blood-saline-3h-3	Mus musculus	stroke	blood-saline-3h-3	3	acute	acute	blood				vehicle			stroke inferred: time-after label in a series with sham controls
+GSM805852	blood-saline-3h-4	Mus musculus	stroke	blood-saline-3h-4	3	acute	acute	blood				vehicle			stroke inferred: time-after label in a series with sham controls
+GSM805853	blood-ischemic challenge-24h-1	Mus musculus	stroke	blood-ischemic challenge-24h-1	24	acute	acute	blood				none			
+GSM805854	blood-ischemic challenge-24h-2	Mus musculus	stroke	blood-ischemic challenge-24h-2	24	acute	acute	blood				none			
+GSM805855	blood-ischemic challenge-24h-3	Mus musculus	stroke	blood-ischemic challenge-24h-3	24	acute	acute	blood				none			
+GSM805856	blood-ischemic challenge-24h-4	Mus musculus	stroke	blood-ischemic challenge-24h-4	24	acute	acute	blood				none			
+GSM805857	blood-sham+ischemic challenge-24h-1	Mus musculus	sham	blood-sham+ischemic challenge-24h-1	24	acute	acute	blood				sham+ischemic challenge 24h			
+GSM805858	blood-sham+ischemic challenge-24h-2	Mus musculus	sham	blood-sham+ischemic challenge-24h-2	24	acute	acute	blood				sham+ischemic challenge 24h			
+GSM805859	blood-sham+ischemic challenge-24h-3	Mus musculus	sham	blood-sham+ischemic challenge-24h-3	24	acute	acute	blood				sham+ischemic challenge 24h			
+GSM805860	blood-brief ischemia-24h-1	Mus musculus	stroke	blood-brief ischemia-24h-1	24	acute	acute	blood				none			
+GSM805861	blood-brief ischemia-24h-2	Mus musculus	stroke	blood-brief ischemia-24h-2	24	acute	acute	blood				none			
+GSM805862	blood-brief ischemia-24h-3	Mus musculus	stroke	blood-brief ischemia-24h-3	24	acute	acute	blood				none			
+GSM805863	blood-brief ischemia-24h-4	Mus musculus	stroke	blood-brief ischemia-24h-4	24	acute	acute	blood				none			
+GSM805864	blood-saline-24h-1	Mus musculus	stroke	blood-saline-24h-1	24	acute	acute	blood				vehicle			stroke inferred: time-after label in a series with sham controls
+GSM805865	blood-saline-24h-2	Mus musculus	stroke	blood-saline-24h-2	24	acute	acute	blood				vehicle			stroke inferred: time-after label in a series with sham controls
+GSM805866	blood-saline-24h-3	Mus musculus	stroke	blood-saline-24h-3	24	acute	acute	blood				vehicle			stroke inferred: time-after label in a series with sham controls
+GSM805867	blood-saline-24h-4	Mus musculus	stroke	blood-saline-24h-4	24	acute	acute	blood				vehicle			stroke inferred: time-after label in a series with sham controls

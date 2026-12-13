@@ -1,0 +1,21 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM6544188	sham control, biological rep 1	Rattus norvegicus	sham	MCAO_Sham_3hours	3	acute	acute	brain	cortex	male	adult				
+GSM6544189	sham control, biological repl 2	Rattus norvegicus	sham	MCAO_Sham_3hours	3	acute	acute	brain	cortex	male	adult				
+GSM6544190	sham control, biological repl 3	Rattus norvegicus	sham	MCAO_Sham_3hours	3	acute	acute	brain	cortex	male	adult				
+GSM6544191	sham control, biological repl 4	Rattus norvegicus	sham	MCAO_Sham_3hours	3	acute	acute	brain	cortex	male	adult				
+GSM6544192	MCAO 3hr, biological rep1	Rattus norvegicus	stroke	MCAO 3hr, biological rep1	3	acute	acute	brain	cortex	male	adult				
+GSM6544193	MCAO 3hr, biological rep2	Rattus norvegicus	stroke	MCAO 3hr, biological rep2	3	acute	acute	brain	cortex	male	adult				
+GSM6544194	MCAO 3hr, biological rep3	Rattus norvegicus	stroke	MCAO 3hr, biological rep3	3	acute	acute	brain	cortex	male	adult				
+GSM6544195	MCAO 6hr, biological rep1	Rattus norvegicus	stroke	MCAO 6hr, biological rep1	6	acute	acute	brain	cortex	male	adult				
+GSM6544196	MCAO 6hr, biological rep2	Rattus norvegicus	stroke	MCAO 6hr, biological rep2	6	acute	acute	brain	cortex	male	adult				
+GSM6544197	MCAO 6hr, biological rep3	Rattus norvegicus	stroke	MCAO 6hr, biological rep3	6	acute	acute	brain	cortex	male	adult				
+GSM6544198	MCAO 6hr, biological rep4	Rattus norvegicus	stroke	MCAO 6hr, biological rep4	6	acute	acute	brain	cortex	male	adult				
+GSM6544199	MCAO 12hr, biological rep1	Rattus norvegicus	stroke	MCAO 12hr, biological rep1	12	acute	acute	brain	cortex	male	adult				
+GSM6544200	MCAO 12hr, biological rep2	Rattus norvegicus	stroke	MCAO 12hr, biological rep2	12	acute	acute	brain	cortex	male	adult				
+GSM6544201	MCAO 12hr, biological rep3	Rattus norvegicus	stroke	MCAO 12hr, biological rep3	12	acute	acute	brain	cortex	male	adult				
+GSM6544202	MCAO 12hr, biological rep4	Rattus norvegicus	stroke	MCAO 12hr, biological rep4	12	acute	acute	brain	cortex	male	adult				
+GSM6544203	MCAO + Vehicle treated, biological rep 1	Rattus norvegicus	stroke	MCAO_12 hours + NRG treated	12	acute	acute	brain	cortex	male	adult	unclear (GEO title: vehicle; GEO source: NRG)			GEO title 'MCAO + Vehicle treated' vs source 'MCAO_12 hours + NRG treated': not classifiable, left out of the analysis arm (2026-12-01)
+GSM6544204	MCAO + Vehicle treated, biological rep 2	Rattus norvegicus	stroke	MCAO_12 hours + NRG treated	12	acute	acute	brain	cortex	male	adult	unclear (GEO title: vehicle; GEO source: NRG)			GEO title 'MCAO + Vehicle treated' vs source 'MCAO_12 hours + NRG treated': not classifiable, left out of the analysis arm (2026-12-01)
+GSM6544205	MCAO + Vehicle treated, biological rep 3	Rattus norvegicus	stroke	MCAO_12 hours + NRG treated	12	acute	acute	brain	cortex	male	adult	unclear (GEO title: vehicle; GEO source: NRG)			GEO title 'MCAO + Vehicle treated' vs source 'MCAO_12 hours + NRG treated': not classifiable, left out of the analysis arm (2026-12-01)
+GSM6544206	MCAO + Vehicle treated, biological rep 4	Rattus norvegicus	stroke	MCAO_12 hours + NRG treated	12	acute	acute	brain	cortex	male	adult	unclear (GEO title: vehicle; GEO source: NRG)			GEO title 'MCAO + Vehicle treated' vs source 'MCAO_12 hours + NRG treated': not classifiable, left out of the analysis arm (2026-12-01)
+GSM6544207	MCAO + Vehicle treated, biological rep 5	Rattus norvegicus	stroke	MCAO_12 hours + NRG treated	12	acute	acute	brain	cortex	male	adult	unclear (GEO title: vehicle; GEO source: NRG)			GEO title 'MCAO + Vehicle treated' vs source 'MCAO_12 hours + NRG treated': not classifiable, left out of the analysis arm (2026-12-01)

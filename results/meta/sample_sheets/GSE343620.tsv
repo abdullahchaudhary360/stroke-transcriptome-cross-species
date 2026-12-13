@@ -1,0 +1,26 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM9958394	Peripheral blood neutrophil, Isotype, Rep1	Mus musculus	naive_control					blood				vehicle		Neutrophil	
+GSM9958395	Peripheral blood neutrophil, Isotype, Rep2	Mus musculus	naive_control					blood				vehicle		Neutrophil	
+GSM9958396	Peripheral blood neutrophil, CD122 antibody-treated, Rep1	Mus musculus	stroke					blood				CD122 antibody treated		Neutrophil	
+GSM9958397	Peripheral blood neutrophil, CD122 antibody-treated, Rep2	Mus musculus	stroke					blood				CD122 antibody treated		Neutrophil	
+GSM9958398	Neutrophil alone, Rep1	Mus musculus	other					blood				Neutrophil cultured alone		Neutrophil	
+GSM9958399	Neutrophil alone, Rep2	Mus musculus	other					blood				Neutrophil cultured alone		Neutrophil	
+GSM9958400	Neutrophil alone, Rep3	Mus musculus	other					blood				Neutrophil cultured alone		Neutrophil	
+GSM9958401	Neutrophil alone, Rep4	Mus musculus	other					blood				Neutrophil cultured alone		Neutrophil	
+GSM9958402	Neutrophil co-cultured, Rep1	Mus musculus	other					blood				Co-cultured with CD8 Treg cells		Neutrophil	
+GSM9958403	Neutrophil co-cultured, Rep2	Mus musculus	other					blood				Co-cultured with CD8 Treg cells		Neutrophil	
+GSM9958404	Neutrophil co-cultured, Rep3	Mus musculus	other					blood				Co-cultured with CD8 Treg cells		Neutrophil	
+GSM9958405	Neutrophil co-cultured, Rep4	Mus musculus	other					blood				Co-cultured with CD8 Treg cells		Neutrophil	
+GSM9958406	Neutrophil, 0 h in vitro culture, Rep1	Mus musculus	other	Neutrophil, 0 h in vitro culture, Rep1	0	acute	acute	blood				In vitro culture (0 h)		Neutrophil	
+GSM9958407	Neutrophil, 0 h in vitro culture, Rep2	Mus musculus	other	Neutrophil, 0 h in vitro culture, Rep2	0	acute	acute	blood				In vitro culture (0 h)		Neutrophil	
+GSM9958408	Neutrophil, 0 h in vitro culture, Rep3	Mus musculus	other	Neutrophil, 0 h in vitro culture, Rep3	0	acute	acute	blood				In vitro culture (0 h)		Neutrophil	
+GSM9958409	Neutrophil, 24 h in vitro culture, Rep1	Mus musculus	other	Neutrophil, 24 h in vitro culture, Rep1	24	acute	acute	blood				In vitro culture (24 h)		Neutrophil	
+GSM9958410	Neutrophil, 24 h in vitro culture, Rep2	Mus musculus	other	Neutrophil, 24 h in vitro culture, Rep2	24	acute	acute	blood				In vitro culture (24 h)		Neutrophil	
+GSM9958411	Neutrophil, 24 h in vitro culture, Rep3	Mus musculus	other	Neutrophil, 24 h in vitro culture, Rep3	24	acute	acute	blood				In vitro culture (24 h)		Neutrophil	
+GSM9958412	Neutrophil, 48 h in vitro culture, Rep1	Mus musculus	other	Neutrophil, 48 h in vitro culture, Rep1	48	subacute	acute	blood				In vitro culture (48 h)		Neutrophil	
+GSM9958413	Neutrophil, 48 h in vitro culture, Rep2	Mus musculus	other	Neutrophil, 48 h in vitro culture, Rep2	48	subacute	acute	blood				In vitro culture (48 h)		Neutrophil	
+GSM9958414	Neutrophil, 48 h in vitro culture, Rep3	Mus musculus	other	Neutrophil, 48 h in vitro culture, Rep3	48	subacute	acute	blood				In vitro culture (48 h)		Neutrophil	
+GSM9958415	CD8 regulatory T cell, Sham, Rep1	Mus musculus	sham					blood				none		T cell	
+GSM9958416	CD8 regulatory T cell, Sham, Rep2	Mus musculus	sham					blood				none		T cell	
+GSM9958417	CD8 regulatory T cell, MCAO, Rep1	Mus musculus	stroke					blood				none		T cell	
+GSM9958418	CD8 regulatory T cell, MCAO, Rep2	Mus musculus	stroke					blood				none		T cell	

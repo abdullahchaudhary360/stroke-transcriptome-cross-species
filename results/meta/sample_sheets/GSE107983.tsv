@@ -1,0 +1,15 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM2885061	5A_Wt_IPC	Mus musculus	stroke					brain	ipsilateral cortex	male		none		microglia	
+GSM2885062	5B_Wt_IPC	Mus musculus	stroke					brain	ipsilateral cortex	male		none		microglia	
+GSM2885063	5C_Wt_IPC	Mus musculus	stroke					brain	ipsilateral cortex	male		none		microglia	
+GSM2885064	5D_Wt_IPC	Mus musculus	stroke	5D_Wt_IPC	120	subacute	subacute	brain	ipsilateral cortex	male		none		microglia	
+GSM2885065	6A_Wt_Sham	Mus musculus	sham					brain	ipsilateral cortex	male		none		microglia	
+GSM2885066	6B_Wt_Sham	Mus musculus	sham					brain	ipsilateral cortex	male		none		microglia	
+GSM2885067	6C_Wt_Sham	Mus musculus	sham					brain	ipsilateral cortex	male		none		microglia	
+GSM2885068	6D_Wt_Sham	Mus musculus	sham	6D_Wt_Sham	144	subacute	subacute	brain	ipsilateral cortex	male		none		microglia	
+GSM2885069	7B_TLR4-/-_IPC	Mus musculus	stroke					brain	ipsilateral cortex	male		none	TLR4-/-	microglia	
+GSM2885070	7C_TLR4-/-_IPC	Mus musculus	stroke					brain	ipsilateral cortex	male		none	TLR4-/-	microglia	
+GSM2885071	7D_TLR4-/-_IPC	Mus musculus	stroke	7D_TLR4-/-_IPC	168	subacute	subacute	brain	ipsilateral cortex	male		none	TLR4-/-	microglia	
+GSM2885072	8A_TLR4-/-_Sham	Mus musculus	sham					brain	ipsilateral cortex	male		none	TLR4-/-	microglia	
+GSM2885073	8B_TLR4-/-_Sham	Mus musculus	sham					brain	ipsilateral cortex	male		none	TLR4-/-	microglia	
+GSM2885074	8D_TLR4-/-_Sham	Mus musculus	sham	8D_TLR4-/-_Sham	192	chronic	subacute	brain	ipsilateral cortex	male		none	TLR4-/-	microglia	

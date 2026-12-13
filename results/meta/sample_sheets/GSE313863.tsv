@@ -1,0 +1,13 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM9376789	Sham.Number-1	Mus musculus	sham					brain							
+GSM9376790	Sham.Number-2	Mus musculus	sham					brain							
+GSM9376791	Sham.Number-3	Mus musculus	sham					brain							
+GSM9376792	Sham.Number-4	Mus musculus	sham					brain							
+GSM9376793	Sham.Number-5	Mus musculus	sham					brain							
+GSM9376794	Sham.Number-6	Mus musculus	sham					brain							
+GSM9376795	tMCAOR.Number-1	Mus musculus	stroke					brain							
+GSM9376796	tMCAOR.Number-2	Mus musculus	stroke					brain							
+GSM9376797	tMCAOR.Number-3	Mus musculus	stroke					brain							
+GSM9376798	tMCAOR.Number-4	Mus musculus	stroke					brain							
+GSM9376799	tMCAOR.Number-5	Mus musculus	stroke					brain							
+GSM9376800	tMCAOR.Number-6	Mus musculus	stroke					brain							

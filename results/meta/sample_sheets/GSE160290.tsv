@@ -1,0 +1,7 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM4870752	C1C-black	Rattus norvegicus	stroke												GEO organism field says 'Hippocampus'; source says Rattus norvegicus
+GSM4870753	C1C-blue	Rattus norvegicus	stroke												GEO organism field says 'Hippocampus'; source says Rattus norvegicus
+GSM4870754	C1C-red	Rattus norvegicus	stroke												GEO organism field says 'Hippocampus'; source says Rattus norvegicus
+GSM4870755	S1C	Rattus norvegicus	sham												GEO organism field says 'Hippocampus'; source says Rattus norvegicus
+GSM4870756	S2C	Rattus norvegicus	sham												GEO organism field says 'Hippocampus'; source says Rattus norvegicus
+GSM4870757	S3C	Rattus norvegicus	sham												GEO organism field says 'Hippocampus'; source says Rattus norvegicus

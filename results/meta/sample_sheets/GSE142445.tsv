@@ -1,0 +1,12 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM4227433	4hr_contralateral	Mus musculus	stroke	4hr_contralateral	4	acute	acute	brain	contralateral cortex	male	6 wks				
+GSM4227434	4hr_ipsilateral	Mus musculus	stroke	4hr_ipsilateral	4	acute	acute	brain	peri-infarct cortex	male	6 wks				
+GSM4227435	1d_contralateral	Mus musculus	stroke	1d_contralateral	24	acute	acute	brain	contralateral cortex	male	6 wks				
+GSM4227436	1d_ipsilateral	Mus musculus	stroke	1d_ipsilateral	24	acute	acute	brain	peri-infarct cortex	male	6 wks				
+GSM4227437	3d_contralateral	Mus musculus	stroke	3d_contralateral	72	subacute	subacute	brain	contralateral cortex	male	6 wks				
+GSM4227438	3d_ipsilateral	Mus musculus	stroke	3d_ipsilateral	72	subacute	subacute	brain	peri-infarct cortex	male	6 wks				
+GSM4227439	7d_contralateral	Mus musculus	stroke	7d_contralateral	168	subacute	subacute	brain	contralateral cortex	male	6 wks				
+GSM4227440	7d_ipsilateral	Mus musculus	stroke	7d_ipsilateral	168	subacute	subacute	brain	peri-infarct cortex	male	6 wks				
+GSM4227441	uninjured_1	Mus musculus	naive_control					brain	cortex	male	6 wks				
+GSM4227442	uninjured_2	Mus musculus	naive_control					brain	cortex	male	6 wks				
+GSM4227443	uninjured_3	Mus musculus	naive_control					brain	cortex	female	6 wks				

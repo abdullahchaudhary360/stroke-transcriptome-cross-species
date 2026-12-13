@@ -1,0 +1,12 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM4217272	WT microglia 1	Mus musculus	stroke					brain						microglia	
+GSM4217273	WT microglia 2	Mus musculus	stroke					brain						microglia	
+GSM4217274	WT microglia 3	Mus musculus	stroke					brain						microglia	
+GSM4217275	WT macrophage 1	Mus musculus	stroke					brain						macrophage	
+GSM4217276	WT macrophage 2	Mus musculus	stroke					brain						macrophage	
+GSM4217277	TAK1 mKO microglia 1	Mus musculus	stroke					brain					TAK1 mKO	microglia	
+GSM4217278	TAK1 mKO microglia 2	Mus musculus	stroke					brain					TAK1 mKO	microglia	
+GSM4217279	TAK1 mKO microglia 3	Mus musculus	stroke					brain					TAK1 mKO	microglia	
+GSM4217280	TAK1 mKO macrophage 1	Mus musculus	stroke					brain					TAK1 mKO	macrophage	
+GSM4217281	TAK1 mKO macrophage 2	Mus musculus	stroke					brain					TAK1 mKO	macrophage	
+GSM4217282	TAK1 mKO macrophage 3	Mus musculus	stroke					brain					TAK1 mKO	macrophage	

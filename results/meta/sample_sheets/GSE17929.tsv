@@ -1,0 +1,9 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM447892	Sham operated biological rep1	Rattus norvegicus	sham					brain							
+GSM447893	Sham operated biological rep2	Rattus norvegicus	sham					brain							
+GSM447894	MCAo biological rep1	Rattus norvegicus	stroke					brain							
+GSM447895	MCAo biological rep2	Rattus norvegicus	stroke					brain							
+GSM447896	MCAo biological rep3	Rattus norvegicus	stroke					brain							
+GSM447897	MCAo biological rep4	Rattus norvegicus	stroke					brain							
+GSM447899	MCAo and treated with nPLA biological rep 2	Rattus norvegicus	stroke					brain							title/source hints at an intervention: check
+GSM447900	MCAo and treated with nPLA biological rep 3	Rattus norvegicus	stroke					brain							title/source hints at an intervention: check

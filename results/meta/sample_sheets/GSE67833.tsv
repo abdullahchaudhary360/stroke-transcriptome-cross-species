@@ -1,0 +1,273 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM1656767	I1	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656768	I11	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656769	I16	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656770	I19	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656771	I23	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656772	I24	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656773	I27	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656774	I3	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656775	I30	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656776	I31	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656777	I32	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656778	I33	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656779	I37	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656780	I38	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656781	I40	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656782	I41	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656783	I42	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656784	I44	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656785	I46	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656786	I47	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656787	I48	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656788	I7	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656789	I9	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656790	I_GP_10	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656791	I_GP_11	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656792	I_GP_12	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656793	I_GP_13	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656794	I_GP_14	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656795	I_GP_15	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656796	I_GP_16	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656797	I_GP_17	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656798	I_GP_18	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656799	I_GP_19	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656800	I_GP_20	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656801	I_GP_21	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656802	I_GP_23	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656803	I_GP_24	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656804	I_GP_3	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656805	I_GP_4	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656806	I_GP_5	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656807	I_GP_6	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656808	I_GP_7	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656809	I_GP_8	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656810	I_GP_9	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656811	N1	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656812	N11	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656813	N13	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656814	N17	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656815	N18	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656816	N2	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656817	N22	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656818	N23	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656819	N24	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656820	N25	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656821	N26	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656822	N27	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656823	N28	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656824	N29	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656825	N3	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656826	N30	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656827	N31	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656828	N33	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656829	N34	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656830	N35	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656831	N36	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656832	N37	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656833	N38	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656834	N4	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656835	N42	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656836	N45	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656837	N46	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656838	N48	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656839	N5	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656840	N6	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656841	N7	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656842	N9	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656843	N_GP_1	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656844	N_GP_10B	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656845	N_GP_11	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656846	N_GP_11B	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656847	N_GP_12	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656848	N_GP_12B	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656849	N_GP_13	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656850	N_GP_13B	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656851	N_GP_14	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656852	N_GP_14B	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656853	N_GP_15	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656854	Ik1	Mus musculus	stroke					brain	svz	male	8w	Ischemic injured and Interferon gamma knockout		Single cell	
+GSM1656855	N_GP_15B	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656856	ik_10	Mus musculus	stroke					brain	svz	male	8w	Ischemic injured and Interferon gamma knockout		Single cell	
+GSM1656857	N_GP_16	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656858	ik_11	Mus musculus	stroke					brain	svz	male	8w	Ischemic injured and Interferon gamma knockout		Single cell	
+GSM1656859	N_GP_16B	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656860	ik_13	Mus musculus	stroke					brain	svz	male	8w	Ischemic injured and Interferon gamma knockout		Single cell	
+GSM1656861	N_GP_17	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656862	ik_14	Mus musculus	stroke					brain	svz	male	8w	Ischemic injured and Interferon gamma knockout		Single cell	
+GSM1656863	N_GP_17B	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656864	ik_15	Mus musculus	stroke					brain	svz	male	8w	Ischemic injured and Interferon gamma knockout		Single cell	
+GSM1656865	N_GP_18	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656866	N_GP_18B	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656867	ik_17	Mus musculus	stroke					brain	svz	male	8w	Ischemic injured and Interferon gamma knockout		Single cell	
+GSM1656868	N_GP_19	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656869	ik_18	Mus musculus	stroke					brain	svz	male	8w	Ischemic injured and Interferon gamma knockout		Single cell	
+GSM1656870	N_GP_19B	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656871	ik_19	Mus musculus	stroke					brain	svz	male	8w	Ischemic injured and Interferon gamma knockout		Single cell	
+GSM1656872	N_GP_1B	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656873	ik_20	Mus musculus	stroke					brain	svz	male	8w	Ischemic injured and Interferon gamma knockout		Single cell	
+GSM1656874	N_GP_2	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656875	ik_21	Mus musculus	stroke					brain	svz	male	8w	Ischemic injured and Interferon gamma knockout		Single cell	
+GSM1656876	N_GP_20	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656877	ik_23	Mus musculus	stroke					brain	svz	male	8w	Ischemic injured and Interferon gamma knockout		Single cell	
+GSM1656878	N_GP_20B	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656879	ik_24	Mus musculus	stroke					brain	svz	male	8w	Ischemic injured and Interferon gamma knockout		Single cell	
+GSM1656880	N_GP_21B	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656881	ik_25	Mus musculus	stroke					brain	svz	male	8w	Ischemic injured and Interferon gamma knockout		Single cell	
+GSM1656882	N_GP_22	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656883	ik_26	Mus musculus	stroke					brain	svz	male	8w	Ischemic injured and Interferon gamma knockout		Single cell	
+GSM1656884	N_GP_22B	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656885	ik_27	Mus musculus	stroke					brain	svz	male	8w	Ischemic injured and Interferon gamma knockout		Single cell	
+GSM1656886	N_GP_23	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656887	ik_28	Mus musculus	stroke					brain	svz	male	8w	Ischemic injured and Interferon gamma knockout		Single cell	
+GSM1656888	N_GP_23B	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656889	ik_29	Mus musculus	stroke					brain	svz	male	8w	Ischemic injured and Interferon gamma knockout		Single cell	
+GSM1656890	N_GP_24	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656891	Ik3	Mus musculus	stroke					brain	svz	male	8w	Ischemic injured and Interferon gamma knockout		Single cell	
+GSM1656892	N_GP_25	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656893	ik_30	Mus musculus	stroke					brain	svz	male	8w	Ischemic injured and Interferon gamma knockout		Single cell	
+GSM1656894	ik_31	Mus musculus	stroke					brain	svz	male	8w	Ischemic injured and Interferon gamma knockout		Single cell	
+GSM1656895	N_GP_26B	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656896	ik_33	Mus musculus	stroke					brain	svz	male	8w	Ischemic injured and Interferon gamma knockout		Single cell	
+GSM1656897	N_GP_27	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656898	ik_34	Mus musculus	stroke					brain	svz	male	8w	Ischemic injured and Interferon gamma knockout		Single cell	
+GSM1656899	N_GP_27B	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656900	N_GP_28	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656901	ik_36	Mus musculus	stroke					brain	svz	male	8w	Ischemic injured and Interferon gamma knockout		Single cell	
+GSM1656902	N_GP_28B	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656903	ik_39	Mus musculus	stroke					brain	svz	male	8w	Ischemic injured and Interferon gamma knockout		Single cell	
+GSM1656904	N_GP_29B	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656905	ik4	Mus musculus	stroke					brain	svz	male	8w	Ischemic injured and Interferon gamma knockout		Single cell	
+GSM1656906	N_GP_2B	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656907	ik_40	Mus musculus	stroke					brain	svz	male	8w	Ischemic injured and Interferon gamma knockout		Single cell	
+GSM1656908	N_GP_3	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656909	ik_41	Mus musculus	stroke					brain	svz	male	8w	Ischemic injured and Interferon gamma knockout		Single cell	
+GSM1656910	N_GP_30	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656911	ik_42	Mus musculus	stroke					brain	svz	male	8w	Ischemic injured and Interferon gamma knockout		Single cell	
+GSM1656912	N_GP_30B	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656913	ik_43	Mus musculus	stroke					brain	svz	male	8w	Ischemic injured and Interferon gamma knockout		Single cell	
+GSM1656914	N_GP_31	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656915	ik_44	Mus musculus	stroke					brain	svz	male	8w	Ischemic injured and Interferon gamma knockout		Single cell	
+GSM1656916	N_GP_31B	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656917	N_GP_32	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656918	ik5	Mus musculus	stroke					brain	svz	male	8w	Ischemic injured and Interferon gamma knockout		Single cell	
+GSM1656919	ik_6	Mus musculus	stroke					brain	svz	male	8w	Ischemic injured and Interferon gamma knockout		Single cell	
+GSM1656920	N_GP_32B	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656921	N_GP_33S	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656922	ik_7	Mus musculus	stroke					brain	svz	male	8w	Ischemic injured and Interferon gamma knockout		Single cell	
+GSM1656923	N_GP_34S	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656924	ik_8	Mus musculus	stroke					brain	svz	male	8w	Ischemic injured and Interferon gamma knockout		Single cell	
+GSM1656925	N_GP_35S	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656926	ik_9	Mus musculus	stroke					brain	svz	male	8w	Ischemic injured and Interferon gamma knockout		Single cell	
+GSM1656927	N_GP_38S	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656928	N_GP_39S	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656929	wt_48	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656930	N_GP_3B	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656931	wt_49	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656932	N_GP_40S	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656933	wt_50	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656934	N_GP_42	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656935	wt_51	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656936	N_GP_43	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656937	N_GP_44	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656938	wt_52	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656939	N_GP_45	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656940	wt_53	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656941	N_GP_46	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656942	wt_54	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656943	N_GP_47	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656944	wt_57	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656945	N_GP_48	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656946	wt_58	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656947	N_GP_4B	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656948	wt_59	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656949	N_GP_5	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656950	wt_60	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656951	N_GP_50	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656952	N_GP_51	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656953	wt_62	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656954	N_GP_53	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656955	N_GP_55	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656956	wt_64	Mus musculus	stroke					brain	svz	male	8w	none		Single cell	
+GSM1656957	N_GP_5B	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656958	N_GP_6	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656959	N_GP_6B	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656960	N_GP_7	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656961	N_GP_7B	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656962	N_GP_8B	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656963	N_GP_9	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656964	N_PSA_10	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656965	N_PSA_11	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656966	N_PSA_13	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656967	N_PSA_14	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656968	N_PSA_15	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656969	N_PSA_16	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656970	N_PSA_17	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656971	N_PSA_18	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656972	N_PSA_19	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656973	N_PSA_20	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656974	N_PSA_21	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656975	N_PSA_23	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656976	N_PSA_24	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656977	N_PSA_25	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656978	N_PSA_26	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656979	N_PSA_27	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656980	N_PSA_28	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656981	N_PSA_29	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656982	N_PSA_3	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656983	N_PSA_30	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656984	N_PSA_31	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656985	N_PSA_32	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656986	N_PSA_4	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656987	N_PSA_6	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656988	N_PSA_7	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1656989	N_PSA_8	Mus musculus	naive_control					brain	svz	male	8w			Single cell	
+GSM1684656	Single_cell_RNASeq [tap87]	Mus musculus	naive_control					brain	svz	male	8 weeks			Neural progenitors	
+GSM1684657	Single_cell_RNASeq [tap86]	Mus musculus	naive_control					brain	svz	male	8 weeks			Neural progenitors	
+GSM1684658	Single_cell_RNASeq [tap85]	Mus musculus	naive_control					brain	svz	male	8 weeks			Neural progenitors	
+GSM1684659	Single_cell_RNASeq [tap84]	Mus musculus	naive_control					brain	svz	male	8 weeks			Neural progenitors	
+GSM1684660	Single_cell_RNASeq [tap77]	Mus musculus	naive_control					brain	svz	male	8 weeks			Neural progenitors	
+GSM1684661	Single_cell_RNASeq [tap76]	Mus musculus	naive_control					brain	svz	male	8 weeks			Neural progenitors	
+GSM1684662	Single_cell_RNASeq [tap75]	Mus musculus	naive_control					brain	svz	male	8 weeks			Neural progenitors	
+GSM1684663	Single_cell_RNASeq [tap74]	Mus musculus	naive_control					brain	svz	male	8 weeks			Neural progenitors	
+GSM1684664	Single_cell_RNASeq [tap73]	Mus musculus	naive_control					brain	svz	male	8 weeks			Neural progenitors	
+GSM1684665	Single_cell_RNASeq [tap72]	Mus musculus	naive_control					brain	svz	male	8 weeks			Neural progenitors	
+GSM1684666	Single_cell_RNASeq [tap70]	Mus musculus	naive_control					brain	svz	male	8 weeks			Neural progenitors	
+GSM1684667	Single_cell_RNASeq [tap69]	Mus musculus	naive_control					brain	svz	male	8 weeks			Neural progenitors	
+GSM1684668	Single_cell_RNASeq [tap68]	Mus musculus	naive_control					brain	svz	male	8 weeks			Neural progenitors	
+GSM1684669	Single_cell_RNASeq [tap66]	Mus musculus	naive_control					brain	svz	male	8 weeks			Neural progenitors	
+GSM1684670	Single_cell_RNASeq [tap65]	Mus musculus	naive_control					brain	svz	male	8 weeks			Neural progenitors	
+GSM1684671	Single_cell_RNASeq [tap64]	Mus musculus	naive_control					brain	svz	male	8 weeks			Neural progenitors	
+GSM1684672	Single_cell_RNASeq [tap63]	Mus musculus	naive_control					brain	svz	male	8 weeks			Neural progenitors	
+GSM1684673	Single_cell_RNASeq [tap62]	Mus musculus	naive_control					brain	svz	male	8 weeks			Neural progenitors	
+GSM1684674	Single_cell_RNASeq [tap61]	Mus musculus	naive_control					brain	svz	male	8 weeks			Neural progenitors	
+GSM1684675	Single_cell_RNASeq [tap60]	Mus musculus	naive_control					brain	svz	male	8 weeks			Neural progenitors	
+GSM1684676	Single_cell_RNASeq [tap59]	Mus musculus	naive_control					brain	svz	male	8 weeks			Neural progenitors	
+GSM1684677	Single_cell_RNASeq [tap58]	Mus musculus	naive_control					brain	svz	male	8 weeks			Neural progenitors	
+GSM1684678	Single_cell_RNASeq [tap56]	Mus musculus	naive_control					brain	svz	male	8 weeks			Neural progenitors	
+GSM1684679	Single_cell_RNASeq [tap55]	Mus musculus	naive_control					brain	svz	male	8 weeks			Neural progenitors	
+GSM1684680	Single_cell_RNASeq [tap54]	Mus musculus	naive_control					brain	svz	male	8 weeks			Neural progenitors	
+GSM1684681	Single_cell_RNASeq [tap50]	Mus musculus	naive_control					brain	svz	male	8 weeks			Neural progenitors	
+GSM1684682	Single_cell_RNASeq [tap49]	Mus musculus	naive_control					brain	svz	male	8 weeks			Neural progenitors	
+GSM1684683	Single_cell_RNASeq [str42]	Mus musculus	naive_control					brain	striatum	male	8 weeks			Astrocytes	
+GSM1684684	Single_cell_RNASeq [str40]	Mus musculus	naive_control					brain	striatum	male	8 weeks			Astrocytes	
+GSM1684685	Single_cell_RNASeq [str35]	Mus musculus	naive_control					brain	striatum	male	8 weeks			Astrocytes	
+GSM1684686	Single_cell_RNASeq [str33]	Mus musculus	naive_control					brain	striatum	male	8 weeks			Astrocytes	
+GSM1684687	Single_cell_RNASeq [str27]	Mus musculus	naive_control					brain	striatum	male	8 weeks			Astrocytes	
+GSM1684688	Single_cell_RNASeq [ctx8]	Mus musculus	naive_control					brain	cortex	male	8 weeks			Astrocytes	
+GSM1684689	Single_cell_RNASeq [ctx7]	Mus musculus	naive_control					brain	cortex	male	8 weeks			Astrocytes	
+GSM1684690	Single_cell_RNASeq [ctx6]	Mus musculus	naive_control					brain	cortex	male	8 weeks			Astrocytes	
+GSM1684691	Single_cell_RNASeq [ctx5]	Mus musculus	naive_control					brain	cortex	male	8 weeks			Astrocytes	
+GSM1684692	Single_cell_RNASeq [ctx3]	Mus musculus	naive_control					brain	cortex	male	8 weeks			Astrocytes	
+GSM1684693	Single_cell_RNASeq [ctx23]	Mus musculus	naive_control					brain	cortex	male	8 weeks			Astrocytes	
+GSM1684694	Single_cell_RNASeq [ctx22]	Mus musculus	naive_control					brain	cortex	male	8 weeks			Astrocytes	
+GSM1684695	Single_cell_RNASeq [ctx21]	Mus musculus	naive_control					brain	cortex	male	8 weeks			Astrocytes	
+GSM1684696	Single_cell_RNASeq [ctx20]	Mus musculus	naive_control					brain	cortex	male	8 weeks			Astrocytes	
+GSM1684697	Single_cell_RNASeq [ctx2]	Mus musculus	naive_control					brain	cortex	male	8 weeks			Astrocytes	
+GSM1684698	Single_cell_RNASeq [ctx19]	Mus musculus	naive_control					brain	cortex	male	8 weeks			Astrocytes	
+GSM1684699	Single_cell_RNASeq [ctx18]	Mus musculus	naive_control					brain	cortex	male	8 weeks			Astrocytes	
+GSM1684700	Single_cell_RNASeq [ctx17]	Mus musculus	naive_control					brain	cortex	male	8 weeks			Astrocytes	
+GSM1684701	Single_cell_RNASeq [ctx16]	Mus musculus	naive_control					brain	cortex	male	8 weeks			Astrocytes	
+GSM1684702	Single_cell_RNASeq [ctx12]	Mus musculus	naive_control					brain	cortex	male	8 weeks			Astrocytes	
+GSM1684703	Single_cell_RNASeq [ctx11]	Mus musculus	naive_control					brain	cortex	male	8 weeks			Astrocytes	
+GSM1684704	Single_cell_RNASeq [ctx1]	Mus musculus	naive_control					brain	cortex	male	8 weeks			Astrocytes	

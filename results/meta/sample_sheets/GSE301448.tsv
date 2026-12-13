@@ -1,0 +1,19 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM9083364	Brain Cortical Endothelial cells from Sham mice (Ipsilateral side)-1	Mus musculus	sham					brain	ipsilateral cortex					Endothelial cells	
+GSM9083365	Brain Cortical Endothelial cells from Sham mice (Ipsilateral side)-2	Mus musculus	sham					brain	ipsilateral cortex					Endothelial cells	
+GSM9083366	Brain Cortical Endothelial cells from Sham mice (Ipsilateral side)-3	Mus musculus	sham					brain	ipsilateral cortex					Endothelial cells	
+GSM9083367	Brain Cortical Endothelial cells from Sham mice (Contralateral  side)-1	Mus musculus	sham					brain	contralateral cortex					Endothelial cells	
+GSM9083368	Brain Cortical Endothelial cells from Sham mice (Contralateral  side)-2	Mus musculus	sham					brain	contralateral cortex					Endothelial cells	
+GSM9083369	Brain Cortical Endothelial cells from Sham mice (Contralateral  side)-3	Mus musculus	sham					brain	contralateral cortex					Endothelial cells	
+GSM9083370	Brain Cortical Endothelial cells from MCAO mice (Ipsilateral  side)-1	Mus musculus	stroke					brain	ipsilateral cortex					Endothelial cells	
+GSM9083371	Brain Cortical Endothelial cells from MCAO mice (Ipsilateral  side)-2	Mus musculus	stroke					brain	ipsilateral cortex					Endothelial cells	
+GSM9083372	Brain Cortical Endothelial cells from MCAO mice (Ipsilateral  side)-3	Mus musculus	stroke					brain	ipsilateral cortex					Endothelial cells	
+GSM9083373	Brain Cortical Endothelial cells from MCAO mice (Contralateral  side)-1	Mus musculus	stroke					brain	contralateral cortex					Endothelial cells	contralateral tissue of stroke animal
+GSM9083374	Brain Cortical Endothelial cells from MCAO mice (Contralateral  side)-2	Mus musculus	stroke					brain	contralateral cortex					Endothelial cells	contralateral tissue of stroke animal
+GSM9083375	Brain Cortical Endothelial cells from MCAO mice (Contralateral  side)-3	Mus musculus	stroke					brain	contralateral cortex					Endothelial cells	contralateral tissue of stroke animal
+GSM9083376	Brain Cortical Endothelial cells from MCAO-Hdac2 ECKO mice (Ipsilateral  side)-1	Mus musculus	stroke					brain	ipsilateral cortex				Hdac2 ECKO	Endothelial cells	
+GSM9083377	Brain Cortical Endothelial cells from MCAO-Hdac2 ECKO mice (Ipsilateral  side)-2	Mus musculus	stroke					brain	ipsilateral cortex				Hdac2 ECKO	Endothelial cells	
+GSM9083378	Brain Cortical Endothelial cells from MCAO-Hdac2 ECKO mice (Ipsilateral  side)-3	Mus musculus	stroke					brain	ipsilateral cortex				Hdac2 ECKO	Endothelial cells	
+GSM9083379	Brain Cortical Endothelial cells from MCAO-Ezh2  ECKO mice (Ipsilateral  side)-1	Mus musculus	stroke					brain	ipsilateral cortex				Ezh2 ECKO	Endothelial cells	
+GSM9083380	Brain Cortical Endothelial cells from MCAO-Ezh2 ECKO mice (Ipsilateral  side)-2	Mus musculus	stroke					brain	ipsilateral cortex				Ezh2 ECKO	Endothelial cells	
+GSM9083381	Brain Cortical Endothelial cells from MCAO-Ezh2 ECKO mice (Ipsilateral  side)-3	Mus musculus	stroke					brain	ipsilateral cortex				Ezh2 ECKO	Endothelial cells	

@@ -1,0 +1,5 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM6543803	Y21SS00296	Homo sapiens	healthy_control					brain	hemisphere		8-12 weeks old			Humanized T cells	
+GSM6543804	Y21SS00318	Homo sapiens	healthy_control					brain	hemisphere		8-12 weeks old			mixure of humanized T cells and murine immune cells	
+GSM6543805	Y21SS00323	Homo sapiens	stroke	Humanized mouse with humanized T cells, MCAO, Day3	72	subacute	subacute	brain	ipsilateral hemisphere		8-12 weeks old			Humanized T cells	
+GSM6543806	Y21SS00263	Homo sapiens	stroke	Humanized mouse with humanized T cells, MCAO, Day3	72	subacute	subacute	brain	ipsilateral hemisphere		8-12 weeks old			mixure of humanized T cells and murine immune cells	

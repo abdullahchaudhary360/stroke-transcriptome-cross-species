@@ -1,0 +1,10 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM2740405	Peripheral whole blood_ACI_rep1	Homo sapiens	stroke					blood							
+GSM2740406	Peripheral whole blood_ACI_rep2	Homo sapiens	stroke					blood							
+GSM2740407	Peripheral whole blood_ACI_rep3	Homo sapiens	stroke					blood							
+GSM2740408	Peripheral whole blood_ACI_rep4	Homo sapiens	stroke					blood							
+GSM2740409	Peripheral whole blood_ACI_rep5	Homo sapiens	stroke					blood							
+GSM2740410	Peripheral whole blood_ACI_rep6	Homo sapiens	stroke					blood							
+GSM2740411	Peripheral whole blood_HVT_rep1	Homo sapiens	healthy_control					blood							
+GSM2740412	Peripheral whole blood_HVT_rep2	Homo sapiens	healthy_control					blood							
+GSM2740413	Peripheral whole blood_HVT_rep3	Homo sapiens	healthy_control					blood							

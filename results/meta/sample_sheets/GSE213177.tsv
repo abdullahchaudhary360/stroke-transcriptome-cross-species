@@ -1,0 +1,25 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM6574058	tMCAo 1dpi WT1 CL	Mus musculus	stroke	occlusion 1h reperfusion 1day	24	acute	acute	brain	contralateral cortex			none			contralateral tissue of stroke animal
+GSM6574059	tMCAo 1dpi WT2 CL	Mus musculus	stroke	occlusion 1h reperfusion 1day	24	acute	acute	brain	contralateral cortex			none			contralateral tissue of stroke animal
+GSM6574060	tMCAo 1dpi WT3 CL	Mus musculus	stroke	occlusion 1h reperfusion 1day	24	acute	acute	brain	contralateral cortex			none			contralateral tissue of stroke animal
+GSM6574061	tMCAo 1dpi WT4 CL	Mus musculus	stroke	occlusion 1h reperfusion 1day	24	acute	acute	brain	contralateral cortex			none			contralateral tissue of stroke animal
+GSM6574062	tMCAo 1dpi WT5 CL	Mus musculus	stroke	occlusion 1h reperfusion 1day	24	acute	acute	brain	contralateral cortex			none			contralateral tissue of stroke animal
+GSM6574063	tMCAo 1dpi WT6 CL	Mus musculus	stroke	occlusion 1h reperfusion 1day	24	acute	acute	brain	contralateral cortex			none			contralateral tissue of stroke animal
+GSM6574064	tMCAo 1dpi WT1 PI	Mus musculus	stroke	occlusion 1h reperfusion 1day	24	acute	acute	brain	peri-infarct cortex			none			
+GSM6574065	tMCAo 1dpi WT2 PI	Mus musculus	stroke	occlusion 1h reperfusion 1day	24	acute	acute	brain	peri-infarct cortex			none			
+GSM6574066	tMCAo 1dpi WT3 PI	Mus musculus	stroke	occlusion 1h reperfusion 1day	24	acute	acute	brain	peri-infarct cortex			none			
+GSM6574067	tMCAo 1dpi WT4 PI	Mus musculus	stroke	occlusion 1h reperfusion 1day	24	acute	acute	brain	peri-infarct cortex			none			
+GSM6574068	tMCAo 1dpi WT5 PI	Mus musculus	stroke	occlusion 1h reperfusion 1day	24	acute	acute	brain	peri-infarct cortex			none			
+GSM6574069	tMCAo 1dpi WT6 PI	Mus musculus	stroke	occlusion 1h reperfusion 1day	24	acute	acute	brain	peri-infarct cortex			none			
+GSM6574070	tMCAo 1dpi ciRS-7 KO1 CL	Mus musculus	stroke	occlusion 1h reperfusion 1day	24	acute	acute	brain	contralateral cortex			none	ciRS-7 KO1		contralateral tissue of stroke animal
+GSM6574071	tMCAo 1dpi ciRS-7 KO2 CL	Mus musculus	stroke	occlusion 1h reperfusion 1day	24	acute	acute	brain	contralateral cortex			none	ciRS-7 KO2		contralateral tissue of stroke animal
+GSM6574072	tMCAo 1dpi ciRS-7 KO3 CL	Mus musculus	stroke	occlusion 1h reperfusion 1day	24	acute	acute	brain	contralateral cortex			none	ciRS-7 KO3		contralateral tissue of stroke animal
+GSM6574073	tMCAo 1dpi ciRS-7 KO4 CL	Mus musculus	stroke	occlusion 1h reperfusion 1day	24	acute	acute	brain	contralateral cortex			none	ciRS-7 KO4		contralateral tissue of stroke animal
+GSM6574074	tMCAo 1dpi ciRS-7 KO5 CL	Mus musculus	stroke	occlusion 1h reperfusion 1day	24	acute	acute	brain	contralateral cortex			none	ciRS-7 KO5		contralateral tissue of stroke animal
+GSM6574075	tMCAo 1dpi ciRS-7 KO6 CL	Mus musculus	stroke	occlusion 1h reperfusion 1day	24	acute	acute	brain	contralateral cortex			none	ciRS-7 KO6		contralateral tissue of stroke animal
+GSM6574076	tMCAo 1dpi ciRS-7 KO1 PI	Mus musculus	stroke	occlusion 1h reperfusion 1day	24	acute	acute	brain	peri-infarct cortex			none	ciRS-7 KO1		
+GSM6574077	tMCAo 1dpi ciRS-7 KO2 PI	Mus musculus	stroke	occlusion 1h reperfusion 1day	24	acute	acute	brain	peri-infarct cortex			none	ciRS-7 KO2		
+GSM6574078	tMCAo 1dpi ciRS-7 KO3 PI	Mus musculus	stroke	occlusion 1h reperfusion 1day	24	acute	acute	brain	peri-infarct cortex			none	ciRS-7 KO3		
+GSM6574079	tMCAo 1dpi ciRS-7 KO4 PI	Mus musculus	stroke	occlusion 1h reperfusion 1day	24	acute	acute	brain	peri-infarct cortex			none	ciRS-7 KO4		
+GSM6574080	tMCAo 1dpi ciRS-7 KO5 PI	Mus musculus	stroke	occlusion 1h reperfusion 1day	24	acute	acute	brain	peri-infarct cortex			none	ciRS-7 KO5		
+GSM6574081	tMCAo 1dpi ciRS-7 KO6 PI	Mus musculus	stroke	occlusion 1h reperfusion 1day	24	acute	acute	brain	peri-infarct cortex			none	ciRS-7 KO6		

@@ -1,0 +1,4 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM2781797	Control RH 3d	Mus musculus	naive_control	Control RH 3d	72	subacute	subacute	brain	contralateral hemisphere						
+GSM2781798	MCAO C RH 3d	Mus musculus	stroke	MCAO C RH 3d	72	subacute	subacute	brain	contralateral hemisphere						contralateral tissue of stroke animal
+GSM2781799	MCAO LH 3d	Mus musculus	stroke	MCAO LH 3d	72	subacute	subacute	brain	hemisphere						

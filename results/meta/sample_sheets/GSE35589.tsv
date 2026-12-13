@@ -1,0 +1,25 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM871298	Placebo #1, Left Hemisphere, 1 hour	Macaca fascicularis	stroke	1h	1	acute	acute	brain	contralateral cortex			vehicle			contralateral tissue of stroke animal
+GSM871299	Placebo #1, Right Hemisphere, 1 hour	Macaca fascicularis	stroke	1h	1	acute	acute	brain	ipsilateral cortex			vehicle			
+GSM871300	Placebo #2, Left Hemisphere, 1 hour	Macaca fascicularis	stroke	1h	1	acute	acute	brain	contralateral cortex			vehicle			contralateral tissue of stroke animal
+GSM871301	Placebo #2, Right Hemisphere, 1 hour	Macaca fascicularis	stroke	1h	1	acute	acute	brain	ipsilateral cortex			vehicle			
+GSM871302	Placebo #3, Left Hemisphere, 1 hour	Macaca fascicularis	stroke	1h	1	acute	acute	brain	contralateral cortex			vehicle			contralateral tissue of stroke animal
+GSM871303	Placebo #3, Right Hemisphere, 1 hour	Macaca fascicularis	stroke	1h	1	acute	acute	brain	ipsilateral cortex			vehicle			
+GSM871304	Placebo #1, Left Hemisphere, 6 hour	Macaca fascicularis	stroke	6h	6	acute	acute	brain	contralateral cortex			vehicle			contralateral tissue of stroke animal
+GSM871305	Placebo #1, Right Hemisphere, 6 hour	Macaca fascicularis	stroke	6h	6	acute	acute	brain	ipsilateral cortex			vehicle			
+GSM871306	Placebo #2, Left Hemisphere, 6 hour	Macaca fascicularis	stroke	6h	6	acute	acute	brain	contralateral cortex			vehicle			contralateral tissue of stroke animal
+GSM871307	Placebo #2, Right Hemisphere, 6 hour	Macaca fascicularis	stroke	6h	6	acute	acute	brain	ipsilateral cortex			vehicle			
+GSM871308	Placebo #3, Left Hemisphere, 6 hour	Macaca fascicularis	stroke	6h	6	acute	acute	brain	contralateral cortex			vehicle			contralateral tissue of stroke animal
+GSM871309	Placebo #3, Right Hemisphere, 6 hour	Macaca fascicularis	stroke	6h	6	acute	acute	brain	ipsilateral cortex			vehicle			
+GSM871310	TATNR2B9c #1, Left Hemisphere, 1 hour	Macaca fascicularis	stroke	1h	1	acute	acute	brain	contralateral cortex			TatNR2B9c			contralateral tissue of stroke animal
+GSM871311	TATNR2B9c #1, Right Hemisphere, 1 hour	Macaca fascicularis	stroke	1h	1	acute	acute	brain	ipsilateral cortex			TatNR2B9c			
+GSM871312	TATNR2B9c #2, Left Hemisphere, 1 hour	Macaca fascicularis	stroke	1h	1	acute	acute	brain	contralateral cortex			TatNR2B9c			contralateral tissue of stroke animal
+GSM871313	TATNR2B9c #2, Right Hemisphere, 1 hour	Macaca fascicularis	stroke	1h	1	acute	acute	brain	ipsilateral cortex			TatNR2B9c			
+GSM871314	TATNR2B9c #3, Left Hemisphere, 1 hour	Macaca fascicularis	stroke	1h	1	acute	acute	brain	contralateral cortex			TatNR2B9c			contralateral tissue of stroke animal
+GSM871315	TATNR2B9c #3, Right Hemisphere, 1 hour	Macaca fascicularis	stroke	1h	1	acute	acute	brain	ipsilateral cortex			TatNR2B9c			
+GSM871316	TATNR2B9c #1, Left Hemisphere, 6 hour	Macaca fascicularis	stroke	6h	6	acute	acute	brain	contralateral cortex			TatNR2B9c			contralateral tissue of stroke animal
+GSM871317	TATNR2B9c #1, Right Hemisphere, 6 hour	Macaca fascicularis	stroke	6h	6	acute	acute	brain	ipsilateral cortex			TatNR2B9c			
+GSM871318	TATNR2B9c #2, Left Hemisphere, 6 hour	Macaca fascicularis	stroke	6h	6	acute	acute	brain	contralateral cortex			TatNR2B9c			contralateral tissue of stroke animal
+GSM871319	TATNR2B9c #2, Right Hemisphere, 6 hour	Macaca fascicularis	stroke	6h	6	acute	acute	brain	ipsilateral cortex			TatNR2B9c			
+GSM871320	TATNR2B9c #3, Left Hemisphere, 6 hour	Macaca fascicularis	stroke	6h	6	acute	acute	brain	contralateral cortex			TatNR2B9c			contralateral tissue of stroke animal
+GSM871321	TATNR2B9c #3, Right Hemisphere, 6 hour	Macaca fascicularis	stroke	6h	6	acute	acute	brain	ipsilateral cortex			TatNR2B9c			

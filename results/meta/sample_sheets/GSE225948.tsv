@@ -1,0 +1,30 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM7060815	brain young Sham Day 2 replicate1 (male)	Mus musculus	sham	Day 2	48	subacute	acute	brain		male	8-10 week old	none		Sorted CD45high, microglia, endothelial cells	
+GSM7060816	brain young Sham Day 2 replicate2 (male)	Mus musculus	sham	Day 2	48	subacute	acute	brain		male	8-10 week old	none		Sorted CD45high, microglia, endothelial cells	
+GSM7060817	brain young Sham Day 2 replicate3 (male)	Mus musculus	sham	Day 2	48	subacute	acute	brain		male	8-10 week old	none		Sorted CD45high, microglia, endothelial cells	
+GSM7060818	brain young Sham Day 2 replicate4 (male)	Mus musculus	sham	Day 2	48	subacute	acute	brain		male	8-10 week old	none		Sorted CD45high, microglia, endothelial cells	
+GSM7060819	brain young Stroke Day 2 replicate1 (male)	Mus musculus	stroke	Day 2	48	subacute	acute	brain		male	8-10 week old	none		Sorted CD45high, microglia, endothelial cells	
+GSM7060820	brain young Stroke Day 2 replicate2 (male)	Mus musculus	stroke	Day 2	48	subacute	acute	brain		male	8-10 week old	none		Sorted CD45high, microglia, endothelial cells	
+GSM7060821	brain young Stroke Day 2 replicate3 (male)	Mus musculus	stroke	Day 2	48	subacute	acute	brain		male	8-10 week old	none		Sorted CD45high, microglia, endothelial cells	
+GSM7060822	brain young Stroke Day 2 replicate4 (male)	Mus musculus	stroke	Day 2	48	subacute	acute	brain		male	8-10 week old	none		Sorted CD45high, microglia, endothelial cells	
+GSM7060823	brain young Stroke Day 14 replicate1 (male)	Mus musculus	stroke	Day 14	336	chronic	subacute	brain		male	8-10 week old	none		Sorted CD45high, microglia, endothelial cells	
+GSM7060824	brain young Stroke Day 14 replicate2 (male)	Mus musculus	stroke	Day 14	336	chronic	subacute	brain		male	8-10 week old	none		Sorted CD45high, microglia, endothelial cells	
+GSM7060825	brain young Stroke Day 14 replicate3 (male)	Mus musculus	stroke	Day 14	336	chronic	subacute	brain		male	8-10 week old	none		Sorted CD45high, microglia, endothelial cells	
+GSM7060826	brain young Stroke Day 14 replicate4 (male)	Mus musculus	stroke	Day 14	336	chronic	subacute	brain		male	8-10 week old	none		Sorted CD45high, microglia, endothelial cells	
+GSM7060827	brain aged Sham Day 2 replicate1 (male)	Mus musculus	sham	Day 2	48	subacute	acute	brain		male	17-20 month old	none		Sorted CD45high, microglia, endothelial cells	
+GSM7060828	brain aged Sham Day 2 replicate1 (female)	Mus musculus	sham	Day 2	48	subacute	acute	brain		female	17-20 month old	none		Sorted CD45high, microglia, endothelial cells	
+GSM7060829	brain aged Stroke Day 2 replicate1 (male)	Mus musculus	stroke	Day 2	48	subacute	acute	brain		male	17-20 month old	none		Sorted CD45high, microglia, endothelial cells	
+GSM7060830	brain aged Stroke Day 2 replicate1 (female)	Mus musculus	stroke	Day 2	48	subacute	acute	brain		female	17-20 month old	none		Sorted CD45high, microglia, endothelial cells	
+GSM7060831	brain aged Stroke Day 2 replicate2 (female)	Mus musculus	stroke	Day 2	48	subacute	acute	brain		female	17-20 month old	none		Sorted CD45high, microglia, endothelial cells	
+GSM7060832	brain aged Stroke Day 14 replicate1 (female)	Mus musculus	stroke	Day 14	336	chronic	subacute	brain		female	17-20 month old	none		Sorted CD45high, microglia, endothelial cells	
+GSM7060833	peripheral blood young Sham Day 2 replicate1 (male)	Mus musculus	sham	Day 2	48	subacute	acute	blood		male	8-10 week old	none		Peripheral blood leukocytes	
+GSM7060834	peripheral blood young Sham Day 2 replicate2 (male)	Mus musculus	sham	Day 2	48	subacute	acute	blood		male	8-10 week old	none		Peripheral blood leukocytes	
+GSM7060835	peripheral blood young Sham Day 2 replicate3 (male)	Mus musculus	sham	Day 2	48	subacute	acute	blood		male	8-10 week old	none		Peripheral blood leukocytes	
+GSM7060836	peripheral blood young Sham Day 2 replicate4 (male)	Mus musculus	sham	Day 2	48	subacute	acute	blood		male	8-10 week old	none		Peripheral blood leukocytes	
+GSM7060837	peripheral blood young Stroke Day 2 replicate1 (male)	Mus musculus	stroke	Day 2	48	subacute	acute	blood		male	8-10 week old	none		Peripheral blood leukocytes	
+GSM7060838	peripheral blood young Stroke Day 2 replicate2 (male)	Mus musculus	stroke	Day 2	48	subacute	acute	blood		male	8-10 week old	none		Peripheral blood leukocytes	
+GSM7060839	peripheral blood young Stroke Day 2 replicate3 (male)	Mus musculus	stroke	Day 2	48	subacute	acute	blood		male	8-10 week old	none		Peripheral blood leukocytes	
+GSM7060840	peripheral blood young Stroke Day 2 replicate4 (male)	Mus musculus	stroke	Day 2	48	subacute	acute	blood		male	8-10 week old	none		Peripheral blood leukocytes	
+GSM7060841	peripheral blood young Stroke Day 14 replicate1 (male)	Mus musculus	stroke	Day 14	336	chronic	subacute	blood		male	8-10 week old	none		Peripheral blood leukocytes	
+GSM7060842	peripheral blood young Stroke Day 14 replicate2 (male)	Mus musculus	stroke	Day 14	336	chronic	subacute	blood		male	8-10 week old	none		Peripheral blood leukocytes	
+GSM7060843	peripheral blood young Stroke Day 14 replicate3 (male)	Mus musculus	stroke	Day 14	336	chronic	subacute	blood		male	8-10 week old	none		Peripheral blood leukocytes	

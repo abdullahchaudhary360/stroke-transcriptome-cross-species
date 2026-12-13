@@ -1,0 +1,10 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM6268637	Sham1，Day28	Mus musculus	sham	Sham1，Day28	672	chronic	chronic	brain				vehicle			
+GSM6268638	Sham2，Day28	Mus musculus	sham	Sham2，Day28	672	chronic	chronic	brain				vehicle			
+GSM6268639	Sham3，Day28	Mus musculus	sham	Sham3，Day28	672	chronic	chronic	brain				vehicle			
+GSM6268640	PT1，Day28	Mus musculus	stroke	PT1，Day28	672	chronic	chronic	brain				vehicle			stroke inferred: time-after label in a series with sham controls
+GSM6268641	PT2，Day28	Mus musculus	stroke	PT2，Day28	672	chronic	chronic	brain				vehicle			stroke inferred: time-after label in a series with sham controls
+GSM6268642	PT3，Day28	Mus musculus	stroke	PT3，Day28	672	chronic	chronic	brain				vehicle			stroke inferred: time-after label in a series with sham controls
+GSM6268643	Pushen1，Day28	Mus musculus	stroke	Pushen1，Day28	672	chronic	chronic	brain				Pushen (391mg/kg)			stroke inferred: time-after label in a series with sham controls
+GSM6268644	Pushen2，Day28	Mus musculus	stroke	Pushen2，Day28	672	chronic	chronic	brain				Pushen (392mg/kg)			stroke inferred: time-after label in a series with sham controls
+GSM6268645	Pushen3，Day28	Mus musculus	stroke	Pushen3，Day28	672	chronic	chronic	brain				Pushen (393mg/kg)			stroke inferred: time-after label in a series with sham controls

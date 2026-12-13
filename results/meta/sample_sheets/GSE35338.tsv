@@ -1,0 +1,31 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM866313	Astrocyte, 1 day after MCAO, biological rep1	Mus musculus	stroke	1 day	24	acute	acute	brain		male	young adult	none		FACS-purified astrocytes	
+GSM866314	Astrocyte, 1 day after MCAO, biological rep2	Mus musculus	stroke	1 day	24	acute	acute	brain		male	young adult	none		FACS-purified astrocytes	
+GSM866315	Astrocyte, 1 day after sham, biological rep1	Mus musculus	sham	1 day	24	acute	acute	brain		male	young adult	none		FACS-purified astrocytes	
+GSM866316	Astrocyte, 1 day after MCAO, biological rep3	Mus musculus	stroke	1 day	24	acute	acute	brain		male	young adult	none		FACS-purified astrocytes	
+GSM866317	Astrocyte, 1 day after sham, biological rep2	Mus musculus	sham	1 day	24	acute	acute	brain		male	young adult	none		FACS-purified astrocytes	
+GSM866318	Astrocyte, 1 day after MCAO, biological rep4	Mus musculus	stroke	1 day	24	acute	acute	brain		male	young adult	none		FACS-purified astrocytes	
+GSM866319	Astrocyte, 1 day after sham, biological rep3	Mus musculus	sham	1 day	24	acute	acute	brain		male	young adult	none		FACS-purified astrocytes	
+GSM866320	Astrocyte, 1 day after MCAO, biological rep5	Mus musculus	stroke	1 day	24	acute	acute	brain		male	young adult	none		FACS-purified astrocytes	
+GSM866321	Astrocyte, 1 day after sham, biological rep4	Mus musculus	sham	1 day	24	acute	acute	brain		male	young adult	none		FACS-purified astrocytes	
+GSM866322	Astrocyte, 1 day after LPS, biological rep1	Mus musculus	other	1 day	24	acute	acute	brain		male	young adult	LPS-induced neuroinflammation		FACS-purified astrocytes	
+GSM866323	Astrocyte, 1 day after LPS, biological rep2	Mus musculus	other	1 day	24	acute	acute	brain		male	young adult	LPS-induced neuroinflammation		FACS-purified astrocytes	
+GSM866324	Astrocyte, 1 day after LPS, biological rep3	Mus musculus	other	1 day	24	acute	acute	brain		male	young adult	LPS-induced neuroinflammation		FACS-purified astrocytes	
+GSM866325	Astrocyte, 1 day after LPS, biological rep4	Mus musculus	other	1 day	24	acute	acute	brain		male	young adult	LPS-induced neuroinflammation		FACS-purified astrocytes	
+GSM866326	Astrocyte, 1 day after LPS, biological rep5	Mus musculus	other	1 day	24	acute	acute	brain		male	young adult	LPS-induced neuroinflammation		FACS-purified astrocytes	
+GSM866327	Astrocyte, 1 day after saline, biological rep1	Mus musculus	stroke	1 day	24	acute	acute	brain		male	young adult	vehicle		FACS-purified astrocytes	stroke inferred: time-after label in a series with sham controls
+GSM866328	Astrocyte, 1 day after saline, biological rep2	Mus musculus	stroke	1 day	24	acute	acute	brain		male	young adult	vehicle		FACS-purified astrocytes	stroke inferred: time-after label in a series with sham controls
+GSM866329	Astrocyte, 1 day after saline, biological rep3	Mus musculus	stroke	1 day	24	acute	acute	brain		male	young adult	vehicle		FACS-purified astrocytes	stroke inferred: time-after label in a series with sham controls
+GSM866330	Astrocyte, 1 day after saline, biological rep4	Mus musculus	stroke	1 day	24	acute	acute	brain		male	young adult	vehicle		FACS-purified astrocytes	stroke inferred: time-after label in a series with sham controls
+GSM866331	Astrocyte, 3 days after MCAO, biological rep1	Mus musculus	stroke	3 days	72	subacute	subacute	brain		male	young adult	none		FACS-purified astrocytes	
+GSM866332	Astrocyte, 3 days after MCAO, biological rep2	Mus musculus	stroke	3 days	72	subacute	subacute	brain		male	young adult	none		FACS-purified astrocytes	
+GSM866333	Astrocyte, 3 days after MCAO, biological rep3	Mus musculus	stroke	3 days	72	subacute	subacute	brain		male	young adult	none		FACS-purified astrocytes	
+GSM866334	Astrocyte, 7 days after MCAO, biological rep1	Mus musculus	stroke	7 days	168	subacute	subacute	brain		male	young adult	none		FACS-purified astrocytes	
+GSM866335	Astrocyte, 7 days after MCAO, biological rep2	Mus musculus	stroke	7 days	168	subacute	subacute	brain		male	young adult	none		FACS-purified astrocytes	
+GSM866336	Astrocyte, 7 days after MCAO, biological rep3	Mus musculus	stroke	7 days	168	subacute	subacute	brain		male	young adult	none		FACS-purified astrocytes	
+GSM866337	Astrocyte, 3 days after sham, biological rep1	Mus musculus	sham	3 days	72	subacute	subacute	brain		male	young adult	none		FACS-purified astrocytes	
+GSM866338	Astrocyte, 3 days after sham, biological rep2	Mus musculus	sham	3 days	72	subacute	subacute	brain		male	young adult	none		FACS-purified astrocytes	
+GSM866339	Astrocyte, 3 days after sham, biological rep3	Mus musculus	sham	3 days	72	subacute	subacute	brain		male	young adult	none		FACS-purified astrocytes	
+GSM866340	Astrocyte, 7 days after sham, biological rep1	Mus musculus	sham	7 days	168	subacute	subacute	brain		male	young adult	none		FACS-purified astrocytes	
+GSM866341	Astrocyte, 7 days after sham, biological rep2	Mus musculus	sham	7 days	168	subacute	subacute	brain		male	young adult	none		FACS-purified astrocytes	
+GSM866342	Astrocyte, 7 days after sham, biological rep3	Mus musculus	sham	7 days	168	subacute	subacute	brain		male	young adult	none		FACS-purified astrocytes	

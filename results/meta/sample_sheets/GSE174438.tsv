@@ -1,0 +1,17 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM5311490	CD62L lo blood neutrophils- basal  [1_YN1_P6]	Mus musculus	naive_control					blood			young	none		CD62L low neutrophils from blood	
+GSM5311491	CD62L lo blood neutrophils- basal  [2_YN2_P6]	Mus musculus	naive_control					blood			young	none		CD62L low neutrophils from blood	
+GSM5311492	CD62L lo blood neutrophils- basal  [3_YN3_P6]	Mus musculus	naive_control					blood			young	none		CD62L low neutrophils from blood	
+GSM5311493	CD62L lo blood neutrophils- basal  [4_YN4_P6]	Mus musculus	naive_control					blood			young	none		CD62L low neutrophils from blood	
+GSM5311494	CD62L lo blood neutrophils- basal  [5_AN1_P6]	Mus musculus	naive_control					blood			aged	none		CD62L low neutrophils from blood	
+GSM5311495	CD62L lo blood neutrophils- basal  [6_AN2_P6]	Mus musculus	naive_control					blood			aged	none		CD62L low neutrophils from blood	
+GSM5311496	CD62L lo blood neutrophils- basal  [7_AN4_P6]	Mus musculus	naive_control					blood			aged	none		CD62L low neutrophils from blood	
+GSM5311497	CD62L lo blood neutrophils- basal  [8_AN42_P6]	Mus musculus	naive_control					blood			aged	none		CD62L low neutrophils from blood	
+GSM5311498	CD62L lo blood neutrophils- MCAo [9_YS1_P6]	Mus musculus	stroke	24h after transient proximal Middle Cerebral Artery Occlusion (MCAo)	24	acute	acute	blood			young	none		CD62L low neutrophils from blood	
+GSM5311499	CD62L lo blood neutrophils- MCAo [10_YS2_P6]	Mus musculus	stroke	24h after transient proximal Middle Cerebral Artery Occlusion (MCAo)	24	acute	acute	blood			young	none		CD62L low neutrophils from blood	
+GSM5311500	CD62L lo blood neutrophils- MCAo [11_YS3B_P6]	Mus musculus	stroke	24h after transient proximal Middle Cerebral Artery Occlusion (MCAo)	24	acute	acute	blood			young	none		CD62L low neutrophils from blood	
+GSM5311501	CD62L lo blood neutrophils- MCAo [12_YS4_P6]	Mus musculus	stroke	24h after transient proximal Middle Cerebral Artery Occlusion (MCAo)	24	acute	acute	blood			young	none		CD62L low neutrophils from blood	
+GSM5311502	CD62L lo blood neutrophils- MCAo [13_AS1_P6]	Mus musculus	stroke	24h after transient proximal Middle Cerebral Artery Occlusion (MCAo)	24	acute	acute	blood			aged	none		CD62L low neutrophils from blood	
+GSM5311503	CD62L lo blood neutrophils- MCAo [14_AS2B_P6]	Mus musculus	stroke	24h after transient proximal Middle Cerebral Artery Occlusion (MCAo)	24	acute	acute	blood			aged	none		CD62L low neutrophils from blood	
+GSM5311504	CD62L lo blood neutrophils- MCAo [15_AS3_P6]	Mus musculus	stroke	24h after transient proximal Middle Cerebral Artery Occlusion (MCAo)	24	acute	acute	blood			aged	none		CD62L low neutrophils from blood	
+GSM5311505	CD62L lo blood neutrophils- MCAo [16_AS4B_P6]	Mus musculus	stroke	24h after transient proximal Middle Cerebral Artery Occlusion (MCAo)	24	acute	acute	blood			aged	none		CD62L low neutrophils from blood	

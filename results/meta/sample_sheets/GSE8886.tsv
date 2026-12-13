@@ -1,0 +1,5 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM225055	TNFRIKO_brain_pMCAO_3h	Mus musculus	stroke	TNFRIKO_brain_pMCAO_3h	3	acute	acute	brain							
+GSM225060	TNFRIKO_brain_pMCAO_6h	Mus musculus	stroke	TNFRIKO_brain_pMCAO_6h	6	acute	acute	brain							
+GSM225062	WT_brain_pMCAO_3h	Mus musculus	stroke	WT_brain_pMCAO_3h	3	acute	acute	brain							
+GSM225064	WT_brain_pMCAO_6h	Mus musculus	stroke	WT_brain_pMCAO_6h	6	acute	acute	brain							

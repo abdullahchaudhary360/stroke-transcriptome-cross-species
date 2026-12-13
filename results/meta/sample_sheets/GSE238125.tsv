@@ -1,0 +1,13 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM7658905	Astrocyte Sham rep1	Mus musculus	sham					brain	cortex			none		Astrocyte	
+GSM7658906	Astrocyte Sham rep2	Mus musculus	sham					brain	cortex			none		Astrocyte	
+GSM7658907	Astrocyte day1 rep1	Mus musculus	stroke	Astrocyte day1 rep1	24	acute	acute	brain	cortex			none		Astrocyte	
+GSM7658908	Astrocyte day1 rep2	Mus musculus	stroke	Astrocyte day1 rep2	24	acute	acute	brain	cortex			none		Astrocyte	
+GSM7658909	Astrocyte day3 rep1	Mus musculus	stroke	Astrocyte day3 rep1	72	subacute	subacute	brain	cortex			none		Astrocyte	
+GSM7658910	Astrocyte day3 rep2	Mus musculus	stroke	Astrocyte day3 rep2	72	subacute	subacute	brain	cortex			none		Astrocyte	
+GSM7658911	Astrocyte day7 rep1	Mus musculus	stroke	Astrocyte day7 rep1	168	subacute	subacute	brain	cortex			none		Astrocyte	
+GSM7658912	Astrocyte day7 rep2	Mus musculus	stroke	Astrocyte day7 rep2	168	subacute	subacute	brain	cortex			none		Astrocyte	
+GSM7658913	Astrocyte day21 rep1	Mus musculus	stroke	Astrocyte day21 rep1	504	chronic	chronic	brain	cortex			none		Astrocyte	
+GSM7658914	Astrocyte day21 rep2	Mus musculus	stroke	Astrocyte day21 rep2	504	chronic	chronic	brain	cortex			none		Astrocyte	
+GSM7658915	Astrocyte day60 rep1	Mus musculus	stroke	Astrocyte day60 rep1	1440	chronic	chronic	brain	cortex			none		Astrocyte	
+GSM7658916	Astrocyte day60 rep2	Mus musculus	stroke	Astrocyte day60 rep2	1440	chronic	chronic	brain	cortex			none		Astrocyte	

@@ -1,0 +1,9 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM9819727	Sham operation-1	Mus musculus	sham					brain							
+GSM9819728	Sham operation-2	Mus musculus	sham					brain							
+GSM9819729	MCAO-1	Mus musculus	stroke					brain							
+GSM9819730	MCAO-2	Mus musculus	stroke					brain							
+GSM9819731	HIV&MCAO-1	Mus musculus	stroke					brain				HIV infection (comorbidity arm)			
+GSM9819732	HIV&MCAO-2	Mus musculus	stroke					brain				HIV infection (comorbidity arm)			
+GSM9819733	Antiviral drug&HIV&MCAO-1	Mus musculus	stroke					brain				antiviral drug + HIV			title/source hints at an intervention: check
+GSM9819734	Antiviral drug&HIV&MCAO-2	Mus musculus	stroke					brain				antiviral drug + HIV			title/source hints at an intervention: check

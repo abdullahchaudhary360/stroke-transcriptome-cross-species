@@ -1,0 +1,10 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM10100845	sham_1	Mus musculus	sham					brain	peri-infarct			none		Single cells	
+GSM10100846	sham_2	Mus musculus	sham					brain	peri-infarct			none		Single cells	
+GSM10100847	sham_3	Mus musculus	sham					brain	peri-infarct			none		Single cells	
+GSM10100848	vehicle_1	Mus musculus	stroke					brain	peri-infarct			vehicle		Single cells	
+GSM10100849	vehicle_2	Mus musculus	stroke					brain	peri-infarct			vehicle		Single cells	
+GSM10100850	vehicle_3	Mus musculus	stroke					brain	peri-infarct			vehicle		Single cells	
+GSM10100851	YZD_27_1	Mus musculus	stroke					brain	peri-infarct			YZD-27		Single cells	
+GSM10100852	YZD_27_2	Mus musculus	stroke					brain	peri-infarct			YZD-27		Single cells	
+GSM10100853	YZD_27_3	Mus musculus	stroke					brain	peri-infarct			YZD-27		Single cells	

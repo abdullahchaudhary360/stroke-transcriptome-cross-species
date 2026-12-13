@@ -1,0 +1,7 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM8270976	CAMs, 2 months, rep1	Mus musculus						brain		male	2 months			CAMs	labels give only age (months)
+GSM8270977	CAMs, 2 months, rep2	Mus musculus						brain		male	2 months			CAMs	labels give only age (months)
+GSM8270978	CAMs, 2 months, rep3	Mus musculus						brain		male	2 months			CAMs	labels give only age (months)
+GSM8270979	CAMs, 18 months, rep1	Mus musculus						brain		male	18 months			CAMs	labels give only age (months)
+GSM8270980	CAMs, 18 months, rep2	Mus musculus						brain		male	18 months			CAMs	labels give only age (months)
+GSM8270981	CAMs, 18 months, rep3	Mus musculus						brain		male	18 months			CAMs	labels give only age (months)

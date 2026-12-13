@@ -1,0 +1,37 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM8995144	brain_sham_0h_Rep_1	Rattus norvegicus	sham	brain_sham_0h_Rep_1	0	acute	acute	brain				none			
+GSM8995145	brain_sham_0h_Rep_2	Rattus norvegicus	sham	brain_sham_0h_Rep_2	0	acute	acute	brain				none			
+GSM8995146	brain_sham_0h_Rep_3	Rattus norvegicus	sham	brain_sham_0h_Rep_3	0	acute	acute	brain				none			
+GSM8995147	brain_MCAO_2h_Rep_1	Rattus norvegicus	stroke	brain_MCAO_2h_Rep_1	2	acute	acute	brain				none			
+GSM8995148	brain_MCAO_2h_Rep_2	Rattus norvegicus	stroke	brain_MCAO_2h_Rep_2	2	acute	acute	brain				none			
+GSM8995149	brain_MCAO_2h_Rep_3	Rattus norvegicus	stroke	brain_MCAO_2h_Rep_3	2	acute	acute	brain				none			
+GSM8995150	brain_MCAO/R_12h_Rep_1	Rattus norvegicus	stroke	brain_MCAO/R_12h_Rep_1	12	acute	acute	brain				none			
+GSM8995151	brain_MCAO/R_12h_Rep_2	Rattus norvegicus	stroke	brain_MCAO/R_12h_Rep_2	12	acute	acute	brain				none			
+GSM8995152	brain_MCAO/R_12h_Rep_3	Rattus norvegicus	stroke	brain_MCAO/R_12h_Rep_3	12	acute	acute	brain				none			
+GSM8995153	brain_MCAO/R_1d_Rep_1	Rattus norvegicus	stroke	brain_MCAO/R_1d_Rep_1	24	acute	acute	brain				none			
+GSM8995154	brain_MCAO/R_1d_Rep_2	Rattus norvegicus	stroke	brain_MCAO/R_1d_Rep_2	24	acute	acute	brain				none			
+GSM8995155	brain_MCAO/R_1d_Rep_3	Rattus norvegicus	stroke	brain_MCAO/R_1d_Rep_3	24	acute	acute	brain				none			
+GSM8995156	brain_MCAO/R_3d_Rep_1	Rattus norvegicus	stroke	brain_MCAO/R_3d_Rep_1	72	subacute	subacute	brain				none			
+GSM8995157	brain_MCAO/R_3d_Rep_2	Rattus norvegicus	stroke	brain_MCAO/R_3d_Rep_2	72	subacute	subacute	brain				none			
+GSM8995158	brain_MCAO/R_3d_Rep_3	Rattus norvegicus	stroke	brain_MCAO/R_3d_Rep_3	72	subacute	subacute	brain				none			
+GSM8995159	brain_MCAO/R_5d_Rep_1	Rattus norvegicus	stroke	brain_MCAO/R_5d_Rep_1	120	subacute	subacute	brain				none			
+GSM8995160	brain_MCAO/R_5d_Rep_2	Rattus norvegicus	stroke	brain_MCAO/R_5d_Rep_2	120	subacute	subacute	brain				none			
+GSM8995161	brain_MCAO/R_5d_Rep_3	Rattus norvegicus	stroke	brain_MCAO/R_5d_Rep_3	120	subacute	subacute	brain				none			
+GSM8995162	lung_sham_0h_Rep_1	Rattus norvegicus	sham	lung_sham_0h_Rep_1	0	acute	acute	other organ				none			
+GSM8995163	lung_sham_0h_Rep_2	Rattus norvegicus	sham	lung_sham_0h_Rep_2	0	acute	acute	other organ				none			
+GSM8995164	lung_sham_0h_Rep_3	Rattus norvegicus	sham	lung_sham_0h_Rep_3	0	acute	acute	other organ				none			
+GSM8995165	lung_MCAO_2h_Rep_1	Rattus norvegicus	stroke	lung_MCAO_2h_Rep_1	2	acute	acute	other organ				none			
+GSM8995166	lung_MCAO_2h_Rep_2	Rattus norvegicus	stroke	lung_MCAO_2h_Rep_2	2	acute	acute	other organ				none			
+GSM8995167	lung_MCAO_2h_Rep_3	Rattus norvegicus	stroke	lung_MCAO_2h_Rep_3	2	acute	acute	other organ				none			
+GSM8995168	lung_MCAO/R_12h_Rep_1	Rattus norvegicus	stroke	lung_MCAO/R_12h_Rep_1	12	acute	acute	other organ				none			
+GSM8995169	lung_MCAO/R_12h_Rep_2	Rattus norvegicus	stroke	lung_MCAO/R_12h_Rep_2	12	acute	acute	other organ				none			
+GSM8995170	lung_MCAO/R_12h_Rep_3	Rattus norvegicus	stroke	lung_MCAO/R_12h_Rep_3	12	acute	acute	other organ				none			
+GSM8995171	lung_MCAO/R_1d_Rep_1	Rattus norvegicus	stroke	lung_MCAO/R_1d_Rep_1	24	acute	acute	other organ				none			
+GSM8995172	lung_MCAO/R_1d_Rep_2	Rattus norvegicus	stroke	lung_MCAO/R_1d_Rep_2	24	acute	acute	other organ				none			
+GSM8995173	lung_MCAO/R_1d_Rep_3	Rattus norvegicus	stroke	lung_MCAO/R_1d_Rep_3	24	acute	acute	other organ				none			
+GSM8995174	lung_MCAO/R_3d_Rep_1	Rattus norvegicus	stroke	lung_MCAO/R_3d_Rep_1	72	subacute	subacute	other organ				none			
+GSM8995175	lung_MCAO/R_3d_Rep_2	Rattus norvegicus	stroke	lung_MCAO/R_3d_Rep_2	72	subacute	subacute	other organ				none			
+GSM8995176	lung_MCAO/R_3d_Rep_3	Rattus norvegicus	stroke	lung_MCAO/R_3d_Rep_3	72	subacute	subacute	other organ				none			
+GSM8995177	lung_MCAO/R_5d_Rep_1	Rattus norvegicus	stroke	lung_MCAO/R_5d_Rep_1	120	subacute	subacute	other organ				none			
+GSM8995178	lung_MCAO/R_5d_Rep_2	Rattus norvegicus	stroke	lung_MCAO/R_5d_Rep_2	120	subacute	subacute	other organ				none			
+GSM8995179	lung_MCAO/R_5d_Rep_3	Rattus norvegicus	stroke	lung_MCAO/R_5d_Rep_3	120	subacute	subacute	other organ				none			

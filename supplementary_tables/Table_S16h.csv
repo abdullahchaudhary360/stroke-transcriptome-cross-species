@@ -1,0 +1,27 @@
+analysis,quantity,value
+without human dataset GSE56267,agreement mouse vs human brain (Spearman r),0.35
+without human dataset GSE56267,"genes with the same sign, mouse vs human (%)",61
+without human dataset GSE56267,agreement rat vs human brain (Spearman r),0.34
+without human dataset GSE56267,"genes with the same sign, rat vs human (%)",61
+without human dataset GSE56267,robust rodent genes measured in human,"4,395"
+without human dataset GSE56267,robust genes with the same sign in human (%),74.0
+without human dataset GSE56267,tf_n,156
+without human dataset GSE56267,tf,49
+without human dataset GSE56267,h4_m,0.47
+without human dataset GSE56267,h4n_m,0.35
+without human dataset GSE56267,h4p_m,0.89
+without human dataset GSE56267,h4k_m,90
+without human dataset GSE56267,h4_r,0.48
+without human dataset GSE56267,h4n_r,0.34
+without human dataset GSE56267,h4p_r,0.91
+without human dataset GSE56267,h4k_r,87
+macaque bridge (Amendment 3),macaque_datasets,3.0
+macaque bridge (Amendment 3),core_genes,3604.0
+macaque bridge (Amendment 3),core_measured_in_macaque,3283.0
+macaque bridge (Amendment 3),same_sign_in_macaque,0.7465732561681389
+macaque bridge (Amendment 3),random_mean,0.5990524215656413
+macaque bridge (Amendment 3),random_p97_5,0.6134632957660676
+macaque bridge (Amendment 3),p_one_sided,9.999000099990002e-05
+"repeat search, datasets released later",GSE196687_p1: core genes with the same sign (%),67.7
+"repeat search, datasets released later",GSE250420_p1: core genes with the same sign (%),93.9
+"repeat search, datasets released later",GSE337847_p1: core genes with the same sign (%),60.4

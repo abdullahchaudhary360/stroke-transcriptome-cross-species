@@ -1,0 +1,7 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM4670418	Brain CD45+ cells, Cd300a-fl/fl, naïve	Mus musculus	naive_control					brain						Brain CD45+ cells	
+GSM4670419	Brain CD45+ cells, Cd300a-fl/fl Lyz2-cre, naïve	Mus musculus	naive_control					brain					Cd300a-fl/fl Lyz2-cre	Brain CD45+ cells	
+GSM4670420	Brain CD45+ cells, Cd300a-fl/fl, 1 hr after MCAO	Mus musculus	stroke	Brain CD45+ cells, Cd300a-fl/fl, 1 hr after MCAO	1	acute	acute	brain						Brain CD45+ cells	title/source hints at an intervention: check
+GSM4670421	Brain CD45+ cells, Cd300a-fl/fl Lyz2-cre, 1 hr after MCAO	Mus musculus	stroke	Brain CD45+ cells, Cd300a-fl/fl Lyz2-cre, 1 hr after MCAO	1	acute	acute	brain					Cd300a-fl/fl Lyz2-cre	Brain CD45+ cells	title/source hints at an intervention: check
+GSM4670422	Brain CD45+ cells, Cd300a-fl/fl, 3 hr after MCAO	Mus musculus	stroke	Brain CD45+ cells, Cd300a-fl/fl, 3 hr after MCAO	3	acute	acute	brain						Brain CD45+ cells	title/source hints at an intervention: check
+GSM4670423	Brain CD45+ cells, Cd300a-fl/fl Lyz2-cre, 3 hr after MCAO	Mus musculus	stroke	Brain CD45+ cells, Cd300a-fl/fl Lyz2-cre, 3 hr after MCAO	3	acute	acute	brain					Cd300a-fl/fl Lyz2-cre	Brain CD45+ cells	title/source hints at an intervention: check

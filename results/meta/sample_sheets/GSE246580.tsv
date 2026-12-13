@@ -1,0 +1,10 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM7871950	con1	Rattus norvegicus						blood				vehicle		peripheral neutrophils	
+GSM7871951	con2	Rattus norvegicus						blood				vehicle		peripheral neutrophils	
+GSM7871952	con3	Rattus norvegicus						blood				vehicle		peripheral neutrophils	
+GSM7871953	tpa1	Rattus norvegicus						blood				tPA		peripheral neutrophils	
+GSM7871954	tpa2	Rattus norvegicus						blood				tPA		peripheral neutrophils	
+GSM7871955	tpa3	Rattus norvegicus						blood				tPA		peripheral neutrophils	
+GSM7871956	tpa_I_1	Rattus norvegicus						blood				tPA+LGKLSL		peripheral neutrophils	
+GSM7871957	tpa_I_2	Rattus norvegicus						blood				tPA+LGKLSL		peripheral neutrophils	
+GSM7871958	tpa_I_3	Rattus norvegicus						blood				tPA+LGKLSL		peripheral neutrophils	

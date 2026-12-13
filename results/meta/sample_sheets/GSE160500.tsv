@@ -1,0 +1,10 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM4874222	sham_1	Rattus norvegicus	sham					brain		male	adult				
+GSM4874223	sham_2	Rattus norvegicus	sham					brain		male	adult				
+GSM4874224	sham_3	Rattus norvegicus	sham					brain		male	adult				
+GSM4874225	IR_1	Rattus norvegicus	stroke					brain		male	adult				
+GSM4874226	IR_2	Rattus norvegicus	stroke					brain		male	adult				
+GSM4874227	IR_3	Rattus norvegicus	stroke					brain		male	adult				
+GSM4874228	AEGE_1	Rattus norvegicus	stroke					brain		male	adult	AEGE			
+GSM4874229	AEGE_2	Rattus norvegicus	stroke					brain		male	adult	AEGE			
+GSM4874230	AEGE_3	Rattus norvegicus	stroke					brain		male	adult	AEGE			

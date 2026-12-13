@@ -1,0 +1,3 @@
+kind,k,n_samples,reliability,r_with_human,r_with_rat,pct_draws_reliability_below_human,human_reliability_same_method
+4 datasets,4.0,31.5,0.4274599729400341,0.2950028976338363,0.494306990531035,30.5,0.3404792017472909
+human-sized sample (n>=56),7.0,60.0,0.5449504887617015,0.33814615005746596,0.560569803097883,12.0,0.3404792017472909

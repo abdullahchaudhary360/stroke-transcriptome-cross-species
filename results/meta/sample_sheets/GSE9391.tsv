@@ -1,0 +1,7 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM239103	Control_short-term	Homo sapiens	healthy_control					brain		mixed	51-86				
+GSM239104	Control_mid-term	Homo sapiens	healthy_control					brain		mixed	51-86				
+GSM239105	Control_long-term	Homo sapiens	healthy_control					brain		mixed	51-86				
+GSM239106	Stroke_short-term	Homo sapiens	stroke					brain		mixed	51-86				
+GSM239107	Stroke_mid-term	Homo sapiens	stroke					brain		mixed	51-86				
+GSM239108	Stroke_long-term	Homo sapiens	stroke					brain		mixed	51-86				

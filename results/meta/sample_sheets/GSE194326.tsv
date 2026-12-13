@@ -1,0 +1,9 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM5833514	PTS + RS rep1 [A1PR]	Mus musculus	stroke	21	504	chronic	chronic	brain	cortex						
+GSM5833515	PTS + RS rep2 [A2PR]	Mus musculus	stroke	21	504	chronic	chronic	brain	cortex						
+GSM5833516	RS rep1 [B1RS]	Mus musculus	naive_control	21	504	chronic	chronic	brain	cortex						restraint stress only, no stroke (RS in every animal = comorbidity)
+GSM5833517	RS rep2 [B2RS]	Mus musculus	naive_control	21	504	chronic	chronic	brain	cortex						restraint stress only, no stroke (RS in every animal = comorbidity)
+GSM5833518	HDAC3 inhibitor treatment rep1 [H3_1]	Mus musculus	stroke	21	504	chronic	chronic	brain	cortex			HDAC inhibitor			
+GSM5833519	HDAC3 inhibitor treatment rep2 [H3_2]	Mus musculus	stroke	21	504	chronic	chronic	brain	amygdala			HDAC inhibitor			
+GSM5833520	NaCl treatment rep1 [Nacl_1]	Mus musculus	stroke	21	504	chronic	chronic	brain	cortex			vehicle			
+GSM5833521	NaCl treatment rep2 [NaCl_2]	Mus musculus	stroke	21	504	chronic	chronic	brain	amygdala			vehicle			

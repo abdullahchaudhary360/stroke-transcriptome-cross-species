@@ -1,0 +1,291 @@
+{
+ "n_chronic_p05": 2282,
+ "n_chronic_fdr05": 0,
+ "n_acute_sig": 700,
+ "mouse_vs_rat_all_r": 0.734,
+ "mouse_human_same_sign_all_genes_pct": 64.1,
+ "classes": [
+  {
+   "kind": "class",
+   "name": "late (chronic only)",
+   "direction": "down",
+   "n_genes": 3.0,
+   "human_n": 2.0,
+   "human_same_sign_pct": 100.0,
+   "pathway": NaN,
+   "overlap": NaN,
+   "set_size": NaN,
+   "odds_ratio": NaN,
+   "p": NaN,
+   "fdr": NaN
+  },
+  {
+   "kind": "class",
+   "name": "late (chronic only)",
+   "direction": "up",
+   "n_genes": 65.0,
+   "human_n": 65.0,
+   "human_same_sign_pct": 84.6,
+   "pathway": NaN,
+   "overlap": NaN,
+   "set_size": NaN,
+   "odds_ratio": NaN,
+   "p": NaN,
+   "fdr": NaN
+  },
+  {
+   "kind": "class",
+   "name": "partial",
+   "direction": "down",
+   "n_genes": 4.0,
+   "human_n": 4.0,
+   "human_same_sign_pct": 25.0,
+   "pathway": NaN,
+   "overlap": NaN,
+   "set_size": NaN,
+   "odds_ratio": NaN,
+   "p": NaN,
+   "fdr": NaN
+  },
+  {
+   "kind": "class",
+   "name": "partial",
+   "direction": "up",
+   "n_genes": 56.0,
+   "human_n": 55.0,
+   "human_same_sign_pct": 85.5,
+   "pathway": NaN,
+   "overlap": NaN,
+   "set_size": NaN,
+   "odds_ratio": NaN,
+   "p": NaN,
+   "fdr": NaN
+  },
+  {
+   "kind": "class",
+   "name": "persistent",
+   "direction": "down",
+   "n_genes": 6.0,
+   "human_n": 6.0,
+   "human_same_sign_pct": 66.7,
+   "pathway": NaN,
+   "overlap": NaN,
+   "set_size": NaN,
+   "odds_ratio": NaN,
+   "p": NaN,
+   "fdr": NaN
+  },
+  {
+   "kind": "class",
+   "name": "persistent",
+   "direction": "up",
+   "n_genes": 530.0,
+   "human_n": 529.0,
+   "human_same_sign_pct": 90.0,
+   "pathway": NaN,
+   "overlap": NaN,
+   "set_size": NaN,
+   "odds_ratio": NaN,
+   "p": NaN,
+   "fdr": NaN
+  },
+  {
+   "kind": "class",
+   "name": "resolving",
+   "direction": "down",
+   "n_genes": 21.0,
+   "human_n": 21.0,
+   "human_same_sign_pct": 33.3,
+   "pathway": NaN,
+   "overlap": NaN,
+   "set_size": NaN,
+   "odds_ratio": NaN,
+   "p": NaN,
+   "fdr": NaN
+  },
+  {
+   "kind": "class",
+   "name": "resolving",
+   "direction": "up",
+   "n_genes": 83.0,
+   "human_n": 82.0,
+   "human_same_sign_pct": 81.7,
+   "pathway": NaN,
+   "overlap": NaN,
+   "set_size": NaN,
+   "odds_ratio": NaN,
+   "p": NaN,
+   "fdr": NaN
+  }
+ ],
+ "top_hallmark": {
+  "late (chronic only) up": [
+   [
+    "Epithelial Mesenchymal Transition",
+    8.0,
+    12.2374,
+    0.0
+   ],
+   [
+    "Coagulation",
+    4.0,
+    8.7536,
+    0.0031
+   ],
+   [
+    "Xenobiotic Metabolism",
+    3.0,
+    4.3143,
+    0.0493
+   ]
+  ],
+  "partial up": [
+   [
+    "TNF-alpha Signaling via NF-kB",
+    10.0,
+    19.0707,
+    0.0
+   ],
+   [
+    "Apoptosis",
+    9.0,
+    21.1338,
+    0.0
+   ],
+   [
+    "Hypoxia",
+    9.0,
+    17.0832,
+    0.0
+   ],
+   [
+    "p53 Pathway",
+    8.0,
+    14.5401,
+    0.0
+   ],
+   [
+    "mTORC1 Signaling",
+    7.0,
+    12.9643,
+    0.0
+   ],
+   [
+    "IL-6/JAK/STAT3 Signaling",
+    5.0,
+    21.2957,
+    0.0
+   ]
+  ],
+  "persistent up": [
+   [
+    "Inflammatory Response",
+    63.0,
+    16.3845,
+    0.0
+   ],
+   [
+    "TNF-alpha Signaling via NF-kB",
+    57.0,
+    13.8708,
+    0.0
+   ],
+   [
+    "Epithelial Mesenchymal Transition",
+    53.0,
+    12.5089,
+    0.0
+   ],
+   [
+    "Allograft Rejection",
+    48.0,
+    11.7254,
+    0.0
+   ],
+   [
+    "Interferon Gamma Response",
+    46.0,
+    11.9185,
+    0.0
+   ],
+   [
+    "IL-6/JAK/STAT3 Signaling",
+    30.0,
+    19.1327,
+    0.0
+   ]
+  ],
+  "resolving up": [
+   [
+    "TNF-alpha Signaling via NF-kB",
+    16.0,
+    21.635,
+    0.0
+   ],
+   [
+    "KRAS Signaling Up",
+    9.0,
+    10.5924,
+    0.0
+   ],
+   [
+    "Hypoxia",
+    6.0,
+    6.8242,
+    0.001
+   ],
+   [
+    "Inflammatory Response",
+    6.0,
+    6.7122,
+    0.001
+   ],
+   [
+    "mTORC1 Signaling",
+    5.0,
+    5.7415,
+    0.0047
+   ],
+   [
+    "Myc Targets V2",
+    3.0,
+    11.5882,
+    0.0051
+   ]
+  ]
+ },
+ "example_late_up": [
+  "MCOLN3",
+  "APOC4",
+  "CPZ",
+  "COL1A2",
+  "APOC1",
+  "COL1A1",
+  "FBLN1",
+  "COL4A6",
+  "SIX1",
+  "MXRA8",
+  "MRC2",
+  "PDGFRL",
+  "COLEC12",
+  "PCOLCE",
+  "BDH2"
+ ],
+ "example_persistent_up": [
+  "MMP12",
+  "CD5L",
+  "CXCL13",
+  "MMP3",
+  "C3",
+  "GPNMB",
+  "MMP13",
+  "A2M",
+  "LCN2",
+  "APOC2",
+  "CST7",
+  "CLEC7A",
+  "LGALS3",
+  "SPP1",
+  "KCNJ15"
+ ]
+}

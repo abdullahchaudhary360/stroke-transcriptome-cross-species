@@ -1,0 +1,5 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM9503459	Flox-1	Mus musculus	stroke					brain						brain cells	
+GSM9503460	Flox-2	Mus musculus	stroke					brain						brain cells	
+GSM9503461	Ms4a3-cko-1	Mus musculus	stroke					brain					Ms4a3 cKO	brain cells	
+GSM9503462	Ms4a3-cko-2	Mus musculus	stroke					brain					Ms4a3 cKO	brain cells	

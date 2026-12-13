@@ -1,0 +1,11 @@
+{
+ "_readme": "The only typed-in inputs: the number of full texts mined and the divergence times. All study-flow counts come from <root>/flow/FLOW.json.",
+ "papers_mined": 5009,
+ "timetree_source": "TimeTree pairwise divergence times, adjusted ages, fetched 2026-12-01 (research-system/projects/01-stroke-omics-review/TIMETREE-DIVERGENCE-2026-12-01.csv, last column)",
+ "timetree_mya": {
+  "root": 83.51396,
+  "primate": 28.89794,
+  "rodent": 13.27372,
+  "macaque": 3.20943
+ }
+}

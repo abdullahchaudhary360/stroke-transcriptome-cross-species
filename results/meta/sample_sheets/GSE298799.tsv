@@ -1,0 +1,78 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM9023830	mouse cerebral white matter EC control 3	Mus musculus	naive_control					brain	white matter					EC	
+GSM9023831	mouse cerebral white matter EC control 5	Mus musculus	naive_control					brain	white matter					EC	
+GSM9023832	mouse cerebral white matter EC control 7	Mus musculus	naive_control					brain	white matter					EC	
+GSM9023833	mouse cerebral white matter EC control 9	Mus musculus	naive_control					brain	white matter					EC	
+GSM9023834	mouse cerebral white matter EC control 11	Mus musculus	naive_control					brain	white matter					EC	
+GSM9023835	mouse cerebral white matter EC stroke 2	Mus musculus	stroke					brain	white matter					EC	
+GSM9023836	mouse cerebral white matter EC stroke 4	Mus musculus	stroke					brain	white matter					EC	
+GSM9023837	mouse cerebral white matter EC stroke 6	Mus musculus	stroke					brain	white matter					EC	
+GSM9023838	mouse cerebral white matter EC stroke 8	Mus musculus	stroke					brain	white matter					EC	
+GSM9023839	mouse cerebral white matter EC stroke 10	Mus musculus	stroke					brain	white matter					EC	
+GSM9023840	mouse cerebral white matter EC stroke 12	Mus musculus	stroke					brain	white matter					EC	
+GSM9023841	mouse cerebral white matter EC stroke 14	Mus musculus	stroke					brain	white matter					EC	
+GSM9023842	mouse cerebral white matter pericyte control 5	Mus musculus	naive_control					brain	white matter					pericyte	
+GSM9023843	mouse cerebral white matter pericyte control 6	Mus musculus	naive_control					brain	white matter					pericyte	
+GSM9023844	mouse cerebral white matter pericyte control 8	Mus musculus	naive_control					brain	white matter					pericyte	
+GSM9023845	mouse cerebral white matter pericyte control 9	Mus musculus	naive_control					brain	white matter					pericyte	
+GSM9023846	mouse cerebral white matter pericyte control 11	Mus musculus	naive_control					brain	white matter					pericyte	
+GSM9023847	mouse cerebral white matter pericyte control 14	Mus musculus	naive_control					brain	white matter					pericyte	
+GSM9023848	mouse cerebral white matter pericyte control 15	Mus musculus	naive_control					brain	white matter					pericyte	
+GSM9023849	mouse cerebral white matter pericyte stroke 1	Mus musculus	stroke					brain	white matter					pericyte	
+GSM9023850	mouse cerebral white matter pericyte stroke 3	Mus musculus	stroke					brain	white matter					pericyte	
+GSM9023851	mouse cerebral white matter pericyte stroke 4	Mus musculus	stroke					brain	white matter					pericyte	
+GSM9023852	mouse cerebral white matter pericyte stroke 7	Mus musculus	stroke					brain	white matter					pericyte	
+GSM9023853	mouse cerebral white matter pericyte stroke 10	Mus musculus	stroke					brain	white matter					pericyte	
+GSM9023854	mouse cerebral white matter pericyte stroke 12	Mus musculus	stroke					brain	white matter					pericyte	
+GSM9023855	mouse cerebral white matter pericyte stroke 13	Mus musculus	stroke					brain	white matter					pericyte	
+GSM9023856	mouse cerebral white matter pericyte stroke 16	Mus musculus	stroke					brain	white matter					pericyte	
+GSM9023857	mouse cerebral white matter OPC control 4	Mus musculus	naive_control					brain	white matter					OPC	
+GSM9023858	mouse cerebral white matter OPC control 6	Mus musculus	naive_control					brain	white matter					OPC	
+GSM9023859	mouse cerebral white matter OPC control 7	Mus musculus	naive_control					brain	white matter					OPC	
+GSM9023860	mouse cerebral white matter OPC control 9	Mus musculus	naive_control					brain	white matter					OPC	
+GSM9023861	mouse cerebral white matter OPC control 11	Mus musculus	naive_control					brain	white matter					OPC	
+GSM9023862	mouse cerebral white matter OPC control 12	Mus musculus	naive_control					brain	white matter					OPC	
+GSM9023863	mouse cerebral white matter OPC stroke 1	Mus musculus	stroke					brain	white matter					OPC	
+GSM9023864	mouse cerebral white matter OPC stroke 2	Mus musculus	stroke					brain	white matter					OPC	
+GSM9023865	mouse cerebral white matter OPC stroke 3	Mus musculus	stroke					brain	white matter					OPC	
+GSM9023866	mouse cerebral white matter OPC stroke 5	Mus musculus	stroke					brain	white matter					OPC	
+GSM9023867	mouse cerebral white matter OPC stroke 8	Mus musculus	stroke					brain	white matter					OPC	
+GSM9023868	mouse cerebral white matter OPC stroke 10	Mus musculus	stroke					brain	white matter					OPC	
+GSM9023869	mouse cerebral white matter astrocyte control 1	Mus musculus	naive_control					brain	white matter					astrocyte	
+GSM9023870	mouse cerebral white matter astrocyte control 2	Mus musculus	naive_control					brain	white matter					astrocyte	
+GSM9023871	mouse cerebral white matter astrocyte control 5	Mus musculus	naive_control					brain	white matter					astrocyte	
+GSM9023872	mouse cerebral white matter astrocyte control 6	Mus musculus	naive_control					brain	white matter					astrocyte	
+GSM9023873	mouse cerebral white matter astrocyte control 9	Mus musculus	naive_control					brain	white matter					astrocyte	
+GSM9023874	mouse cerebral white matter astrocyte control 10	Mus musculus	naive_control					brain	white matter					astrocyte	
+GSM9023875	mouse cerebral white matter astrocyte stroke  3	Mus musculus	stroke					brain	white matter					astrocyte	
+GSM9023876	mouse cerebral white matter astrocyte stroke  4	Mus musculus	stroke					brain	white matter					astrocyte	
+GSM9023877	mouse cerebral white matter astrocyte stroke  7	Mus musculus	stroke					brain	white matter					astrocyte	
+GSM9023878	mouse cerebral white matter astrocyte stroke  8	Mus musculus	stroke					brain	white matter					astrocyte	
+GSM9023879	mouse cerebral white matter astrocyte stroke  11	Mus musculus	stroke					brain	white matter					astrocyte	
+GSM9023880	mouse cerebral white matter astrocyte stroke  12	Mus musculus	stroke					brain	white matter					astrocyte	
+GSM9053999	mouse cerebral white matter microglia  P2 control 1	Mus musculus	naive_control					brain	white matter					microglia	
+GSM9054000	mouse cerebral white matter microglia  P2 control 3	Mus musculus	naive_control					brain	white matter					microglia	
+GSM9054001	mouse cerebral white matter microglia  P2 control 4	Mus musculus	naive_control					brain	white matter					microglia	
+GSM9054002	mouse cerebral white matter microglia  P2 control 7	Mus musculus	naive_control					brain	white matter					microglia	
+GSM9054003	mouse cerebral white matter microglia  P2 control 8	Mus musculus	naive_control					brain	white matter					microglia	
+GSM9054004	mouse cerebral white matter microglia  P2 control 12	Mus musculus	naive_control					brain	white matter					microglia	
+GSM9054005	mouse cerebral white matter microglia  P2 control 13	Mus musculus	naive_control					brain	white matter					microglia	
+GSM9054006	mouse cerebral white matter microglia  P2 control 14	Mus musculus	naive_control					brain	white matter					microglia	
+GSM9054007	mouse cerebral white matter microglia  P2 stroke 2	Mus musculus	stroke					brain	white matter					microglia	
+GSM9054008	mouse cerebral white matter microglia  P2 stroke 5	Mus musculus	stroke					brain	white matter					microglia	
+GSM9054009	mouse cerebral white matter microglia  P2 stroke 6	Mus musculus	stroke					brain	white matter					microglia	
+GSM9054010	mouse cerebral white matter microglia  P2 stroke 9	Mus musculus	stroke					brain	white matter					microglia	
+GSM9054011	mouse cerebral white matter microglia  P2 stroke 10	Mus musculus	stroke					brain	white matter					microglia	
+GSM9054012	mouse cerebral white matter microglia  P2 stroke 11	Mus musculus	stroke					brain	white matter					microglia	
+GSM9054013	mouse cerebral white matter microglia  P2 stroke 15	Mus musculus	stroke					brain	white matter					microglia	
+GSM9054014	mouse cerebral white matter microglia  P2 stroke 16	Mus musculus	stroke					brain	white matter					microglia	
+GSM9054015	mouse cerebral white matter microglia  P2 stroke 17	Mus musculus	stroke					brain	white matter					microglia	
+GSM9054016	mouse cerebral white matter microglia  P4 stroke 18	Mus musculus	stroke					brain	white matter					microglia	
+GSM9054017	mouse cerebral white matter microglia  P4 stroke 19	Mus musculus	stroke					brain	white matter					microglia	
+GSM9054018	mouse cerebral white matter microglia  P4 stroke 20	Mus musculus	stroke					brain	white matter					microglia	
+GSM9054019	mouse cerebral white matter microglia  P4 stroke 21	Mus musculus	stroke					brain	white matter					microglia	
+GSM9054020	mouse cerebral white matter microglia  P4 stroke 22	Mus musculus	stroke					brain	white matter					microglia	
+GSM9054021	mouse cerebral white matter microglia  P4 stroke 23	Mus musculus	stroke					brain	white matter					microglia	
+GSM9054022	mouse cerebral white matter microglia  P4 stroke 24	Mus musculus	stroke					brain	white matter					microglia	
+GSM9054023	mouse cerebral white matter microglia  P4 stroke 25	Mus musculus	stroke					brain	white matter					microglia	
+GSM9054024	mouse cerebral white matter microglia  P4 stroke 26	Mus musculus	stroke					brain	white matter					microglia	

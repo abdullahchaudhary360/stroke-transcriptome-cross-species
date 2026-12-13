@@ -1,0 +1,31 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM4462306	3mon_Sham_1	Rattus norvegicus	sham	Sham				brain		male	3 month			Microglia	
+GSM4462307	3mon_Sham_2	Rattus norvegicus	sham	Sham				brain		male	3 month			Microglia	
+GSM4462308	3mon_Sham_3	Rattus norvegicus	sham	Sham				brain		male	3 month			Microglia	
+GSM4462309	3mon_3day_L_1	Rattus norvegicus	stroke	3 day after stroke	72	subacute	subacute	brain	contralateral hemisphere	male	3 month			Microglia	contralateral tissue of stroke animal
+GSM4462310	3mon_3day_L_2	Rattus norvegicus	stroke	3 day after stroke	72	subacute	subacute	brain	contralateral hemisphere	male	3 month			Microglia	contralateral tissue of stroke animal
+GSM4462311	3mon_3day_L_3	Rattus norvegicus	stroke	3 day after stroke	72	subacute	subacute	brain	contralateral hemisphere	male	3 month			Microglia	contralateral tissue of stroke animal
+GSM4462312	3mon_3day_R_1	Rattus norvegicus	stroke	3 day after stroke	72	subacute	subacute	brain	ipsilateral hemisphere	male	3 month			Microglia	
+GSM4462313	3mon_3day_R_2	Rattus norvegicus	stroke	3 day after stroke	72	subacute	subacute	brain	ipsilateral hemisphere	male	3 month			Microglia	
+GSM4462314	3mon_3day_R_3	Rattus norvegicus	stroke	3 day after stroke	72	subacute	subacute	brain	ipsilateral hemisphere	male	3 month			Microglia	
+GSM4462315	3mon_14day_L_1	Rattus norvegicus	stroke	14 day after stroke	336	chronic	subacute	brain	contralateral hemisphere	male	3 month			Microglia	contralateral tissue of stroke animal
+GSM4462316	3mon_14day_L_2	Rattus norvegicus	stroke	14 day after stroke	336	chronic	subacute	brain	contralateral hemisphere	male	3 month			Microglia	contralateral tissue of stroke animal
+GSM4462317	3mon_14day_L_3	Rattus norvegicus	stroke	14 day after stroke	336	chronic	subacute	brain	contralateral hemisphere	male	3 month			Microglia	contralateral tissue of stroke animal
+GSM4462318	3mon_14day_R_1	Rattus norvegicus	stroke	14 day after stroke	336	chronic	subacute	brain	ipsilateral hemisphere	male	3 month			Microglia	
+GSM4462319	3mon_14day_R_2	Rattus norvegicus	stroke	14 day after stroke	336	chronic	subacute	brain	ipsilateral hemisphere	male	3 month			Microglia	
+GSM4462320	3mon_14day_R_3	Rattus norvegicus	stroke	14 day after stroke	336	chronic	subacute	brain	ipsilateral hemisphere	male	3 month			Microglia	
+GSM4462321	12mon_Sham_1	Rattus norvegicus	sham	Sham				brain		male	12 month			Microglia	
+GSM4462322	12mon_Sham_2	Rattus norvegicus	sham	Sham				brain		male	12 month			Microglia	
+GSM4462323	12mon_Sham_3	Rattus norvegicus	sham	Sham				brain		male	12 month			Microglia	
+GSM4462324	12mon_3day_L_1	Rattus norvegicus	stroke	3 day after stroke	72	subacute	subacute	brain	contralateral hemisphere	male	12 month			Microglia	contralateral tissue of stroke animal
+GSM4462325	12mon_3day_L_2	Rattus norvegicus	stroke	3 day after stroke	72	subacute	subacute	brain	contralateral hemisphere	male	12 month			Microglia	contralateral tissue of stroke animal
+GSM4462326	12mon_3day_L_3	Rattus norvegicus	stroke	3 day after stroke	72	subacute	subacute	brain	contralateral hemisphere	male	12 month			Microglia	contralateral tissue of stroke animal
+GSM4462327	12mon_3day_R_1	Rattus norvegicus	stroke	3 day after stroke	72	subacute	subacute	brain	ipsilateral hemisphere	male	12 month			Microglia	
+GSM4462328	12mon_3day_R_2	Rattus norvegicus	stroke	3 day after stroke	72	subacute	subacute	brain	ipsilateral hemisphere	male	12 month			Microglia	
+GSM4462329	12mon_3day_R_3	Rattus norvegicus	stroke	3 day after stroke	72	subacute	subacute	brain	ipsilateral hemisphere	male	12 month			Microglia	
+GSM4462330	12mon_14day_L_1	Rattus norvegicus	stroke	14 day after stroke	336	chronic	subacute	brain	contralateral hemisphere	male	12 month			Microglia	contralateral tissue of stroke animal
+GSM4462331	12mon_14day_L_2	Rattus norvegicus	stroke	14 day after stroke	336	chronic	subacute	brain	contralateral hemisphere	male	12 month			Microglia	contralateral tissue of stroke animal
+GSM4462332	12mon_14day_L_3	Rattus norvegicus	stroke	14 day after stroke	336	chronic	subacute	brain	contralateral hemisphere	male	12 month			Microglia	contralateral tissue of stroke animal
+GSM4462333	12mon_14day_R_1	Rattus norvegicus	stroke	14 day after stroke	336	chronic	subacute	brain	ipsilateral hemisphere	male	12 month			Microglia	
+GSM4462334	12mon_14day_R_2	Rattus norvegicus	stroke	14 day after stroke	336	chronic	subacute	brain	ipsilateral hemisphere	male	12 month			Microglia	
+GSM4462335	12mon_14day_R_3	Rattus norvegicus	stroke	14 day after stroke	336	chronic	subacute	brain	ipsilateral hemisphere	male	12 month			Microglia	

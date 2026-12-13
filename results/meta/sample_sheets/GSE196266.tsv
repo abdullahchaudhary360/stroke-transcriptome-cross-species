@@ -1,0 +1,97 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM5866684	MALE ischemic mice #1 - IP	Mus musculus	stroke					brain	ipsilateral hemisphere	male	8-12 weeks	none			
+GSM5866685	MALE ischemic mice #1 - CL	Mus musculus	stroke					brain	contralateral hemisphere	male	8-12 weeks	none			contralateral tissue of stroke animal
+GSM5866686	MALE ischemic mice #2 - IP	Mus musculus	stroke					brain	ipsilateral hemisphere	male	8-12 weeks	none			
+GSM5866687	MALE ischemic mice #2 - CL	Mus musculus	stroke					brain	contralateral hemisphere	male	8-12 weeks	none			contralateral tissue of stroke animal
+GSM5866688	MALE ischemic mice #3 - IP	Mus musculus	stroke					brain	ipsilateral hemisphere	male	8-12 weeks	none			
+GSM5866689	MALE ischemic mice #3 - CL	Mus musculus	stroke					brain	contralateral hemisphere	male	8-12 weeks	none			contralateral tissue of stroke animal
+GSM5866690	MALE ischemic mice #4 - IP	Mus musculus	stroke					brain	ipsilateral hemisphere	male	8-12 weeks	none			
+GSM5866691	MALE ischemic mice #4 - CL	Mus musculus	stroke					brain	contralateral hemisphere	male	8-12 weeks	none			contralateral tissue of stroke animal
+GSM5866692	MALE ischemic mice #5 - IP	Mus musculus	stroke					brain	ipsilateral hemisphere	male	8-12 weeks	none			
+GSM5866693	MALE ischemic mice #5 - CL	Mus musculus	stroke					brain	contralateral hemisphere	male	8-12 weeks	none			contralateral tissue of stroke animal
+GSM5866694	MALE ischemic mice #6 - IP	Mus musculus	stroke					brain	ipsilateral hemisphere	male	8-12 weeks	none			
+GSM5866695	MALE ischemic mice #6 - CL	Mus musculus	stroke					brain	contralateral hemisphere	male	8-12 weeks	none			contralateral tissue of stroke animal
+GSM5866696	MALE ischemic mice #7 - IP	Mus musculus	stroke					brain	ipsilateral hemisphere	male	8-12 weeks	none			
+GSM5866697	MALE ischemic mice #7 - CL	Mus musculus	stroke					brain	contralateral hemisphere	male	8-12 weeks	none			contralateral tissue of stroke animal
+GSM5866698	MALE ischemic mice #8 - IP	Mus musculus	stroke					brain	ipsilateral hemisphere	male	8-12 weeks	none			
+GSM5866699	MALE ischemic mice #8 - CL	Mus musculus	stroke					brain	contralateral hemisphere	male	8-12 weeks	none			contralateral tissue of stroke animal
+GSM5866700	MALE sham mice #1 - IP	Mus musculus	sham					brain	ipsilateral hemisphere	male	8-12 weeks	none			
+GSM5866701	MALE sham mice #1 - CL	Mus musculus	sham					brain	contralateral hemisphere	male	8-12 weeks	none			
+GSM5866702	MALE sham mice #2 - IP	Mus musculus	sham					brain	ipsilateral hemisphere	male	8-12 weeks	none			
+GSM5866703	MALE sham mice #2 - CL	Mus musculus	sham					brain	contralateral hemisphere	male	8-12 weeks	none			
+GSM5866704	MALE sham mice #3 - IP	Mus musculus	sham					brain	ipsilateral hemisphere	male	8-12 weeks	none			
+GSM5866705	MALE sham mice #3 - CL	Mus musculus	sham					brain	contralateral hemisphere	male	8-12 weeks	none			
+GSM5866706	MALE sham mice #4 - IP	Mus musculus	sham					brain	ipsilateral hemisphere	male	8-12 weeks	none			
+GSM5866707	MALE sham mice #4 - CL	Mus musculus	sham					brain	contralateral hemisphere	male	8-12 weeks	none			
+GSM5866708	FEMALE ischemic mice #1 - IP	Mus musculus	stroke					brain	ipsilateral hemisphere	female	8-12 weeks	none			
+GSM5866709	FEMALE ischemic mice #1 - CL	Mus musculus	stroke					brain	contralateral hemisphere	female	8-12 weeks	none			contralateral tissue of stroke animal
+GSM5866710	FEMALE ischemic mice #2 - IP	Mus musculus	stroke					brain	ipsilateral hemisphere	female	8-12 weeks	none			
+GSM5866711	FEMALE ischemic mice #2 - CL	Mus musculus	stroke					brain	contralateral hemisphere	female	8-12 weeks	none			contralateral tissue of stroke animal
+GSM5866712	FEMALE ischemic mice #3 - IP	Mus musculus	stroke					brain	ipsilateral hemisphere	female	8-12 weeks	none			
+GSM5866713	FEMALE ischemic mice #3 - CL	Mus musculus	stroke					brain	contralateral hemisphere	female	8-12 weeks	none			contralateral tissue of stroke animal
+GSM5866714	FEMALE ischemic mice #4 - IP	Mus musculus	stroke					brain	ipsilateral hemisphere	female	8-12 weeks	none			
+GSM5866715	FEMALE ischemic mice #4 - CL	Mus musculus	stroke					brain	contralateral hemisphere	female	8-12 weeks	none			contralateral tissue of stroke animal
+GSM5866716	FEMALE ischemic mice #5 - IP	Mus musculus	stroke					brain	ipsilateral hemisphere	female	8-12 weeks	none			
+GSM5866717	FEMALE ischemic mice #5 - CL	Mus musculus	stroke					brain	contralateral hemisphere	female	8-12 weeks	none			contralateral tissue of stroke animal
+GSM5866718	FEMALE ischemic mice #6 - IP	Mus musculus	stroke					brain	ipsilateral hemisphere	female	8-12 weeks	none			
+GSM5866719	FEMALE ischemic mice #6 - CL	Mus musculus	stroke					brain	contralateral hemisphere	female	8-12 weeks	none			contralateral tissue of stroke animal
+GSM5866720	FEMALE ischemic mice #7 - IP	Mus musculus	stroke					brain	ipsilateral hemisphere	female	8-12 weeks	none			
+GSM5866721	FEMALE ischemic mice #7 - CL	Mus musculus	stroke					brain	contralateral hemisphere	female	8-12 weeks	none			contralateral tissue of stroke animal
+GSM5866722	FEMALE ischemic mice #8 - IP	Mus musculus	stroke					brain	ipsilateral hemisphere	female	8-12 weeks	none			
+GSM5866723	FEMALE ischemic mice #8 - CL	Mus musculus	stroke					brain	contralateral hemisphere	female	8-12 weeks	none			contralateral tissue of stroke animal
+GSM5866724	FEMALE sham mice #1 - IP	Mus musculus	sham					brain	ipsilateral hemisphere	female	8-12 weeks	none			
+GSM5866725	FEMALE sham mice #1 - CL	Mus musculus	sham					brain	contralateral hemisphere	female	8-12 weeks	none			
+GSM5866726	FEMALE sham mice #2 - IP	Mus musculus	sham					brain	ipsilateral hemisphere	female	8-12 weeks	none			
+GSM5866727	FEMALE sham mice #2 - CL	Mus musculus	sham					brain	contralateral hemisphere	female	8-12 weeks	none			
+GSM5866728	FEMALE sham mice #3 - IP	Mus musculus	sham					brain	ipsilateral hemisphere	female	8-12 weeks	none			
+GSM5866729	FEMALE sham mice #3 - CL	Mus musculus	sham					brain	contralateral hemisphere	female	8-12 weeks	none			
+GSM5866730	FEMALE sham mice #4 - IP	Mus musculus	sham					brain	ipsilateral hemisphere	female	8-12 weeks	none			
+GSM5866731	FEMALE sham mice #4 - CL	Mus musculus	sham					brain	contralateral hemisphere	female	8-12 weeks	none			
+GSM5866732	DIABETIC ischemic mice #1 - IP	Mus musculus	stroke					brain	ipsilateral hemisphere	male	8-12 weeks	none	BKS-Leprdb/db/JOrlRj		
+GSM5866733	DIABETIC ischemic mice #1 - CL	Mus musculus	stroke					brain	contralateral hemisphere	male	8-12 weeks	none	BKS-Leprdb/db/JOrlRj		contralateral tissue of stroke animal
+GSM5866734	DIABETIC ischemic mice #2 - IP	Mus musculus	stroke					brain	ipsilateral hemisphere	male	8-12 weeks	none	BKS-Leprdb/db/JOrlRj		
+GSM5866735	DIABETIC ischemic mice #2 - CL	Mus musculus	stroke					brain	contralateral hemisphere	male	8-12 weeks	none	BKS-Leprdb/db/JOrlRj		contralateral tissue of stroke animal
+GSM5866736	DIABETIC ischemic mice #3 - IP	Mus musculus	stroke					brain	ipsilateral hemisphere	male	8-12 weeks	none	BKS-Leprdb/db/JOrlRj		
+GSM5866737	DIABETIC ischemic mice #3 - CL	Mus musculus	stroke					brain	contralateral hemisphere	male	8-12 weeks	none	BKS-Leprdb/db/JOrlRj		contralateral tissue of stroke animal
+GSM5866738	DIABETIC ischemic mice #4 - IP	Mus musculus	stroke					brain	ipsilateral hemisphere	male	8-12 weeks	none	BKS-Leprdb/db/JOrlRj		
+GSM5866739	DIABETIC ischemic mice #4 - CL	Mus musculus	stroke					brain	contralateral hemisphere	male	8-12 weeks	none	BKS-Leprdb/db/JOrlRj		contralateral tissue of stroke animal
+GSM5866740	DIABETIC ischemic mice #5 - IP	Mus musculus	stroke					brain	ipsilateral hemisphere	male	8-12 weeks	none	BKS-Leprdb/db/JOrlRj		
+GSM5866741	DIABETIC ischemic mice #5 - CL	Mus musculus	stroke					brain	contralateral hemisphere	male	8-12 weeks	none	BKS-Leprdb/db/JOrlRj		contralateral tissue of stroke animal
+GSM5866742	DIABETIC ischemic mice #6 - IP	Mus musculus	stroke					brain	ipsilateral hemisphere	male	8-12 weeks	none	BKS-Leprdb/db/JOrlRj		
+GSM5866743	DIABETIC ischemic mice #6 - CL	Mus musculus	stroke					brain	contralateral hemisphere	male	8-12 weeks	none	BKS-Leprdb/db/JOrlRj		contralateral tissue of stroke animal
+GSM5866744	DIABETIC ischemic mice #7 - IP	Mus musculus	stroke					brain	ipsilateral hemisphere	male	8-12 weeks	none	BKS-Leprdb/db/JOrlRj		
+GSM5866745	DIABETIC ischemic mice #7 - CL	Mus musculus	stroke					brain	contralateral hemisphere	male	8-12 weeks	none	BKS-Leprdb/db/JOrlRj		contralateral tissue of stroke animal
+GSM5866746	DIABETIC ischemic mice #8 - IP	Mus musculus	stroke					brain	ipsilateral hemisphere	male	8-12 weeks	none	BKS-Leprdb/db/JOrlRj		
+GSM5866747	DIABETIC ischemic mice #8 - CL	Mus musculus	stroke					brain	contralateral hemisphere	male	8-12 weeks	none	BKS-Leprdb/db/JOrlRj		contralateral tissue of stroke animal
+GSM5866748	DIABETIC sham mice #1 - IP	Mus musculus	sham					brain	ipsilateral hemisphere	male	8-12 weeks	none	BKS-Leprdb/db/JOrlRj		
+GSM5866749	DIABETIC sham mice #1 - CL	Mus musculus	sham					brain	contralateral hemisphere	male	8-12 weeks	none	BKS-Leprdb/db/JOrlRj		
+GSM5866750	DIABETIC sham mice #2 - IP	Mus musculus	sham					brain	ipsilateral hemisphere	male	8-12 weeks	none	BKS-Leprdb/db/JOrlRj		
+GSM5866751	DIABETIC sham mice #2 - CL	Mus musculus	sham					brain	contralateral hemisphere	male	8-12 weeks	none	BKS-Leprdb/db/JOrlRj		
+GSM5866752	DIABETIC sham mice #3 - IP	Mus musculus	sham					brain	ipsilateral hemisphere	male	8-12 weeks	none	BKS-Leprdb/db/JOrlRj		
+GSM5866753	DIABETIC sham mice #3 - CL	Mus musculus	sham					brain	contralateral hemisphere	male	8-12 weeks	none	BKS-Leprdb/db/JOrlRj		
+GSM5866754	DIABETIC sham mice #4 - IP	Mus musculus	sham					brain	ipsilateral hemisphere	male	8-12 weeks	none	BKS-Leprdb/db/JOrlRj		
+GSM5866755	DIABETIC sham mice #4 - CL	Mus musculus	sham					brain	contralateral hemisphere	male	8-12 weeks	none	BKS-Leprdb/db/JOrlRj		
+GSM5866756	OLD ischemic mice #1 - IP	Mus musculus	stroke					brain	ipsilateral hemisphere	male	18 months	none			
+GSM5866757	OLD ischemic mice #1 - CL	Mus musculus	stroke					brain	contralateral hemisphere	male	18 months	none			contralateral tissue of stroke animal
+GSM5866758	OLD ischemic mice #2 - IP	Mus musculus	stroke					brain	ipsilateral hemisphere	male	18 months	none			
+GSM5866759	OLD ischemic mice #2 - CL	Mus musculus	stroke					brain	contralateral hemisphere	male	18 months	none			contralateral tissue of stroke animal
+GSM5866760	OLD ischemic mice #3 - IP	Mus musculus	stroke					brain	ipsilateral hemisphere	male	18 months	none			
+GSM5866761	OLD ischemic mice #3 - CL	Mus musculus	stroke					brain	contralateral hemisphere	male	18 months	none			contralateral tissue of stroke animal
+GSM5866762	OLD ischemic mice #4 - IP	Mus musculus	stroke					brain	ipsilateral hemisphere	male	18 months	none			
+GSM5866763	OLD ischemic mice #4 - CL	Mus musculus	stroke					brain	contralateral hemisphere	male	18 months	none			contralateral tissue of stroke animal
+GSM5866764	OLD ischemic mice #5 - IP	Mus musculus	stroke					brain	ipsilateral hemisphere	male	18 months	none			
+GSM5866765	OLD ischemic mice #5 - CL	Mus musculus	stroke					brain	contralateral hemisphere	male	18 months	none			contralateral tissue of stroke animal
+GSM5866766	OLD ischemic mice #6 - IP	Mus musculus	stroke					brain	ipsilateral hemisphere	male	18 months	none			
+GSM5866767	OLD ischemic mice #6 - CL	Mus musculus	stroke					brain	contralateral hemisphere	male	18 months	none			contralateral tissue of stroke animal
+GSM5866768	OLD ischemic mice #7 - IP	Mus musculus	stroke					brain	ipsilateral hemisphere	male	18 months	none			
+GSM5866769	OLD ischemic mice #7 - CL	Mus musculus	stroke					brain	contralateral hemisphere	male	18 months	none			contralateral tissue of stroke animal
+GSM5866770	OLD ischemic mice #8 - IP	Mus musculus	stroke					brain	ipsilateral hemisphere	male	18 months	none			
+GSM5866771	OLD ischemic mice #8 - CL	Mus musculus	stroke					brain	contralateral hemisphere	male	18 months	none			contralateral tissue of stroke animal
+GSM5866772	OLD sham mice #1 - IP	Mus musculus	sham					brain	ipsilateral hemisphere	male	18 months	none			
+GSM5866773	OLD sham mice #1 - CL	Mus musculus	sham					brain	contralateral hemisphere	male	18 months	none			
+GSM5866774	OLD sham mice #2 - IP	Mus musculus	sham					brain	ipsilateral hemisphere	male	18 months	none			
+GSM5866775	OLD sham mice #2 - CL	Mus musculus	sham					brain	contralateral hemisphere	male	18 months	none			
+GSM5866776	OLD sham mice #3 - IP	Mus musculus	sham					brain	ipsilateral hemisphere	male	18 months	none			
+GSM5866777	OLD sham mice #3 - CL	Mus musculus	sham					brain	contralateral hemisphere	male	18 months	none			
+GSM5866778	OLD sham mice #4 - IP	Mus musculus	sham					brain	ipsilateral hemisphere	male	18 months	none			
+GSM5866779	OLD sham mice #4 - CL	Mus musculus	sham					brain	contralateral hemisphere	male	18 months	none			

@@ -1,0 +1,5 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM8888333	Ctrl_GEX	Mus musculus	stroke	21dpi	504	chronic	chronic	brain						single-cell (mixed)	
+GSM8888334	cKO_GEX	Mus musculus	stroke	21dpi	504	chronic	chronic	brain					Col1a2(creER); Cxcl12(flox)	single-cell (mixed)	
+GSM8888335	Ctrl_CMO	Mus musculus	stroke	21dpi	504	chronic	chronic	brain						single-cell (mixed)	
+GSM8888336	cKO_CMO	Mus musculus	stroke	21dpi	504	chronic	chronic	brain					Col1a2(creER); Cxcl12(flox)	single-cell (mixed)	

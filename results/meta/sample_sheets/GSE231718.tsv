@@ -1,0 +1,7 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM7297649	day 4, control, replicate 1	Mus musculus	stroke	day 4, control, replicate 1	96	subacute	subacute	brain	cortex	male		none		Neurons	
+GSM7297650	day 4, control, replicate 2	Mus musculus	stroke	day 4, control, replicate 2	96	subacute	subacute	brain	cortex	male		none		Neurons	
+GSM7297651	day 4, control, replicate 3	Mus musculus	stroke	day 4, control, replicate 3	96	subacute	subacute	brain	cortex	male		none		Neurons	
+GSM7297653	day 4, cKO, replicate 1	Mus musculus	stroke	day 4, cKO, replicate 1	96	subacute	subacute	brain	cortex	male		none	Slc17a7-cre; Slc32a1-cre; Padi4flox/flox	Neurons	
+GSM7297654	day 4, cKO, replicate 2	Mus musculus	stroke	day 4, cKO, replicate 2	96	subacute	subacute	brain	cortex	male		none	Slc17a7-cre; Slc32a1-cre; Padi4flox/flox	Neurons	
+GSM7297655	day 4, cKO, replicate 3	Mus musculus	stroke	day 4, cKO, replicate 3	96	subacute	subacute	brain	cortex	male		none	Slc17a7-cre; Slc32a1-cre; Padi4flox/flox	Neurons	

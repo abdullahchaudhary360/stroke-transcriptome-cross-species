@@ -1,0 +1,5 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM4340488	CT_brain_CD45pos	Mus musculus	naive_control					brain			Adult			CD45p	
+GSM4340489	CT_dura_CD45pos	Mus musculus	naive_control					other organ	dura mater		Adult			CD45p	
+GSM4340490	INJ_brain_CD45pos	Mus musculus	stroke					brain			Adult			CD45p	
+GSM4340491	INJ_dura_CD45pos	Mus musculus	stroke					other organ	dura mater		Adult			CD45p	

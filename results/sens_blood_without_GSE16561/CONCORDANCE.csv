@@ -1,0 +1,8 @@
+animal,human,k_animal,k_human,metric,estimate,ci_lo,ci_hi,raw_spearman,rel_animal,rel_human,jaccard,n_genes,use,ci_note
+Macaca_mulatta|blood|acute,Homo_sapiens|blood|acute,1,5,"raw Spearman (uncorrected, single dataset)",-0.06462096424824333,,,-0.06462096424824333,,,,6349,descriptive only,
+Macaca_mulatta|blood|all,Homo_sapiens|blood|all,1,12,"raw Spearman (uncorrected, single dataset)",-0.026698181293738226,,,-0.026698181293738226,,,,6684,descriptive only,
+Mus_musculus|blood|acute,Homo_sapiens|blood|acute,5,5,"raw Spearman (correction not usable: split-half reliability < 0.1 on a side, or corrected value outside [-1, 1])",-0.219250560567194,,,-0.219250560567194,0.23351040319449395,0.04978681458873123,,14032,descriptive only,
+Mus_musculus|blood|subacute,Homo_sapiens|blood|subacute,4,1,"raw Spearman (uncorrected, single dataset)",0.06552546410517068,,,0.06552546410517068,,,,9415,descriptive only,
+Mus_musculus|blood|all,Homo_sapiens|blood|all,8,12,"raw Spearman (correction not usable: split-half reliability < 0.1 on a side, or corrected value outside [-1, 1])",-0.16659838898376073,,,-0.16659838898376073,0.16834350285698857,0.13565595361486396,,15397,descriptive only,
+Rattus_norvegicus|blood|acute,Homo_sapiens|blood|acute,4,5,"raw Spearman (correction not usable: split-half reliability < 0.1 on a side, or corrected value outside [-1, 1])",0.16697367112705527,,,0.16697367112705527,0.23144800978606533,0.06449690985800244,0.0,13513,descriptive only,
+Rattus_norvegicus|blood|all,Homo_sapiens|blood|all,4,12,"raw Spearman (correction not usable: split-half reliability < 0.1 on a side, or corrected value outside [-1, 1])",0.18928773882172592,,,0.18928773882172592,0.21436180555829332,0.14912787979987133,0.0,14971,descriptive only,

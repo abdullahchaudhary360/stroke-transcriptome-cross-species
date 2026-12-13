@@ -1,0 +1,13 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM9742418	Wildtype_stroke_1	Mus musculus	stroke					brain		male	3 months				
+GSM9742419	Wildtype_stroke_2	Mus musculus	stroke					brain		male	3 months				
+GSM9742420	Wildtype_stroke_3	Mus musculus	stroke					brain		male	3 months				
+GSM9742421	Wildtype_stroke_4	Mus musculus	stroke					brain		male	3 months				
+GSM9742422	Knockdown_stroke_5	Mus musculus	stroke					brain		male	3 months		Knockdown		title/source hints at an intervention: check
+GSM9742423	Knockdown_stroke_6	Mus musculus	stroke					brain		male	3 months		Knockdown		title/source hints at an intervention: check
+GSM9742424	Knockdown_stroke_7	Mus musculus	stroke					brain		male	3 months		Knockdown		title/source hints at an intervention: check
+GSM9742425	Knockdown_stroke_8	Mus musculus	stroke					brain		male	3 months		Knockdown		title/source hints at an intervention: check
+GSM9742426	Sham_stroke_9	Mus musculus	sham					brain		male	3 months				
+GSM9742427	Sham_stroke_10	Mus musculus	sham					brain		male	3 months				
+GSM9742428	Sham_stroke_11	Mus musculus	sham					brain		male	3 months				
+GSM9742429	Sham_stroke_12	Mus musculus	sham					brain		male	3 months				

@@ -1,0 +1,7 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM5319987	Brain Sham rep1	Mus musculus	sham					brain			6-8 weeks	none			
+GSM5319988	Brain Sham rep2	Mus musculus	sham					brain			6-8 weeks	none			
+GSM5319989	Brain Sham rep3	Mus musculus	sham					brain			6-8 weeks	none			
+GSM5319990	Brain MCAO rep1	Mus musculus	stroke					brain			6-8 weeks	none			
+GSM5319991	Brain MCAO rep2	Mus musculus	stroke					brain			6-8 weeks	none			
+GSM5319992	Brain MCAO rep3	Mus musculus	stroke					brain			6-8 weeks	none			

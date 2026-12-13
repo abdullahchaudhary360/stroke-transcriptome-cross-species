@@ -1,0 +1,10 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM8028120	sham_WT1	Mus musculus	sham					brain	cortex			none			
+GSM8028121	sham_WT2	Mus musculus	sham					brain	cortex			none			
+GSM8028122	sham_WT3	Mus musculus	sham					brain	cortex			none			
+GSM8028123	IR_WT1	Mus musculus	stroke	tMCAO (Ischemia for 60 min and reperfusion for 1 day）	24	acute	acute	brain	peri-infarct cortex						
+GSM8028124	IR_WT2	Mus musculus	stroke	tMCAO (Ischemia for 60 min and reperfusion for 1 day）	24	acute	acute	brain	peri-infarct cortex						
+GSM8028125	IR_WT3	Mus musculus	stroke	tMCAO (Ischemia for 60 min and reperfusion for 1 day）	24	acute	acute	brain	peri-infarct cortex						
+GSM8028126	IR_Matn3_ko1	Mus musculus	stroke	tMCAO (Ischemia for 60 min and reperfusion for 1 day）	24	acute	acute	brain	peri-infarct cortex				Matn3 knockout		
+GSM8028127	IR_Matn3_ko2	Mus musculus	stroke	tMCAO (Ischemia for 60 min and reperfusion for 1 day）	24	acute	acute	brain	peri-infarct cortex				Matn3 knockout		
+GSM8028128	IR_Matn3_ko3	Mus musculus	stroke	tMCAO (Ischemia for 60 min and reperfusion for 1 day）	24	acute	acute	brain	peri-infarct cortex				Matn3 knockout		

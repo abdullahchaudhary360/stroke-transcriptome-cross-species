@@ -1,0 +1,3 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM9625740	Stroke mouse brain scRNA-seq, 48 hr	Mus musculus	stroke	Stroke mouse brain scRNA-seq, 48 hr	48	subacute	acute	brain						single-cell (mixed)	
+GSM9625741	Sham mouse brain scRNA-seq, 48 hr	Mus musculus	sham	Sham mouse brain scRNA-seq, 48 hr	48	subacute	acute	brain						single-cell (mixed)	

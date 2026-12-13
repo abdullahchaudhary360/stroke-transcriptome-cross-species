@@ -1,0 +1,13 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM8147453	Mouse,Sham-Vector,rep1	Mus musculus	sham					brain							
+GSM8147454	Mouse,Sham-Vector,rep2	Mus musculus	sham					brain							
+GSM8147455	Mouse,Sham-Vector,rep3	Mus musculus	sham					brain							
+GSM8147456	Mouse,Sham-circSCMH1,rep1	Mus musculus	sham					brain							
+GSM8147457	Mouse,Sham-circSCMH1,rep2	Mus musculus	sham					brain							
+GSM8147458	Mouse,Sham-circSCMH1,rep3	Mus musculus	sham					brain							
+GSM8147459	Mouse,PT-Vector,rep1	Mus musculus	stroke					brain							
+GSM8147460	Mouse,PT-Vector,rep2	Mus musculus	stroke					brain							
+GSM8147461	Mouse,PT-Vector,rep3	Mus musculus	stroke					brain							
+GSM8147462	Mouse,PT-circSCMH1,rep1	Mus musculus	stroke					brain							
+GSM8147463	Mouse,PT-circSCMH1,rep2	Mus musculus	stroke					brain							
+GSM8147464	Mouse,PT-circSCMH1,rep3	Mus musculus	stroke					brain							

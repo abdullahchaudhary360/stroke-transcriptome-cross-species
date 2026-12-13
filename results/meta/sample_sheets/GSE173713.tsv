@@ -1,0 +1,9 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM5277257	WT_veh_infarct_rep1	Mus musculus	stroke	7 weeks	1176	chronic	chronic	brain			18 months	vehicle			
+GSM5277258	WT_veh_infarct_rep2	Mus musculus	stroke	7 weeks	1176	chronic	chronic	brain			18 months	vehicle			
+GSM5277259	WT_veh_infarct_rep3	Mus musculus	stroke	7 weeks	1176	chronic	chronic	brain			18 months	vehicle			
+GSM5277260	WT_veh_infarct_rep4	Mus musculus	stroke	7 weeks	1176	chronic	chronic	brain			18 months	vehicle			
+GSM5277261	WT_cyclo_infarct_rep1	Mus musculus	stroke	7 weeks	1176	chronic	chronic	brain			18 months	HPBCD			
+GSM5277262	WT_cyclo_infarct_rep2	Mus musculus	stroke	7 weeks	1176	chronic	chronic	brain			18 months	HPBCD			
+GSM5277263	WT_cyclo_infarct_rep3	Mus musculus	stroke	7 weeks	1176	chronic	chronic	brain			18 months	HPBCD			
+GSM5277264	WT_cyclo_infarct_rep4	Mus musculus	stroke	7 weeks	1176	chronic	chronic	brain			18 months	HPBCD			

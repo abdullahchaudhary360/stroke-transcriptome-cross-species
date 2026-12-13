@@ -1,0 +1,12 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM4081428	Brain_PBS_3h_sample_1	Mus musculus	stroke	Brain_PBS_3h_sample_1	3	acute	acute	brain	ipsilateral hemisphere	male	adult	vehicle			
+GSM4081429	Brain_PBS_3h_sample_2	Mus musculus	stroke	Brain_PBS_3h_sample_2	3	acute	acute	brain	ipsilateral hemisphere	male	adult	vehicle			
+GSM4081430	Brain_PBS_3h_sample_3	Mus musculus	stroke	Brain_PBS_3h_sample_3	3	acute	acute	brain	ipsilateral hemisphere	male	adult	vehicle			
+GSM4081431	Brain_imatinib_3h_sample_1	Mus musculus	stroke	Brain_imatinib_3h_sample_1	3	acute	acute	brain	ipsilateral hemisphere	male	adult	imatinib			title/source hints at an intervention: check
+GSM4081432	Brain_imatinib_3h_sample_2	Mus musculus	stroke	Brain_imatinib_3h_sample_2	3	acute	acute	brain	ipsilateral hemisphere	male	adult	imatinib			title/source hints at an intervention: check
+GSM4081433	Brain_PBS_24h_sample_1	Mus musculus	stroke	Brain_PBS_24h_sample_1	24	acute	acute	brain	ipsilateral hemisphere	male	adult	vehicle			
+GSM4081434	Brain_PBS_24h_sample_2	Mus musculus	stroke	Brain_PBS_24h_sample_2	24	acute	acute	brain	ipsilateral hemisphere	male	adult	vehicle			
+GSM4081435	Brain_PBS_24h_sample_3	Mus musculus	stroke	Brain_PBS_24h_sample_3	24	acute	acute	brain	ipsilateral hemisphere	male	adult	vehicle			
+GSM4081436	Brain_imatinib_24h_sample_1	Mus musculus	stroke	Brain_imatinib_24h_sample_1	24	acute	acute	brain	ipsilateral hemisphere	male	adult	imatinib			title/source hints at an intervention: check
+GSM4081437	Brain_imatinib_24h_sample_2	Mus musculus	stroke	Brain_imatinib_24h_sample_2	24	acute	acute	brain	ipsilateral hemisphere	male	adult	imatinib			title/source hints at an intervention: check
+GSM4081438	Brain_imatinib_24h_sample_3	Mus musculus	stroke	Brain_imatinib_24h_sample_3	24	acute	acute	brain	ipsilateral hemisphere	male	adult	imatinib			title/source hints at an intervention: check

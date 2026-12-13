@@ -1,0 +1,7 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM4830028	Control-1	Mus musculus	naive_control	derived from hippocampus and subependymal regions of the brain of an embryonic C57BL/6 mouse at 12.5 days gestation	300	chronic	subacute	brain	hippocampus			none		neural stem cell	
+GSM4830029	Control-2	Mus musculus	naive_control	derived from hippocampus and subependymal regions of the brain of an embryonic C57BL/6 mouse at 12.5 days gestation	300	chronic	subacute	brain	hippocampus			none		neural stem cell	
+GSM4830030	Control-3	Mus musculus	naive_control	derived from hippocampus and subependymal regions of the brain of an embryonic C57BL/6 mouse at 12.5 days gestation	300	chronic	subacute	brain	hippocampus			none		neural stem cell	
+GSM4830031	WR-1	Mus musculus		derived from hippocampus and subependymal regions of the brain of an embryonic C57BL/6 mouse at 12.5 days gestation	300	chronic	subacute	brain	hippocampus			Wnt3a+Rspondin1		neural stem cell	
+GSM4830032	WR-2	Mus musculus		derived from hippocampus and subependymal regions of the brain of an embryonic C57BL/6 mouse at 12.5 days gestation	300	chronic	subacute	brain	hippocampus			Wnt3a+Rspondin1		neural stem cell	
+GSM4830033	WR-3	Mus musculus		derived from hippocampus and subependymal regions of the brain of an embryonic C57BL/6 mouse at 12.5 days gestation	300	chronic	subacute	brain	hippocampus			Wnt3a+Rspondin1		neural stem cell	

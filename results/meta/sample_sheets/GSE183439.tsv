@@ -1,0 +1,13 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM5557636	A1_Sham_rep 1	Mus musculus	sham					brain			8 wks				
+GSM5557637	A2_Sham_rep 2	Mus musculus	sham					brain			8 wks				
+GSM5557638	A3_Sham_rep 3	Mus musculus	sham					brain			8 wks				
+GSM5557639	A4_Sham_rep 4	Mus musculus	sham					brain			8 wks				
+GSM5557640	B1_Ischemia 6 h + Veh_rep1	Mus musculus	stroke	B1_Ischemia 6 h + Veh_rep1	6	acute	acute	brain			8 wks	vehicle			
+GSM5557641	B2_Ischemia 6 h + Veh_rep2	Mus musculus	stroke	B2_Ischemia 6 h + Veh_rep2	6	acute	acute	brain			8 wks	vehicle			
+GSM5557642	B3_Ischemia 6 h + Veh_rep3	Mus musculus	stroke	B3_Ischemia 6 h + Veh_rep3	6	acute	acute	brain			8 wks	vehicle			
+GSM5557643	B4_Ischemia 6 h + Veh_rep4	Mus musculus	stroke	B4_Ischemia 6 h + Veh_rep4	6	acute	acute	brain			8 wks	vehicle			
+GSM5557644	C1_Ischemia 6 h + Lactate_rep1	Mus musculus	stroke	C1_Ischemia 6 h + Lactate_rep1	6	acute	acute	brain			8 wks	Lactate			
+GSM5557645	C2_Ischemia 6 h + Lactate_rep2	Mus musculus	stroke	C2_Ischemia 6 h + Lactate_rep2	6	acute	acute	brain			8 wks	Lactate			
+GSM5557646	C3_Ischemia 6 h + Lactate_rep3	Mus musculus	stroke	C3_Ischemia 6 h + Lactate_rep3	6	acute	acute	brain			8 wks	Lactate			
+GSM5557647	C4_Ischemia 6 h + Lactate_rep4	Mus musculus	stroke	C4_Ischemia 6 h + Lactate_rep4	6	acute	acute	brain			8 wks	Lactate			

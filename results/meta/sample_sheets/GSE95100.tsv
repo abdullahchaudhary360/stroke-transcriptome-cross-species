@@ -1,0 +1,19 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM2496167	NK spleen control 001	Mus musculus	naive_control					spleen						natural killer (NK) cells	
+GSM2496168	NK spleen control 002	Mus musculus	naive_control					spleen						natural killer (NK) cells	
+GSM2496169	NK spleen control 003	Mus musculus	naive_control					spleen						natural killer (NK) cells	
+GSM2496170	NK spleen d1 001	Mus musculus	stroke	NK spleen d1 001	24	acute	acute	spleen						natural killer (NK) cells	
+GSM2496171	NK spleen d1 002	Mus musculus	stroke	NK spleen d1 002	24	acute	acute	spleen						natural killer (NK) cells	
+GSM2496172	NK spleen d1 003	Mus musculus	stroke	NK spleen d1 003	24	acute	acute	spleen						natural killer (NK) cells	
+GSM2496173	NK spleen d3 001	Mus musculus	stroke	NK spleen d3 001	72	subacute	subacute	spleen						natural killer (NK) cells	
+GSM2496174	NK spleen d3 002	Mus musculus	stroke	NK spleen d3 002	72	subacute	subacute	spleen						natural killer (NK) cells	
+GSM2496175	NK spleen d3 003	Mus musculus	stroke	NK spleen d3 003	72	subacute	subacute	spleen						natural killer (NK) cells	
+GSM2496176	NK brain control 001	Mus musculus	naive_control					brain						natural killer (NK) cells	
+GSM2496177	NK brain control 002	Mus musculus	naive_control					brain						natural killer (NK) cells	
+GSM2496178	NK brain control 003	Mus musculus	naive_control					brain						natural killer (NK) cells	
+GSM2496179	NK brain d1 001	Mus musculus	stroke	NK brain d1 001	24	acute	acute	brain						natural killer (NK) cells	
+GSM2496180	NK brain d1 002	Mus musculus	stroke	NK brain d1 002	24	acute	acute	brain						natural killer (NK) cells	
+GSM2496181	NK brain d1 003	Mus musculus	stroke	NK brain d1 003	24	acute	acute	brain						natural killer (NK) cells	
+GSM2496182	NK brain d3 001	Mus musculus	stroke	NK brain d3 001	72	subacute	subacute	brain						natural killer (NK) cells	
+GSM2496183	NK brain d3 002	Mus musculus	stroke	NK brain d3 002	72	subacute	subacute	brain						natural killer (NK) cells	
+GSM2496184	NK brain d3 003	Mus musculus	stroke	NK brain d3 003	72	subacute	subacute	brain						natural killer (NK) cells	

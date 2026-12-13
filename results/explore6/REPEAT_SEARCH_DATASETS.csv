@@ -1,0 +1,4 @@
+contrast,species,genes,core_measured,core_same,core_pct,up_pct,down_pct,all_pct,r_mouse,r_rat,r_human
+GSE196687_p1,mouse,10526,2939,1990,67.7,66.3,68.7,58.6,0.282,0.264,0.269
+GSE250420_p1,rat,11968,3367,3160,93.9,96.8,91.0,77.7,0.626,0.756,0.38
+GSE337847_p1,mouse,13745,3516,2123,60.4,72.0,49.3,57.6,0.246,0.154,0.091

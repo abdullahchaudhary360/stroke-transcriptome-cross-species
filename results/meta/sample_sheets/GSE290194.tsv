@@ -1,0 +1,17 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM8808066	Brain, CD45high, PLX5622, 5 dpi, rep1	Mus musculus		5 dpi	120	subacute	subacute	brain			8-12 weeks old	PLX5622		CD45h	
+GSM8808067	Brain, CD45high, PLX5622, 5 dpi, rep2	Mus musculus		5 dpi	120	subacute	subacute	brain			8-12 weeks old	PLX5622		CD45h	
+GSM8808068	Brain, CD45high, PLX5622, 14 dpi, rep1	Mus musculus		14 dpi	336	chronic	subacute	brain			8-12 weeks old	PLX5622		CD45h	
+GSM8808069	Brain, CD45high, PLX5622, 14 dpi, rep2	Mus musculus		14 dpi	336	chronic	subacute	brain			8-12 weeks old	PLX5622		CD45h	
+GSM8808070	Brain, Brain cells, PLX5622, 14 dpi, rep1	Mus musculus		14 dpi	336	chronic	subacute	brain			8-12 weeks old	PLX5622		single-cell (mixed)	
+GSM8808071	Brain, Brain cells, PLX5622, 14 dpi, rep2	Mus musculus		14 dpi	336	chronic	subacute	brain			8-12 weeks old	PLX5622		single-cell (mixed)	
+GSM8808072	Brain, CD45high, Old, 14 dpi, rep1	Mus musculus	stroke	14 dpi	336	chronic	subacute	brain			20 months old	vehicle		CD45h	
+GSM8808073	Brain, CD45high, Old, 14 dpi, rep2	Mus musculus	stroke	14 dpi	336	chronic	subacute	brain			20 months old	vehicle		CD45h	
+GSM8808074	Blood, Immune cells, Control, 5 dpi, rep1	Mus musculus	stroke	5 dpi	120	subacute	subacute	blood			8-12 weeks old	vehicle		single-cell (mixed)	
+GSM8808075	Blood, Immune cells, Control, 5 dpi, rep2	Mus musculus	stroke	5 dpi	120	subacute	subacute	blood			8-12 weeks old	vehicle		single-cell (mixed)	
+GSM8808076	Blood, Immune cells, PLX5622, 5 dpi, rep1	Mus musculus		5 dpi	120	subacute	subacute	blood			8-12 weeks old	PLX5622		single-cell (mixed)	
+GSM8808077	Blood, Immune cells, PLX5622, 5 dpi, rep2	Mus musculus		5 dpi	120	subacute	subacute	blood			8-12 weeks old	PLX5622		single-cell (mixed)	
+GSM8808078	Blood, Immune cells, Control, 14 dpi, rep1	Mus musculus	stroke	14 dpi	336	chronic	subacute	blood			8-12 weeks old	vehicle		single-cell (mixed)	
+GSM8808079	Blood, Immune cells, Control, 14 dpi, rep2	Mus musculus	stroke	14 dpi	336	chronic	subacute	blood			8-12 weeks old	vehicle		single-cell (mixed)	
+GSM8808080	Blood, Immune cells, PLX5622, 14 dpi, rep1	Mus musculus		14 dpi	336	chronic	subacute	blood			8-12 weeks old	PLX5622		single-cell (mixed)	
+GSM8808081	Blood, Immune cells, PLX5622, 14 dpi, rep2	Mus musculus		14 dpi	336	chronic	subacute	blood			8-12 weeks old	PLX5622		single-cell (mixed)	

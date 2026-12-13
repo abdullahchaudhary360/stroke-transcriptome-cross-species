@@ -1,0 +1,7 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM3819770	SCFA treatment rep1	Mus musculus	stroke					brain	cortex			SCFA			
+GSM3819771	SCFA treatment rep2	Mus musculus	stroke					brain	cortex			SCFA			
+GSM3819772	SCFA treatment rep3	Mus musculus	stroke					brain	cortex			SCFA			
+GSM3819773	control rep1	Mus musculus	stroke					brain	cortex			vehicle			
+GSM3819774	control rep2	Mus musculus	stroke					brain	cortex			vehicle			
+GSM3819775	control rep3	Mus musculus	stroke					brain	cortex			vehicle			

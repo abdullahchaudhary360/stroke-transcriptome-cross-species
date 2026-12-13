@@ -1,0 +1,6 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM2177736	Sham	Mus musculus	sham	Sham				brain	contralateral caudate	male	adult, 8 weeks				
+GSM2177737	4-Hour	Mus musculus	stroke	4 hours	4	acute	acute	brain	caudate	male	adult, 8 weeks				
+GSM2177738	1-Day	Mus musculus	stroke	1 day	24	acute	acute	brain	caudate	male	adult, 8 weeks				
+GSM2177739	3-Day	Mus musculus	stroke	3 days	72	subacute	subacute	brain	caudate	male	adult, 8 weeks				
+GSM2177740	10-Day	Mus musculus	stroke	10 days	240	chronic	subacute	brain	caudate	male	adult, 8 weeks				

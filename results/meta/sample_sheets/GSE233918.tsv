@@ -1,0 +1,4 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM7439062	Sham	Mus musculus	sham					brain				vehicle			
+GSM7439063	Vehicle	Mus musculus	stroke					brain				vehicle			
+GSM7439064	AGNHW	Mus musculus	stroke					brain				AGNHW			

@@ -1,0 +1,73 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM3263244	Sham_AL_rep1	Mus musculus	sham					brain			7 months	none			
+GSM3263245	Sham_AL_rep2	Mus musculus	sham					brain			7 months	none			
+GSM3263246	Sham_AL_rep3	Mus musculus	sham					brain			7 months	none			
+GSM3263247	Sham_EOD_rep1	Mus musculus	sham					brain			7 months	every-other-day fasting			
+GSM3263248	Sham_EOD_rep2	Mus musculus	sham					brain			7 months	every-other-day fasting			
+GSM3263249	Sham_EOD_rep3	Mus musculus	sham					brain			7 months	every-other-day fasting			
+GSM3263250	Sham_IF12_rep1	Mus musculus	sham					brain			7 months	IF12			
+GSM3263251	Sham_IF12_rep2	Mus musculus	sham					brain			7 months	IF12			
+GSM3263252	Sham_IF12_rep3	Mus musculus	sham					brain			7 months	IF12			
+GSM3263253	Sham_IF16_rep1	Mus musculus	sham					brain			7 months	IF16			
+GSM3263254	Sham_IF16_rep2	Mus musculus	sham					brain			7 months	IF16			
+GSM3263255	Sham_IF16_rep3	Mus musculus	sham					brain			7 months	IF16			
+GSM3263256	ISConly_AL_rep1	Mus musculus	stroke					brain			7 months	none			
+GSM3263257	ISConly_AL_rep2	Mus musculus	stroke					brain			7 months	none			
+GSM3263258	ISConly_AL_rep3	Mus musculus	stroke					brain			7 months	none			
+GSM3263259	ISConly_EOD_rep1	Mus musculus	stroke					brain			7 months	every-other-day fasting			
+GSM3263260	ISConly_EOD_rep2	Mus musculus	stroke					brain			7 months	every-other-day fasting			
+GSM3263261	ISConly_EOD_rep3	Mus musculus	stroke					brain			7 months	every-other-day fasting			
+GSM3263262	ISConly_IF12_rep1	Mus musculus	stroke					brain			7 months	IF12			
+GSM3263263	ISConly_IF12_rep2	Mus musculus	stroke					brain			7 months	IF12			
+GSM3263264	ISConly_IF12_rep3	Mus musculus	stroke					brain			7 months	IF12			
+GSM3263265	ISConly_IF16_rep1	Mus musculus	stroke					brain			7 months	IF16			
+GSM3263266	ISConly_IF16_rep2	Mus musculus	stroke					brain			7 months	IF16			
+GSM3263267	ISConly_IF16_rep3	Mus musculus	stroke					brain			7 months	IF16			
+GSM3263268	IR03h_AL_rep1	Mus musculus	stroke	IR03h_AL_rep1	3	acute	acute	brain			7 months	none			
+GSM3263269	IR03h_AL_rep2	Mus musculus	stroke	IR03h_AL_rep2	3	acute	acute	brain			7 months	none			
+GSM3263270	IR03h_AL_rep3	Mus musculus	stroke	IR03h_AL_rep3	3	acute	acute	brain			7 months	none			
+GSM3263271	IR03h_EOD_rep1	Mus musculus	stroke	IR03h_EOD_rep1	3	acute	acute	brain			7 months	every-other-day fasting			
+GSM3263272	IR03h_EOD_rep2	Mus musculus	stroke	IR03h_EOD_rep2	3	acute	acute	brain			7 months	every-other-day fasting			
+GSM3263273	IR03h_EOD_rep3	Mus musculus	stroke	IR03h_EOD_rep3	3	acute	acute	brain			7 months	every-other-day fasting			
+GSM3263274	IR03h_IF12_rep1	Mus musculus	stroke	IR03h_IF12_rep1	3	acute	acute	brain			7 months	IF12			
+GSM3263275	IR03h_IF12_rep2	Mus musculus	stroke	IR03h_IF12_rep2	3	acute	acute	brain			7 months	IF12			
+GSM3263276	IR03h_IF12_rep3	Mus musculus	stroke	IR03h_IF12_rep3	3	acute	acute	brain			7 months	IF12			
+GSM3263277	IR03h_IF16_rep1	Mus musculus	stroke	IR03h_IF16_rep1	3	acute	acute	brain			7 months	IF16			
+GSM3263278	IR03h_IF16_rep2	Mus musculus	stroke	IR03h_IF16_rep2	3	acute	acute	brain			7 months	IF16			
+GSM3263279	IR03h_IF16_rep3	Mus musculus	stroke	IR03h_IF16_rep3	3	acute	acute	brain			7 months	IF16			
+GSM3263280	IR12h_AL_rep1	Mus musculus	stroke	IR12h_AL_rep1	12	acute	acute	brain			7 months	none			
+GSM3263281	IR12h_AL_rep2	Mus musculus	stroke	IR12h_AL_rep2	12	acute	acute	brain			7 months	none			
+GSM3263282	IR12h_AL_rep3	Mus musculus	stroke	IR12h_AL_rep3	12	acute	acute	brain			7 months	none			
+GSM3263283	IR12h_EOD_rep1	Mus musculus	stroke	IR12h_EOD_rep1	12	acute	acute	brain			7 months	every-other-day fasting			
+GSM3263284	IR12h_EOD_rep2	Mus musculus	stroke	IR12h_EOD_rep2	12	acute	acute	brain			7 months	every-other-day fasting			
+GSM3263285	IR12h_EOD_rep3	Mus musculus	stroke	IR12h_EOD_rep3	12	acute	acute	brain			7 months	every-other-day fasting			
+GSM3263286	IR12h_IF12_rep1	Mus musculus	stroke	IR12h_IF12_rep1	12	acute	acute	brain			7 months	IF12			
+GSM3263287	IR12h_IF12_rep2	Mus musculus	stroke	IR12h_IF12_rep2	12	acute	acute	brain			7 months	IF12			
+GSM3263288	IR12h_IF12_rep3	Mus musculus	stroke	IR12h_IF12_rep3	12	acute	acute	brain			7 months	IF12			
+GSM3263289	IR12h_IF16_rep1	Mus musculus	stroke	IR12h_IF16_rep1	12	acute	acute	brain			7 months	IF16			
+GSM3263290	IR12h_IF16_rep2	Mus musculus	stroke	IR12h_IF16_rep2	12	acute	acute	brain			7 months	IF16			
+GSM3263291	IR12h_IF16_rep3	Mus musculus	stroke	IR12h_IF16_rep3	12	acute	acute	brain			7 months	IF16			
+GSM3263292	IR24h_AL_rep1	Mus musculus	stroke	IR24h_AL_rep1	24	acute	acute	brain			7 months	none			
+GSM3263293	IR24h_AL_rep2	Mus musculus	stroke	IR24h_AL_rep2	24	acute	acute	brain			7 months	none			
+GSM3263294	IR24h_AL_rep3	Mus musculus	stroke	IR24h_AL_rep3	24	acute	acute	brain			7 months	none			
+GSM3263295	IR24h_EOD_rep1	Mus musculus	stroke	IR24h_EOD_rep1	24	acute	acute	brain			7 months	every-other-day fasting			
+GSM3263296	IR24h_EOD_rep2	Mus musculus	stroke	IR24h_EOD_rep2	24	acute	acute	brain			7 months	every-other-day fasting			
+GSM3263297	IR24h_EOD_rep3	Mus musculus	stroke	IR24h_EOD_rep3	24	acute	acute	brain			7 months	every-other-day fasting			
+GSM3263298	IR24h_IF12_rep1	Mus musculus	stroke	IR24h_IF12_rep1	24	acute	acute	brain			7 months	IF12			
+GSM3263299	IR24h_IF12_rep2	Mus musculus	stroke	IR24h_IF12_rep2	24	acute	acute	brain			7 months	IF12			
+GSM3263300	IR24h_IF12_rep3	Mus musculus	stroke	IR24h_IF12_rep3	24	acute	acute	brain			7 months	IF12			
+GSM3263301	IR24h_IF16_rep1	Mus musculus	stroke	IR24h_IF16_rep1	24	acute	acute	brain			7 months	IF16			
+GSM3263302	IR24h_IF16_rep2	Mus musculus	stroke	IR24h_IF16_rep2	24	acute	acute	brain			7 months	IF16			
+GSM3263303	IR24h_IF16_rep3	Mus musculus	stroke	IR24h_IF16_rep3	24	acute	acute	brain			7 months	IF16			
+GSM3263304	IR72h_AL_rep1	Mus musculus	stroke	IR72h_AL_rep1	72	subacute	subacute	brain			7 months	none			
+GSM3263305	IR72h_AL_rep2	Mus musculus	stroke	IR72h_AL_rep2	72	subacute	subacute	brain			7 months	none			
+GSM3263306	IR72h_AL_rep3	Mus musculus	stroke	IR72h_AL_rep3	72	subacute	subacute	brain			7 months	none			
+GSM3263307	IR72h_EOD_rep1	Mus musculus	stroke	IR72h_EOD_rep1	72	subacute	subacute	brain			7 months	every-other-day fasting			
+GSM3263308	IR72h_EOD_rep2	Mus musculus	stroke	IR72h_EOD_rep2	72	subacute	subacute	brain			7 months	every-other-day fasting			
+GSM3263309	IR72h_EOD_rep3	Mus musculus	stroke	IR72h_EOD_rep3	72	subacute	subacute	brain			7 months	every-other-day fasting			
+GSM3263310	IR72h_IF12_rep1	Mus musculus	stroke	IR72h_IF12_rep1	72	subacute	subacute	brain			7 months	IF12			
+GSM3263311	IR72h_IF12_rep2	Mus musculus	stroke	IR72h_IF12_rep2	72	subacute	subacute	brain			7 months	IF12			
+GSM3263312	IR72h_IF12_rep3	Mus musculus	stroke	IR72h_IF12_rep3	72	subacute	subacute	brain			7 months	IF12			
+GSM3263313	IR72h_IF16_rep1	Mus musculus	stroke	IR72h_IF16_rep1	72	subacute	subacute	brain			7 months	IF16			
+GSM3263314	IR72h_IF16_rep2	Mus musculus	stroke	IR72h_IF16_rep2	72	subacute	subacute	brain			7 months	IF16			
+GSM3263315	IR72h_IF16_rep3	Mus musculus	stroke	IR72h_IF16_rep3	72	subacute	subacute	brain			7 months	IF16			

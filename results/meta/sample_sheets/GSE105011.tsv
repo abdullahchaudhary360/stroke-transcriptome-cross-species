@@ -1,0 +1,9 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM2813999	Psgl1+/+ DsRed+ CD11b+ CD45hi cells [GrWT_1]	Mus musculus	stroke	7 days post 30 min MCAo	168	subacute	subacute	brain						CD11b+	title/source hints at an intervention: check
+GSM2814000	Psgl1+/+ DsRed+ CD11b+ CD45hi cells [GrWT_2]	Mus musculus	stroke	7 days post 30 min MCAo	168	subacute	subacute	brain						CD11b+	title/source hints at an intervention: check
+GSM2814001	Psgl1+/+ DsRed+ CD11b+ CD45hi cells [GrWT_3]	Mus musculus	stroke	7 days post 30 min MCAo	168	subacute	subacute	brain						CD11b+	title/source hints at an intervention: check
+GSM2814002	Psgl1+/+ DsRed+ CD11b+ CD45hi cells [GrWT_4]	Mus musculus	stroke	7 days post 30 min MCAo	168	subacute	subacute	brain						CD11b+	title/source hints at an intervention: check
+GSM2814003	Psgl1-/- DsRed+ CD11b+ CD45hi cells [GrKO_5]	Mus musculus	stroke	7 days post 30 min MCAo	168	subacute	subacute	brain					Psgl1-/- DsRed+ CD11b+ CD45hi cells	CD11b+	title/source hints at an intervention: check
+GSM2814004	Psgl1-/- DsRed+ CD11b+ CD45hi cells [GrKO_6]	Mus musculus	stroke	7 days post 30 min MCAo	168	subacute	subacute	brain					Psgl1-/- DsRed+ CD11b+ CD45hi cells	CD11b+	title/source hints at an intervention: check
+GSM2814005	Psgl1-/- DsRed+ CD11b+ CD45hi cells [GrKO_7]	Mus musculus	stroke	7 days post 30 min MCAo	168	subacute	subacute	brain					Psgl1-/- DsRed+ CD11b+ CD45hi cells	CD11b+	title/source hints at an intervention: check
+GSM2814006	Psgl1-/- DsRed+ CD11b+ CD45hi cells [GrKO_8]	Mus musculus	stroke	7 days post 30 min MCAo	168	subacute	subacute	brain					Psgl1-/- DsRed+ CD11b+ CD45hi cells	CD11b+	title/source hints at an intervention: check

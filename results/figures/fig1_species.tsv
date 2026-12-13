@@ -1,0 +1,6 @@
+species	datasets	contrasts	brain	blood	other	unique_samples
+Homo sapiens	17	21	7	14	0	0
+Macaca fascicularis	2	3	3	0	0	0
+Macaca mulatta	1	2	1	1	0	0
+Mus musculus	111	153	144	9	0	0
+Rattus norvegicus	44	50	46	4	0	0

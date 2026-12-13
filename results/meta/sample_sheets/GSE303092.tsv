@@ -1,0 +1,9 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM9117763	CD45high cells, MCAO,IL2-JES6-1_treated, 14D, rep1	Mus musculus	stroke	CD45high cells, MCAO,IL2-JES6-1_treated, 14D, rep1	336	chronic	subacute	brain				IL2/IL2 Ab injections		CD45high immune cells	
+GSM9117764	CD45high cells, MCAO,IL2-JES6-1_treated, 14D, rep2	Mus musculus	stroke	CD45high cells, MCAO,IL2-JES6-1_treated, 14D, rep2	336	chronic	subacute	brain				IL2/IL2 Ab injections		CD45high immune cells	
+GSM9117765	CD45high cells, MCAO,PBS treated, 14D, rep1	Mus musculus	stroke	CD45high cells, MCAO,PBS treated, 14D, rep1	336	chronic	subacute	brain				vehicle		CD45high immune cells	
+GSM9117766	CD45high cells, MCAO,PBS treated, 14D, rep2	Mus musculus	stroke	CD45high cells, MCAO,PBS treated, 14D, rep2	336	chronic	subacute	brain				vehicle		CD45high immune cells	
+GSM9117767	brain cells, MCAO,ILC2s_treated, 14D, rep1	Mus musculus	stroke	brain cells, MCAO,ILC2s_treated, 14D, rep1	336	chronic	subacute	brain				ILC2s transfer		Brain cells	
+GSM9117768	brain cells, MCAO,ILC2s_treated, 14D, rep2	Mus musculus	stroke	brain cells, MCAO,ILC2s_treated, 14D, rep2	336	chronic	subacute	brain				ILC2s transfer		Brain cells	
+GSM9117769	brain cells, MCAO,PBS_treated, 14D, rep1	Mus musculus	stroke	brain cells, MCAO,PBS_treated, 14D, rep1	336	chronic	subacute	brain				vehicle		Brain cells	
+GSM9117770	brain cells, MCAO,PBS_treated, 14D, rep2	Mus musculus	stroke	brain cells, MCAO,PBS_treated, 14D, rep2	336	chronic	subacute	brain				vehicle		Brain cells	

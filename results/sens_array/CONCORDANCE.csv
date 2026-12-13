@@ -1,0 +1,12 @@
+animal,human,k_animal,k_human,metric,estimate,ci_lo,ci_hi,raw_spearman,rel_animal,rel_human,jaccard,n_genes,use,ci_note
+Macaca_fascicularis|brain|acute,Homo_sapiens|brain|all,1,2,"raw Spearman (uncorrected, single dataset)",-0.06329931168247199,,,-0.06329931168247199,,,,7187,descriptive only,
+Macaca_fascicularis|brain|all,Homo_sapiens|brain|all,1,2,"raw Spearman (uncorrected, single dataset)",-0.06329931168247199,,,-0.06329931168247199,,,,7187,descriptive only,
+Macaca_mulatta|brain|acute,Homo_sapiens|brain|all,1,2,"raw Spearman (uncorrected, single dataset)",0.12608674578820647,,,0.12608674578820647,,,,6380,descriptive only,
+Macaca_mulatta|brain|all,Homo_sapiens|brain|all,1,2,"raw Spearman (uncorrected, single dataset)",0.12608674578820647,,,0.12608674578820647,,,,6380,descriptive only,
+Mus_musculus|brain|acute,Homo_sapiens|brain|all,17,2,noise-corrected Spearman,0.5897052086020782,,,0.2623020248720429,0.7744172367590594,0.2554808474784012,0.0,15305,"primary (tissue-level, pre-deconvolution)",
+Mus_musculus|brain|subacute,Homo_sapiens|brain|all,2,2,noise-corrected Spearman,0.4438120152329547,,,0.1429332477662369,0.39407059182916054,0.26320515238384373,,14151,"primary (tissue-level, pre-deconvolution)",
+Mus_musculus|brain|chronic,Homo_sapiens|brain|all,1,2,"raw Spearman (uncorrected, single dataset)",0.10654960190468302,,,0.10654960190468302,,,,13213,descriptive only,
+Mus_musculus|brain|all,Homo_sapiens|brain|all,20,2,noise-corrected Spearman,0.6372067378540855,,,0.26295459837796337,0.6662194209894885,0.2556133500875936,0.0,15309,"primary (tissue-level, pre-deconvolution)",
+Rattus_norvegicus|brain|acute,Homo_sapiens|brain|all,12,2,noise-corrected Spearman,0.5409296535511491,,,0.2127188225419149,0.5755980389096076,0.2686649148373684,,14226,"primary (tissue-level, pre-deconvolution)",
+Rattus_norvegicus|brain|subacute,Homo_sapiens|brain|all,9,2,noise-corrected Spearman,0.558009980507067,,,0.24882678297201577,0.7458828465270554,0.26658744743802404,0.0,14642,"primary (tissue-level, pre-deconvolution)",
+Rattus_norvegicus|brain|all,Homo_sapiens|brain|all,21,2,noise-corrected Spearman,0.6555971063508375,,,0.28848341773132036,0.7260255608551797,0.2666955333642894,0.0,14724,"primary (tissue-level, pre-deconvolution)",

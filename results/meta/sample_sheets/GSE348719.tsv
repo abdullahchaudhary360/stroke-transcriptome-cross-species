@@ -1,0 +1,11 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM10079388	Control Motor Cortex 7 days - young male	Mus musculus	naive_control	7	168	subacute	subacute	brain	cortex	male	Young			single-cell (mixed)	
+GSM10079389	Control White Matter 7 days - young male	Mus musculus	naive_control	7	168	subacute	subacute	brain	white matter	male	Young			single-cell (mixed)	
+GSM10079390	WMS White matter 7 days post injury - young male	Mus musculus	stroke	7	168	subacute	subacute	brain	white matter	male	Young			single-cell (mixed)	
+GSM10079391	CS Motor Cortex 7 days post injury - young male	Mus musculus	stroke	7	168	subacute	subacute	brain	cortex	male	Young			single-cell (mixed)	
+GSM10079392	WMS white matter 30 days post injury - young male	Mus musculus	stroke	30	720	chronic	chronic	brain	white matter	male	Young			single-cell (mixed)	
+GSM10079393	CS Motor Cortex 30 days post injury - young male	Mus musculus	stroke	30	720	chronic	chronic	brain	cortex	male	Young			single-cell (mixed)	
+GSM10079394	Control Motor Cortex 30 days - young male	Mus musculus	naive_control	30	720	chronic	chronic	brain	cortex	male	Young			single-cell (mixed)	
+GSM10079395	Control white matter 30 days - young male	Mus musculus	naive_control	30	720	chronic	chronic	brain	white matter	male	Young			single-cell (mixed)	
+GSM10079396	Aged Control Motor Cortex male/female, CS Motor Cortex 7 days dpi female/male, CS Motor Cortex 30 dpi males/female	Mus musculus	naive_control	control, 7, 30				brain	cortex	mixed	Aged			single-cell (mixed)	
+GSM10079397	Aged Control white matter  males/females, WMS White Matter 7 dpi  males/females, WMS White Matter 30 dpi females/males	Mus musculus	naive_control	control, 7, 30				brain	white matter	mixed	Aged			single-cell (mixed)	

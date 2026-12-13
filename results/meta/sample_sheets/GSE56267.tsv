@@ -1,0 +1,14 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM1357994	101_OC-OL127	Homo sapiens	healthy_control					brain	cortex						
+GSM1357995	102_OC-OL114	Homo sapiens	healthy_control					brain	cortex						
+GSM1357996	103_OC-D11472	Homo sapiens	healthy_control					brain	cortex						
+GSM1357997	104_OC-DD332	Homo sapiens	healthy_control					brain	cortex						
+GSM1357998	105_OC-2002UD	Homo sapiens	healthy_control					brain	cortex						
+GSM1357999	106_STROKE-OL274	Homo sapiens	stroke					brain	cortex						
+GSM1358000	107_STROKE-2012L5	Homo sapiens	stroke					brain	cortex						
+GSM1358001	108_STROKE-DD147-12	Homo sapiens	stroke					brain	cortex						
+GSM1358002	109_STROKE-D2421	Homo sapiens	stroke					brain	cortex						
+GSM1358003	110_STROKE-D202-11	Homo sapiens	stroke					brain	cortex						
+GSM1358004	101_index1	Homo sapiens	healthy_control					brain	cortex						
+GSM1358005	102_index2	Homo sapiens	stroke					brain	cortex						
+GSM1358006	103_index3	Homo sapiens	stroke					brain	cortex						

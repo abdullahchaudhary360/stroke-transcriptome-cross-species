@@ -1,0 +1,7 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM6689194	Hippocampus Saline U	Mus musculus	stroke					brain	hippocampus			vehicle			assumed all MCAO (series summary); L/R/U suffixes unexplained
+GSM6689195	Hippocampus Saline R	Mus musculus	stroke					brain	hippocampus			vehicle			assumed all MCAO (series summary); L/R/U suffixes unexplained
+GSM6689196	Hippocampus Saline L	Mus musculus	stroke					brain	hippocampus			vehicle			assumed all MCAO (series summary); L/R/U suffixes unexplained
+GSM6689197	Hippocampus Visudyne R2	Mus musculus	stroke					brain	hippocampus			Visudyne			assumed all MCAO (series summary); L/R/U suffixes unexplained
+GSM6689198	Hippocampus Visudyne RL	Mus musculus	stroke					brain	hippocampus			Visudyne			assumed all MCAO (series summary); L/R/U suffixes unexplained
+GSM6689199	Hippocampus Visudyne	Mus musculus	stroke					brain	hippocampus			Visudyne			assumed all MCAO (series summary); L/R/U suffixes unexplained

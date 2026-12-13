@@ -1,0 +1,5 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM1646571	Mouse 6h Ischemia Core 1	Mus musculus	naive_control	Mouse 6h Ischemia Core 1	6	acute	acute	brain	core (homologous, healthy)						
+GSM1646572	Mouse 6h Ischemia Core 2	Mus musculus	stroke	Mouse 6h Ischemia Core 2	6	acute	acute	brain	core						
+GSM1646573	Mouse 6h Penumbra 3	Mus musculus	naive_control	Mouse 6h Penumbra 3	6	acute	acute	brain	peri-infarct						
+GSM1646574	Mouse 6h Penumbra 4	Mus musculus	stroke	Mouse 6h Penumbra 4	6	acute	acute	brain	peri-infarct						

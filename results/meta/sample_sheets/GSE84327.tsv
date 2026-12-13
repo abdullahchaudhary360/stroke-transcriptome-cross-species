@@ -1,0 +1,6 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM2231893	Sal Monocytes rep1	Mus musculus		brain monocytes 24 hrs saline	24	acute	acute	blood		male	young adult	24 hrs saline		monocytes	
+GSM2231894	LPS Monocytes rep1	Mus musculus	other	brain monocytes 24 hrs LPS	24	acute	acute	blood		male	young adult	24 hrs LPS		monocytes	
+GSM2231895	LPS Monocytes rep2	Mus musculus	other	brain monocytes 24 hrs LPS	24	acute	acute	blood		male	young adult	24 hrs LPS		monocytes	
+GSM2231896	Sal Monocytes rep2	Mus musculus		brain monocytes 24 hrs saline	24	acute	acute	blood		male	young adult	24 hrs saline		monocytes	
+GSM2231897	LPS Monocytes rep3	Mus musculus	other	brain monocytes 24 hrs LPS	24	acute	acute	blood		male	young adult	24 hrs LPS		monocytes	

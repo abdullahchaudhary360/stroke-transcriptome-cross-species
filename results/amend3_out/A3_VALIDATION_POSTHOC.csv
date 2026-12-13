@@ -1,0 +1,10 @@
+,value
+label,"POST HOC, not registered"
+robust_share_median,0.9646064447966192
+random_share_median,0.8393234672304439
+difference_median,0.12422226540643233
+difference_ci_lo,0.09719999491840974
+difference_ci_hi,0.16461660369309233
+share_of_resamples_robust_above_random,1.0
+resamples,10000
+seconds,421

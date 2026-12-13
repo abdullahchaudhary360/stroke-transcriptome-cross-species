@@ -1,0 +1,10 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM4663894	Middle cerebral artery occlusion in rats_3B	Rattus norvegicus	stroke					brain				none			
+GSM4663895	Middle cerebral artery occlusion in rats_6B	Rattus norvegicus	stroke					brain				none			
+GSM4663896	Middle cerebral artery occlusion in rats_7A	Rattus norvegicus	stroke					brain				none			
+GSM4663897	Panax notoginseng for MCAO in rats_3A	Rattus norvegicus	stroke					brain				none			
+GSM4663898	Panax notoginseng for MCAO in rats_6A	Rattus norvegicus	stroke					brain				none			
+GSM4663899	Panax notoginseng for MCAO in rats_7A	Rattus norvegicus	stroke					brain				none			
+GSM4663900	Sham operation group rats_4B	Rattus norvegicus	sham					brain				none			
+GSM4663901	Sham operation group rats_5B	Rattus norvegicus	sham					brain				none			
+GSM4663902	Sham operation group rats_9A	Rattus norvegicus	sham					brain				none			

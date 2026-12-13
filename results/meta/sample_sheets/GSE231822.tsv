@@ -1,0 +1,7 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM7304561	Bone marrow (BM) of aged mice 24h poststroke	Mus musculus	stroke	Bone marrow (BM) of aged mice 24h poststroke	24	acute	acute	bone marrow				none		Gr1+ and c-kit+-enriched cell fractions from BM	
+GSM7304562	bone marrow of young mice 24h poststroke	Mus musculus	stroke	bone marrow of young mice 24h poststroke	24	acute	acute	bone marrow				none		Gr1+ and c-kit+-enriched cell fractions from BM	
+GSM7304563	blood of aged mice at steady-state	Mus musculus						blood				none		from peripheral blood sorted CD11b+ Ly6G- and CD11b+ Ly6G+ cells	
+GSM7304564	blood of young mice at steady-state	Mus musculus						blood				none		from peripheral blood sorted CD11b+ Ly6G- and CD11b+ Ly6G+ cells	
+GSM7304565	Bone marrow of aged mice at steady-state	Mus musculus						bone marrow				none		Gr1+ and c-kit+-enriched cell fractions from BM	
+GSM7304566	Bone Marrow of young mice at steady state	Mus musculus						bone marrow				none		Gr1+ and c-kit+-enriched cell fractions from BM	

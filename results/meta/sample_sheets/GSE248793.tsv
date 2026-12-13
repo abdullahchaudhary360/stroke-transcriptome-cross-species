@@ -1,0 +1,17 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM7920177	Sham_1	Mus musculus	sham					brain				none		Microglia	
+GSM7920178	Sham_2	Mus musculus	sham					brain				none		Microglia	
+GSM7920179	Sham_3	Mus musculus	sham					brain				none		Microglia	
+GSM7920180	Sham_4	Mus musculus	sham					brain				none		Microglia	
+GSM7920181	MCAO_1	Mus musculus	stroke					brain				none		Microglia	
+GSM7920182	MCAO_2	Mus musculus	stroke					brain				none		Microglia	
+GSM7920183	MCAO_3	Mus musculus	stroke					brain				none		Microglia	
+GSM7920184	MCAO_4	Mus musculus	stroke					brain				none		Microglia	
+GSM7920185	MCAO+Ctrl-Exos_1	Mus musculus	stroke					brain				control exosomes		Microglia	
+GSM7920186	MCAO+Ctrl-Exos_2	Mus musculus	stroke					brain				control exosomes		Microglia	
+GSM7920187	MCAO+Ctrl-Exos_3	Mus musculus	stroke					brain				control exosomes		Microglia	
+GSM7920188	MCAO+Ctrl-Exos_4	Mus musculus	stroke					brain				control exosomes		Microglia	
+GSM7920189	MCAO+AS-Exos_1	Mus musculus	stroke					brain				MCAO+AS-exos		Microglia	
+GSM7920190	MCAO+AS-Exos_2	Mus musculus	stroke					brain				MCAO+AS-exos		Microglia	
+GSM7920191	MCAO+AS-Exos_3	Mus musculus	stroke					brain				MCAO+AS-exos		Microglia	
+GSM7920192	MCAO+AS-Exos_4	Mus musculus	stroke					brain				MCAO+AS-exos		Microglia	

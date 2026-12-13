@@ -1,0 +1,3 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM9369471	dMCAO, Brain	Mus musculus	stroke					brain				none		All brain cell	
+GSM9369472	dMCAO+ICR,Brain	Mus musculus	stroke					brain				dMCAO+ICR		All brain cell	

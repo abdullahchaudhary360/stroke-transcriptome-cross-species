@@ -1,0 +1,49 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM7437165	MCAO_12h_A	Mus musculus	stroke	12 hours	12	acute	acute	brain							
+GSM7437166	MCAO_12h_B	Mus musculus	stroke	12 hours	12	acute	acute	brain							
+GSM7437167	MCAO_12h_C	Mus musculus	stroke	12 hours	12	acute	acute	brain							
+GSM7437168	MCAO_12h_D	Mus musculus	stroke	12 hours	12	acute	acute	brain							
+GSM7437169	MCAO_12h_E	Mus musculus	stroke	12 hours	12	acute	acute	brain							
+GSM7437170	MCAO_12h_SH_A	Mus musculus	sham	12 hours	12	acute	acute	brain							
+GSM7437171	MCAO_12h_SH_B	Mus musculus	sham	12 hours	12	acute	acute	brain							
+GSM7437172	MCAO_12h_SH_C	Mus musculus	sham	12 hours	12	acute	acute	brain							
+GSM7437173	MCAO_12h_SH_D	Mus musculus	sham	12 hours	12	acute	acute	brain							
+GSM7437174	MCAO_24h_A	Mus musculus	stroke	24 hours	24	acute	acute	brain							
+GSM7437175	MCAO_24h_B	Mus musculus	stroke	24 hours	24	acute	acute	brain							
+GSM7437176	MCAO_24h_C	Mus musculus	stroke	24 hours	24	acute	acute	brain							
+GSM7437177	MCAO_24h_D	Mus musculus	stroke	24 hours	24	acute	acute	brain							
+GSM7437178	MCAO_24h_SH_A	Mus musculus	sham	24 hours	24	acute	acute	brain							
+GSM7437179	MCAO_24h_SH_B	Mus musculus	sham	24 hours	24	acute	acute	brain							
+GSM7437180	MCAO_24h_SH_C	Mus musculus	sham	24 hours	24	acute	acute	brain							
+GSM7437181	MCAO_24h_SH_D	Mus musculus	sham	24 hours	24	acute	acute	brain							
+GSM7437182	MCAO_3D_A	Mus musculus	stroke	3 days	72	subacute	subacute	brain							
+GSM7437183	MCAO_3D_B	Mus musculus	stroke	3 days	72	subacute	subacute	brain							
+GSM7437184	MCAO_3D_C	Mus musculus	stroke	3 days	72	subacute	subacute	brain							
+GSM7437185	MCAO_3D_D	Mus musculus	stroke	3 days	72	subacute	subacute	brain							
+GSM7437186	MCAO_3D_E	Mus musculus	stroke	3 days	72	subacute	subacute	brain							
+GSM7437187	MCAO_3D_SH_A	Mus musculus	sham	3 days	72	subacute	subacute	brain							
+GSM7437188	MCAO_3D_SH_B	Mus musculus	sham	3 days	72	subacute	subacute	brain							
+GSM7437189	MCAO_3D_SH_C	Mus musculus	sham	3 days	72	subacute	subacute	brain							
+GSM7437190	MCAO_3D_SH_D	Mus musculus	sham	3 days	72	subacute	subacute	brain							
+GSM7437191	MCAO_3h_A	Mus musculus	stroke	3 hours	3	acute	acute	brain							
+GSM7437192	MCAO_3h_B	Mus musculus	stroke	3 hours	3	acute	acute	brain							
+GSM7437193	MCAO_3h_C	Mus musculus	stroke	3 hours	3	acute	acute	brain							
+GSM7437194	MCAO_3h_D	Mus musculus	stroke	3 hours	3	acute	acute	brain							
+GSM7437195	MCAO_3h_E	Mus musculus	stroke	3 hours	3	acute	acute	brain							
+GSM7437196	MCAO_3h_SH_A	Mus musculus	sham	3 hours	3	acute	acute	brain							
+GSM7437197	MCAO_3h_SH_B	Mus musculus	sham	3 hours	3	acute	acute	brain							
+GSM7437198	MCAO_3h_SH_C	Mus musculus	sham	3 hours	3	acute	acute	brain							
+GSM7437199	MCAO_3h_SH_D	Mus musculus	sham	3 hours	3	acute	acute	brain							
+GSM7437200	MCAO_7D_A	Mus musculus	stroke	7 days	168	subacute	subacute	brain							
+GSM7437201	MCAO_7D_B	Mus musculus	stroke	7 days	168	subacute	subacute	brain							
+GSM7437202	MCAO_7D_C	Mus musculus	stroke	7 days	168	subacute	subacute	brain							
+GSM7437203	MCAO_7D_D	Mus musculus	stroke	7 days	168	subacute	subacute	brain							
+GSM7437204	MCAO_7D_E	Mus musculus	stroke	7 days	168	subacute	subacute	brain							
+GSM7437205	MCAO_7D_SH_A	Mus musculus	sham	7 days	168	subacute	subacute	brain							
+GSM7437206	MCAO_7D_SH_B	Mus musculus	sham	7 days	168	subacute	subacute	brain							
+GSM7437207	MCAO_7D_SH_C	Mus musculus	sham	7 days	168	subacute	subacute	brain							
+GSM7437208	MCAO_7D_SH_D	Mus musculus	sham	7 days	168	subacute	subacute	brain							
+GSM7437209	MCAO_Ctrl_A	Mus musculus	naive_control	Ctrl				brain							
+GSM7437210	MCAO_Ctrl_B	Mus musculus	naive_control	Ctrl				brain							
+GSM7437211	MCAO_Ctrl_C	Mus musculus	naive_control	Ctrl				brain							
+GSM7437212	MCAO_Ctrl_D	Mus musculus	naive_control	Ctrl				brain							

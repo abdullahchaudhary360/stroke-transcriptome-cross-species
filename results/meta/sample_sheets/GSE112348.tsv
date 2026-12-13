@@ -1,0 +1,13 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM3068199	MCsham1	Mus musculus	sham	n/a				brain	cortex	male	9 weeks				
+GSM3068200	MCsham2	Mus musculus	sham	n/a				brain	cortex	male	9 weeks				
+GSM3068201	MCsham3	Mus musculus	sham	n/a				brain	cortex	male	9 weeks				
+GSM3068202	MC6h1	Mus musculus	stroke	6h	6	acute	acute	brain	cortex	male	9 weeks				
+GSM3068203	MC6h2	Mus musculus	stroke	6h	6	acute	acute	brain	cortex	male	9 weeks				
+GSM3068204	MC6h3	Mus musculus	stroke	6h	6	acute	acute	brain	cortex	male	9 weeks				
+GSM3068205	MC12h1	Mus musculus	stroke	12h	12	acute	acute	brain	cortex	male	9 weeks				
+GSM3068206	MC12h2	Mus musculus	stroke	12h	12	acute	acute	brain	cortex	male	9 weeks				
+GSM3068207	MC12h3	Mus musculus	stroke	12h	12	acute	acute	brain	cortex	male	9 weeks				
+GSM3068208	MC24h1	Mus musculus	stroke	24h	24	acute	acute	brain	cortex	male	9 weeks				
+GSM3068209	MC24h2	Mus musculus	stroke	24h	24	acute	acute	brain	cortex	male	9 weeks				
+GSM3068210	MC24h3	Mus musculus	stroke	24h	24	acute	acute	brain	cortex	male	9 weeks				

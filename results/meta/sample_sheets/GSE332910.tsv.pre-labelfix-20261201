@@ -1,0 +1,31 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM9755185	Multiome, MCAO/R, 0h-1, ATAC	Mus musculus	stroke	Multiome, MCAO/R, 0h-1, ATAC	0	acute	acute	brain				none		mixed brain cells	
+GSM9755186	Multiome, MCAO/R, 0h-1, RNA	Mus musculus	stroke	Multiome, MCAO/R, 0h-1, RNA	0	acute	acute	brain				none		mixed brain cells	
+GSM9755187	Multiome, MCAO/R, 0h-2, ATAC	Mus musculus	stroke	Multiome, MCAO/R, 0h-2, ATAC	0	acute	acute	brain				none		mixed brain cells	
+GSM9755188	Multiome, MCAO/R, 0h-2, RNA	Mus musculus	stroke	Multiome, MCAO/R, 0h-2, RNA	0	acute	acute	brain				none		mixed brain cells	
+GSM9755189	Multiome, MCAO/R, 0h-3, ATAC	Mus musculus	stroke	Multiome, MCAO/R, 0h-3, ATAC	0	acute	acute	brain				none		mixed brain cells	
+GSM9755190	Multiome, MCAO/R, 0h-3, RNA	Mus musculus	stroke	Multiome, MCAO/R, 0h-3, RNA	0	acute	acute	brain				none		mixed brain cells	
+GSM9755191	Multiome, MCAO/R, 24h-1, ATAC	Mus musculus	stroke	Multiome, MCAO/R, 24h-1, ATAC	24	acute	acute	brain				none		mixed brain cells	
+GSM9755192	Multiome, MCAO/R, 24h-1, RNA	Mus musculus	stroke	Multiome, MCAO/R, 24h-1, RNA	24	acute	acute	brain				none		mixed brain cells	
+GSM9755193	Multiome, MCAO/R, 24h-2, ATAC	Mus musculus	stroke	Multiome, MCAO/R, 24h-2, ATAC	24	acute	acute	brain				none		mixed brain cells	
+GSM9755194	Multiome, MCAO/R, 24h-2, RNA	Mus musculus	stroke	Multiome, MCAO/R, 24h-2, RNA	24	acute	acute	brain				none		mixed brain cells	
+GSM9755195	Multiome, MCAO/R, 24h-3, ATAC	Mus musculus	stroke	Multiome, MCAO/R, 24h-3, ATAC	24	acute	acute	brain				none		mixed brain cells	
+GSM9755196	Multiome, MCAO/R, 24h-3, RNA	Mus musculus	stroke	Multiome, MCAO/R, 24h-3, RNA	24	acute	acute	brain				none		mixed brain cells	
+GSM9755197	Multiome, MCAO/R, 7d-1, ATAC	Mus musculus	stroke	Multiome, MCAO/R, 7d-1, ATAC	168	subacute	subacute	brain				none		mixed brain cells	
+GSM9755198	Multiome, MCAO/R, 7d-1, RNA	Mus musculus	stroke	Multiome, MCAO/R, 7d-1, RNA	168	subacute	subacute	brain				none		mixed brain cells	
+GSM9755199	Multiome, MCAO/R, 7d-2, ATAC	Mus musculus	stroke	Multiome, MCAO/R, 7d-2, ATAC	168	subacute	subacute	brain				none		mixed brain cells	
+GSM9755200	Multiome, MCAO/R, 7d-2, RNA	Mus musculus	stroke	Multiome, MCAO/R, 7d-2, RNA	168	subacute	subacute	brain				none		mixed brain cells	
+GSM9755201	Multiome, MCAO/R, 7d-3, ATAC	Mus musculus	stroke	Multiome, MCAO/R, 7d-3, ATAC	168	subacute	subacute	brain				none		mixed brain cells	
+GSM9755202	Multiome, MCAO/R, 7d-3, RNA	Mus musculus	stroke	Multiome, MCAO/R, 7d-3, RNA	168	subacute	subacute	brain				none		mixed brain cells	
+GSM9755203	Multiome, MCAO/R, 14d-1, ATAC	Mus musculus	stroke	Multiome, MCAO/R, 14d-1, ATAC	336	chronic	subacute	brain				none		mixed brain cells	
+GSM9755204	Multiome, MCAO/R, 14d-1, RNA	Mus musculus	stroke	Multiome, MCAO/R, 14d-1, RNA	336	chronic	subacute	brain				none		mixed brain cells	
+GSM9755205	Multiome, MCAO/R, 14d-2, ATAC	Mus musculus	stroke	Multiome, MCAO/R, 14d-2, ATAC	336	chronic	subacute	brain				none		mixed brain cells	
+GSM9755206	Multiome, MCAO/R, 14d-2, RNA	Mus musculus	stroke	Multiome, MCAO/R, 14d-2, RNA	336	chronic	subacute	brain				none		mixed brain cells	
+GSM9755207	Multiome, MCAO/R, 14d-3, ATAC	Mus musculus	stroke	Multiome, MCAO/R, 14d-3, ATAC	336	chronic	subacute	brain				none		mixed brain cells	
+GSM9755208	Multiome, MCAO/R, 14d-3, RNA	Mus musculus	stroke	Multiome, MCAO/R, 14d-3, RNA	336	chronic	subacute	brain				none		mixed brain cells	
+GSM9755209	Multiome, MCAO/R, Sham-1, ATAC	Mus musculus	sham					brain				none		mixed brain cells	
+GSM9755210	Multiome, MCAO/R, Sham-1, RNA	Mus musculus	sham					brain				none		mixed brain cells	
+GSM9755211	Multiome, MCAO/R, Sham-2, ATAC	Mus musculus	sham					brain				none		mixed brain cells	
+GSM9755212	Multiome, MCAO/R, Sham-2, RNA	Mus musculus	sham					brain				none		mixed brain cells	
+GSM9755213	Multiome, MCAO/R, Sham-3, ATAC	Mus musculus	sham					brain				none		mixed brain cells	
+GSM9755214	Multiome, MCAO/R, Sham-3, RNA	Mus musculus	sham					brain				none		mixed brain cells	

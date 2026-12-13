@@ -1,0 +1,13 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM8145349	1_male sham young #1	Mus musculus	sham					brain		male	young	none			
+GSM8145350	2_female sham young #1	Mus musculus	sham					brain		female	young	none			
+GSM8145351	3_male sham aged #1	Mus musculus	sham					brain		male	aged	none			
+GSM8145352	4_female sham aged #1	Mus musculus	sham					brain		female	aged	none			
+GSM8145353	5_male PDMCAO young #1	Mus musculus	stroke					brain		male	young	none			
+GSM8145354	6_female PDMCAO young #1	Mus musculus	stroke					brain		female	young	none			
+GSM8145355	7_male PDMCAO aged #1	Mus musculus	stroke					brain		male	aged	none			
+GSM8145356	8_female PDMCAO aged #1	Mus musculus	stroke					brain		female	aged	none			
+GSM8145357	9_male PDMCAO young #2	Mus musculus	stroke					brain		male	young	none			
+GSM8145358	10_female PDMCAO young #2	Mus musculus	stroke					brain		female	young	none			
+GSM8145359	11_male PDMCAO aged #2	Mus musculus	stroke					brain		male	aged	none			
+GSM8145360	12_female PDMCAO aged #2	Mus musculus	stroke					brain		female	aged	none			

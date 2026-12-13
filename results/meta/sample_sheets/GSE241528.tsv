@@ -1,0 +1,12 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM7730227	naive.CX	Mus musculus	naive_control					brain	cortex			none			
+GSM7730228	PT1M.CX.L	Mus musculus	stroke	1 m after PT (infarcted side)	720	chronic	chronic	brain	cortex			none			
+GSM7730229	PT1M.CX.R	Mus musculus	stroke	1 m after PT (non-infarcted side)	720	chronic	chronic	brain	cortex			none			
+GSM7730230	PT1M.LEV.CX.L	Mus musculus	stroke	1 m after PT+LEV (infarcted side)	720	chronic	chronic	brain	cortex			1 m after PT+LEV (infarcted side)			
+GSM7730231	PT1M.LEV.CX.R	Mus musculus	stroke	1 m after PT+LEV (non-infarcted side)	720	chronic	chronic	brain	cortex			1 m after PT+LEV (non-infarcted side)			
+GSM7730232	PT2M.LEVW2W.CX.L	Mus musculus	stroke	2 m after PT+LEV withdrawal 2 w (infarcted side)	336	chronic	subacute	brain	cortex			2 m after PT+LEV withdrawal 2 w (infarcted side)			
+GSM7730233	PT2M.LEVW2W.CX.R	Mus musculus	stroke	2 m after PT+LEV withdrawal 2 w (non-infarcted side)	336	chronic	subacute	brain	cortex			2 m after PT+LEV withdrawal 2 w (non-infarcted side)			
+GSM7730234	PT7d.CX.L	Mus musculus	stroke	PT7d.CX.L	168	subacute	subacute	brain	cortex			none			
+GSM7730235	PT7d.CX.R	Mus musculus	stroke	PT7d.CX.R	168	subacute	subacute	brain	cortex			none			
+GSM7730236	PT7d.LEV.CX.L	Mus musculus	stroke	PT7d.LEV.CX.L	168	subacute	subacute	brain	cortex			7 d after PT+LEV (infarcted side)			
+GSM7730237	PT7d.LEV.CX.R	Mus musculus	stroke	PT7d.LEV.CX.R	168	subacute	subacute	brain	cortex			7 d after PT+LEV (non-infarcted side)			

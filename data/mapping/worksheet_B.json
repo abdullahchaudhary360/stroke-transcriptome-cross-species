@@ -1,0 +1,4861 @@
+{
+"GSE237227_p1": {
+"acc": "GSE237227",
+"note": "processed table, normalised values only (no counts)",
+"stroke": [
+"GSM7597473",
+"GSM7597474",
+"GSM7597475"
+],
+"control": [
+"GSM7597470",
+"GSM7597471",
+"GSM7597472"
+],
+"files": {
+"GSE237227_ElAli_RNA_TPM_normalized_data.txt.gz": [
+"start",
+"end",
+"Length",
+"Copies",
+"WI1flip",
+"WI2flip",
+"WI3flip",
+"WC1flip",
+"WC2flip",
+"WC3flip",
+"DI1flip",
+"DI2flip",
+"DI3flip",
+"DC1flip",
+"DC2flip",
+"DC3flip"
+]
+},
+"gsm": {
+"GSM7597473": {
+"title": "WI1_S252_L004_R1_001",
+"group": "stroke",
+"desc": [
+"Brain_Ipsilateral_to_lesion"
+]
+},
+"GSM7597474": {
+"title": "WI2_S253_L004_R1_001",
+"group": "stroke",
+"desc": [
+"Brain_Ipsilateral_to_lesion"
+]
+},
+"GSM7597475": {
+"title": "WI3_S254_L004_R1_001",
+"group": "stroke",
+"desc": [
+"Brain_Ipsilateral_to_lesion"
+]
+},
+"GSM7597470": {
+"title": "WC1_S249_L004_R1_001",
+"group": "stroke",
+"desc": [
+"Brain_Contralateral_to_lesion"
+]
+},
+"GSM7597471": {
+"title": "WC2_S250_L004_R1_001",
+"group": "stroke",
+"desc": [
+"Brain_Contralateral_to_lesion"
+]
+},
+"GSM7597472": {
+"title": "WC3_S251_L004_R1_001",
+"group": "stroke",
+"desc": [
+"Brain_Contralateral_to_lesion"
+]
+}
+}
+},
+"GSE238125_p1": {
+"acc": "GSE238125",
+"note": "processed counts",
+"stroke": [
+"GSM7658907",
+"GSM7658908"
+],
+"control": [
+"GSM7658905",
+"GSM7658906"
+],
+"files": {
+"GSE238125_Raw_gene_counts_matrix.csv.gz": [
+"ShamA1",
+"ShamA2",
+"D1A1",
+"D1A2",
+"D3A1",
+"D3A2",
+"D7A1",
+"D7A2",
+"D21A1",
+"D21A2",
+"D60A1",
+"D60A2"
+]
+},
+"gsm": {
+"GSM7658907": {
+"title": "Astrocyte day1 rep1",
+"group": "stroke",
+"desc": [
+"cerebral cortex"
+]
+},
+"GSM7658908": {
+"title": "Astrocyte day1 rep2",
+"group": "stroke",
+"desc": [
+"cerebral cortex"
+]
+},
+"GSM7658905": {
+"title": "Astrocyte Sham rep1",
+"group": "sham",
+"desc": [
+"cerebral cortex"
+]
+},
+"GSM7658906": {
+"title": "Astrocyte Sham rep2",
+"group": "sham",
+"desc": [
+"cerebral cortex"
+]
+}
+}
+},
+"GSE238125_p2": {
+"acc": "GSE238125",
+"note": "processed counts",
+"stroke": [
+"GSM7658913",
+"GSM7658914",
+"GSM7658915",
+"GSM7658916"
+],
+"control": [
+"GSM7658905",
+"GSM7658906"
+],
+"files": {
+"GSE238125_Raw_gene_counts_matrix.csv.gz": [
+"ShamA1",
+"ShamA2",
+"D1A1",
+"D1A2",
+"D3A1",
+"D3A2",
+"D7A1",
+"D7A2",
+"D21A1",
+"D21A2",
+"D60A1",
+"D60A2"
+]
+},
+"gsm": {
+"GSM7658913": {
+"title": "Astrocyte day21 rep1",
+"group": "stroke",
+"desc": [
+"cerebral cortex"
+]
+},
+"GSM7658914": {
+"title": "Astrocyte day21 rep2",
+"group": "stroke",
+"desc": [
+"cerebral cortex"
+]
+},
+"GSM7658915": {
+"title": "Astrocyte day60 rep1",
+"group": "stroke",
+"desc": [
+"cerebral cortex"
+]
+},
+"GSM7658916": {
+"title": "Astrocyte day60 rep2",
+"group": "stroke",
+"desc": [
+"cerebral cortex"
+]
+},
+"GSM7658905": {
+"title": "Astrocyte Sham rep1",
+"group": "sham",
+"desc": [
+"cerebral cortex"
+]
+},
+"GSM7658906": {
+"title": "Astrocyte Sham rep2",
+"group": "sham",
+"desc": [
+"cerebral cortex"
+]
+}
+}
+},
+"GSE238125_p3": {
+"acc": "GSE238125",
+"note": "processed counts",
+"stroke": [
+"GSM7658909",
+"GSM7658910",
+"GSM7658911",
+"GSM7658912"
+],
+"control": [
+"GSM7658905",
+"GSM7658906"
+],
+"files": {
+"GSE238125_Raw_gene_counts_matrix.csv.gz": [
+"ShamA1",
+"ShamA2",
+"D1A1",
+"D1A2",
+"D3A1",
+"D3A2",
+"D7A1",
+"D7A2",
+"D21A1",
+"D21A2",
+"D60A1",
+"D60A2"
+]
+},
+"gsm": {
+"GSM7658909": {
+"title": "Astrocyte day3 rep1",
+"group": "stroke",
+"desc": [
+"cerebral cortex"
+]
+},
+"GSM7658910": {
+"title": "Astrocyte day3 rep2",
+"group": "stroke",
+"desc": [
+"cerebral cortex"
+]
+},
+"GSM7658911": {
+"title": "Astrocyte day7 rep1",
+"group": "stroke",
+"desc": [
+"cerebral cortex"
+]
+},
+"GSM7658912": {
+"title": "Astrocyte day7 rep2",
+"group": "stroke",
+"desc": [
+"cerebral cortex"
+]
+},
+"GSM7658905": {
+"title": "Astrocyte Sham rep1",
+"group": "sham",
+"desc": [
+"cerebral cortex"
+]
+},
+"GSM7658906": {
+"title": "Astrocyte Sham rep2",
+"group": "sham",
+"desc": [
+"cerebral cortex"
+]
+}
+}
+},
+"GSE240368_p1": {
+"acc": "GSE240368",
+"note": "only non-standard supplementary files: check they hold per-sample values (not DE results only), else SRA reads",
+"stroke": [
+"GSM7696905",
+"GSM7696907"
+],
+"control": [
+"GSM7696906",
+"GSM7696908"
+],
+"files": {
+"GSE240368_Myeloid_app.rds.gz": [
+"<unreadable>"
+]
+},
+"gsm": {
+"GSM7696905": {
+"title": "Brain_Ipsi_Stroke_3day_Cells",
+"group": "stroke",
+"desc": [
+"Brain"
+]
+},
+"GSM7696907": {
+"title": "Brain_Ipsi_Stroke_3day_HTO",
+"group": "stroke",
+"desc": [
+"Brain"
+]
+},
+"GSM7696906": {
+"title": "Brain_Contra_Stroke_3day_Cells",
+"group": "stroke",
+"desc": [
+"Brain"
+]
+},
+"GSM7696908": {
+"title": "Brain_Contra_Stroke_3day_HTO",
+"group": "stroke",
+"desc": [
+"Brain"
+]
+}
+}
+},
+"GSE247102_p1": {
+"acc": "GSE247102",
+"note": "RAW tar (per-sample matrices)",
+"stroke": [
+"GSM7883320",
+"GSM7883321"
+],
+"control": [
+"GSM7883318",
+"GSM7883319"
+],
+"files": {
+"GSE247102_RAW.tar": [
+"TAR:GSM7883314_KOCL652_filtered_feature_bc_matrix_1_.h5",
+"TAR:GSM7883315_KOCL653_filtered_feature_bc_matrix_1_.h5",
+"TAR:GSM7883316_KOIL460_filtered_feature_bc_matrix_1_.h5",
+"TAR:GSM7883317_KOIL653_filtered_feature_bc_matrix_1_.h5",
+"TAR:GSM7883318_WTCL408_filtered_feature_bc_matrix_1_.h5",
+"TAR:GSM7883319_WTCL426_filtered_feature_bc_matrix_1_.h5",
+"TAR:GSM7883320_WTIL408_filtered_feature_bc_matrix_1_.h5",
+"TAR:GSM7883321_WTIL461_filtered_feature_bc_matrix_1_.h5"
+]
+},
+"gsm": {
+"GSM7883320": {
+"title": "WT IL, replicate 1, scRNAseq",
+"group": "stroke",
+"desc": [
+"10x Genomics",
+"brain white matter (ipsilateral to stroke)"
+]
+},
+"GSM7883321": {
+"title": "WT IL, replicate 2, scRNAseq",
+"group": "stroke",
+"desc": [
+"10x Genomics",
+"brain white matter (ipsilateral to stroke)"
+]
+},
+"GSM7883318": {
+"title": "WT CL, replicate 1, scRNAseq",
+"group": "stroke",
+"desc": [
+"10x Genomics",
+"brain white matter (contralateral to stroke)"
+]
+},
+"GSM7883319": {
+"title": "WT CL, replicate 2, scRNAseq",
+"group": "stroke",
+"desc": [
+"10x Genomics",
+"brain white matter (contralateral to stroke)"
+]
+}
+}
+},
+"GSE254162_p1": {
+"acc": "GSE254162",
+"note": "RAW tar (per-sample matrices)",
+"stroke": [
+"GSM8035263",
+"GSM8035269"
+],
+"control": [
+"GSM8035262",
+"GSM8035268"
+],
+"files": {
+"GSE254162_RAW.tar": [
+"TAR:GSM8035262_1_Rest_Ctrl_Meninges_barcodes.tsv.gz",
+"TAR:GSM8035262_1_Rest_Ctrl_Meninges_features.tsv.gz",
+"TAR:GSM8035262_1_Rest_Ctrl_Meninges_matrix.mtx.gz",
+"TAR:GSM8035262_1_Rest_Ctrl_Parenchyma_barcodes.tsv.gz",
+"TAR:GSM8035262_1_Rest_Ctrl_Parenchyma_features.tsv.gz",
+"TAR:GSM8035262_1_Rest_Ctrl_Parenchyma_matrix.mtx.gz",
+"TAR:GSM8035263_2_2dpi_Ctrl_Lesion_barcodes.tsv.gz",
+"TAR:GSM8035263_2_2dpi_Ctrl_Lesion_features.tsv.gz",
+"TAR:GSM8035263_2_2dpi_Ctrl_Lesion_matrix.mtx.gz",
+"TAR:GSM8035263_2_2dpi_Ctrl_Parenchyma_barcodes.tsv.gz",
+"TAR:GSM8035263_2_2dpi_Ctrl_Parenchyma_features.tsv.gz",
+"TAR:GSM8035263_2_2dpi_Ctrl_Parenchyma_matrix.mtx.gz",
+"TAR:GSM8035264_3_7dpi_Ctrl_Lesion_barcodes.tsv.gz",
+"TAR:GSM8035264_3_7dpi_Ctrl_Lesion_features.tsv.gz",
+"TAR:GSM8035264_3_7dpi_Ctrl_Lesion_matrix.mtx.gz",
+"TAR:GSM8035264_3_7dpi_Ctrl_Parenchyma_barcodes.tsv.gz",
+"TAR:GSM8035264_3_7dpi_Ctrl_Parenchyma_features.tsv.gz",
+"TAR:GSM8035264_3_7dpi_Ctrl_Parenchyma_matrix.mtx.gz",
+"TAR:GSM8035265_4_21dpi_Ctrl_Lesion_barcodes.tsv.gz",
+"TAR:GSM8035265_4_21dpi_Ctrl_Lesion_features.tsv.gz",
+"TAR:GSM8035265_4_21dpi_Ctrl_Lesion_matrix.mtx.gz",
+"TAR:GSM8035265_4_21dpi_Ctrl_Parenchyma_barcodes.tsv.gz",
+"TAR:GSM8035265_4_21dpi_Ctrl_Parenchyma_features.tsv.gz",
+"TAR:GSM8035265_4_21dpi_Ctrl_Parenchyma_matrix.mtx.gz",
+"TAR:GSM8035266_5_7dpi_cKO_Lesion_barcodes.tsv.gz",
+"TAR:GSM8035266_5_7dpi_cKO_Lesion_features.tsv.gz",
+"TAR:GSM8035266_5_7dpi_cKO_Lesion_matrix.mtx.gz",
+"TAR:GSM8035266_5_7dpi_cKO_Parenchyma_barcodes.tsv.gz",
+"TAR:GSM8035266_5_7dpi_cKO_Parenchyma_features.tsv.gz",
+"TAR:GSM8035266_5_7dpi_cKO_Parenchyma_matrix.mtx.gz",
+"TAR:GSM8035267_6_21dpi_cKO_Lesion_barcodes.tsv.gz",
+"TAR:GSM8035267_6_21dpi_cKO_Lesion_features.tsv.gz",
+"TAR:GSM8035267_6_21dpi_cKO_Lesion_matrix.mtx.gz",
+"TAR:GSM8035267_6_21dpi_cKO_Parenchyma_barcodes.tsv.gz",
+"TAR:GSM8035267_6_21dpi_cKO_Parenchyma_features.tsv.gz",
+"TAR:GSM8035267_6_21dpi_cKO_Parenchyma_matrix.mtx.gz"
+]
+},
+"gsm": {
+"GSM8035263": {
+"title": "2dpi_Ctrl_GEX",
+"group": "stroke",
+"desc": [
+"10x Genomics snRNASeq (Gene Expression)",
+"Brain"
+]
+},
+"GSM8035269": {
+"title": "2dpi_Ctrl_CMO",
+"group": "stroke",
+"desc": [
+"10x Genomics snRNASeq (Cell Multiplexing Oligonucleotides)",
+"processed data are linked to GEX sample",
+"Brain"
+]
+},
+"GSM8035262": {
+"title": "Rest_Ctrl_GEX",
+"group": "naive_control",
+"desc": [
+"10x Genomics snRNASeq (Gene Expression)",
+"Brain"
+]
+},
+"GSM8035268": {
+"title": "Rest_Ctrl_CMO",
+"group": "naive_control",
+"desc": [
+"10x Genomics snRNASeq (Cell Multiplexing Oligonucleotides)",
+"processed data are linked to GEX sample",
+"Brain"
+]
+}
+}
+},
+"GSE254162_p2": {
+"acc": "GSE254162",
+"note": "RAW tar (per-sample matrices)",
+"stroke": [
+"GSM8035265",
+"GSM8035271"
+],
+"control": [
+"GSM8035262",
+"GSM8035268"
+],
+"files": {
+"GSE254162_RAW.tar": [
+"TAR:GSM8035262_1_Rest_Ctrl_Meninges_barcodes.tsv.gz",
+"TAR:GSM8035262_1_Rest_Ctrl_Meninges_features.tsv.gz",
+"TAR:GSM8035262_1_Rest_Ctrl_Meninges_matrix.mtx.gz",
+"TAR:GSM8035262_1_Rest_Ctrl_Parenchyma_barcodes.tsv.gz",
+"TAR:GSM8035262_1_Rest_Ctrl_Parenchyma_features.tsv.gz",
+"TAR:GSM8035262_1_Rest_Ctrl_Parenchyma_matrix.mtx.gz",
+"TAR:GSM8035263_2_2dpi_Ctrl_Lesion_barcodes.tsv.gz",
+"TAR:GSM8035263_2_2dpi_Ctrl_Lesion_features.tsv.gz",
+"TAR:GSM8035263_2_2dpi_Ctrl_Lesion_matrix.mtx.gz",
+"TAR:GSM8035263_2_2dpi_Ctrl_Parenchyma_barcodes.tsv.gz",
+"TAR:GSM8035263_2_2dpi_Ctrl_Parenchyma_features.tsv.gz",
+"TAR:GSM8035263_2_2dpi_Ctrl_Parenchyma_matrix.mtx.gz",
+"TAR:GSM8035264_3_7dpi_Ctrl_Lesion_barcodes.tsv.gz",
+"TAR:GSM8035264_3_7dpi_Ctrl_Lesion_features.tsv.gz",
+"TAR:GSM8035264_3_7dpi_Ctrl_Lesion_matrix.mtx.gz",
+"TAR:GSM8035264_3_7dpi_Ctrl_Parenchyma_barcodes.tsv.gz",
+"TAR:GSM8035264_3_7dpi_Ctrl_Parenchyma_features.tsv.gz",
+"TAR:GSM8035264_3_7dpi_Ctrl_Parenchyma_matrix.mtx.gz",
+"TAR:GSM8035265_4_21dpi_Ctrl_Lesion_barcodes.tsv.gz",
+"TAR:GSM8035265_4_21dpi_Ctrl_Lesion_features.tsv.gz",
+"TAR:GSM8035265_4_21dpi_Ctrl_Lesion_matrix.mtx.gz",
+"TAR:GSM8035265_4_21dpi_Ctrl_Parenchyma_barcodes.tsv.gz",
+"TAR:GSM8035265_4_21dpi_Ctrl_Parenchyma_features.tsv.gz",
+"TAR:GSM8035265_4_21dpi_Ctrl_Parenchyma_matrix.mtx.gz",
+"TAR:GSM8035266_5_7dpi_cKO_Lesion_barcodes.tsv.gz",
+"TAR:GSM8035266_5_7dpi_cKO_Lesion_features.tsv.gz",
+"TAR:GSM8035266_5_7dpi_cKO_Lesion_matrix.mtx.gz",
+"TAR:GSM8035266_5_7dpi_cKO_Parenchyma_barcodes.tsv.gz",
+"TAR:GSM8035266_5_7dpi_cKO_Parenchyma_features.tsv.gz",
+"TAR:GSM8035266_5_7dpi_cKO_Parenchyma_matrix.mtx.gz",
+"TAR:GSM8035267_6_21dpi_cKO_Lesion_barcodes.tsv.gz",
+"TAR:GSM8035267_6_21dpi_cKO_Lesion_features.tsv.gz",
+"TAR:GSM8035267_6_21dpi_cKO_Lesion_matrix.mtx.gz",
+"TAR:GSM8035267_6_21dpi_cKO_Parenchyma_barcodes.tsv.gz",
+"TAR:GSM8035267_6_21dpi_cKO_Parenchyma_features.tsv.gz",
+"TAR:GSM8035267_6_21dpi_cKO_Parenchyma_matrix.mtx.gz"
+]
+},
+"gsm": {
+"GSM8035265": {
+"title": "21dpi_Ctrl_GEX",
+"group": "stroke",
+"desc": [
+"10x Genomics snRNASeq (Gene Expression)",
+"Brain"
+]
+},
+"GSM8035271": {
+"title": "21dpi_Ctrl_CMO",
+"group": "stroke",
+"desc": [
+"10x Genomics snRNASeq (Cell Multiplexing Oligonucleotides)",
+"processed data are linked to GEX sample",
+"Brain"
+]
+},
+"GSM8035262": {
+"title": "Rest_Ctrl_GEX",
+"group": "naive_control",
+"desc": [
+"10x Genomics snRNASeq (Gene Expression)",
+"Brain"
+]
+},
+"GSM8035268": {
+"title": "Rest_Ctrl_CMO",
+"group": "naive_control",
+"desc": [
+"10x Genomics snRNASeq (Cell Multiplexing Oligonucleotides)",
+"processed data are linked to GEX sample",
+"Brain"
+]
+}
+}
+},
+"GSE254162_p3": {
+"acc": "GSE254162",
+"note": "RAW tar (per-sample matrices)",
+"stroke": [
+"GSM8035264",
+"GSM8035270"
+],
+"control": [
+"GSM8035262",
+"GSM8035268"
+],
+"files": {
+"GSE254162_RAW.tar": [
+"TAR:GSM8035262_1_Rest_Ctrl_Meninges_barcodes.tsv.gz",
+"TAR:GSM8035262_1_Rest_Ctrl_Meninges_features.tsv.gz",
+"TAR:GSM8035262_1_Rest_Ctrl_Meninges_matrix.mtx.gz",
+"TAR:GSM8035262_1_Rest_Ctrl_Parenchyma_barcodes.tsv.gz",
+"TAR:GSM8035262_1_Rest_Ctrl_Parenchyma_features.tsv.gz",
+"TAR:GSM8035262_1_Rest_Ctrl_Parenchyma_matrix.mtx.gz",
+"TAR:GSM8035263_2_2dpi_Ctrl_Lesion_barcodes.tsv.gz",
+"TAR:GSM8035263_2_2dpi_Ctrl_Lesion_features.tsv.gz",
+"TAR:GSM8035263_2_2dpi_Ctrl_Lesion_matrix.mtx.gz",
+"TAR:GSM8035263_2_2dpi_Ctrl_Parenchyma_barcodes.tsv.gz",
+"TAR:GSM8035263_2_2dpi_Ctrl_Parenchyma_features.tsv.gz",
+"TAR:GSM8035263_2_2dpi_Ctrl_Parenchyma_matrix.mtx.gz",
+"TAR:GSM8035264_3_7dpi_Ctrl_Lesion_barcodes.tsv.gz",
+"TAR:GSM8035264_3_7dpi_Ctrl_Lesion_features.tsv.gz",
+"TAR:GSM8035264_3_7dpi_Ctrl_Lesion_matrix.mtx.gz",
+"TAR:GSM8035264_3_7dpi_Ctrl_Parenchyma_barcodes.tsv.gz",
+"TAR:GSM8035264_3_7dpi_Ctrl_Parenchyma_features.tsv.gz",
+"TAR:GSM8035264_3_7dpi_Ctrl_Parenchyma_matrix.mtx.gz",
+"TAR:GSM8035265_4_21dpi_Ctrl_Lesion_barcodes.tsv.gz",
+"TAR:GSM8035265_4_21dpi_Ctrl_Lesion_features.tsv.gz",
+"TAR:GSM8035265_4_21dpi_Ctrl_Lesion_matrix.mtx.gz",
+"TAR:GSM8035265_4_21dpi_Ctrl_Parenchyma_barcodes.tsv.gz",
+"TAR:GSM8035265_4_21dpi_Ctrl_Parenchyma_features.tsv.gz",
+"TAR:GSM8035265_4_21dpi_Ctrl_Parenchyma_matrix.mtx.gz",
+"TAR:GSM8035266_5_7dpi_cKO_Lesion_barcodes.tsv.gz",
+"TAR:GSM8035266_5_7dpi_cKO_Lesion_features.tsv.gz",
+"TAR:GSM8035266_5_7dpi_cKO_Lesion_matrix.mtx.gz",
+"TAR:GSM8035266_5_7dpi_cKO_Parenchyma_barcodes.tsv.gz",
+"TAR:GSM8035266_5_7dpi_cKO_Parenchyma_features.tsv.gz",
+"TAR:GSM8035266_5_7dpi_cKO_Parenchyma_matrix.mtx.gz",
+"TAR:GSM8035267_6_21dpi_cKO_Lesion_barcodes.tsv.gz",
+"TAR:GSM8035267_6_21dpi_cKO_Lesion_features.tsv.gz",
+"TAR:GSM8035267_6_21dpi_cKO_Lesion_matrix.mtx.gz",
+"TAR:GSM8035267_6_21dpi_cKO_Parenchyma_barcodes.tsv.gz",
+"TAR:GSM8035267_6_21dpi_cKO_Parenchyma_features.tsv.gz",
+"TAR:GSM8035267_6_21dpi_cKO_Parenchyma_matrix.mtx.gz"
+]
+},
+"gsm": {
+"GSM8035264": {
+"title": "7dpi_Ctrl_GEX",
+"group": "stroke",
+"desc": [
+"10x Genomics snRNASeq (Gene Expression)",
+"Brain"
+]
+},
+"GSM8035270": {
+"title": "7dpi_Ctrl_CMO",
+"group": "stroke",
+"desc": [
+"10x Genomics snRNASeq (Cell Multiplexing Oligonucleotides)",
+"processed data are linked to GEX sample",
+"Brain"
+]
+},
+"GSM8035262": {
+"title": "Rest_Ctrl_GEX",
+"group": "naive_control",
+"desc": [
+"10x Genomics snRNASeq (Gene Expression)",
+"Brain"
+]
+},
+"GSM8035268": {
+"title": "Rest_Ctrl_CMO",
+"group": "naive_control",
+"desc": [
+"10x Genomics snRNASeq (Cell Multiplexing Oligonucleotides)",
+"processed data are linked to GEX sample",
+"Brain"
+]
+}
+}
+},
+"GSE261613_p1": {
+"acc": "GSE261613",
+"note": "processed table, normalised values only (no counts)",
+"stroke": [
+"GSM8147459",
+"GSM8147460",
+"GSM8147461",
+"GSM8147462",
+"GSM8147463",
+"GSM8147464"
+],
+"control": [
+"GSM8147453",
+"GSM8147454",
+"GSM8147455",
+"GSM8147456",
+"GSM8147457",
+"GSM8147458"
+],
+"files": {
+"GSE261613_1_genes_fpkm_expression.xlsx": [
+"start",
+"end",
+"FPKM.S_Vector_1",
+"FPKM.S_Vector_2",
+"FPKM.S_Vector_3",
+"FPKM.S_circ_1",
+"FPKM.S_circ_2",
+"FPKM.S_circ_3",
+"FPKM.P_Vector_1",
+"FPKM.P_Vector_2",
+"FPKM.P_Vector_3",
+"FPKM.P_circ_1",
+"FPKM.P_circ_2",
+"FPKM.P_circ_3"
+]
+},
+"gsm": {
+"GSM8147459": {
+"title": "Mouse,PT-Vector,rep1",
+"group": "stroke",
+"desc": [
+"brain"
+]
+},
+"GSM8147460": {
+"title": "Mouse,PT-Vector,rep2",
+"group": "stroke",
+"desc": [
+"brain"
+]
+},
+"GSM8147461": {
+"title": "Mouse,PT-Vector,rep3",
+"group": "stroke",
+"desc": [
+"brain"
+]
+},
+"GSM8147462": {
+"title": "Mouse,PT-circSCMH1,rep1",
+"group": "stroke",
+"desc": [
+"brain"
+]
+},
+"GSM8147463": {
+"title": "Mouse,PT-circSCMH1,rep2",
+"group": "stroke",
+"desc": [
+"brain"
+]
+},
+"GSM8147464": {
+"title": "Mouse,PT-circSCMH1,rep3",
+"group": "stroke",
+"desc": [
+"brain"
+]
+},
+"GSM8147453": {
+"title": "Mouse,Sham-Vector,rep1",
+"group": "sham",
+"desc": [
+"brain"
+]
+},
+"GSM8147454": {
+"title": "Mouse,Sham-Vector,rep2",
+"group": "sham",
+"desc": [
+"brain"
+]
+},
+"GSM8147455": {
+"title": "Mouse,Sham-Vector,rep3",
+"group": "sham",
+"desc": [
+"brain"
+]
+},
+"GSM8147456": {
+"title": "Mouse,Sham-circSCMH1,rep1",
+"group": "sham",
+"desc": [
+"brain"
+]
+},
+"GSM8147457": {
+"title": "Mouse,Sham-circSCMH1,rep2",
+"group": "sham",
+"desc": [
+"brain"
+]
+},
+"GSM8147458": {
+"title": "Mouse,Sham-circSCMH1,rep3",
+"group": "sham",
+"desc": [
+"brain"
+]
+}
+}
+},
+"GSE263986_p1": {
+"acc": "GSE263986",
+"note": "only non-standard supplementary files: check they hold per-sample values (not DE results only), else SRA reads",
+"stroke": [
+"GSM8208327",
+"GSM8208329",
+"GSM8208331",
+"GSM8208357",
+"GSM8208358",
+"GSM8208359",
+"GSM8208360",
+"GSM8208361",
+"GSM8208362",
+"GSM8208363",
+"GSM8208364",
+"GSM8208365",
+"GSM8208366",
+"GSM8208367",
+"GSM8208368",
+"GSM8208369",
+"GSM8208370",
+"GSM8208371",
+"GSM8208372",
+"GSM8208373",
+"GSM8208374",
+"GSM8208375",
+"GSM8208376",
+"GSM8208377",
+"GSM8208378",
+"GSM8208379",
+"GSM8208380",
+"GSM8208381"
+],
+"control": [
+"GSM8208317",
+"GSM8208319",
+"GSM8208321",
+"GSM8208323",
+"GSM8208325"
+],
+"files": {
+"GSE263986_ProcessedData.xlsx": [
+"L1_1",
+"L1_2",
+"L1_3",
+"L1_4",
+"L1_5",
+"L2_1",
+"L2_2",
+"L2_3",
+"L2_4",
+"L2_5",
+"L3_1",
+"L3_2",
+"L3_3",
+"L3_4",
+"L3_5",
+"L4_1",
+"L4_2",
+"L4_3",
+"L4_4",
+"L4_5",
+"L5_1",
+"L5_2",
+"L5_3",
+"L5_4",
+"L5_5",
+"Lb_1",
+"Lb_2",
+"Lb_3",
+"Lip_1",
+"Lip_2",
+"Lip_3",
+"LSb_1",
+"LSb_2",
+"LSb_3",
+"LSb_4",
+"LSb_5",
+"LSip_1",
+"LSip_2",
+"LSip_3",
+"LSip_4",
+"LSip_5",
+"M1_1",
+"M1_2",
+"M1_3",
+"M1_4",
+"M1_5",
+"M2_1",
+"M2_2",
+"M2_3",
+"M2_4",
+"M2_5",
+"M3_1",
+"M3_2",
+"M3_3",
+"M3_4",
+"M3_5",
+"M4_1",
+"M4_2",
+"M4_3",
+"M4_4"
+]
+},
+"gsm": {
+"GSM8208327": {
+"title": "Cortex, stroke zones 1-3, immunoprecipitated RNA, rep 1",
+"group": "stroke",
+"desc": [
+"Cortex, stroke zones 1-3, immunoprecipitated RNA, rep 1",
+"brain"
+]
+},
+"GSM8208329": {
+"title": "Cortex, stroke zones 1-3, immunoprecipitated RNA, rep 2",
+"group": "stroke",
+"desc": [
+"Cortex, stroke zones 1-3, immunoprecipitated RNA, rep 2",
+"brain"
+]
+},
+"GSM8208331": {
+"title": "Cortex, stroke zones 1-3, immunoprecipitated RNA, rep 3",
+"group": "stroke",
+"desc": [
+"Cortex, stroke zones 1-3, immunoprecipitated RNA, rep 3",
+"brain"
+]
+},
+"GSM8208357": {
+"title": "Cortex, stroke zone 1, immunoprecipitated RNA, rep 1",
+"group": "stroke",
+"desc": [
+"Cortex, stroke zone 1, immunoprecipitated RNA, rep 1",
+"brain"
+]
+},
+"GSM8208358": {
+"title": "Cortex, stroke zone 1, immunoprecipitated RNA, rep 2",
+"group": "stroke",
+"desc": [
+"Cortex, stroke zone 1, immunoprecipitated RNA, rep 2",
+"brain"
+]
+},
+"GSM8208359": {
+"title": "Cortex, stroke zone 1, immunoprecipitated RNA, rep 3",
+"group": "stroke",
+"desc": [
+"Cortex, stroke zone 1, immunoprecipitated RNA, rep 3",
+"brain"
+]
+},
+"GSM8208360": {
+"title": "Cortex, stroke zone 1, immunoprecipitated RNA, rep 4",
+"group": "stroke",
+"desc": [
+"Cortex, stroke zone 1, immunoprecipitated RNA, rep 4",
+"brain"
+]
+},
+"GSM8208361": {
+"title": "Cortex, stroke zone 1, immunoprecipitated RNA, rep 5",
+"group": "stroke",
+"desc": [
+"Cortex, stroke zone 1, immunoprecipitated RNA, rep 5",
+"brain"
+]
+},
+"GSM8208362": {
+"title": "Cortex, stroke zone 2, immunoprecipitated RNA, rep 1",
+"group": "stroke",
+"desc": [
+"Cortex, stroke zone 2, immunoprecipitated RNA, rep 1",
+"brain"
+]
+},
+"GSM8208363": {
+"title": "Cortex, stroke zone 2, immunoprecipitated RNA, rep 2",
+"group": "stroke",
+"desc": [
+"Cortex, stroke zone 2, immunoprecipitated RNA, rep 2",
+"brain"
+]
+},
+"GSM8208364": {
+"title": "Cortex, stroke zone 2, immunoprecipitated RNA, rep 3",
+"group": "stroke",
+"desc": [
+"Cortex, stroke zone 2, immunoprecipitated RNA, rep 3",
+"brain"
+]
+},
+"GSM8208365": {
+"title": "Cortex, stroke zone 2, immunoprecipitated RNA, rep 4",
+"group": "stroke",
+"desc": [
+"Cortex, stroke zone 2, immunoprecipitated RNA, rep 4",
+"brain"
+]
+},
+"GSM8208366": {
+"title": "Cortex, stroke zone 2, immunoprecipitated RNA, rep 5",
+"group": "stroke",
+"desc": [
+"Cortex, stroke zone 2, immunoprecipitated RNA, rep 5",
+"brain"
+]
+},
+"GSM8208367": {
+"title": "Cortex, stroke zone 3, immunoprecipitated RNA, rep 1",
+"group": "stroke",
+"desc": [
+"Cortex, stroke zone 3, immunoprecipitated RNA, rep 1",
+"brain"
+]
+},
+"GSM8208368": {
+"title": "Cortex, stroke zone 3, immunoprecipitated RNA, rep 2",
+"group": "stroke",
+"desc": [
+"Cortex, stroke zone 3, immunoprecipitated RNA, rep 2",
+"brain"
+]
+},
+"GSM8208369": {
+"title": "Cortex, stroke zone 3, immunoprecipitated RNA, rep 3",
+"group": "stroke",
+"desc": [
+"Cortex, stroke zone 3, immunoprecipitated RNA, rep 3",
+"brain"
+]
+},
+"GSM8208370": {
+"title": "Cortex, stroke zone 3, immunoprecipitated RNA, rep 4",
+"group": "stroke",
+"desc": [
+"Cortex, stroke zone 3, immunoprecipitated RNA, rep 4",
+"brain"
+]
+},
+"GSM8208371": {
+"title": "Cortex, stroke zone 3, immunoprecipitated RNA, rep 5",
+"group": "stroke",
+"desc": [
+"Cortex, stroke zone 3, immunoprecipitated RNA, rep 5",
+"brain"
+]
+},
+"GSM8208372": {
+"title": "Cortex, stroke zone 4, immunoprecipitated RNA, rep 1",
+"group": "stroke",
+"desc": [
+"Cortex, stroke zone 4, immunoprecipitated RNA, rep 1",
+"brain"
+]
+},
+"GSM8208373": {
+"title": "Cortex, stroke zone 4, immunoprecipitated RNA, rep 2",
+"group": "stroke",
+"desc": [
+"Cortex, stroke zone 4, immunoprecipitated RNA, rep 2",
+"brain"
+]
+},
+"GSM8208374": {
+"title": "Cortex, stroke zone 4, immunoprecipitated RNA, rep 3",
+"group": "stroke",
+"desc": [
+"Cortex, stroke zone 4, immunoprecipitated RNA, rep 3",
+"brain"
+]
+},
+"GSM8208375": {
+"title": "Cortex, stroke zone 4, immunoprecipitated RNA, rep 4",
+"group": "stroke",
+"desc": [
+"Cortex, stroke zone 4, immunoprecipitated RNA, rep 4",
+"brain"
+]
+},
+"GSM8208376": {
+"title": "Cortex, stroke zone 4, immunoprecipitated RNA, rep 5",
+"group": "stroke",
+"desc": [
+"Cortex, stroke zone 4, immunoprecipitated RNA, rep 5",
+"brain"
+]
+},
+"GSM8208377": {
+"title": "Cortex, stroke zone 5, immunoprecipitated RNA, rep 1",
+"group": "stroke",
+"desc": [
+"Cortex, stroke zone 5, immunoprecipitated RNA, rep 1",
+"brain"
+]
+},
+"GSM8208378": {
+"title": "Cortex, stroke zone 5, immunoprecipitated RNA, rep 2",
+"group": "stroke",
+"desc": [
+"Cortex, stroke zone 5, immunoprecipitated RNA, rep 2",
+"brain"
+]
+},
+"GSM8208379": {
+"title": "Cortex, stroke zone 5, immunoprecipitated RNA, rep 3",
+"group": "stroke",
+"desc": [
+"Cortex, stroke zone 5, immunoprecipitated RNA, rep 3",
+"brain"
+]
+},
+"GSM8208380": {
+"title": "Cortex, stroke zone 5, immunoprecipitated RNA, rep 4",
+"group": "stroke",
+"desc": [
+"Cortex, stroke zone 5, immunoprecipitated RNA, rep 4",
+"brain"
+]
+},
+"GSM8208381": {
+"title": "Cortex, stroke zone 5, immunoprecipitated RNA, rep 5",
+"group": "stroke",
+"desc": [
+"Cortex, stroke zone 5, immunoprecipitated RNA, rep 5",
+"brain"
+]
+},
+"GSM8208317": {
+"title": "Cortex, uninjured, immunoprecipitated RNA, rep 1",
+"group": "sham",
+"desc": [
+"Cortex, uninjured, immunoprecipitated RNA, rep 1",
+"brain"
+]
+},
+"GSM8208319": {
+"title": "Cortex, uninjured, immunoprecipitated RNA, rep 2",
+"group": "sham",
+"desc": [
+"Cortex, uninjured, immunoprecipitated RNA, rep 2",
+"brain"
+]
+},
+"GSM8208321": {
+"title": "Cortex, uninjured, immunoprecipitated RNA, rep 3",
+"group": "sham",
+"desc": [
+"Cortex, uninjured, immunoprecipitated RNA, rep 3",
+"brain"
+]
+},
+"GSM8208323": {
+"title": "Cortex, uninjured, immunoprecipitated RNA, rep 4",
+"group": "sham",
+"desc": [
+"Cortex, uninjured, immunoprecipitated RNA, rep 4",
+"brain"
+]
+},
+"GSM8208325": {
+"title": "Cortex, uninjured, immunoprecipitated RNA, rep 5",
+"group": "sham",
+"desc": [
+"Cortex, uninjured, immunoprecipitated RNA, rep 5",
+"brain"
+]
+}
+}
+},
+"GSE263986_p2": {
+"acc": "GSE263986",
+"note": "only non-standard supplementary files: check they hold per-sample values (not DE results only), else SRA reads",
+"stroke": [
+"GSM8208311",
+"GSM8208313",
+"GSM8208315",
+"GSM8208332",
+"GSM8208333",
+"GSM8208334",
+"GSM8208335",
+"GSM8208336",
+"GSM8208337",
+"GSM8208338",
+"GSM8208339",
+"GSM8208340",
+"GSM8208341",
+"GSM8208342",
+"GSM8208343",
+"GSM8208344",
+"GSM8208345",
+"GSM8208346",
+"GSM8208347",
+"GSM8208348",
+"GSM8208349",
+"GSM8208350",
+"GSM8208351",
+"GSM8208352",
+"GSM8208353",
+"GSM8208354",
+"GSM8208355",
+"GSM8208356"
+],
+"control": [
+"GSM8208301",
+"GSM8208303",
+"GSM8208305",
+"GSM8208307",
+"GSM8208309"
+],
+"files": {
+"GSE263986_ProcessedData.xlsx": [
+"L1_1",
+"L1_2",
+"L1_3",
+"L1_4",
+"L1_5",
+"L2_1",
+"L2_2",
+"L2_3",
+"L2_4",
+"L2_5",
+"L3_1",
+"L3_2",
+"L3_3",
+"L3_4",
+"L3_5",
+"L4_1",
+"L4_2",
+"L4_3",
+"L4_4",
+"L4_5",
+"L5_1",
+"L5_2",
+"L5_3",
+"L5_4",
+"L5_5",
+"Lb_1",
+"Lb_2",
+"Lb_3",
+"Lip_1",
+"Lip_2",
+"Lip_3",
+"LSb_1",
+"LSb_2",
+"LSb_3",
+"LSb_4",
+"LSb_5",
+"LSip_1",
+"LSip_2",
+"LSip_3",
+"LSip_4",
+"LSip_5",
+"M1_1",
+"M1_2",
+"M1_3",
+"M1_4",
+"M1_5",
+"M2_1",
+"M2_2",
+"M2_3",
+"M2_4",
+"M2_5",
+"M3_1",
+"M3_2",
+"M3_3",
+"M3_4",
+"M3_5",
+"M4_1",
+"M4_2",
+"M4_3",
+"M4_4"
+]
+},
+"gsm": {
+"GSM8208311": {
+"title": "White matter, stroke zones 1-3, immunoprecipitated RNA, rep 1",
+"group": "stroke",
+"desc": [
+"White matter, stroke zones 1-3, immunoprecipitated RNA, rep 1",
+"brain"
+]
+},
+"GSM8208313": {
+"title": "White matter, stroke zones 1-3, immunoprecipitated RNA, rep 2",
+"group": "stroke",
+"desc": [
+"White matter, stroke zones 1-3, immunoprecipitated RNA, rep 2",
+"brain"
+]
+},
+"GSM8208315": {
+"title": "White matter, stroke zones 1-3, immunoprecipitated RNA, rep 3",
+"group": "stroke",
+"desc": [
+"White matter, stroke zones 1-3, immunoprecipitated RNA, rep 3",
+"brain"
+]
+},
+"GSM8208332": {
+"title": "White matter, stroke zone 1, immunoprecipitated RNA, rep 1",
+"group": "stroke",
+"desc": [
+"White matter, stroke zone 1, immunoprecipitated RNA, rep 1",
+"brain"
+]
+},
+"GSM8208333": {
+"title": "White matter, stroke zone 1, immunoprecipitated RNA, rep 2",
+"group": "stroke",
+"desc": [
+"White matter, stroke zone 1, immunoprecipitated RNA, rep 2",
+"brain"
+]
+},
+"GSM8208334": {
+"title": "White matter, stroke zone 1, immunoprecipitated RNA, rep 3",
+"group": "stroke",
+"desc": [
+"White matter, stroke zone 1, immunoprecipitated RNA, rep 3",
+"brain"
+]
+},
+"GSM8208335": {
+"title": "White matter, stroke zone 1, immunoprecipitated RNA, rep 4",
+"group": "stroke",
+"desc": [
+"White matter, stroke zone 1, immunoprecipitated RNA, rep 4",
+"brain"
+]
+},
+"GSM8208336": {
+"title": "White matter, stroke zone 1, immunoprecipitated RNA, rep 5",
+"group": "stroke",
+"desc": [
+"White matter, stroke zone 1, immunoprecipitated RNA, rep 5",
+"brain"
+]
+},
+"GSM8208337": {
+"title": "White matter, stroke zone 2, immunoprecipitated RNA, rep 1",
+"group": "stroke",
+"desc": [
+"White matter, stroke zone 2, immunoprecipitated RNA, rep 1",
+"brain"
+]
+},
+"GSM8208338": {
+"title": "White matter, stroke zone 2, immunoprecipitated RNA, rep 2",
+"group": "stroke",
+"desc": [
+"White matter, stroke zone 2, immunoprecipitated RNA, rep 2",
+"brain"
+]
+},
+"GSM8208339": {
+"title": "White matter, stroke zone 2, immunoprecipitated RNA, rep 3",
+"group": "stroke",
+"desc": [
+"White matter, stroke zone 2, immunoprecipitated RNA, rep 3",
+"brain"
+]
+},
+"GSM8208340": {
+"title": "White matter, stroke zone 2, immunoprecipitated RNA, rep 4",
+"group": "stroke",
+"desc": [
+"White matter, stroke zone 2, immunoprecipitated RNA, rep 4",
+"brain"
+]
+},
+"GSM8208341": {
+"title": "White matter, stroke zone 2, immunoprecipitated RNA, rep 5",
+"group": "stroke",
+"desc": [
+"White matter, stroke zone 2, immunoprecipitated RNA, rep 5",
+"brain"
+]
+},
+"GSM8208342": {
+"title": "White matter, stroke zone 3, immunoprecipitated RNA, rep 1",
+"group": "stroke",
+"desc": [
+"White matter, stroke zone 3, immunoprecipitated RNA, rep 1",
+"brain"
+]
+},
+"GSM8208343": {
+"title": "White matter, stroke zone 3, immunoprecipitated RNA, rep 2",
+"group": "stroke",
+"desc": [
+"White matter, stroke zone 3, immunoprecipitated RNA, rep 2",
+"brain"
+]
+},
+"GSM8208344": {
+"title": "White matter, stroke zone 3, immunoprecipitated RNA, rep 3",
+"group": "stroke",
+"desc": [
+"White matter, stroke zone 3, immunoprecipitated RNA, rep 3",
+"brain"
+]
+},
+"GSM8208345": {
+"title": "White matter, stroke zone 3, immunoprecipitated RNA, rep 4",
+"group": "stroke",
+"desc": [
+"White matter, stroke zone 3, immunoprecipitated RNA, rep 4",
+"brain"
+]
+},
+"GSM8208346": {
+"title": "White matter, stroke zone 3, immunoprecipitated RNA, rep 5",
+"group": "stroke",
+"desc": [
+"White matter, stroke zone 3, immunoprecipitated RNA, rep 5",
+"brain"
+]
+},
+"GSM8208347": {
+"title": "White matter, stroke zone 4, immunoprecipitated RNA, rep 1",
+"group": "stroke",
+"desc": [
+"White matter, stroke zone 4, immunoprecipitated RNA, rep 1",
+"brain"
+]
+},
+"GSM8208348": {
+"title": "White matter, stroke zone 4, immunoprecipitated RNA, rep 2",
+"group": "stroke",
+"desc": [
+"White matter, stroke zone 4, immunoprecipitated RNA, rep 2",
+"brain"
+]
+},
+"GSM8208349": {
+"title": "White matter, stroke zone 4, immunoprecipitated RNA, rep 3",
+"group": "stroke",
+"desc": [
+"White matter, stroke zone 4, immunoprecipitated RNA, rep 3",
+"brain"
+]
+},
+"GSM8208350": {
+"title": "White matter, stroke zone 4, immunoprecipitated RNA, rep 4",
+"group": "stroke",
+"desc": [
+"White matter, stroke zone 4, immunoprecipitated RNA, rep 4",
+"brain"
+]
+},
+"GSM8208351": {
+"title": "White matter, stroke zone 4, immunoprecipitated RNA, rep 5",
+"group": "stroke",
+"desc": [
+"White matter, stroke zone 4, immunoprecipitated RNA, rep 5",
+"brain"
+]
+},
+"GSM8208352": {
+"title": "White matter, stroke zone 5, immunoprecipitated RNA, rep 1",
+"group": "stroke",
+"desc": [
+"White matter, stroke zone 5, immunoprecipitated RNA, rep 1",
+"brain"
+]
+},
+"GSM8208353": {
+"title": "White matter, stroke zone 5, immunoprecipitated RNA, rep 2",
+"group": "stroke",
+"desc": [
+"White matter, stroke zone 5, immunoprecipitated RNA, rep 2",
+"brain"
+]
+},
+"GSM8208354": {
+"title": "White matter, stroke zone 5, immunoprecipitated RNA, rep 3",
+"group": "stroke",
+"desc": [
+"White matter, stroke zone 5, immunoprecipitated RNA, rep 3",
+"brain"
+]
+},
+"GSM8208355": {
+"title": "White matter, stroke zone 5, immunoprecipitated RNA, rep 4",
+"group": "stroke",
+"desc": [
+"White matter, stroke zone 5, immunoprecipitated RNA, rep 4",
+"brain"
+]
+},
+"GSM8208356": {
+"title": "White matter, stroke zone 5, immunoprecipitated RNA, rep 5",
+"group": "stroke",
+"desc": [
+"White matter, stroke zone 5, immunoprecipitated RNA, rep 5",
+"brain"
+]
+},
+"GSM8208301": {
+"title": "White matter, uninjured, immunoprecipitated RNA, rep 1",
+"group": "sham",
+"desc": [
+"White matter, uninjured, immunoprecipitated RNA, rep 1",
+"brain"
+]
+},
+"GSM8208303": {
+"title": "White matter, uninjured, immunoprecipitated RNA, rep 2",
+"group": "sham",
+"desc": [
+"White matter, uninjured, immunoprecipitated RNA, rep 2",
+"brain"
+]
+},
+"GSM8208305": {
+"title": "White matter, uninjured, immunoprecipitated RNA, rep 3",
+"group": "sham",
+"desc": [
+"White matter, uninjured, immunoprecipitated RNA, rep 3",
+"brain"
+]
+},
+"GSM8208307": {
+"title": "White matter, uninjured, immunoprecipitated RNA, rep 4",
+"group": "sham",
+"desc": [
+"White matter, uninjured, immunoprecipitated RNA, rep 4",
+"brain"
+]
+},
+"GSM8208309": {
+"title": "White matter, uninjured, immunoprecipitated RNA, rep 5",
+"group": "sham",
+"desc": [
+"White matter, uninjured, immunoprecipitated RNA, rep 5",
+"brain"
+]
+}
+}
+},
+"GSE263986_p3": {
+"acc": "GSE263986",
+"note": "only non-standard supplementary files: check they hold per-sample values (not DE results only), else SRA reads",
+"stroke": [
+"GSM8208326",
+"GSM8208328",
+"GSM8208330"
+],
+"control": [
+"GSM8208316",
+"GSM8208318",
+"GSM8208320",
+"GSM8208322",
+"GSM8208324"
+],
+"files": {
+"GSE263986_ProcessedData.xlsx": [
+"L1_1",
+"L1_2",
+"L1_3",
+"L1_4",
+"L1_5",
+"L2_1",
+"L2_2",
+"L2_3",
+"L2_4",
+"L2_5",
+"L3_1",
+"L3_2",
+"L3_3",
+"L3_4",
+"L3_5",
+"L4_1",
+"L4_2",
+"L4_3",
+"L4_4",
+"L4_5",
+"L5_1",
+"L5_2",
+"L5_3",
+"L5_4",
+"L5_5",
+"Lb_1",
+"Lb_2",
+"Lb_3",
+"Lip_1",
+"Lip_2",
+"Lip_3",
+"LSb_1",
+"LSb_2",
+"LSb_3",
+"LSb_4",
+"LSb_5",
+"LSip_1",
+"LSip_2",
+"LSip_3",
+"LSip_4",
+"LSip_5",
+"M1_1",
+"M1_2",
+"M1_3",
+"M1_4",
+"M1_5",
+"M2_1",
+"M2_2",
+"M2_3",
+"M2_4",
+"M2_5",
+"M3_1",
+"M3_2",
+"M3_3",
+"M3_4",
+"M3_5",
+"M4_1",
+"M4_2",
+"M4_3",
+"M4_4"
+]
+},
+"gsm": {
+"GSM8208326": {
+"title": "Cortex, stroke zones 1-3, input RNA, rep 1",
+"group": "stroke",
+"desc": [
+"Cortex, stroke zones 1-3, input RNA, rep 1",
+"brain"
+]
+},
+"GSM8208328": {
+"title": "Cortex, stroke zones 1-3, input RNA, rep 2",
+"group": "stroke",
+"desc": [
+"Cortex, stroke zones 1-3, input RNA, rep 2",
+"brain"
+]
+},
+"GSM8208330": {
+"title": "Cortex, stroke zones 1-3, input RNA, rep 3",
+"group": "stroke",
+"desc": [
+"Cortex, stroke zones 1-3, input RNA, rep 3",
+"brain"
+]
+},
+"GSM8208316": {
+"title": "Cortex, uninjured, input RNA, rep 1",
+"group": "sham",
+"desc": [
+"Cortex, uninjured, input RNA, rep 1",
+"brain"
+]
+},
+"GSM8208318": {
+"title": "Cortex, uninjured, input RNA, rep 2",
+"group": "sham",
+"desc": [
+"Cortex, uninjured, input RNA, rep 2",
+"brain"
+]
+},
+"GSM8208320": {
+"title": "Cortex, uninjured, input RNA, rep 3",
+"group": "sham",
+"desc": [
+"Cortex, uninjured, input RNA, rep 3",
+"brain"
+]
+},
+"GSM8208322": {
+"title": "Cortex, uninjured, input RNA, rep 4",
+"group": "sham",
+"desc": [
+"Cortex, uninjured, input RNA, rep 4",
+"brain"
+]
+},
+"GSM8208324": {
+"title": "Cortex, uninjured, input RNA, rep 5",
+"group": "sham",
+"desc": [
+"Cortex, uninjured, input RNA, rep 5",
+"brain"
+]
+}
+}
+},
+"GSE263986_p4": {
+"acc": "GSE263986",
+"note": "only non-standard supplementary files: check they hold per-sample values (not DE results only), else SRA reads",
+"stroke": [
+"GSM8208310",
+"GSM8208312",
+"GSM8208314"
+],
+"control": [
+"GSM8208300",
+"GSM8208302",
+"GSM8208304",
+"GSM8208306",
+"GSM8208308"
+],
+"files": {
+"GSE263986_ProcessedData.xlsx": [
+"L1_1",
+"L1_2",
+"L1_3",
+"L1_4",
+"L1_5",
+"L2_1",
+"L2_2",
+"L2_3",
+"L2_4",
+"L2_5",
+"L3_1",
+"L3_2",
+"L3_3",
+"L3_4",
+"L3_5",
+"L4_1",
+"L4_2",
+"L4_3",
+"L4_4",
+"L4_5",
+"L5_1",
+"L5_2",
+"L5_3",
+"L5_4",
+"L5_5",
+"Lb_1",
+"Lb_2",
+"Lb_3",
+"Lip_1",
+"Lip_2",
+"Lip_3",
+"LSb_1",
+"LSb_2",
+"LSb_3",
+"LSb_4",
+"LSb_5",
+"LSip_1",
+"LSip_2",
+"LSip_3",
+"LSip_4",
+"LSip_5",
+"M1_1",
+"M1_2",
+"M1_3",
+"M1_4",
+"M1_5",
+"M2_1",
+"M2_2",
+"M2_3",
+"M2_4",
+"M2_5",
+"M3_1",
+"M3_2",
+"M3_3",
+"M3_4",
+"M3_5",
+"M4_1",
+"M4_2",
+"M4_3",
+"M4_4"
+]
+},
+"gsm": {
+"GSM8208310": {
+"title": "White matter, stroke zones 1-3, input RNA, rep 1",
+"group": "stroke",
+"desc": [
+"White matter, stroke zones 1-3, input RNA, rep 1",
+"brain"
+]
+},
+"GSM8208312": {
+"title": "White matter, stroke zones 1-3, input RNA, rep 2",
+"group": "stroke",
+"desc": [
+"White matter, stroke zones 1-3, input RNA, rep 2",
+"brain"
+]
+},
+"GSM8208314": {
+"title": "White matter, stroke zones 1-3, input RNA, rep 3",
+"group": "stroke",
+"desc": [
+"White matter, stroke zones 1-3, input RNA, rep 3",
+"brain"
+]
+},
+"GSM8208300": {
+"title": "White matter, uninjured, input RNA, rep 1",
+"group": "sham",
+"desc": [
+"White matter, uninjured, input RNA, rep 1",
+"brain"
+]
+},
+"GSM8208302": {
+"title": "White matter, uninjured, input RNA, rep 2",
+"group": "sham",
+"desc": [
+"White matter, uninjured, input RNA, rep 2",
+"brain"
+]
+},
+"GSM8208304": {
+"title": "White matter, uninjured, input RNA, rep 3",
+"group": "sham",
+"desc": [
+"White matter, uninjured, input RNA, rep 3",
+"brain"
+]
+},
+"GSM8208306": {
+"title": "White matter, uninjured, input RNA, rep 4",
+"group": "sham",
+"desc": [
+"White matter, uninjured, input RNA, rep 4",
+"brain"
+]
+},
+"GSM8208308": {
+"title": "White matter, uninjured, input RNA, rep 5",
+"group": "sham",
+"desc": [
+"White matter, uninjured, input RNA, rep 5",
+"brain"
+]
+}
+}
+},
+"GSE265949_p1": {
+"acc": "GSE265949",
+"note": "processed counts",
+"stroke": [
+"GSM8232452",
+"GSM8232453",
+"GSM8232454",
+"GSM8232455"
+],
+"control": [
+"GSM8232456",
+"GSM8232457",
+"GSM8232458",
+"GSM8232459"
+],
+"files": {
+"GSE265949_raw_counts.tsv.gz": [
+"KOMCAO1",
+"KOMCAO2",
+"KOMCAO3",
+"KOMCAO4",
+"KOSham1",
+"KOSham2",
+"KOSham3",
+"KOSham4",
+"WTMCAO1",
+"WTMCAO2",
+"WTMCAO3",
+"WTMCAO4",
+"WTSham1",
+"WTSham2",
+"WTSham3",
+"WTSham4"
+]
+},
+"gsm": {
+"GSM8232452": {
+"title": "brain, Mouse brain endothelial cells, CTRL, MCAo, replicate 1",
+"group": "stroke",
+"desc": [
+"brain"
+]
+},
+"GSM8232453": {
+"title": "brain, Mouse brain endothelial cells, CTRL, MCAo, replicate 2",
+"group": "stroke",
+"desc": [
+"brain"
+]
+},
+"GSM8232454": {
+"title": "brain, Mouse brain endothelial cells, CTRL, MCAo, replicate 3",
+"group": "stroke",
+"desc": [
+"brain"
+]
+},
+"GSM8232455": {
+"title": "brain, Mouse brain endothelial cells, CTRL, MCAo, replicate 4",
+"group": "stroke",
+"desc": [
+"brain"
+]
+},
+"GSM8232456": {
+"title": "brain, Mouse brain endothelial cells, CTRL, Sham, replicate 1",
+"group": "sham",
+"desc": [
+"brain"
+]
+},
+"GSM8232457": {
+"title": "brain, Mouse brain endothelial cells, CTRL, Sham, replicate 2",
+"group": "sham",
+"desc": [
+"brain"
+]
+},
+"GSM8232458": {
+"title": "brain, Mouse brain endothelial cells, CTRL, Sham, replicate 3",
+"group": "sham",
+"desc": [
+"brain"
+]
+},
+"GSM8232459": {
+"title": "brain, Mouse brain endothelial cells, CTRL, Sham, replicate 4",
+"group": "sham",
+"desc": [
+"brain"
+]
+}
+}
+},
+"GSE268505_p1": {
+"acc": "GSE268505",
+"note": "processed table, normalised values only (no counts)",
+"stroke": [
+"GSM8292114",
+"GSM8292115",
+"GSM8292116"
+],
+"control": [
+"GSM8292111",
+"GSM8292112",
+"GSM8292113"
+],
+"files": {
+"GSE268505_All.fpkm.anno.xlsx": [
+"S1",
+"S2",
+"S3",
+"tMCAO-1",
+"tMCAO-2",
+"tMCAO-3"
+],
+"GSE268505_SVStMCAO.All.fpkm.anno.xls.gz": [
+"<unreadable>"
+]
+},
+"gsm": {
+"GSM8292114": {
+"title": "S4",
+"group": "stroke",
+"desc": [
+"Brain"
+]
+},
+"GSM8292115": {
+"title": "S5",
+"group": "stroke",
+"desc": [
+"Brain"
+]
+},
+"GSM8292116": {
+"title": "S6",
+"group": "stroke",
+"desc": [
+"Brain"
+]
+},
+"GSM8292111": {
+"title": "S1",
+"group": "sham",
+"desc": [
+"Brain"
+]
+},
+"GSM8292112": {
+"title": "S2",
+"group": "sham",
+"desc": [
+"Brain"
+]
+},
+"GSM8292113": {
+"title": "S3",
+"group": "sham",
+"desc": [
+"Brain"
+]
+}
+}
+},
+"GSE269173_p1": {
+"acc": "GSE269173",
+"note": "only non-standard supplementary files: check they hold per-sample values (not DE results only), else SRA reads",
+"stroke": [
+"GSM8307464",
+"GSM8307465",
+"GSM8307466"
+],
+"control": [
+"GSM8307461",
+"GSM8307462",
+"GSM8307463"
+],
+"files": {
+"GSE269173_raw.txt.gz": [
+"0",
+"0.1",
+"0.2",
+"0.3",
+"0.4",
+"0.5",
+"0.6",
+"0.7",
+"0.8",
+"0.9",
+"0.10",
+"0.11"
+]
+},
+"gsm": {
+"GSM8307464": {
+"title": "brain, tMCAO, rep1",
+"group": "stroke",
+"desc": [
+"ONT_BMK210615-AK695-01O0004",
+"M-1",
+"brain"
+]
+},
+"GSM8307465": {
+"title": "brain, tMCAO, rep2",
+"group": "stroke",
+"desc": [
+"ONT_BMK210615-AK695-01O0005",
+"M-2",
+"brain"
+]
+},
+"GSM8307466": {
+"title": "brain, tMCAO, rep3",
+"group": "stroke",
+"desc": [
+"ONT_BMK210615-AK695-01O0006",
+"M-3",
+"brain"
+]
+},
+"GSM8307461": {
+"title": "brain, sham, rep1",
+"group": "sham",
+"desc": [
+"ONT_BMK210615-AK695-01O0001",
+"S-1",
+"brain"
+]
+},
+"GSM8307462": {
+"title": "brain, sham, rep2",
+"group": "sham",
+"desc": [
+"ONT_BMK210615-AK695-01O0002",
+"S-2",
+"brain"
+]
+},
+"GSM8307463": {
+"title": "brain, sham, rep3",
+"group": "sham",
+"desc": [
+"ONT_BMK210615-AK695-01O0003",
+"S-3",
+"brain"
+]
+}
+}
+},
+"GSE270958_p1": {
+"acc": "GSE270958",
+"note": "only non-standard supplementary files: check they hold per-sample values (not DE results only), else SRA reads",
+"stroke": [
+"GSM8366278",
+"GSM8366279",
+"GSM8366280"
+],
+"control": [
+"GSM8366275",
+"GSM8366276",
+"GSM8366277"
+],
+"files": {
+"GSE270958_gene_exp_significant_with_symbol_GO_KEGG_Cu9S8_vs_Control.xls.gz": [
+"<unreadable>"
+],
+"GSE270958_gene_exp_significant_with_symbol_GO_KEGG_Cu9S8_vs_MCAO.xls.gz": [
+"<unreadable>"
+],
+"GSE270958_gene_exp_significant_with_symbol_GO_KEGG_MCAO_vs_Control.xls.gz": [
+"<unreadable>"
+]
+},
+"gsm": {
+"GSM8366278": {
+"title": "Sample-MCAO-4",
+"group": "stroke",
+"desc": [
+"Brain"
+]
+},
+"GSM8366279": {
+"title": "Sample-MCAO-5",
+"group": "stroke",
+"desc": [
+"Brain"
+]
+},
+"GSM8366280": {
+"title": "Sample-MCAO-6",
+"group": "stroke",
+"desc": [
+"Brain"
+]
+},
+"GSM8366275": {
+"title": "Sample-C57-1",
+"group": "naive_control",
+"desc": [
+"Brain"
+]
+},
+"GSM8366276": {
+"title": "Sample-C57-2",
+"group": "naive_control",
+"desc": [
+"Brain"
+]
+},
+"GSM8366277": {
+"title": "Sample-C57-3",
+"group": "naive_control",
+"desc": [
+"Brain"
+]
+}
+}
+},
+"GSE275939_p1": {
+"acc": "GSE275939",
+"note": "only non-standard supplementary files: check they hold per-sample values (not DE results only), else SRA reads",
+"stroke": [
+"GSM8488402",
+"GSM8488403"
+],
+"control": [
+"GSM8488406",
+"GSM8488407"
+],
+"files": {
+"GSE275939_genes.tsv.gz": [
+"<unreadable>"
+],
+"GSE275939_metadata.tsv.gz": [
+"nCount_RNA",
+"nFeature_RNA",
+"percent.mt",
+"log10_total_counts",
+"outlier",
+"S.Score",
+"G2M.Score",
+"CC.difference",
+"nCount_SCT",
+"nFeature_SCT",
+"SCT_snn_res.0.8",
+"seurat_clusters",
+"default_cluster"
+]
+},
+"gsm": {
+"GSM8488402": {
+"title": "S1d, Library 1",
+"group": "stroke",
+"desc": [
+"mCEL-Seq2",
+"svz_mat.mtx",
+"barcodes.tsv"
+]
+},
+"GSM8488403": {
+"title": "S1d, Library 2",
+"group": "stroke",
+"desc": [
+"mCEL-Seq2",
+"svz_mat.mtx",
+"barcodes.tsv"
+]
+},
+"GSM8488406": {
+"title": "SCtrl, Library 1",
+"group": "naive_control",
+"desc": [
+"mCEL-Seq2",
+"svz_mat.mtx",
+"barcodes.tsv"
+]
+},
+"GSM8488407": {
+"title": "SCtrl, Library 2",
+"group": "naive_control",
+"desc": [
+"mCEL-Seq2",
+"svz_mat.mtx",
+"barcodes.tsv"
+]
+}
+}
+},
+"GSE275939_p2": {
+"acc": "GSE275939",
+"note": "only non-standard supplementary files: check they hold per-sample values (not DE results only), else SRA reads",
+"stroke": [
+"GSM8488404",
+"GSM8488405"
+],
+"control": [
+"GSM8488406",
+"GSM8488407"
+],
+"files": {
+"GSE275939_genes.tsv.gz": [
+"<unreadable>"
+],
+"GSE275939_metadata.tsv.gz": [
+"nCount_RNA",
+"nFeature_RNA",
+"percent.mt",
+"log10_total_counts",
+"outlier",
+"S.Score",
+"G2M.Score",
+"CC.difference",
+"nCount_SCT",
+"nFeature_SCT",
+"SCT_snn_res.0.8",
+"seurat_clusters",
+"default_cluster"
+]
+},
+"gsm": {
+"GSM8488404": {
+"title": "S7d, Library 1",
+"group": "stroke",
+"desc": [
+"mCEL-Seq2",
+"svz_mat.mtx",
+"barcodes.tsv"
+]
+},
+"GSM8488405": {
+"title": "S7d, Library 2",
+"group": "stroke",
+"desc": [
+"mCEL-Seq2",
+"svz_mat.mtx",
+"barcodes.tsv"
+]
+},
+"GSM8488406": {
+"title": "SCtrl, Library 1",
+"group": "naive_control",
+"desc": [
+"mCEL-Seq2",
+"svz_mat.mtx",
+"barcodes.tsv"
+]
+},
+"GSM8488407": {
+"title": "SCtrl, Library 2",
+"group": "naive_control",
+"desc": [
+"mCEL-Seq2",
+"svz_mat.mtx",
+"barcodes.tsv"
+]
+}
+}
+},
+"GSE283465_p1": {
+"acc": "GSE283465",
+"note": "only non-standard supplementary files: check they hold per-sample values (not DE results only), else SRA reads",
+"stroke": [
+"GSM8662927",
+"GSM8662928",
+"GSM8662929"
+],
+"control": [
+"GSM8662933",
+"GSM8662934",
+"GSM8662935"
+],
+"files": {
+"GSE283465_Brain_voomWithDreamWeights-normalised.txt.gz": [
+"CA2",
+"CA3",
+"4z1",
+"4z2",
+"4z3",
+"4c1",
+"4c2",
+"4c3",
+"4p1",
+"4p2",
+"4p3"
+],
+"GSE283465_Syn_voomWithDreamWeights-normalised.txt.gz": [
+"CA2",
+"CA3",
+"4z1",
+"4z2",
+"4z3",
+"4c1",
+"4c2",
+"4c3",
+"4p1",
+"4p2",
+"4p3"
+]
+},
+"gsm": {
+"GSM8662927": {
+"title": "Brain tissue, 4c, rep1",
+"group": "stroke",
+"desc": [
+"Library name: brain_4c1",
+"CA1, CA2, CA3, 4z1, 4z2, 4z3, 4c1, 4c2, 4c3, 4p1, 4p2, 4p3, gene",
+"Brain_voomWithDreamWeights-normalised.txt"
+]
+},
+"GSM8662928": {
+"title": "Brain tissue, 4c, rep2",
+"group": "stroke",
+"desc": [
+"Library name: brain_4c2",
+"CA1, CA2, CA3, 4z1, 4z2, 4z3, 4c1, 4c2, 4c3, 4p1, 4p2, 4p3, gene",
+"Brain_voomWithDreamWeights-normalised.txt"
+]
+},
+"GSM8662929": {
+"title": "Brain tissue, 4c, rep3",
+"group": "stroke",
+"desc": [
+"Library name: brain_4c3",
+"CA1, CA2, CA3, 4z1, 4z2, 4z3, 4c1, 4c2, 4c3, 4p1, 4p2, 4p3, gene",
+"Brain_voomWithDreamWeights-normalised.txt"
+]
+},
+"GSM8662933": {
+"title": "Brain tissue, CA, rep1",
+"group": "sham",
+"desc": [
+"Library name: brain_CA1",
+"CA1, CA2, CA3, 4z1, 4z2, 4z3, 4c1, 4c2, 4c3, 4p1, 4p2, 4p3, gene",
+"Brain_voomWithDreamWeights-normalised.txt"
+]
+},
+"GSM8662934": {
+"title": "Brain tissue, CA, rep2",
+"group": "sham",
+"desc": [
+"Library name: brain_CA2",
+"CA1, CA2, CA3, 4z1, 4z2, 4z3, 4c1, 4c2, 4c3, 4p1, 4p2, 4p3, gene",
+"Brain_voomWithDreamWeights-normalised.txt"
+]
+},
+"GSM8662935": {
+"title": "Brain tissue, CA, rep3",
+"group": "sham",
+"desc": [
+"Library name: brain_CA3",
+"CA1, CA2, CA3, 4z1, 4z2, 4z3, 4c1, 4c2, 4c3, 4p1, 4p2, 4p3, gene",
+"Brain_voomWithDreamWeights-normalised.txt"
+]
+}
+}
+},
+"GSE283465_p2": {
+"acc": "GSE283465",
+"note": "only non-standard supplementary files: check they hold per-sample values (not DE results only), else SRA reads",
+"stroke": [
+"GSM8662930",
+"GSM8662931",
+"GSM8662932"
+],
+"control": [
+"GSM8662933",
+"GSM8662934",
+"GSM8662935"
+],
+"files": {
+"GSE283465_Brain_voomWithDreamWeights-normalised.txt.gz": [
+"CA2",
+"CA3",
+"4z1",
+"4z2",
+"4z3",
+"4c1",
+"4c2",
+"4c3",
+"4p1",
+"4p2",
+"4p3"
+],
+"GSE283465_Syn_voomWithDreamWeights-normalised.txt.gz": [
+"CA2",
+"CA3",
+"4z1",
+"4z2",
+"4z3",
+"4c1",
+"4c2",
+"4c3",
+"4p1",
+"4p2",
+"4p3"
+]
+},
+"gsm": {
+"GSM8662930": {
+"title": "Brain tissue, 4p, rep1",
+"group": "stroke",
+"desc": [
+"Library name: brain_4p1",
+"CA1, CA2, CA3, 4z1, 4z2, 4z3, 4c1, 4c2, 4c3, 4p1, 4p2, 4p3, gene",
+"Brain_voomWithDreamWeights-normalised.txt"
+]
+},
+"GSM8662931": {
+"title": "Brain tissue, 4p, rep2",
+"group": "stroke",
+"desc": [
+"Library name: brain_4p2",
+"CA1, CA2, CA3, 4z1, 4z2, 4z3, 4c1, 4c2, 4c3, 4p1, 4p2, 4p3, gene",
+"Brain_voomWithDreamWeights-normalised.txt"
+]
+},
+"GSM8662932": {
+"title": "Brain tissue, 4p, rep3",
+"group": "stroke",
+"desc": [
+"Library name: brain_4p3",
+"CA1, CA2, CA3, 4z1, 4z2, 4z3, 4c1, 4c2, 4c3, 4p1, 4p2, 4p3, gene",
+"Brain_voomWithDreamWeights-normalised.txt"
+]
+},
+"GSM8662933": {
+"title": "Brain tissue, CA, rep1",
+"group": "sham",
+"desc": [
+"Library name: brain_CA1",
+"CA1, CA2, CA3, 4z1, 4z2, 4z3, 4c1, 4c2, 4c3, 4p1, 4p2, 4p3, gene",
+"Brain_voomWithDreamWeights-normalised.txt"
+]
+},
+"GSM8662934": {
+"title": "Brain tissue, CA, rep2",
+"group": "sham",
+"desc": [
+"Library name: brain_CA2",
+"CA1, CA2, CA3, 4z1, 4z2, 4z3, 4c1, 4c2, 4c3, 4p1, 4p2, 4p3, gene",
+"Brain_voomWithDreamWeights-normalised.txt"
+]
+},
+"GSM8662935": {
+"title": "Brain tissue, CA, rep3",
+"group": "sham",
+"desc": [
+"Library name: brain_CA3",
+"CA1, CA2, CA3, 4z1, 4z2, 4z3, 4c1, 4c2, 4c3, 4p1, 4p2, 4p3, gene",
+"Brain_voomWithDreamWeights-normalised.txt"
+]
+}
+}
+},
+"GSE287142_p1": {
+"acc": "GSE287142",
+"note": "processed counts",
+"stroke": [
+"GSM8739605",
+"GSM8739606",
+"GSM8739607"
+],
+"control": [
+"GSM8739593",
+"GSM8739594",
+"GSM8739595",
+"GSM8739599",
+"GSM8739600",
+"GSM8739601"
+],
+"files": {
+"GSE287142_rawcount.csv.gz": [
+"YV1",
+"YV2",
+"YV3",
+"YB1",
+"YB2",
+"YB3",
+"AV1",
+"AV2",
+"AV3",
+"AB1",
+"AB2",
+"AB3",
+"StrAV1",
+"StrAV2",
+"StrAV3",
+"StrAB1",
+"StrAB2",
+"StrAB3"
+]
+},
+"gsm": {
+"GSM8739605": {
+"title": "MF, aged, stroked, vehicle, biol rep 1",
+"group": "stroke",
+"desc": [
+"Library name: S13",
+"brain"
+]
+},
+"GSM8739606": {
+"title": "MF, aged, stroked, vehicle, biol rep 2",
+"group": "stroke",
+"desc": [
+"Library name: S14",
+"brain"
+]
+},
+"GSM8739607": {
+"title": "MF, aged, stroked, vehicle, biol rep 3",
+"group": "stroke",
+"desc": [
+"Library name: S15",
+"brain"
+]
+},
+"GSM8739593": {
+"title": "MF, young, vehicle, biol rep 1",
+"group": "naive_control",
+"desc": [
+"Library name: S1",
+"brain"
+]
+},
+"GSM8739594": {
+"title": "MF, young, vehicle, biol rep 2",
+"group": "naive_control",
+"desc": [
+"Library name: S2",
+"brain"
+]
+},
+"GSM8739595": {
+"title": "MF, young, vehicle, biol rep 3",
+"group": "naive_control",
+"desc": [
+"Library name: S3",
+"brain"
+]
+},
+"GSM8739599": {
+"title": "MF, aged, vehicle, biol rep 1",
+"group": "naive_control",
+"desc": [
+"Library name: S7",
+"brain"
+]
+},
+"GSM8739600": {
+"title": "MF, aged, vehicle, biol rep 2",
+"group": "naive_control",
+"desc": [
+"Library name: S8",
+"brain"
+]
+},
+"GSM8739601": {
+"title": "MF, aged, vehicle, biol rep 3",
+"group": "naive_control",
+"desc": [
+"Library name: S9",
+"brain"
+]
+}
+}
+},
+"GSE294912_p1": {
+"acc": "GSE294912",
+"note": "processed table only",
+"stroke": [
+"GSM8929203",
+"GSM8929205",
+"GSM8929207",
+"GSM8929209"
+],
+"control": [
+"GSM8929204",
+"GSM8929206",
+"GSM8929208",
+"GSM8929210"
+],
+"files": {
+"GSE294912_Stroke_CAMs_counts_GEO.txt.gz": [
+"S593_02_A2_contra_S26_R1_001.fastq.gz",
+"S593_03_A3_ipsi_S27_R1_001.fastq.gz",
+"S593_04_A3_contra_S28_R1_001.fastq.gz",
+"S593_05_A4_ipsi_S29_R1_001.fastq.gz",
+"S593_06_A4_contra_S30_R1_001.fastq.gz",
+"S593_07_B1_ipsi_S31_R1_001.fastq.gz",
+"S593_08_B1_contra_S32_R1_001.fastq.gz",
+"S593_09_C2_ipsi_S33_R1_001.fastq.gz",
+"S593_10_C2_contra_S34_R1_001.fastq.gz",
+"S593_11_C3_ipsi_S35_R1_001.fastq.gz",
+"S593_12_C3_contra_S36_R1_001.fastq.gz",
+"S593_13_C4_ipsi_S37_R1_001.fastq.gz",
+"S593_14_C4_contra_S38_R1_001.fastq.gz",
+"S593_15_D1_ipsi_S39_R1_001.fastq.gz",
+"S593_16_D1_contra_S40_R1_001.fastq.gz"
+],
+"GSE294912_Stroke_Milieu_counts_GEO.txt.gz": [
+"S593_18_A2_C_S2_R1_001.fastq.gz",
+"S593_19_A3_C_S3_R1_001.fastq.gz",
+"S593_20_A3_I_S4_R1_001.fastq.gz",
+"S593_21_A4_I_S5_R1_001.fastq.gz",
+"S593_22_A4_C_S6_R1_001.fastq.gz",
+"S593_23_B1_I_S7_R1_001.fastq.gz",
+"S593_24_B1_C_S8_R1_001.fastq.gz",
+"S593_25_C2_I_S9_R1_001.fastq.gz",
+"S593_26_C2_C_S10_R1_001.fastq.gz",
+"S593_27_C3_I_S11_R1_001.fastq.gz",
+"S593_28_C3_C_S12_R1_001.fastq.gz",
+"S593_29_C4_I_S13_R1_001.fastq.gz",
+"S593_30_C4_C_S14_R1_001.fastq.gz",
+"S593_31_D1_I_S15_R1_001.fastq.gz",
+"S593_32_D1_C_S16_R1_001.fastq.gz"
+]
+},
+"gsm": {
+"GSM8929203": {
+"title": "A2_ipsi_tissue",
+"group": "stroke",
+"desc": [
+"Library name: S593_17_A2_I_S1_R1_001.fastq.gz",
+"-",
+"Brain"
+]
+},
+"GSM8929205": {
+"title": "A3_ipsi_tissue",
+"group": "stroke",
+"desc": [
+"Library name: S593_19_A3_I_S3_R1_001.fastq.gz",
+"-",
+"Brain"
+]
+},
+"GSM8929207": {
+"title": "A4_ipsi_tissue",
+"group": "stroke",
+"desc": [
+"Library name: S593_21_A4_I_S5_R1_001.fastq.gz",
+"-",
+"Brain"
+]
+},
+"GSM8929209": {
+"title": "B1_ipsi_tissue",
+"group": "stroke",
+"desc": [
+"Library name: S593_23_B1_I_S7_R1_001.fastq.gz",
+"-",
+"Brain"
+]
+},
+"GSM8929204": {
+"title": "A2_contra_tissue",
+"group": "stroke",
+"desc": [
+"Library name: S593_18_A2_C_S2_R1_001.fastq.gz",
+"-",
+"Brain"
+]
+},
+"GSM8929206": {
+"title": "A3_contra_tissue",
+"group": "stroke",
+"desc": [
+"Library name: S593_20_A3_C_S4_R1_001.fastq.gz",
+"-",
+"Brain"
+]
+},
+"GSM8929208": {
+"title": "A4_contra_tissue",
+"group": "stroke",
+"desc": [
+"Library name: S593_22_A4_C_S6_R1_001.fastq.gz",
+"-",
+"Brain"
+]
+},
+"GSM8929210": {
+"title": "B1_contra_tissue",
+"group": "stroke",
+"desc": [
+"Library name: S593_24_B1_C_S8_R1_001.fastq.gz",
+"-",
+"Brain"
+]
+}
+}
+},
+"GSE294912_p2": {
+"acc": "GSE294912",
+"note": "processed table only",
+"stroke": [
+"GSM8929187",
+"GSM8929189",
+"GSM8929191",
+"GSM8929193"
+],
+"control": [
+"GSM8929188",
+"GSM8929190",
+"GSM8929192",
+"GSM8929194"
+],
+"files": {
+"GSE294912_Stroke_CAMs_counts_GEO.txt.gz": [
+"S593_02_A2_contra_S26_R1_001.fastq.gz",
+"S593_03_A3_ipsi_S27_R1_001.fastq.gz",
+"S593_04_A3_contra_S28_R1_001.fastq.gz",
+"S593_05_A4_ipsi_S29_R1_001.fastq.gz",
+"S593_06_A4_contra_S30_R1_001.fastq.gz",
+"S593_07_B1_ipsi_S31_R1_001.fastq.gz",
+"S593_08_B1_contra_S32_R1_001.fastq.gz",
+"S593_09_C2_ipsi_S33_R1_001.fastq.gz",
+"S593_10_C2_contra_S34_R1_001.fastq.gz",
+"S593_11_C3_ipsi_S35_R1_001.fastq.gz",
+"S593_12_C3_contra_S36_R1_001.fastq.gz",
+"S593_13_C4_ipsi_S37_R1_001.fastq.gz",
+"S593_14_C4_contra_S38_R1_001.fastq.gz",
+"S593_15_D1_ipsi_S39_R1_001.fastq.gz",
+"S593_16_D1_contra_S40_R1_001.fastq.gz"
+],
+"GSE294912_Stroke_Milieu_counts_GEO.txt.gz": [
+"S593_18_A2_C_S2_R1_001.fastq.gz",
+"S593_19_A3_C_S3_R1_001.fastq.gz",
+"S593_20_A3_I_S4_R1_001.fastq.gz",
+"S593_21_A4_I_S5_R1_001.fastq.gz",
+"S593_22_A4_C_S6_R1_001.fastq.gz",
+"S593_23_B1_I_S7_R1_001.fastq.gz",
+"S593_24_B1_C_S8_R1_001.fastq.gz",
+"S593_25_C2_I_S9_R1_001.fastq.gz",
+"S593_26_C2_C_S10_R1_001.fastq.gz",
+"S593_27_C3_I_S11_R1_001.fastq.gz",
+"S593_28_C3_C_S12_R1_001.fastq.gz",
+"S593_29_C4_I_S13_R1_001.fastq.gz",
+"S593_30_C4_C_S14_R1_001.fastq.gz",
+"S593_31_D1_I_S15_R1_001.fastq.gz",
+"S593_32_D1_C_S16_R1_001.fastq.gz"
+]
+},
+"gsm": {
+"GSM8929187": {
+"title": "A2_ipsi_CAM",
+"group": "stroke",
+"desc": [
+"Library name: S593_01_A2_ipsi_S25_R1_001.fastq.gz",
+"-",
+"Brain devoid of choroid plexus"
+]
+},
+"GSM8929189": {
+"title": "A3_ipsi_CAM",
+"group": "stroke",
+"desc": [
+"Library name: S593_03_A3_ipsi_S27_R1_001.fastq.gz",
+"RNA degraded",
+"Brain devoid of choroid plexus"
+]
+},
+"GSM8929191": {
+"title": "A4_ipsi_CAM",
+"group": "stroke",
+"desc": [
+"Library name: S593_05_A4_ipsi_S29_R1_001.fastq.gz",
+"-",
+"Brain devoid of choroid plexus"
+]
+},
+"GSM8929193": {
+"title": "B1_ipsi_CAM",
+"group": "stroke",
+"desc": [
+"Library name: S593_07_B1_ipsi_S31_R1_001.fastq.gz",
+"-",
+"Brain devoid of choroid plexus"
+]
+},
+"GSM8929188": {
+"title": "A2_contra_CAM",
+"group": "stroke",
+"desc": [
+"Library name: S593_02_A2_contra_S26_R1_001.fastq.gz",
+"-",
+"Brain devoid of choroid plexus"
+]
+},
+"GSM8929190": {
+"title": "A3_contra_CAM",
+"group": "stroke",
+"desc": [
+"Library name: S593_04_A3_contra_S28_R1_001.fastq.gz",
+"-",
+"Brain devoid of choroid plexus"
+]
+},
+"GSM8929192": {
+"title": "A4_contra_CAM",
+"group": "stroke",
+"desc": [
+"Library name: S593_06_A4_contra_S30_R1_001.fastq.gz",
+"-",
+"Brain devoid of choroid plexus"
+]
+},
+"GSM8929194": {
+"title": "B1_contra_CAM",
+"group": "stroke",
+"desc": [
+"Library name: S593_08_B1_contra_S32_R1_001.fastq.gz",
+"-",
+"Brain devoid of choroid plexus"
+]
+}
+}
+},
+"GSE297583_p1": {
+"acc": "GSE297583",
+"note": "processed table, normalised values only (no counts)",
+"stroke": [
+"GSM8995147",
+"GSM8995148",
+"GSM8995149",
+"GSM8995150",
+"GSM8995151",
+"GSM8995152",
+"GSM8995153",
+"GSM8995154",
+"GSM8995155"
+],
+"control": [
+"GSM8995144",
+"GSM8995145",
+"GSM8995146"
+],
+"files": {
+"GSE297583_brain_gene_fpkm_all_samples.xls.gz": [
+"<unreadable>"
+],
+"GSE297583_lung_gene_fpkm_all_samples.xls.gz": [
+"<unreadable>"
+]
+},
+"gsm": {
+"GSM8995147": {
+"title": "brain_MCAO_2h_Rep_1",
+"group": "stroke",
+"desc": [
+"Library name: Sample 4",
+"Column name in brain_gene_fpkm_all_samples.xls: M_2h_1",
+"brain"
+]
+},
+"GSM8995148": {
+"title": "brain_MCAO_2h_Rep_2",
+"group": "stroke",
+"desc": [
+"Library name: Sample 5",
+"Column name in brain_gene_fpkm_all_samples.xls: M_2h_2",
+"brain"
+]
+},
+"GSM8995149": {
+"title": "brain_MCAO_2h_Rep_3",
+"group": "stroke",
+"desc": [
+"Library name: Sample 6",
+"Column name in brain_gene_fpkm_all_samples.xls: M_2h_3",
+"brain"
+]
+},
+"GSM8995150": {
+"title": "brain_MCAO/R_12h_Rep_1",
+"group": "stroke",
+"desc": [
+"Library name: Sample 7",
+"Column name in brain_gene_fpkm_all_samples.xls: MR_12h_1",
+"brain"
+]
+},
+"GSM8995151": {
+"title": "brain_MCAO/R_12h_Rep_2",
+"group": "stroke",
+"desc": [
+"Library name: Sample 8",
+"Column name in brain_gene_fpkm_all_samples.xls: MR_12h_2",
+"brain"
+]
+},
+"GSM8995152": {
+"title": "brain_MCAO/R_12h_Rep_3",
+"group": "stroke",
+"desc": [
+"Library name: Sample 9",
+"Column name in brain_gene_fpkm_all_samples.xls: MR_12h_3",
+"brain"
+]
+},
+"GSM8995153": {
+"title": "brain_MCAO/R_1d_Rep_1",
+"group": "stroke",
+"desc": [
+"Library name: Sample 10",
+"Column name in brain_gene_fpkm_all_samples.xls: MR_1d_1",
+"brain"
+]
+},
+"GSM8995154": {
+"title": "brain_MCAO/R_1d_Rep_2",
+"group": "stroke",
+"desc": [
+"Library name: Sample 11",
+"Column name in brain_gene_fpkm_all_samples.xls: MR_1d_2",
+"brain"
+]
+},
+"GSM8995155": {
+"title": "brain_MCAO/R_1d_Rep_3",
+"group": "stroke",
+"desc": [
+"Library name: Sample 12",
+"Column name in brain_gene_fpkm_all_samples.xls: MR_1d_3",
+"brain"
+]
+},
+"GSM8995144": {
+"title": "brain_sham_0h_Rep_1",
+"group": "sham",
+"desc": [
+"Library name: Sample 1",
+"Column name in brain_gene_fpkm_all_samples.xls: Sham_0h_1",
+"brain"
+]
+},
+"GSM8995145": {
+"title": "brain_sham_0h_Rep_2",
+"group": "sham",
+"desc": [
+"Library name: Sample 2",
+"Column name in brain_gene_fpkm_all_samples.xls: Sham_0h_2",
+"brain"
+]
+},
+"GSM8995146": {
+"title": "brain_sham_0h_Rep_3",
+"group": "sham",
+"desc": [
+"Library name: Sample 3",
+"Column name in brain_gene_fpkm_all_samples.xls: Sham_0h_3",
+"brain"
+]
+}
+}
+},
+"GSE297583_p2": {
+"acc": "GSE297583",
+"note": "processed table, normalised values only (no counts)",
+"stroke": [
+"GSM8995156",
+"GSM8995157",
+"GSM8995158",
+"GSM8995159",
+"GSM8995160",
+"GSM8995161"
+],
+"control": [
+"GSM8995144",
+"GSM8995145",
+"GSM8995146"
+],
+"files": {
+"GSE297583_brain_gene_fpkm_all_samples.xls.gz": [
+"<unreadable>"
+],
+"GSE297583_lung_gene_fpkm_all_samples.xls.gz": [
+"<unreadable>"
+]
+},
+"gsm": {
+"GSM8995156": {
+"title": "brain_MCAO/R_3d_Rep_1",
+"group": "stroke",
+"desc": [
+"Library name: Sample 13",
+"Column name in brain_gene_fpkm_all_samples.xls: MR_3d_1",
+"brain"
+]
+},
+"GSM8995157": {
+"title": "brain_MCAO/R_3d_Rep_2",
+"group": "stroke",
+"desc": [
+"Library name: Sample 14",
+"Column name in brain_gene_fpkm_all_samples.xls: MR_3d_2",
+"brain"
+]
+},
+"GSM8995158": {
+"title": "brain_MCAO/R_3d_Rep_3",
+"group": "stroke",
+"desc": [
+"Library name: Sample 15",
+"Column name in brain_gene_fpkm_all_samples.xls: MR_3d_3",
+"brain"
+]
+},
+"GSM8995159": {
+"title": "brain_MCAO/R_5d_Rep_1",
+"group": "stroke",
+"desc": [
+"Library name: Sample 16",
+"Column name in brain_gene_fpkm_all_samples.xls: MR_5d_1",
+"brain"
+]
+},
+"GSM8995160": {
+"title": "brain_MCAO/R_5d_Rep_2",
+"group": "stroke",
+"desc": [
+"Library name: Sample 17",
+"Column name in brain_gene_fpkm_all_samples.xls: MR_5d_2",
+"brain"
+]
+},
+"GSM8995161": {
+"title": "brain_MCAO/R_5d_Rep_3",
+"group": "stroke",
+"desc": [
+"Library name: Sample 18",
+"Column name in brain_gene_fpkm_all_samples.xls: MR_5d_3",
+"brain"
+]
+},
+"GSM8995144": {
+"title": "brain_sham_0h_Rep_1",
+"group": "sham",
+"desc": [
+"Library name: Sample 1",
+"Column name in brain_gene_fpkm_all_samples.xls: Sham_0h_1",
+"brain"
+]
+},
+"GSM8995145": {
+"title": "brain_sham_0h_Rep_2",
+"group": "sham",
+"desc": [
+"Library name: Sample 2",
+"Column name in brain_gene_fpkm_all_samples.xls: Sham_0h_2",
+"brain"
+]
+},
+"GSM8995146": {
+"title": "brain_sham_0h_Rep_3",
+"group": "sham",
+"desc": [
+"Library name: Sample 3",
+"Column name in brain_gene_fpkm_all_samples.xls: Sham_0h_3",
+"brain"
+]
+}
+}
+},
+"GSE298799_p3": {
+"acc": "GSE298799",
+"note": "only non-standard supplementary files: check they hold per-sample values (not DE results only), else SRA reads",
+"stroke": [
+"GSM9054007",
+"GSM9054008",
+"GSM9054009",
+"GSM9054010",
+"GSM9054011",
+"GSM9054012",
+"GSM9054013",
+"GSM9054014",
+"GSM9054015",
+"GSM9054016",
+"GSM9054017",
+"GSM9054018",
+"GSM9054019",
+"GSM9054020",
+"GSM9054021",
+"GSM9054022",
+"GSM9054023",
+"GSM9054024"
+],
+"control": [
+"GSM9053999",
+"GSM9054000",
+"GSM9054001",
+"GSM9054002",
+"GSM9054003",
+"GSM9054004",
+"GSM9054005",
+"GSM9054006"
+],
+"files": {
+"GSE298799_ProcessedData_EC.xlsx": [
+"hisat_2p",
+"hisat_3p",
+"hisat_4p",
+"hisat_5p",
+"hisat_6p",
+"hisat_7p",
+"hisat_8p",
+"hisat_9p",
+"hisat_10p",
+"hisat_11p",
+"hisat_12p",
+"hisat_14p"
+],
+"GSE298799_ProcessedData_OPC.xlsx": [
+"hisat_N1p",
+"hisat_N2p",
+"hisat_N3p",
+"hisat_N4p",
+"hisat_N5p",
+"hisat_N6p",
+"hisat_N7p",
+"hisat_N8p",
+"hisat_N9p",
+"hisat_N10p",
+"hisat_N11p",
+"hisat_N12p"
+],
+"GSE298799_ProcessedData_astrocyte.xlsx": [
+"hisat_A1p",
+"hisat_A2p",
+"hisat_A3p",
+"hisat_A4p",
+"hisat_A5p",
+"hisat_A6p",
+"hisat_A7p",
+"hisat_A8p",
+"hisat_A9p",
+"hisat_A10p",
+"hisat_A11p",
+"hisat_A12p"
+],
+"GSE298799_ProcessedData_microglia.xlsx": [
+"Con_P2_1",
+"Con_P2_3",
+"Con_P2_4",
+"Con_P2_7",
+"Con_P2_8",
+"Con_P2_12",
+"Con_P2_13",
+"Con_P2_14",
+"Stroke_P2_2",
+"Stroke_P2_5",
+"Stroke_P2_6",
+"Stroke_P2_9",
+"Stroke_P2_10",
+"Stroke_P2_11",
+"Stroke_P2_15",
+"Stroke_P2_16",
+"Stroke_P2_17",
+"Stroke_P4_18",
+"Stroke_P4_19",
+"Stroke_P4_20",
+"Stroke_P4_21",
+"Stroke_P4_22",
+"Stroke_P4_23",
+"Stroke_P4_24",
+"Stroke_P4_25",
+"Stroke_P4_26"
+],
+"GSE298799_ProcessedData_pericyte.xlsx": [
+"hisat_T1p",
+"hisat_T3p",
+"hisat_T4p",
+"hisat_T5p",
+"hisat_T6p",
+"hisat_T7p",
+"hisat_T8p",
+"hisat_T9p",
+"hisat_T10p",
+"hisat_T11p",
+"hisat_T12p",
+"hisat_T13p",
+"hisat_T14p",
+"hisat_T15p",
+"hisat_T16p"
+]
+},
+"gsm": {
+"GSM9054007": {
+"title": "mouse cerebral white matter microglia  P2 stroke 2",
+"group": "stroke",
+"desc": [
+"Library name: Stroke_P2_2",
+"mouse cerebral white matter microglia  P2 stroke 2",
+"mouse cerebral white matter"
+]
+},
+"GSM9054008": {
+"title": "mouse cerebral white matter microglia  P2 stroke 5",
+"group": "stroke",
+"desc": [
+"Library name: Stroke_P2_5",
+"mouse cerebral white matter microglia  P2 stroke 5",
+"mouse cerebral white matter"
+]
+},
+"GSM9054009": {
+"title": "mouse cerebral white matter microglia  P2 stroke 6",
+"group": "stroke",
+"desc": [
+"Library name: Stroke_P2_6",
+"mouse cerebral white matter microglia  P2 stroke 6",
+"mouse cerebral white matter"
+]
+},
+"GSM9054010": {
+"title": "mouse cerebral white matter microglia  P2 stroke 9",
+"group": "stroke",
+"desc": [
+"Library name: Stroke_P2_9",
+"mouse cerebral white matter microglia  P2 stroke 9",
+"mouse cerebral white matter"
+]
+},
+"GSM9054011": {
+"title": "mouse cerebral white matter microglia  P2 stroke 10",
+"group": "stroke",
+"desc": [
+"Library name: Stroke_P2_10",
+"mouse cerebral white matter microglia  P2 stroke 10",
+"mouse cerebral white matter"
+]
+},
+"GSM9054012": {
+"title": "mouse cerebral white matter microglia  P2 stroke 11",
+"group": "stroke",
+"desc": [
+"Library name: Stroke_P2_11",
+"mouse cerebral white matter microglia  P2 stroke 11",
+"mouse cerebral white matter"
+]
+},
+"GSM9054013": {
+"title": "mouse cerebral white matter microglia  P2 stroke 15",
+"group": "stroke",
+"desc": [
+"Library name: Stroke_P2_15",
+"mouse cerebral white matter microglia  P2 stroke 15",
+"mouse cerebral white matter"
+]
+},
+"GSM9054014": {
+"title": "mouse cerebral white matter microglia  P2 stroke 16",
+"group": "stroke",
+"desc": [
+"Library name: Stroke_P2_16",
+"mouse cerebral white matter microglia  P2 stroke 16",
+"mouse cerebral white matter"
+]
+},
+"GSM9054015": {
+"title": "mouse cerebral white matter microglia  P2 stroke 17",
+"group": "stroke",
+"desc": [
+"Library name: Stroke_P2_17",
+"mouse cerebral white matter microglia  P2 stroke 17",
+"mouse cerebral white matter"
+]
+},
+"GSM9054016": {
+"title": "mouse cerebral white matter microglia  P4 stroke 18",
+"group": "stroke",
+"desc": [
+"Library name: Stroke_P4_18",
+"mouse cerebral white matter microglia  P4 stroke 18",
+"mouse cerebral white matter"
+]
+},
+"GSM9054017": {
+"title": "mouse cerebral white matter microglia  P4 stroke 19",
+"group": "stroke",
+"desc": [
+"Library name: Stroke_P4_19",
+"mouse cerebral white matter microglia  P4 stroke 19",
+"mouse cerebral white matter"
+]
+},
+"GSM9054018": {
+"title": "mouse cerebral white matter microglia  P4 stroke 20",
+"group": "stroke",
+"desc": [
+"Library name: Stroke_P4_20",
+"mouse cerebral white matter microglia  P4 stroke 20",
+"mouse cerebral white matter"
+]
+},
+"GSM9054019": {
+"title": "mouse cerebral white matter microglia  P4 stroke 21",
+"group": "stroke",
+"desc": [
+"Library name: Stroke_P4_21",
+"mouse cerebral white matter microglia  P4 stroke 21",
+"mouse cerebral white matter"
+]
+},
+"GSM9054020": {
+"title": "mouse cerebral white matter microglia  P4 stroke 22",
+"group": "stroke",
+"desc": [
+"Library name: Stroke_P4_22",
+"mouse cerebral white matter microglia  P4 stroke 22",
+"mouse cerebral white matter"
+]
+},
+"GSM9054021": {
+"title": "mouse cerebral white matter microglia  P4 stroke 23",
+"group": "stroke",
+"desc": [
+"Library name: Stroke_P4_23",
+"mouse cerebral white matter microglia  P4 stroke 23",
+"mouse cerebral white matter"
+]
+},
+"GSM9054022": {
+"title": "mouse cerebral white matter microglia  P4 stroke 24",
+"group": "stroke",
+"desc": [
+"Library name: Stroke_P4_24",
+"mouse cerebral white matter microglia  P4 stroke 24",
+"mouse cerebral white matter"
+]
+},
+"GSM9054023": {
+"title": "mouse cerebral white matter microglia  P4 stroke 25",
+"group": "stroke",
+"desc": [
+"Library name: Stroke_P4_25",
+"mouse cerebral white matter microglia  P4 stroke 25",
+"mouse cerebral white matter"
+]
+},
+"GSM9054024": {
+"title": "mouse cerebral white matter microglia  P4 stroke 26",
+"group": "stroke",
+"desc": [
+"Library name: Stroke_P4_26",
+"mouse cerebral white matter microglia  P4 stroke 26",
+"mouse cerebral white matter"
+]
+},
+"GSM9053999": {
+"title": "mouse cerebral white matter microglia  P2 control 1",
+"group": "naive_control",
+"desc": [
+"Library name: Con_P2_1",
+"mouse cerebral white matter microglia  P2 control 1",
+"mouse cerebral white matter"
+]
+},
+"GSM9054000": {
+"title": "mouse cerebral white matter microglia  P2 control 3",
+"group": "naive_control",
+"desc": [
+"Library name: Con_P2_3",
+"mouse cerebral white matter microglia  P2 control 3",
+"mouse cerebral white matter"
+]
+},
+"GSM9054001": {
+"title": "mouse cerebral white matter microglia  P2 control 4",
+"group": "naive_control",
+"desc": [
+"Library name: Con_P2_4",
+"mouse cerebral white matter microglia  P2 control 4",
+"mouse cerebral white matter"
+]
+},
+"GSM9054002": {
+"title": "mouse cerebral white matter microglia  P2 control 7",
+"group": "naive_control",
+"desc": [
+"Library name: Con_P2_7",
+"mouse cerebral white matter microglia  P2 control 7",
+"mouse cerebral white matter"
+]
+},
+"GSM9054003": {
+"title": "mouse cerebral white matter microglia  P2 control 8",
+"group": "naive_control",
+"desc": [
+"Library name: Con_P2_8",
+"mouse cerebral white matter microglia  P2 control 8",
+"mouse cerebral white matter"
+]
+},
+"GSM9054004": {
+"title": "mouse cerebral white matter microglia  P2 control 12",
+"group": "naive_control",
+"desc": [
+"Library name: Con_P2_12",
+"mouse cerebral white matter microglia  P2 control 12",
+"mouse cerebral white matter"
+]
+},
+"GSM9054005": {
+"title": "mouse cerebral white matter microglia  P2 control 13",
+"group": "naive_control",
+"desc": [
+"Library name: Con_P2_13",
+"mouse cerebral white matter microglia  P2 control 13",
+"mouse cerebral white matter"
+]
+},
+"GSM9054006": {
+"title": "mouse cerebral white matter microglia  P2 control 14",
+"group": "naive_control",
+"desc": [
+"Library name: Con_P2_14",
+"mouse cerebral white matter microglia  P2 control 14",
+"mouse cerebral white matter"
+]
+}
+}
+},
+"GSE301448_p1": {
+"acc": "GSE301448",
+"note": "processed counts",
+"stroke": [
+"GSM9083370",
+"GSM9083371",
+"GSM9083372"
+],
+"control": [
+"GSM9083364",
+"GSM9083365",
+"GSM9083366"
+],
+"files": {
+"GSE301448_Normalized_count.txt.gz": [
+"8434422",
+"8442496",
+"2315",
+"42",
+"8",
+"6",
+"28",
+"0",
+"2",
+"2.1",
+"0.1",
+"0.2",
+"15",
+"0.3",
+"2.2",
+"4",
+"3",
+"183",
+"0.4",
+"8.1",
+"2.3"
+]
+},
+"gsm": {
+"GSM9083370": {
+"title": "Brain Cortical Endothelial cells from MCAO mice (Ipsilateral  side)-1",
+"group": "stroke",
+"desc": [
+"Library name: Sample 7",
+"Brain"
+]
+},
+"GSM9083371": {
+"title": "Brain Cortical Endothelial cells from MCAO mice (Ipsilateral  side)-2",
+"group": "stroke",
+"desc": [
+"Library name: Sample 8",
+"Brain"
+]
+},
+"GSM9083372": {
+"title": "Brain Cortical Endothelial cells from MCAO mice (Ipsilateral  side)-3",
+"group": "stroke",
+"desc": [
+"Library name: Sample 9",
+"Brain"
+]
+},
+"GSM9083364": {
+"title": "Brain Cortical Endothelial cells from Sham mice (Ipsilateral side)-1",
+"group": "sham",
+"desc": [
+"Library name: Sample 1",
+"Brain"
+]
+},
+"GSM9083365": {
+"title": "Brain Cortical Endothelial cells from Sham mice (Ipsilateral side)-2",
+"group": "sham",
+"desc": [
+"Library name: Sample 2",
+"Brain"
+]
+},
+"GSM9083366": {
+"title": "Brain Cortical Endothelial cells from Sham mice (Ipsilateral side)-3",
+"group": "sham",
+"desc": [
+"Library name: Sample 3",
+"Brain"
+]
+}
+}
+},
+"GSE302342_p1": {
+"acc": "GSE302342",
+"note": "only non-standard supplementary files: check they hold per-sample values (not DE results only), else SRA reads",
+"stroke": [
+"GSM9102357",
+"GSM9102358",
+"GSM9102359"
+],
+"control": [
+"GSM9102354",
+"GSM9102355",
+"GSM9102356"
+],
+"files": {
+"GSE302342_All_Samples_RPKM.csv.gz": [
+"KO_CL_1",
+"KO_CL_2",
+"KO_CL_3",
+"KO_MCAO_1",
+"KO_MCAO_2",
+"KO_MCAO_3",
+"KO_MCAO_4",
+"KO_MCAO_5",
+"WT_CL_1",
+"WT_CL_2",
+"WT_CL_3",
+"WT_MCAO_2",
+"WT_MCAO_3",
+"WT_MCAO_4"
+]
+},
+"gsm": {
+"GSM9102357": {
+"title": "WT_Cort_MCAO_Rep2",
+"group": "stroke",
+"desc": [
+"Library name: WT_Cort_MCAO_Rep2",
+"brain"
+]
+},
+"GSM9102358": {
+"title": "WT_Cort_MCAO_Rep3",
+"group": "stroke",
+"desc": [
+"Library name: WT_Cort_MCAO_Rep3",
+"brain"
+]
+},
+"GSM9102359": {
+"title": "WT_Cort_MCAO_Rep4",
+"group": "stroke",
+"desc": [
+"Library name: WT_Cort_MCAO_Rep4",
+"brain"
+]
+},
+"GSM9102354": {
+"title": "WT_Cort_CL_Rep1",
+"group": "stroke",
+"desc": [
+"Library name: WT_Cort_CL_Rep1",
+"brain"
+]
+},
+"GSM9102355": {
+"title": "WT_Cort_CL_Rep2",
+"group": "stroke",
+"desc": [
+"Library name: WT_Cort_CL_Rep2",
+"brain"
+]
+},
+"GSM9102356": {
+"title": "WT_Cort_CL_Rep3",
+"group": "stroke",
+"desc": [
+"Library name: WT_Cort_CL_Rep3",
+"brain"
+]
+}
+}
+},
+"GSE311867_p1": {
+"acc": "GSE311867",
+"note": "only non-standard supplementary files: check they hold per-sample values (not DE results only), else SRA reads",
+"stroke": [
+"GSM9333685",
+"GSM9333686",
+"GSM9333687",
+"GSM9333688",
+"GSM9333689",
+"GSM9333690"
+],
+"control": [
+"GSM9333682",
+"GSM9333683",
+"GSM9333684"
+],
+"files": {
+"GSE311867_mmpp_vs_stroke.gene_DE.signi.addAnno.xls.gz": [
+"<unreadable>"
+],
+"GSE311867_stroke_vs_sham.gene_DE.signi.addAnno.xls.gz": [
+"<unreadable>"
+]
+},
+"gsm": {
+"GSM9333685": {
+"title": "Thalamus, stroke1, Day7",
+"group": "stroke",
+"desc": [
+"Library name: Simple4",
+"Column name in raw_counts_All_Samples.txt:stroke1",
+"Thalamus"
+]
+},
+"GSM9333686": {
+"title": "Thalamus, stroke2, Day7",
+"group": "stroke",
+"desc": [
+"Library name: Simple5",
+"Column name in raw_counts_All_Samples.txt:stroke2",
+"Thalamus"
+]
+},
+"GSM9333687": {
+"title": "Thalamus, stroke3, Day7",
+"group": "stroke",
+"desc": [
+"Library name: Simple6",
+"Column name in raw_counts_All_Samples.txt:stroke3",
+"Thalamus"
+]
+},
+"GSM9333688": {
+"title": "Thalamus, mmpp1, Day7",
+"group": "stroke",
+"desc": [
+"Library name: Simple7",
+"Column name in raw_counts_All_Samples.txt:mmpp1",
+"Thalamus"
+]
+},
+"GSM9333689": {
+"title": "Thalamus, mmpp2, Day7",
+"group": "stroke",
+"desc": [
+"Library name: Simple8",
+"Column name in raw_counts_All_Samples.txt:mmpp2",
+"Thalamus"
+]
+},
+"GSM9333690": {
+"title": "Thalamus, mmpp3, Day7",
+"group": "stroke",
+"desc": [
+"Library name: Simple9",
+"Column name in raw_counts_All_Samples.txt:mmpp3",
+"Thalamus"
+]
+},
+"GSM9333682": {
+"title": "Thalamus, sham1, Day7",
+"group": "sham",
+"desc": [
+"Library name: Simple1",
+"Column name in raw_counts_All_Samples.txt:sham1",
+"Thalamus"
+]
+},
+"GSM9333683": {
+"title": "Thalamus, sham2, Day7",
+"group": "sham",
+"desc": [
+"Library name: Simple2",
+"Column name in raw_counts_All_Samples.txt:sham2",
+"Thalamus"
+]
+},
+"GSM9333684": {
+"title": "Thalamus, sham3, Day7",
+"group": "sham",
+"desc": [
+"Library name: Simple3",
+"Column name in raw_counts_All_Samples.txt:sham3",
+"Thalamus"
+]
+}
+}
+},
+"GSE328360_p1": {
+"acc": "GSE328360",
+"note": "processed counts",
+"stroke": [
+"GSM9679933",
+"GSM9679934",
+"GSM9679935",
+"GSM9679936"
+],
+"control": [
+"GSM9679929",
+"GSM9679930",
+"GSM9679931",
+"GSM9679932"
+],
+"files": {
+"GSE328360_gene_count_matrix.txt.gz": [
+"GeneID",
+"Length",
+"F1_COUNT",
+"F2_COUNT",
+"F3_COUNT",
+"F4_COUNT",
+"P1_COUNT",
+"P2_COUNT",
+"P3_COUNT",
+"P4_COUNT",
+"S1_COUNT",
+"S2_COUNT",
+"S3_COUNT",
+"S4_COUNT"
+]
+},
+"gsm": {
+"GSM9679933": {
+"title": "Vehicle-treated I/R mouse brain, replicate 1",
+"group": "stroke",
+"desc": [
+"Library name: P1",
+"Ischemic hemisphere from I/R + Vehicle mouse, replicate 1",
+"Brain"
+]
+},
+"GSM9679934": {
+"title": "Vehicle-treated I/R mouse brain, replicate 2",
+"group": "stroke",
+"desc": [
+"Library name: P2",
+"Ischemic hemisphere from I/R + Vehicle mouse, replicate 2",
+"Brain"
+]
+},
+"GSM9679935": {
+"title": "Vehicle-treated I/R mouse brain, replicate 3",
+"group": "stroke",
+"desc": [
+"Library name: P3",
+"Ischemic hemisphere from I/R + Vehicle mouse, replicate 3",
+"Brain"
+]
+},
+"GSM9679936": {
+"title": "Vehicle-treated I/R mouse brain, replicate 4",
+"group": "stroke",
+"desc": [
+"Library name: P4",
+"Ischemic hemisphere from I/R + Vehicle mouse, replicate 4",
+"Brain"
+]
+},
+"GSM9679929": {
+"title": "Sham-operated mouse brain, replicate 1",
+"group": "sham",
+"desc": [
+"Library name: S1",
+"Ischemic hemisphere from Sham-operated mouse, replicate 1",
+"Brain"
+]
+},
+"GSM9679930": {
+"title": "Sham-operated mouse brain, replicate 2",
+"group": "sham",
+"desc": [
+"Library name: S2",
+"Ischemic hemisphere from Sham-operated mouse, replicate 2",
+"Brain"
+]
+},
+"GSM9679931": {
+"title": "Sham-operated mouse brain, replicate 3",
+"group": "sham",
+"desc": [
+"Library name: S3",
+"Ischemic hemisphere from Sham-operated mouse, replicate 3",
+"Brain"
+]
+},
+"GSM9679932": {
+"title": "Sham-operated mouse brain, replicate 4",
+"group": "sham",
+"desc": [
+"Library name: S4",
+"Ischemic hemisphere from Sham-operated mouse, replicate 4",
+"Brain"
+]
+}
+}
+},
+"GSE332910_p1": {
+"acc": "GSE332910",
+"note": "RAW tar (per-sample matrices)",
+"stroke": [
+"GSM9755185",
+"GSM9755186",
+"GSM9755187",
+"GSM9755188",
+"GSM9755189",
+"GSM9755190",
+"GSM9755191",
+"GSM9755192",
+"GSM9755193",
+"GSM9755194",
+"GSM9755195",
+"GSM9755196"
+],
+"control": [
+"GSM9755209",
+"GSM9755210",
+"GSM9755211",
+"GSM9755212",
+"GSM9755213",
+"GSM9755214"
+],
+"files": {
+"GSE332910_RAW.tar": [
+"TAR:GSM9755185_0h-1-ATAC.fragments.tsv.gz",
+"TAR:GSM9755186_snRNA-seq_0h_1.tar.gz",
+"TAR:GSM9755187_0h-2-ATAC.fragments.tsv.gz",
+"TAR:GSM9755188_snRNA-seq_0h_2.tar.gz",
+"TAR:GSM9755189_0h-3-ATAC.fragments.tsv.gz",
+"TAR:GSM9755190_snRNA-seq_0h_3.tar.gz",
+"TAR:GSM9755191_24h-1-ATAC.fragments.tsv.gz",
+"TAR:GSM9755192_snRNA-seq_24h_1.tar.gz",
+"TAR:GSM9755193_24h-2-ATAC.fragments.tsv.gz",
+"TAR:GSM9755194_snRNA-seq_24h_2.tar.gz",
+"TAR:GSM9755195_24h-3-ATAC.fragments.tsv.gz",
+"TAR:GSM9755196_snRNA-seq_24h_3.tar.gz",
+"TAR:GSM9755197_7d-1-ATAC.fragments.tsv.gz",
+"TAR:GSM9755198_snRNA-seq_7d_1.tar.gz",
+"TAR:GSM9755199_7d-2-ATAC.fragments.tsv.gz",
+"TAR:GSM9755200_snRNA-seq_7d_2.tar.gz",
+"TAR:GSM9755201_7d-3-ATAC.fragments.tsv.gz",
+"TAR:GSM9755202_snRNA-seq_7d_3.tar.gz",
+"TAR:GSM9755203_14d-1-ATAC.fragments.tsv.gz",
+"TAR:GSM9755204_snRNA-seq_14d_1.tar.gz",
+"TAR:GSM9755205_14d-2-ATAC.fragments.tsv.gz",
+"TAR:GSM9755206_snRNA-seq_14d_2.tar.gz",
+"TAR:GSM9755207_14d-3-ATAC.fragments.tsv.gz",
+"TAR:GSM9755208_snRNA-seq_14d_3.tar.gz",
+"TAR:GSM9755209_sham-1-ATAC.fragments.tsv.gz",
+"TAR:GSM9755210_snRNA-seq_sham_1.tar.gz",
+"TAR:GSM9755211_sham-2-ATAC.fragments.tsv.gz",
+"TAR:GSM9755212_snRNA-seq_sham_2.tar.gz",
+"TAR:GSM9755213_sham-3-ATAC.fragments.tsv.gz",
+"TAR:GSM9755214_snRNA-seq_sham_3.tar.gz"
+]
+},
+"gsm": {
+"GSM9755185": {
+"title": "Multiome, MCAO/R, 0h-1, ATAC",
+"group": "stroke",
+"desc": [
+"Library name: 0h-1-ATAC",
+"ATAC (DNBelab C Series scATAC library, BGI): read1 contains cell barcode and UMI; read2 contains ATAC sequences",
+"primary cells"
+]
+},
+"GSM9755186": {
+"title": "Multiome, MCAO/R, 0h-1, RNA",
+"group": "stroke",
+"desc": [
+"Library name: 0h-1-RNA",
+"3' mRNA (DNBelab C Series scRNA library, BGI): read1 contains cell barcode and UMI; read2 contains transcript sequence",
+"primary cells"
+]
+},
+"GSM9755187": {
+"title": "Multiome, MCAO/R, 0h-2, ATAC",
+"group": "stroke",
+"desc": [
+"Library name: 0h-2-ATAC",
+"ATAC (DNBelab C Series scATAC library, BGI): read1 contains cell barcode and UMI; read2 contains ATAC sequences",
+"primary cells"
+]
+},
+"GSM9755188": {
+"title": "Multiome, MCAO/R, 0h-2, RNA",
+"group": "stroke",
+"desc": [
+"Library name: 0h-2-RNA",
+"3' mRNA (DNBelab C Series scRNA library, BGI): read1 contains cell barcode and UMI; read2 contains transcript sequence",
+"primary cells"
+]
+},
+"GSM9755189": {
+"title": "Multiome, MCAO/R, 0h-3, ATAC",
+"group": "stroke",
+"desc": [
+"Library name: 0h-3-ATAC",
+"ATAC (DNBelab C Series scATAC library, BGI): read1 contains cell barcode and UMI; read2 contains ATAC sequences",
+"primary cells"
+]
+},
+"GSM9755190": {
+"title": "Multiome, MCAO/R, 0h-3, RNA",
+"group": "stroke",
+"desc": [
+"Library name: 0h-3-RNA",
+"3' mRNA (DNBelab C Series scRNA library, BGI): read1 contains cell barcode and UMI; read2 contains transcript sequence",
+"primary cells"
+]
+},
+"GSM9755191": {
+"title": "Multiome, MCAO/R, 24h-1, ATAC",
+"group": "stroke",
+"desc": [
+"Library name: 24h-1-ATAC",
+"ATAC (DNBelab C Series scATAC library, BGI): read1 contains cell barcode and UMI; read2 contains ATAC sequences",
+"primary cells"
+]
+},
+"GSM9755192": {
+"title": "Multiome, MCAO/R, 24h-1, RNA",
+"group": "stroke",
+"desc": [
+"Library name: 24h-1-RNA",
+"3' mRNA (DNBelab C Series scRNA library, BGI): read1 contains cell barcode and UMI; read2 contains transcript sequence",
+"primary cells"
+]
+},
+"GSM9755193": {
+"title": "Multiome, MCAO/R, 24h-2, ATAC",
+"group": "stroke",
+"desc": [
+"Library name: 24h-2-ATAC",
+"ATAC (DNBelab C Series scATAC library, BGI): read1 contains cell barcode and UMI; read2 contains ATAC sequences",
+"primary cells"
+]
+},
+"GSM9755194": {
+"title": "Multiome, MCAO/R, 24h-2, RNA",
+"group": "stroke",
+"desc": [
+"Library name: 24h-2-RNA",
+"3' mRNA (DNBelab C Series scRNA library, BGI): read1 contains cell barcode and UMI; read2 contains transcript sequence",
+"primary cells"
+]
+},
+"GSM9755195": {
+"title": "Multiome, MCAO/R, 24h-3, ATAC",
+"group": "stroke",
+"desc": [
+"Library name: 24h-3-ATAC",
+"ATAC (DNBelab C Series scATAC library, BGI): read1 contains cell barcode and UMI; read2 contains ATAC sequences",
+"primary cells"
+]
+},
+"GSM9755196": {
+"title": "Multiome, MCAO/R, 24h-3, RNA",
+"group": "stroke",
+"desc": [
+"Library name: 24h-3-RNA",
+"3' mRNA (DNBelab C Series scRNA library, BGI): read1 contains cell barcode and UMI; read2 contains transcript sequence",
+"primary cells"
+]
+},
+"GSM9755209": {
+"title": "Multiome, MCAO/R, Sham-1, ATAC",
+"group": "sham",
+"desc": [
+"Library name: Sham-1-ATAC",
+"ATAC (DNBelab C Series scATAC library, BGI): read1 contains cell barcode and UMI; read2 contains ATAC sequences",
+"primary cells"
+]
+},
+"GSM9755210": {
+"title": "Multiome, MCAO/R, Sham-1, RNA",
+"group": "sham",
+"desc": [
+"Library name: Sham-1-RNA",
+"3' mRNA (DNBelab C Series scRNA library, BGI): read1 contains cell barcode and UMI; read2 contains transcript sequence",
+"primary cells"
+]
+},
+"GSM9755211": {
+"title": "Multiome, MCAO/R, Sham-2, ATAC",
+"group": "sham",
+"desc": [
+"Library name: Sham-2-ATAC",
+"ATAC (DNBelab C Series scATAC library, BGI): read1 contains cell barcode and UMI; read2 contains ATAC sequences",
+"primary cells"
+]
+},
+"GSM9755212": {
+"title": "Multiome, MCAO/R, Sham-2, RNA",
+"group": "sham",
+"desc": [
+"Library name: Sham-2-RNA",
+"3' mRNA (DNBelab C Series scRNA library, BGI): read1 contains cell barcode and UMI; read2 contains transcript sequence",
+"primary cells"
+]
+},
+"GSM9755213": {
+"title": "Multiome, MCAO/R, Sham-3, ATAC",
+"group": "sham",
+"desc": [
+"Library name: Sham-3-ATAC",
+"ATAC (DNBelab C Series scATAC library, BGI): read1 contains cell barcode and UMI; read2 contains ATAC sequences",
+"primary cells"
+]
+},
+"GSM9755214": {
+"title": "Multiome, MCAO/R, Sham-3, RNA",
+"group": "sham",
+"desc": [
+"Library name: Sham-3-RNA",
+"3' mRNA (DNBelab C Series scRNA library, BGI): read1 contains cell barcode and UMI; read2 contains transcript sequence",
+"primary cells"
+]
+}
+}
+},
+"GSE332910_p2": {
+"acc": "GSE332910",
+"note": "RAW tar (per-sample matrices)",
+"stroke": [
+"GSM9755197",
+"GSM9755198",
+"GSM9755199",
+"GSM9755200",
+"GSM9755201",
+"GSM9755202",
+"GSM9755203",
+"GSM9755204",
+"GSM9755205",
+"GSM9755206",
+"GSM9755207",
+"GSM9755208"
+],
+"control": [
+"GSM9755209",
+"GSM9755210",
+"GSM9755211",
+"GSM9755212",
+"GSM9755213",
+"GSM9755214"
+],
+"files": {
+"GSE332910_RAW.tar": [
+"TAR:GSM9755185_0h-1-ATAC.fragments.tsv.gz",
+"TAR:GSM9755186_snRNA-seq_0h_1.tar.gz",
+"TAR:GSM9755187_0h-2-ATAC.fragments.tsv.gz",
+"TAR:GSM9755188_snRNA-seq_0h_2.tar.gz",
+"TAR:GSM9755189_0h-3-ATAC.fragments.tsv.gz",
+"TAR:GSM9755190_snRNA-seq_0h_3.tar.gz",
+"TAR:GSM9755191_24h-1-ATAC.fragments.tsv.gz",
+"TAR:GSM9755192_snRNA-seq_24h_1.tar.gz",
+"TAR:GSM9755193_24h-2-ATAC.fragments.tsv.gz",
+"TAR:GSM9755194_snRNA-seq_24h_2.tar.gz",
+"TAR:GSM9755195_24h-3-ATAC.fragments.tsv.gz",
+"TAR:GSM9755196_snRNA-seq_24h_3.tar.gz",
+"TAR:GSM9755197_7d-1-ATAC.fragments.tsv.gz",
+"TAR:GSM9755198_snRNA-seq_7d_1.tar.gz",
+"TAR:GSM9755199_7d-2-ATAC.fragments.tsv.gz",
+"TAR:GSM9755200_snRNA-seq_7d_2.tar.gz",
+"TAR:GSM9755201_7d-3-ATAC.fragments.tsv.gz",
+"TAR:GSM9755202_snRNA-seq_7d_3.tar.gz",
+"TAR:GSM9755203_14d-1-ATAC.fragments.tsv.gz",
+"TAR:GSM9755204_snRNA-seq_14d_1.tar.gz",
+"TAR:GSM9755205_14d-2-ATAC.fragments.tsv.gz",
+"TAR:GSM9755206_snRNA-seq_14d_2.tar.gz",
+"TAR:GSM9755207_14d-3-ATAC.fragments.tsv.gz",
+"TAR:GSM9755208_snRNA-seq_14d_3.tar.gz",
+"TAR:GSM9755209_sham-1-ATAC.fragments.tsv.gz",
+"TAR:GSM9755210_snRNA-seq_sham_1.tar.gz",
+"TAR:GSM9755211_sham-2-ATAC.fragments.tsv.gz",
+"TAR:GSM9755212_snRNA-seq_sham_2.tar.gz",
+"TAR:GSM9755213_sham-3-ATAC.fragments.tsv.gz",
+"TAR:GSM9755214_snRNA-seq_sham_3.tar.gz"
+]
+},
+"gsm": {
+"GSM9755197": {
+"title": "Multiome, MCAO/R, 7d-1, ATAC",
+"group": "stroke",
+"desc": [
+"Library name: 7d-1-ATAC",
+"ATAC (DNBelab C Series scATAC library, BGI): read1 contains cell barcode and UMI; read2 contains ATAC sequences",
+"primary cells"
+]
+},
+"GSM9755198": {
+"title": "Multiome, MCAO/R, 7d-1, RNA",
+"group": "stroke",
+"desc": [
+"Library name: 7d-1-RNA",
+"3' mRNA (DNBelab C Series scRNA library, BGI): read1 contains cell barcode and UMI; read2 contains transcript sequence",
+"primary cells"
+]
+},
+"GSM9755199": {
+"title": "Multiome, MCAO/R, 7d-2, ATAC",
+"group": "stroke",
+"desc": [
+"Library name: 7d-2-ATAC",
+"ATAC (DNBelab C Series scATAC library, BGI): read1 contains cell barcode and UMI; read2 contains ATAC sequences",
+"primary cells"
+]
+},
+"GSM9755200": {
+"title": "Multiome, MCAO/R, 7d-2, RNA",
+"group": "stroke",
+"desc": [
+"Library name: 7d-2-RNA",
+"3' mRNA (DNBelab C Series scRNA library, BGI): read1 contains cell barcode and UMI; read2 contains transcript sequence",
+"primary cells"
+]
+},
+"GSM9755201": {
+"title": "Multiome, MCAO/R, 7d-3, ATAC",
+"group": "stroke",
+"desc": [
+"Library name: 7d-3-ATAC",
+"ATAC (DNBelab C Series scATAC library, BGI): read1 contains cell barcode and UMI; read2 contains ATAC sequences",
+"primary cells"
+]
+},
+"GSM9755202": {
+"title": "Multiome, MCAO/R, 7d-3, RNA",
+"group": "stroke",
+"desc": [
+"Library name: 7d-3-RNA",
+"3' mRNA (DNBelab C Series scRNA library, BGI): read1 contains cell barcode and UMI; read2 contains transcript sequence",
+"primary cells"
+]
+},
+"GSM9755203": {
+"title": "Multiome, MCAO/R, 14d-1, ATAC",
+"group": "stroke",
+"desc": [
+"Library name: 14d-1-ATAC",
+"ATAC (DNBelab C Series scATAC library, BGI): read1 contains cell barcode and UMI; read2 contains ATAC sequences",
+"primary cells"
+]
+},
+"GSM9755204": {
+"title": "Multiome, MCAO/R, 14d-1, RNA",
+"group": "stroke",
+"desc": [
+"Library name: 14d-1-RNA",
+"3' mRNA (DNBelab C Series scRNA library, BGI): read1 contains cell barcode and UMI; read2 contains transcript sequence",
+"primary cells"
+]
+},
+"GSM9755205": {
+"title": "Multiome, MCAO/R, 14d-2, ATAC",
+"group": "stroke",
+"desc": [
+"Library name: 14d-2-ATAC",
+"ATAC (DNBelab C Series scATAC library, BGI): read1 contains cell barcode and UMI; read2 contains ATAC sequences",
+"primary cells"
+]
+},
+"GSM9755206": {
+"title": "Multiome, MCAO/R, 14d-2, RNA",
+"group": "stroke",
+"desc": [
+"Library name: 14d-2-RNA",
+"3' mRNA (DNBelab C Series scRNA library, BGI): read1 contains cell barcode and UMI; read2 contains transcript sequence",
+"primary cells"
+]
+},
+"GSM9755207": {
+"title": "Multiome, MCAO/R, 14d-3, ATAC",
+"group": "stroke",
+"desc": [
+"Library name: 14d-3-ATAC",
+"ATAC (DNBelab C Series scATAC library, BGI): read1 contains cell barcode and UMI; read2 contains ATAC sequences",
+"primary cells"
+]
+},
+"GSM9755208": {
+"title": "Multiome, MCAO/R, 14d-3, RNA",
+"group": "stroke",
+"desc": [
+"Library name: 14d-3-RNA",
+"3' mRNA (DNBelab C Series scRNA library, BGI): read1 contains cell barcode and UMI; read2 contains transcript sequence",
+"primary cells"
+]
+},
+"GSM9755209": {
+"title": "Multiome, MCAO/R, Sham-1, ATAC",
+"group": "sham",
+"desc": [
+"Library name: Sham-1-ATAC",
+"ATAC (DNBelab C Series scATAC library, BGI): read1 contains cell barcode and UMI; read2 contains ATAC sequences",
+"primary cells"
+]
+},
+"GSM9755210": {
+"title": "Multiome, MCAO/R, Sham-1, RNA",
+"group": "sham",
+"desc": [
+"Library name: Sham-1-RNA",
+"3' mRNA (DNBelab C Series scRNA library, BGI): read1 contains cell barcode and UMI; read2 contains transcript sequence",
+"primary cells"
+]
+},
+"GSM9755211": {
+"title": "Multiome, MCAO/R, Sham-2, ATAC",
+"group": "sham",
+"desc": [
+"Library name: Sham-2-ATAC",
+"ATAC (DNBelab C Series scATAC library, BGI): read1 contains cell barcode and UMI; read2 contains ATAC sequences",
+"primary cells"
+]
+},
+"GSM9755212": {
+"title": "Multiome, MCAO/R, Sham-2, RNA",
+"group": "sham",
+"desc": [
+"Library name: Sham-2-RNA",
+"3' mRNA (DNBelab C Series scRNA library, BGI): read1 contains cell barcode and UMI; read2 contains transcript sequence",
+"primary cells"
+]
+},
+"GSM9755213": {
+"title": "Multiome, MCAO/R, Sham-3, ATAC",
+"group": "sham",
+"desc": [
+"Library name: Sham-3-ATAC",
+"ATAC (DNBelab C Series scATAC library, BGI): read1 contains cell barcode and UMI; read2 contains ATAC sequences",
+"primary cells"
+]
+},
+"GSM9755214": {
+"title": "Multiome, MCAO/R, Sham-3, RNA",
+"group": "sham",
+"desc": [
+"Library name: Sham-3-RNA",
+"3' mRNA (DNBelab C Series scRNA library, BGI): read1 contains cell barcode and UMI; read2 contains transcript sequence",
+"primary cells"
+]
+}
+}
+},
+"GSE335736_p1": {
+"acc": "GSE335736",
+"note": "only non-standard supplementary files: check they hold per-sample values (not DE results only), else SRA reads",
+"stroke": [
+"GSM9819729",
+"GSM9819730"
+],
+"control": [
+"GSM9819727",
+"GSM9819728"
+],
+"files": {
+"GSE335736_Processed_data_files.xlsx": [
+"NCBI Gene ID",
+"log2 (H_M / M)",
+"Qvalue (H_M / M)",
+"log2 (M / S)",
+"Qvalue (M / S)",
+"HM1 FPKM",
+"HM2 FPKM",
+"HMD1 FPKM",
+"HMD2 FPKM",
+"M1 FPKM",
+"M2 FPKM",
+"S1 FPKM",
+"S2 FPKM",
+"S Average FPKM",
+"H_M Average FPKM",
+"H_M_D Average FPKM",
+"M Average FPKM",
+"log2 (H_M_D / H_M)",
+"Qvalue (H_M_D / H_M)"
+]
+},
+"gsm": {
+"GSM9819729": {
+"title": "MCAO-1",
+"group": "stroke",
+"desc": [
+"Library name: M-1A",
+"Brain"
+]
+},
+"GSM9819730": {
+"title": "MCAO-2",
+"group": "stroke",
+"desc": [
+"Library name: M-2A",
+"Brain"
+]
+},
+"GSM9819727": {
+"title": "Sham operation-1",
+"group": "sham",
+"desc": [
+"Library name: S-1A",
+"Brain"
+]
+},
+"GSM9819728": {
+"title": "Sham operation-2",
+"group": "sham",
+"desc": [
+"Library name: S-2A",
+"Brain"
+]
+}
+}
+},
+"GSE343620_p1": {
+"acc": "GSE343620",
+"note": "only non-standard supplementary files: check they hold per-sample values (not DE results only), else SRA reads",
+"stroke": [
+"GSM9958417",
+"GSM9958418"
+],
+"control": [
+"GSM9958415",
+"GSM9958416"
+],
+"files": {
+"GSE343620_CD8Treg.xlsx": [
+"Sham1",
+"Sham2",
+"MCAO1",
+"MCAO2"
+],
+"GSE343620_CoNeu.xlsx": [
+"NCoNeu1",
+"NCoNeu2",
+"NCoNeu3",
+"NCoNeu4",
+"CoNeu1",
+"CoNeu2",
+"CoNeu3",
+"CoNeu4"
+],
+"GSE343620_CultureNeu.xlsx": [
+"0h1",
+"0h2",
+"0h3",
+"24h1",
+"24h2",
+"24h3",
+"48h1",
+"48h2",
+"48h3"
+],
+"GSE343620_PBNeutrophil.xlsx": [
+"CD122Ab1",
+"CD122Ab2",
+"Isotype1",
+"Isotype2"
+]
+},
+"gsm": {
+"GSM9958417": {
+"title": "CD8 regulatory T cell, MCAO, Rep1",
+"group": "stroke",
+"desc": [
+"Library name: CD8Treg_MCAO_01",
+"Purified CD8 regulatory T cells isolated from MCAO mice"
+]
+},
+"GSM9958418": {
+"title": "CD8 regulatory T cell, MCAO, Rep2",
+"group": "stroke",
+"desc": [
+"Library name: CD8Treg_MCAO_02",
+"Purified CD8 regulatory T cells isolated from MCAO mice"
+]
+},
+"GSM9958415": {
+"title": "CD8 regulatory T cell, Sham, Rep1",
+"group": "sham",
+"desc": [
+"Library name: CD8Treg_Sham_01",
+"Purified CD8 regulatory T cells isolated from sham-operated mice"
+]
+},
+"GSM9958416": {
+"title": "CD8 regulatory T cell, Sham, Rep2",
+"group": "sham",
+"desc": [
+"Library name: CD8Treg_Sham_02",
+"Purified CD8 regulatory T cells isolated from sham-operated mice"
+]
+}
+}
+},
+"GSE345807_p1": {
+"acc": "GSE345807",
+"note": "RAW tar (per-sample files; no counts table)",
+"stroke": [
+"GSM10016727",
+"GSM10016728",
+"GSM10016729",
+"GSM10016730"
+],
+"control": [
+"GSM10016725",
+"GSM10016726"
+],
+"files": {
+"GSE345807_RAW.tar": [
+"TAR:GSM10016725_h1_barcodes.tsv.gz",
+"TAR:GSM10016725_h1_features.tsv.gz",
+"TAR:GSM10016725_h1_matrix.mtx.gz",
+"TAR:GSM10016726_h2_barcodes.tsv.gz",
+"TAR:GSM10016726_h2_features.tsv.gz",
+"TAR:GSM10016726_h2_matrix.mtx.gz",
+"TAR:GSM10016727_b1_barcodes.tsv.gz",
+"TAR:GSM10016727_b1_features.tsv.gz",
+"TAR:GSM10016727_b1_matrix.mtx.gz",
+"TAR:GSM10016728_b2_barcodes.tsv.gz",
+"TAR:GSM10016728_b2_features.tsv.gz",
+"TAR:GSM10016728_b2_matrix.mtx.gz",
+"TAR:GSM10016729_b3_barcodes.tsv.gz",
+"TAR:GSM10016729_b3_features.tsv.gz",
+"TAR:GSM10016729_b3_matrix.mtx.gz",
+"TAR:GSM10016730_b4_barcodes.tsv.gz",
+"TAR:GSM10016730_b4_features.tsv.gz",
+"TAR:GSM10016730_b4_matrix.mtx.gz"
+]
+},
+"gsm": {
+"GSM10016727": {
+"title": "rat brain, MCAO, day 21, biological replicate 1",
+"group": "stroke",
+"desc": [
+"Library name: blank_1",
+"brain"
+]
+},
+"GSM10016728": {
+"title": "rat brain, MCAO, day 21, biological replicate 2",
+"group": "stroke",
+"desc": [
+"Library name: blank_2",
+"brain"
+]
+},
+"GSM10016729": {
+"title": "rat brain, MCAO, day 21, biological replicate 3",
+"group": "stroke",
+"desc": [
+"Library name: blank_3",
+"brain"
+]
+},
+"GSM10016730": {
+"title": "rat brain, MCAO, day 21, biological replicate 4",
+"group": "stroke",
+"desc": [
+"Library name: blank_4",
+"brain"
+]
+},
+"GSM10016725": {
+"title": "rat brain, sham-operated, day 21, biological replicate 1",
+"group": "sham",
+"desc": [
+"Library name: health_1",
+"brain"
+]
+},
+"GSM10016726": {
+"title": "rat brain, sham-operated, day 21, biological replicate 2",
+"group": "sham",
+"desc": [
+"Library name: health_2",
+"brain"
+]
+}
+}
+},
+"GSE349751_p1": {
+"acc": "GSE349751",
+"note": "single-cell matrices/objects",
+"stroke": [
+"GSM10100848",
+"GSM10100849",
+"GSM10100850"
+],
+"control": [
+"GSM10100845",
+"GSM10100846",
+"GSM10100847"
+],
+"files": {
+"GSE349751_filtered_feature_bc_matrix.h5": [
+"<unreadable>"
+]
+},
+"gsm": {
+"GSM10100848": {
+"title": "vehicle_1",
+"group": "stroke",
+"desc": [
+"Library name: vehicle_1",
+"10x Genomics scRNA-seq of peri-infarct brain tissue from dMCAO mice treated with saline vehicle; pooled from 10 mice; day 3",
+"Peri-infarct brain tissue"
+]
+},
+"GSM10100849": {
+"title": "vehicle_2",
+"group": "stroke",
+"desc": [
+"Library name: vehicle_2",
+"10x Genomics scRNA-seq of peri-infarct brain tissue from dMCAO mice treated with saline vehicle; pooled from 10 mice; day 3",
+"Peri-infarct brain tissue"
+]
+},
+"GSM10100850": {
+"title": "vehicle_3",
+"group": "stroke",
+"desc": [
+"Library name: vehicle_3",
+"10x Genomics scRNA-seq of peri-infarct brain tissue from dMCAO mice treated with saline vehicle; pooled from 10 mice; day 3",
+"Peri-infarct brain tissue"
+]
+},
+"GSM10100845": {
+"title": "sham_1",
+"group": "sham",
+"desc": [
+"Library name: sham_1",
+"10x Genomics scRNA-seq of peri-infarct brain tissue from sham-operated mice; pooled from 10 mice; day 3",
+"Peri-infarct brain tissue"
+]
+},
+"GSM10100846": {
+"title": "sham_2",
+"group": "sham",
+"desc": [
+"Library name: sham_2",
+"10x Genomics scRNA-seq of peri-infarct brain tissue from sham-operated mice; pooled from 10 mice; day 3",
+"Peri-infarct brain tissue"
+]
+},
+"GSM10100847": {
+"title": "sham_3",
+"group": "sham",
+"desc": [
+"Library name: sham_3",
+"10x Genomics scRNA-seq of peri-infarct brain tissue from sham-operated mice; pooled from 10 mice; day 3",
+"Peri-infarct brain tissue"
+]
+}
+}
+},
+"GSE74052_p1": {
+"acc": "GSE74052",
+"note": "only non-standard supplementary files: check they hold per-sample values (not DE results only), else SRA reads",
+"stroke": [
+"GSM1908791",
+"GSM1908792",
+"GSM1908793",
+"GSM1908794"
+],
+"control": [
+"GSM1908806",
+"GSM1908807"
+],
+"files": {
+"GSE74052_rpkm_all.txt.gz": [
+"WT1",
+"WT2",
+"Tie1",
+"Tie2",
+"Tie3",
+"Tie4",
+"WT3",
+"WT4",
+"WT-NS-1",
+"Cko-NS-1",
+"WT-ST-2",
+"Cko-ST-3",
+"WT-ST-1",
+"Cko-ST-1",
+"WT-NS-2",
+"Cko-NS-3",
+"WT-NS-3",
+"WT-ST-3",
+"Cko-NS-2",
+"Cko-NS-4",
+"Cko-ST-4",
+"WT-ST-4",
+"WT-NS-4",
+"Cko-ST-2",
+"Bcat-01",
+"Bcat-02",
+"Bcat-03",
+"WT-01",
+"WT-02"
+]
+},
+"gsm": {
+"GSM1908791": {
+"title": "WT-ST-01",
+"group": "stroke",
+"desc": [
+"Sample 13",
+"Stroke hemisphere after 1-hr MCAO 1-d reperfusion"
+]
+},
+"GSM1908792": {
+"title": "WT-ST-02",
+"group": "stroke",
+"desc": [
+"Sample 14",
+"Stroke hemisphere after 1-hr MCAO 1-d reperfusion"
+]
+},
+"GSM1908793": {
+"title": "WT-ST-03",
+"group": "stroke",
+"desc": [
+"Sample 15",
+"Stroke hemisphere after 1-hr MCAO 1-d reperfusion"
+]
+},
+"GSM1908794": {
+"title": "WT-ST-04",
+"group": "stroke",
+"desc": [
+"Sample 16",
+"Stroke hemisphere after 1-hr MCAO 1-d reperfusion"
+]
+},
+"GSM1908806": {
+"title": "WT-01_12-20weeks",
+"group": "naive_control",
+"desc": [
+"Sample 28",
+"Normal condition"
+]
+},
+"GSM1908807": {
+"title": "WT-02_12-20weeks",
+"group": "naive_control",
+"desc": [
+"Sample 29",
+"Normal condition"
+]
+}
+}
+},
+"GSE86941_p2": {
+"acc": "GSE86941",
+"note": "RAW tar (per-sample files; no counts table)",
+"stroke": [
+"GSM3137215",
+"GSM3137216",
+"GSM3137217",
+"GSM3137224",
+"GSM3137225",
+"GSM3137226",
+"GSM3137227",
+"GSM3137228",
+"GSM3137229",
+"GSM3137230",
+"GSM3137231"
+],
+"control": [
+"GSM3137221",
+"GSM3137222",
+"GSM3137223",
+"GSM3137232",
+"GSM3137233",
+"GSM3137234",
+"GSM3137235"
+],
+"files": {
+"GSE86941_RAW.tar": [
+"TAR:GSM3137215_Mg1_RSEM.txt.gz",
+"TAR:GSM3137216_Mg2_RSEM.txt.gz",
+"TAR:GSM3137217_Mg3_RSEM.txt.gz",
+"TAR:GSM3137218_MO1_RSEM.txt.gz",
+"TAR:GSM3137219_MO2_RSEM.txt.gz",
+"TAR:GSM3137220_MO3_RSEM.txt.gz",
+"TAR:GSM3137221_SH1_RSEM.txt.gz",
+"TAR:GSM3137222_SH2_RSEM.txt.gz",
+"TAR:GSM3137223_SH3_RSEM.txt.gz",
+"TAR:GSM3137224_7D1_Mg_RSEM.txt.gz",
+"TAR:GSM3137225_7D2_Mg_RSEM.txt.gz",
+"TAR:GSM3137226_7D3_Mg_RSEM.txt.gz",
+"TAR:GSM3137227_7D4_Mg_RSEM.txt.gz",
+"TAR:GSM3137228_7D1_MO_RSEM.txt.gz",
+"TAR:GSM3137229_7D2_MO_RSEM.txt.gz",
+"TAR:GSM3137230_7D3_MO_RSEM.txt.gz",
+"TAR:GSM3137231_7D4_MO_RSEM.txt.gz",
+"TAR:GSM3137232_7D1_SH_RSEM.txt.gz",
+"TAR:GSM3137233_7D2_SH_RSEM.txt.gz",
+"TAR:GSM3137234_7D3_SH_RSEM.txt.gz",
+"TAR:GSM3137235_7D4_SH_RSEM.txt.gz"
+]
+},
+"gsm": {
+"GSM3137215": {
+"title": "Mg1",
+"group": "stroke",
+"desc": [
+"sorted microglia from brain after MCAO"
+]
+},
+"GSM3137216": {
+"title": "Mg2",
+"group": "stroke",
+"desc": [
+"sorted microglia from brain after MCAO"
+]
+},
+"GSM3137217": {
+"title": "Mg3",
+"group": "stroke",
+"desc": [
+"sorted microglia from brain after MCAO"
+]
+},
+"GSM3137224": {
+"title": "7D1_Mg",
+"group": "stroke",
+"desc": [
+"sorted microglia from brain after MCAO"
+]
+},
+"GSM3137225": {
+"title": "7D2_Mg",
+"group": "stroke",
+"desc": [
+"sorted microglia from brain after MCAO"
+]
+},
+"GSM3137226": {
+"title": "7D3_Mg",
+"group": "stroke",
+"desc": [
+"sorted microglia from brain after MCAO"
+]
+},
+"GSM3137227": {
+"title": "7D4_Mg",
+"group": "stroke",
+"desc": [
+"sorted microglia from brain after MCAO"
+]
+},
+"GSM3137228": {
+"title": "7D1_MO",
+"group": "stroke",
+"desc": [
+"sorted microglia from brain after MCAO"
+]
+},
+"GSM3137229": {
+"title": "7D2_MO",
+"group": "stroke",
+"desc": [
+"sorted microglia from brain after MCAO"
+]
+},
+"GSM3137230": {
+"title": "7D3_MO",
+"group": "stroke",
+"desc": [
+"sorted microglia from brain after MCAO"
+]
+},
+"GSM3137231": {
+"title": "7D4_MO",
+"group": "stroke",
+"desc": [
+"sorted microglia from brain after MCAO"
+]
+},
+"GSM3137221": {
+"title": "SH1",
+"group": "sham",
+"desc": [
+"sorted microglia from brain after sham operation"
+]
+},
+"GSM3137222": {
+"title": "SH2",
+"group": "sham",
+"desc": [
+"sorted microglia from brain after sham operation"
+]
+},
+"GSM3137223": {
+"title": "SH3",
+"group": "sham",
+"desc": [
+"sorted microglia from brain after sham operation"
+]
+},
+"GSM3137232": {
+"title": "7D1_SH",
+"group": "sham",
+"desc": [
+"sorted microglia from brain after sham operation"
+]
+},
+"GSM3137233": {
+"title": "7D2_SH",
+"group": "sham",
+"desc": [
+"sorted microglia from brain after sham operation"
+]
+},
+"GSM3137234": {
+"title": "7D3_SH",
+"group": "sham",
+"desc": [
+"sorted microglia from brain after sham operation"
+]
+},
+"GSM3137235": {
+"title": "7D4_SH",
+"group": "sham",
+"desc": [
+"sorted microglia from brain after sham operation"
+]
+}
+}
+}
+}

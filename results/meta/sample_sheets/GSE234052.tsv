@@ -1,0 +1,7 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM7442823	Contra 1h	Mus musculus	stroke	1h	1	acute	acute	brain	contralateral	male	8-12w	none		Endothelial cells, Astrocytes, Oligodendrocytes, Microglia, Immune cells, Pericytes, Neuronal progenitors	contralateral tissue of stroke animal
+GSM7442825	IPSI 1h	Mus musculus	stroke	1h	1	acute	acute	brain	ipsilateral	male	8-12w	none		Endothelial cells, Astrocytes, Oligodendrocytes, Microglia, Immune cells, Pericytes, Neuronal progenitors	
+GSM7442826	Contra 12h	Mus musculus	stroke	12h	12	acute	acute	brain	contralateral	male	8-12w	none		Endothelial cells, Astrocytes, Oligodendrocytes, Microglia, Immune cells, Pericytes, Neuronal progenitors	contralateral tissue of stroke animal
+GSM7442827	IPSI 12h	Mus musculus	stroke	12h	12	acute	acute	brain	ipsilateral	male	8-12w	none		Endothelial cells, Astrocytes, Oligodendrocytes, Microglia, Immune cells, Pericytes, Neuronal progenitors	
+GSM7442828	Contra 24h	Mus musculus	stroke	24h	24	acute	acute	brain	contralateral	male	8-12w	none		Endothelial cells, Astrocytes, Oligodendrocytes, Microglia, Immune cells, Pericytes, Neuronal progenitors	contralateral tissue of stroke animal
+GSM7442829	IPSI 24h	Mus musculus	stroke	24h	24	acute	acute	brain	ipsilateral	male	8-12w	none		Endothelial cells, Astrocytes, Oligodendrocytes, Microglia, Immune cells, Pericytes, Neuronal progenitors	

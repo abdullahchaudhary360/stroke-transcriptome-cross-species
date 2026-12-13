@@ -1,0 +1,10 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM1418661	sham group_1	Mus musculus	sham					brain		male	50d				
+GSM1418662	sham group_2	Mus musculus	sham					brain		male	52d				
+GSM1418663	sham group_3	Mus musculus	sham					brain		male	52d				
+GSM1418664	MCAO group_1	Mus musculus	stroke					brain		male	50d	vehicle			
+GSM1418665	MCAO group_2	Mus musculus	stroke					brain		male	52d	vehicle			
+GSM1418666	MCAO group_3	Mus musculus	stroke					brain		male	53d	vehicle			
+GSM1418667	VEGF group_1	Mus musculus	stroke					brain		male	50d	VEGF			
+GSM1418668	VEGF group_2	Mus musculus	stroke					brain		male	50d	VEGF			
+GSM1418669	VEGF group_3	Mus musculus	stroke					brain		male	53d	VEGF			

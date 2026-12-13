@@ -1,0 +1,7 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM6116758	Ischemia 1.5 h Reperfusion 24 h (IR24) _rep1	Mus musculus	stroke	Ischemia 1.5 h Reperfusion 24 h (IR24) _rep1	1.5	acute	acute	brain	hippocampus			none			
+GSM6116760	Ischemia 1.5 h Reperfusion 24 h (IR24) _rep2	Mus musculus	stroke	Ischemia 1.5 h Reperfusion 24 h (IR24) _rep2	1.5	acute	acute	brain	hippocampus			none			
+GSM6116761	Ischemia 1.5 h Reperfusion 24 h (IR24) _rep3	Mus musculus	stroke	Ischemia 1.5 h Reperfusion 24 h (IR24) _rep3	1.5	acute	acute	brain	hippocampus			none			
+GSM6116763	Sham _rep1	Mus musculus	sham					brain	hippocampus			none			
+GSM6116764	Sham _rep2	Mus musculus	sham					brain	hippocampus			none			
+GSM6116766	Sham _rep3	Mus musculus	sham					brain	hippocampus			none			

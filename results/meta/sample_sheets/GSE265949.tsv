@@ -1,0 +1,17 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM8232444	brain, Mouse brain endothelial cells, YT-iKO, MCAo, replicate 1	Mus musculus	stroke					brain				none	YT-iKO	endothelial cell	
+GSM8232445	brain, Mouse brain endothelial cells, YT-iKO, MCAo, replicate 2	Mus musculus	stroke					brain				none	YT-iKO	endothelial cell	
+GSM8232446	brain, Mouse brain endothelial cells, YT-iKO, MCAo, replicate 3	Mus musculus	stroke					brain				none	YT-iKO	endothelial cell	
+GSM8232447	brain, Mouse brain endothelial cells, YT-iKO, MCAo, replicate 4	Mus musculus	stroke					brain				none	YT-iKO	endothelial cell	
+GSM8232448	brain, Mouse brain endothelial cells, YT-iKO, Sham, replicate 1	Mus musculus	sham					brain				none	YT-iKO	endothelial cell	
+GSM8232449	brain, Mouse brain endothelial cells, YT-iKO, Sham, replicate 2	Mus musculus	sham					brain				none	YT-iKO	endothelial cell	
+GSM8232450	brain, Mouse brain endothelial cells, YT-iKO, Sham, replicate 3	Mus musculus	sham					brain				none	YT-iKO	endothelial cell	
+GSM8232451	brain, Mouse brain endothelial cells, YT-iKO, Sham, replicate 4	Mus musculus	sham					brain				none	YT-iKO	endothelial cell	
+GSM8232452	brain, Mouse brain endothelial cells, CTRL, MCAo, replicate 1	Mus musculus	stroke					brain				none		endothelial cell	
+GSM8232453	brain, Mouse brain endothelial cells, CTRL, MCAo, replicate 2	Mus musculus	stroke					brain				none		endothelial cell	
+GSM8232454	brain, Mouse brain endothelial cells, CTRL, MCAo, replicate 3	Mus musculus	stroke					brain				none		endothelial cell	
+GSM8232455	brain, Mouse brain endothelial cells, CTRL, MCAo, replicate 4	Mus musculus	stroke					brain				none		endothelial cell	
+GSM8232456	brain, Mouse brain endothelial cells, CTRL, Sham, replicate 1	Mus musculus	sham					brain				none		endothelial cell	
+GSM8232457	brain, Mouse brain endothelial cells, CTRL, Sham, replicate 2	Mus musculus	sham					brain				none		endothelial cell	
+GSM8232458	brain, Mouse brain endothelial cells, CTRL, Sham, replicate 3	Mus musculus	sham					brain				none		endothelial cell	
+GSM8232459	brain, Mouse brain endothelial cells, CTRL, Sham, replicate 4	Mus musculus	sham					brain				none		endothelial cell	

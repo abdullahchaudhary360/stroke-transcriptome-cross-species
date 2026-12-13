@@ -1,0 +1,25 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM4080041	Brain, Ctrl_3M_A	Mus musculus	naive_control					brain			3 months				
+GSM4080042	Brain, Ctrl_3M_B	Mus musculus	naive_control					brain			3 months				
+GSM4080043	Brain, Ctrl_3M_C	Mus musculus	naive_control					brain			3 months				
+GSM4080044	Brain, Ctrl_3M_D	Mus musculus	naive_control					brain			3 months				
+GSM4080045	Brain, Ctrl_3M_E	Mus musculus	naive_control					brain			3 months				
+GSM4080046	Brain, Ctrl_3M_F	Mus musculus	naive_control					brain			3 months				
+GSM4080047	Brain, Ctrl_18M_A	Mus musculus	naive_control					brain			18 months				
+GSM4080048	Brain, Ctrl_18M_B	Mus musculus	naive_control					brain			18 months				
+GSM4080049	Brain, Ctrl_18M_C	Mus musculus	naive_control					brain			18 months				
+GSM4080050	Brain, Ctrl_18M_D	Mus musculus	naive_control					brain			18 months				
+GSM4080051	Brain, Ctrl_18M_E	Mus musculus	naive_control					brain			18 months				
+GSM4080052	Brain, Ctrl_18M_F	Mus musculus	naive_control					brain			18 months				
+GSM4080053	Brain, MCAO_3M_A	Mus musculus	stroke					brain			3 months				
+GSM4080054	Brain, MCAO_3M_B	Mus musculus	stroke					brain			3 months				
+GSM4080055	Brain, MCAO_3M_C	Mus musculus	stroke					brain			3 months				
+GSM4080056	Brain, MCAO_3M_D	Mus musculus	stroke					brain			3 months				
+GSM4080057	Brain, MCAO_3M_E	Mus musculus	stroke					brain			3 months				
+GSM4080058	Brain, MCAO_3M_F	Mus musculus	stroke					brain			3 months				
+GSM4080059	Brain, MCAO_18M_A	Mus musculus	stroke					brain			18 months				
+GSM4080060	Brain, MCAO_18M_B	Mus musculus	stroke					brain			18 months				
+GSM4080061	Brain, MCAO_18M_C	Mus musculus	stroke					brain			18 months				
+GSM4080062	Brain, MCAO_18M_D	Mus musculus	stroke					brain			18 months				
+GSM4080063	Brain, MCAO_18M_E	Mus musculus	stroke					brain			18 months				
+GSM4080064	Brain, MCAO_18M_F	Mus musculus	stroke					brain			18 months				

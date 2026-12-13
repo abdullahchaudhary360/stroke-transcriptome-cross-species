@@ -1,0 +1,5 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM9814812	MAPS	Mus musculus	stroke					brain	ipsilateral hemisphere			Stroke+MAPS		single-cell (mixed)	
+GSM9814813	UT EV+MAPS	Mus musculus	stroke					brain	ipsilateral hemisphere			Stroke+UT_EV-MAPS		single-cell (mixed)	
+GSM9814814	IL-1a TNFa C1q EV+MAPS	Mus musculus	stroke					brain	ipsilateral hemisphere			Stroke+IL-1a TNFa C1q EV+MAPS		single-cell (mixed)	
+GSM9814815	IL-4 C1q EV+MAPS	Mus musculus	stroke					brain	ipsilateral hemisphere			Stroke+IL-4 C1q EV+MAPS		single-cell (mixed)	

@@ -1,0 +1,4 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM8415530	naive, 3 mice pooled, scRNAseq GEX	Mus musculus	naive_control					brain				none		single-cell (mixed)	
+GSM8415531	24h, 3 mice pooled, scRNAseq GEX	Mus musculus	stroke	24h, 3 mice pooled, scRNAseq GEX	24	acute	acute	brain				none		single-cell (mixed)	
+GSM8415532	3d, 3 mice pooled, scRNAseq GEX	Mus musculus	stroke	3d, 3 mice pooled, scRNAseq GEX	72	subacute	subacute	brain				none		single-cell (mixed)	

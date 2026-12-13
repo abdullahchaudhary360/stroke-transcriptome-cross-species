@@ -1,0 +1,3 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM5311506	Sorted blood myeloid cells from young mice 24h poststroke	Mus musculus	stroke	Sorted blood myeloid cells from young mice 24h poststroke	24	acute	acute	blood			2-4 months old	none		Myeloid cells from blood	
+GSM5311507	Sorted blood myeloid cells from aged mice 24h poststroke	Mus musculus	stroke	Sorted blood myeloid cells from aged mice 24h poststroke	24	acute	acute	blood			18-24 months old	none		Myeloid cells from blood	

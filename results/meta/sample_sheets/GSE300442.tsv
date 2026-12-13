@@ -1,0 +1,6 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM9060720	Mouse brain endothelial cells, ipsilateral hemisphere, vehicle treated sham	Mus musculus	sham					brain	ipsilateral hemisphere	male	8-12 weeks	vehicle		endothelial cells	
+GSM9060721	Mouse brain endothelial cells, contralateral hemisphere, vehicle treated MCAO	Mus musculus	stroke					brain	contralateral hemisphere	male	8-12 weeks	vehicle		endothelial cells	contralateral tissue of stroke animal
+GSM9060722	Mouse brain endothelial cells, ipsilateral hemisphere, vehicle treated MCAO	Mus musculus	stroke					brain	ipsilateral hemisphere	male	8-12 weeks	vehicle		endothelial cells	
+GSM9060723	Mouse brain endothelial cells, contralateral hemisphere, PF-429242 treated MCAO	Mus musculus	stroke					brain	contralateral hemisphere	male	8-12 weeks	PF-429242		endothelial cells	contralateral tissue of stroke animal
+GSM9060724	Mouse brain endothelial cells, ipsilateral hemisphere, PF-429242 treated MCAO	Mus musculus	stroke					brain	ipsilateral hemisphere	male	8-12 weeks	PF-429242		endothelial cells	

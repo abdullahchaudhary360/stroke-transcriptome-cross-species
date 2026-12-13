@@ -1,0 +1,13 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM5335568	KO_CL rep1	Mus musculus	stroke					brain	contralateral hemisphere				Cx3cr1-CreER+/-; Nhe1f/f	microglia	contralateral tissue of stroke animal
+GSM5335569	KO_IL rep1	Mus musculus	stroke					brain	ipsilateral hemisphere				Cx3cr1-CreER+/-; Nhe1f/f	microglia	
+GSM5335570	WT_CL rep1	Mus musculus	stroke					brain	contralateral hemisphere					microglia	contralateral tissue of stroke animal
+GSM5335571	WT_IL rep1	Mus musculus	stroke					brain	ipsilateral hemisphere					microglia	
+GSM5335572	WT_CL rep2	Mus musculus	stroke					brain	contralateral hemisphere					microglia	contralateral tissue of stroke animal
+GSM5335573	WT_IL rep2	Mus musculus	stroke					brain	ipsilateral hemisphere					microglia	
+GSM5335574	KO_CL rep2	Mus musculus	stroke					brain	contralateral hemisphere				Cx3cr1-CreER+/-; Nhe1f/f	microglia	contralateral tissue of stroke animal
+GSM5335575	KO_IL rep2	Mus musculus	stroke					brain	ipsilateral hemisphere				Cx3cr1-CreER+/-; Nhe1f/f	microglia	
+GSM5335576	WT_CL rep3	Mus musculus	stroke					brain	contralateral hemisphere					microglia	contralateral tissue of stroke animal
+GSM5335577	WT_IL rep3	Mus musculus	stroke					brain	ipsilateral hemisphere					microglia	
+GSM5335578	KO_CL rep3	Mus musculus	stroke					brain	contralateral hemisphere				Cx3cr1-CreER+/-; Nhe1f/f	microglia	contralateral tissue of stroke animal
+GSM5335579	KO_IL rep3	Mus musculus	stroke					brain	ipsilateral hemisphere				Cx3cr1-CreER+/-; Nhe1f/f	microglia	

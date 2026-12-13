@@ -1,0 +1,6 @@
+{
+ "search_term": "(stroke OR \"ischemic stroke\" OR \"ischaemic stroke\" OR \"cerebral ischaemia\" OR \"cardioembolic\" OR \"cerebral ischemia\" OR \"brain ischemia\" OR \"middle cerebral artery occlusion\" OR MCAO OR tMCAO OR pMCAO OR \"photothrombotic\" OR \"cerebral infarction\" OR \"focal ischemia\" OR \"acute stroke\" OR \"stroke patients\") AND gse[etyp]",
+ "searched": "2026-11-09 20:42 UTC",
+ "n_found": 922,
+ "n_candidates": 559
+}

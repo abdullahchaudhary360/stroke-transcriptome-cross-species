@@ -1,0 +1,13 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM2149961	Hippocampus, Sham (Stroke) at 12h	Rattus norvegicus	sham	12h	12	acute	acute	brain	hippocampus	male	adult	none			
+GSM2149962	Hippocampus, Stroke at 12h	Rattus norvegicus	stroke	12h	12	acute	acute	brain	hippocampus	male	adult	none			
+GSM2149963	Hippocampus, Sham (Stroke) at 24h	Rattus norvegicus	sham	24h	24	acute	acute	brain	hippocampus	male	adult	none			
+GSM2149964	Hippocampus, Stroke at 24h	Rattus norvegicus	stroke	24h	24	acute	acute	brain	hippocampus	male	adult	none			
+GSM2149965	Hippocampus, Sham (Stroke) at 7d	Rattus norvegicus	sham	7d	168	subacute	subacute	brain	hippocampus	male	adult	none			
+GSM2149966	Hippocampus, Stroke at 7d	Rattus norvegicus	stroke	7d	168	subacute	subacute	brain	hippocampus	male	adult	none			
+GSM2149967	Cortex, Sham (UC) at 24h, biological rep1	Rattus norvegicus	sham	24h	24	acute	acute	brain	cortex	male	adult	none			
+GSM2149968	Cortex, Sham (UC) at 24h, biological rep2	Rattus norvegicus	sham	24h	24	acute	acute	brain	cortex	male	adult	none			
+GSM2149969	Cortex, Sham (UC) at 24h, biological rep3	Rattus norvegicus	sham	24h	24	acute	acute	brain	cortex	male	adult	none			
+GSM2149970	Cortex, Undercut at 24h, biological rep1	Rattus norvegicus	stroke	24h	24	acute	acute	brain	cortex	male	adult	undercut			stroke inferred: time-after label in a series with sham controls
+GSM2149971	Cortex, Undercut at 24h, biological rep2	Rattus norvegicus	stroke	24h	24	acute	acute	brain	cortex	male	adult	undercut			stroke inferred: time-after label in a series with sham controls
+GSM2149972	Cortex, Undercut at 24h, biological rep3	Rattus norvegicus	stroke	24h	24	acute	acute	brain	cortex	male	adult	undercut			stroke inferred: time-after label in a series with sham controls

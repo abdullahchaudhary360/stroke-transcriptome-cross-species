@@ -1,0 +1,3 @@
+tested,reference,reference_phases,k_tested,k_reference,rows,per_phase,mean_diff_z,ci_lo,ci_hi,mean_rho_matched,mean_rho_mismatched,verdict
+Mus_musculus,Rattus_norvegicus,"acute,subacute",84,29,99,"{'acute': np.int64(55), 'subacute': np.int64(44)}",0.09737251139868329,0.06412003299270837,0.1306249898046582,0.33001806905246955,0.24632929735917655,matched > mismatched (CI excludes 0)
+Rattus_norvegicus,Mus_musculus,"acute,chronic,subacute",30,90,32,"{'acute': np.int64(18), 'chronic': np.int64(1), 'subacute': np.int64(13)}",0.09259708339657288,0.02967890738955284,0.15551525940359293,0.3719170467581893,0.2926494133946373,matched > mismatched (CI excludes 0)

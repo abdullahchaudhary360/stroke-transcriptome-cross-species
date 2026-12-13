@@ -1,0 +1,18 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM5914826	Cerebral cortex, sham, rep1	Mus musculus	sham					brain	cortex			none			
+GSM5914827	Cerebral cortex, sham, rep2	Mus musculus	sham					brain	cortex			none			
+GSM5914828	Cerebral cortex, sham, rep3	Mus musculus	sham					brain	cortex			none			
+GSM5914829	Cerebral cortex, dMCAO, d3, rep1	Mus musculus	stroke	Cerebral cortex, dMCAO, d3, rep1	72	subacute	subacute	brain	cortex			none			
+GSM5914830	Cerebral cortex, dMCAO, d3, rep2	Mus musculus	stroke	Cerebral cortex, dMCAO, d3, rep2	72	subacute	subacute	brain	cortex			none			
+GSM5914831	Cerebral cortex, dMCAO, d3, rep3	Mus musculus	stroke	Cerebral cortex, dMCAO, d3, rep3	72	subacute	subacute	brain	cortex			none			
+GSM5914832	Cerebral cortex, dMCAO, d7, rep1	Mus musculus	stroke	Cerebral cortex, dMCAO, d7, rep1	168	subacute	subacute	brain	cortex			none			
+GSM5914833	Cerebral cortex, dMCAO, d7, rep2	Mus musculus	stroke	Cerebral cortex, dMCAO, d7, rep2	168	subacute	subacute	brain	cortex			none			
+GSM5914834	Cerebral cortex, dMCAO, d7, rep3	Mus musculus	stroke	Cerebral cortex, dMCAO, d7, rep3	168	subacute	subacute	brain	cortex			none			
+GSM5914835	Cerebral cortex, dMCAO, d7, rep4	Mus musculus	stroke	Cerebral cortex, dMCAO, d7, rep4	168	subacute	subacute	brain	cortex			none			
+GSM5914836	Cerebral cortex, dMCAO, d14, rep1	Mus musculus	stroke	Cerebral cortex, dMCAO, d14, rep1	336	chronic	subacute	brain	cortex			none			
+GSM5914837	Cerebral cortex, dMCAO, d14, rep2	Mus musculus	stroke	Cerebral cortex, dMCAO, d14, rep2	336	chronic	subacute	brain	cortex			none			
+GSM5914838	Cerebral cortex, dMCAO, d14, rep3	Mus musculus	stroke	Cerebral cortex, dMCAO, d14, rep3	336	chronic	subacute	brain	cortex			none			
+GSM5914839	Cerebral cortex, dMCAO, d28, rep1	Mus musculus	stroke	Cerebral cortex, dMCAO, d28, rep1	672	chronic	chronic	brain	cortex			none			
+GSM5914840	Cerebral cortex, dMCAO, d28, rep2	Mus musculus	stroke	Cerebral cortex, dMCAO, d28, rep2	672	chronic	chronic	brain	cortex			none			
+GSM5914841	Cerebral cortex, dMCAO, d28, rep3	Mus musculus	stroke	Cerebral cortex, dMCAO, d28, rep3	672	chronic	chronic	brain	cortex			none			
+GSM5914842	Cerebral cortex, dMCAO, d28, rep4	Mus musculus	stroke	Cerebral cortex, dMCAO, d28, rep4	672	chronic	chronic	brain	cortex			none			

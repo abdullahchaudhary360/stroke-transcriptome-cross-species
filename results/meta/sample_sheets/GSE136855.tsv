@@ -1,0 +1,11 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM4059693	CX39	Mus musculus	stroke					brain	ipsilateral hemisphere	female	13-14 week old			CX3CR1+ microglia	
+GSM4059694	CX40	Mus musculus	stroke					brain	ipsilateral hemisphere	female	13-14 week old			CX3CR1+ microglia	
+GSM4059695	CX41	Mus musculus	stroke					brain	ipsilateral hemisphere	female	13-14 week old			CX3CR1+ microglia	
+GSM4059696	PA03	Mus musculus	stroke					brain	ipsilateral hemisphere	female	15-16 week old			CD11c-eYFP+	
+GSM4059697	PA11	Mus musculus	stroke					brain	ipsilateral hemisphere	female	15-16 week old			CD11c-eYFP+	
+GSM4059698	EY23	Mus musculus	stroke					brain	ipsilateral hemisphere	female	13-14 week old			CD11c-eYFP+	
+GSM4059699	EY24	Mus musculus	stroke					brain	ipsilateral hemisphere	female	13-14 week old			CD11c-eYFP+	
+GSM4059700	EY26	Mus musculus	stroke					brain	ipsilateral hemisphere	female	13-14 week old			CD11c-eYFP+	
+GSM4059701	EY27	Mus musculus	stroke					brain	ipsilateral hemisphere	female	13-14 week old			CD11c-eYFP+	
+GSM4696903	PA15	Mus musculus	stroke					brain	ipsilateral hemisphere		15-16 week old				

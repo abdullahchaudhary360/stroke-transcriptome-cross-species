@@ -1,0 +1,30 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM6355420	Imm2_1f_1	Mus musculus	stroke					brain				none	NSG		
+GSM6355421	Imm2_1f_2	Mus musculus	stroke					brain				none	NSG		
+GSM6355422	Imm2_1m_3	Mus musculus	stroke					brain				none	NSG		
+GSM6355423	Imm2_1NSG	Mus musculus	naive_control					brain				none	NSG		
+GSM6355424	Imm2_1Rag	Mus musculus	naive_control					brain				none	RAG		
+GSM6355425	Imm2_1Wt	Mus musculus	naive_control					brain				none			
+GSM6355426	Imm2_2m_3	Mus musculus	stroke					brain				none			
+GSM6355427	Imm2_2m_5	Mus musculus	stroke					brain				none			
+GSM6355428	Imm2_2NSG	Mus musculus	naive_control					brain				none	NSG		
+GSM6355429	Imm2_2Rag	Mus musculus	naive_control					brain				none	RAG		
+GSM6355430	Imm2_3NSG	Mus musculus	naive_control					brain				none	NSG		
+GSM6355431	Imm2_3Wt	Mus musculus	naive_control					brain				none			
+GSM6355432	Imm2_4f_1	Mus musculus	stroke					brain				none	RAG		
+GSM6355433	Imm2_4m_3	Mus musculus	stroke					brain				none	RAG		
+GSM6355434	Imm2_4m_4	Mus musculus	stroke					brain				none	RAG		
+GSM6355435	Imm2_4NSG	Mus musculus	naive_control					brain				none	NSG		
+GSM6355436	Imm2_4Rag	Mus musculus	naive_control					brain				none	RAG		
+GSM6355437	Imm2_4Wt	Mus musculus	naive_control					brain				none			
+GSM6355438	Imm2_5m_1	Mus musculus	stroke					brain				none	WT_IM		
+GSM6355439	Imm2_5Wt	Mus musculus	naive_control					brain				none			
+GSM6355440	TF_1_5_acute	Mus musculus	stroke					brain				none	WT_IM		
+GSM6355441	TF_2_1_acute	Mus musculus	stroke					brain				none	WT_IM		
+GSM6355442	TF_3_3_delayed	Mus musculus	stroke					brain				none	WT_IM_del		
+GSM6355443	TF_3_4_delayed	Mus musculus	stroke					brain				none	WT_IM_del		
+GSM6355444	TF_3_5_delayed	Mus musculus	stroke					brain				none	WT_IM_del		
+GSM6355445	TF_4_3_delayed	Mus musculus	stroke					brain				none	WT_IM_del		
+GSM6355446	TF_5_2_wt	Mus musculus	stroke					brain				none			
+GSM6355447	TF_5_3_wt	Mus musculus	stroke					brain				none			
+GSM6355448	TF_5_5_delayed	Mus musculus	stroke					brain				none	WT_IM_del		

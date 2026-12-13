@@ -1,0 +1,16 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM10140468	Airisin1	Mus musculus	stroke					brain				Ang-PPPC@irisin			
+GSM10140469	Airisin2	Mus musculus	stroke					brain				Ang-PPPC@irisin			
+GSM10140470	Airisin3	Mus musculus	stroke					brain				Ang-PPPC@irisin			
+GSM10140471	A-PPPC-1	Mus musculus	stroke					brain				Ang-PPPC			
+GSM10140472	A-PPPC-2	Mus musculus	stroke					brain				Ang-PPPC			
+GSM10140473	A-PPPC-3	Mus musculus	stroke					brain				Ang-PPPC			
+GSM10140474	Irisin-1	Mus musculus	stroke					brain				Irisin			
+GSM10140475	Irisin-2	Mus musculus	stroke					brain				Irisin			
+GSM10140476	Irisin-3	Mus musculus	stroke					brain				Irisin			
+GSM10140477	MCAO-1	Mus musculus	stroke					brain				vehicle			
+GSM10140478	MCAO-2	Mus musculus	stroke					brain				vehicle			
+GSM10140479	MCAO-3	Mus musculus	stroke					brain				vehicle			
+GSM10140480	Sham-1	Mus musculus	sham					brain				vehicle			
+GSM10140481	Sham-2	Mus musculus	sham					brain				vehicle			
+GSM10140482	Sham-3	Mus musculus	sham					brain				vehicle			

@@ -1,0 +1,13 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM2571735	brain_MCAO operated_1 (mRNA)	Rattus norvegicus	stroke					brain		male	8 weeks old				title/source hints at an intervention: check
+GSM2571736	brain_MCAO operated_2 (mRNA)	Rattus norvegicus	stroke					brain		male	8 weeks old				title/source hints at an intervention: check
+GSM2571737	brain_MCAO operated_3 (mRNA)	Rattus norvegicus	stroke					brain		male	8 weeks old				title/source hints at an intervention: check
+GSM2571738	brain_MCAO operated_4 (mRNA)	Rattus norvegicus	stroke					brain		male	8 weeks old				title/source hints at an intervention: check
+GSM2571739	brain_MCAO operated_5 (mRNA)	Rattus norvegicus	stroke					brain		male	8 weeks old				title/source hints at an intervention: check
+GSM2571740	brain_MCAO operated_6 (mRNA)	Rattus norvegicus	stroke					brain		male	8 weeks old				title/source hints at an intervention: check
+GSM2571741	brain_MCAO operated_7 (mRNA)	Rattus norvegicus	stroke					brain		male	8 weeks old				title/source hints at an intervention: check
+GSM2571742	brain_Sham operated_1 (mRNA)	Rattus norvegicus	sham					brain		male	8 weeks old				
+GSM2571743	brain_Sham operated_2 (mRNA)	Rattus norvegicus	sham					brain		male	8 weeks old				
+GSM2571744	brain_Sham operated_3 (mRNA)	Rattus norvegicus	sham					brain		male	8 weeks old				
+GSM2571745	brain_Sham operated_4 (mRNA)	Rattus norvegicus	sham					brain		male	8 weeks old				
+GSM2571746	brain_Sham operated_5 (mRNA)	Rattus norvegicus	sham					brain		male	8 weeks old				

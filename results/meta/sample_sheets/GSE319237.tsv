@@ -1,0 +1,16 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM9514163	RNA-seq of mouse microglia, sham surgery, wild-type	Mus musculus	sham					brain				none		microglia	
+GSM9514164	RNA-seq of mouse microglia, MCAO day 1, wild-type	Mus musculus	stroke	RNA-seq of mouse microglia, MCAO day 1, wild-type	24	acute	acute	brain				none		microglia	
+GSM9514165	RNA-seq of mouse microglia, MCAO day 6, wild-type	Mus musculus	stroke	RNA-seq of mouse microglia, MCAO day 6, wild-type	144	subacute	subacute	brain				none		microglia	
+GSM9514166	RNA-seq of mouse microglia, MCAO day 14, wild-type	Mus musculus	stroke	RNA-seq of mouse microglia, MCAO day 14, wild-type	336	chronic	subacute	brain				none		microglia	
+GSM9514167	RNA-seq of mouse microglia, MCAO day 28, wild-type	Mus musculus	stroke	RNA-seq of mouse microglia, MCAO day 28, wild-type	672	chronic	chronic	brain				none		microglia	
+GSM9514168	RNA-seq of mouse microglia, MCAO day 6, Igf1-Egfp EGFP–	Mus musculus	stroke	RNA-seq of mouse microglia, MCAO day 6, Igf1-Egfp EGFP–	144	subacute	subacute	brain				none	Igf1-Egfp	microglia	
+GSM9514169	RNA-seq of mouse microglia, MCAO day 6, Igf1-Egfp EGFP+	Mus musculus	stroke	RNA-seq of mouse microglia, MCAO day 6, Igf1-Egfp EGFP+	144	subacute	subacute	brain				none	Igf1-Egfp	microglia	
+GSM9514170	RNA-seq of mouse microglia, MCAO day 14, Igf1-Egfp EGFP–	Mus musculus	stroke	RNA-seq of mouse microglia, MCAO day 14, Igf1-Egfp EGFP–	336	chronic	subacute	brain				none	Igf1-Egfp	microglia	
+GSM9514171	RNA-seq of mouse microglia, MCAO day 14, Igf1-Egfp EGFP+	Mus musculus	stroke	RNA-seq of mouse microglia, MCAO day 14, Igf1-Egfp EGFP+	336	chronic	subacute	brain				none	Igf1-Egfp	microglia	
+GSM9514172	RNA-seq of mouse microglia, MCAO day 6, Yy1flox/flox control replicate 1	Mus musculus	stroke	RNA-seq of mouse microglia, MCAO day 6, Yy1flox/flox control replicate 1	144	subacute	subacute	brain				none	Yy1flox/flox	microglia	
+GSM9514173	RNA-seq of mouse microglia, MCAO day 6, Yy1flox/flox control replicate 2	Mus musculus	stroke	RNA-seq of mouse microglia, MCAO day 6, Yy1flox/flox control replicate 2	144	subacute	subacute	brain				none	Yy1flox/flox	microglia	
+GSM9514174	RNA-seq of mouse microglia, MCAO day 6, Yy1flox/flox control replicate 3	Mus musculus	stroke	RNA-seq of mouse microglia, MCAO day 6, Yy1flox/flox control replicate 3	144	subacute	subacute	brain				none	Yy1flox/flox	microglia	
+GSM9514175	RNA-seq of mouse microglia, MCAO day 6, Cx3cr1-CreER;Yy1flox/flox replicate 1	Mus musculus	stroke	RNA-seq of mouse microglia, MCAO day 6, Cx3cr1-CreER;Yy1flox/flox replicate 1	144	subacute	subacute	brain				none	Cx3cr1-CreER;Yy1flox/flox	microglia	
+GSM9514176	RNA-seq of mouse microglia, MCAO day 6, Cx3cr1-CreER;Yy1flox/flox replicate 2	Mus musculus	stroke	RNA-seq of mouse microglia, MCAO day 6, Cx3cr1-CreER;Yy1flox/flox replicate 2	144	subacute	subacute	brain				none	Cx3cr1-CreER;Yy1flox/flox	microglia	
+GSM9514177	RNA-seq of mouse microglia, MCAO day 6, Cx3cr1-CreER;Yy1flox/flox replicate 3	Mus musculus	stroke	RNA-seq of mouse microglia, MCAO day 6, Cx3cr1-CreER;Yy1flox/flox replicate 3	144	subacute	subacute	brain				none	Cx3cr1-CreER;Yy1flox/flox	microglia	

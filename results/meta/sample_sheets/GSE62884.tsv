@@ -1,0 +1,9 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM1535624	Mouse 6h PACAP Ischemia Core (9438_1_1)	Mus musculus	stroke	6h	6	acute	acute		core			vehicle			
+GSM1535625	Mouse 6h PACAP Ischemia Core (9438_1_2)	Mus musculus	stroke	6h	6	acute	acute		core			PACAP			
+GSM1535626	Mouse 6h PACAP Penumbra (9438_1_3)	Mus musculus		6h	6	acute	acute	brain	peri-infarct			vehicle			
+GSM1535627	Mouse 6h PACAP Penumbra (9438_1_4)	Mus musculus		6h	6	acute	acute	brain	peri-infarct			PACAP			
+GSM1535628	Mouse 24h PACAP Ischemia Core (9439_1_1)	Mus musculus	stroke	24h	24	acute	acute		core			vehicle			
+GSM1535629	Mouse 24h PACAP Ischemia Core (9439_1_2)	Mus musculus	stroke	24h	24	acute	acute		core			PACAP			
+GSM1535630	Mouse 24h PACAP Penumbra (9439_1_3)	Mus musculus		24h	24	acute	acute	brain	peri-infarct			vehicle			
+GSM1535631	Mouse 24h PACAP Penumbra (9439_1_4)	Mus musculus		24h	24	acute	acute	brain	peri-infarct			PACAP			

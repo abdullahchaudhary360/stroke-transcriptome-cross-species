@@ -1,0 +1,13 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM6459987	Control1	Rattus norvegicus	naive_control					brain				none			bundled/restrained like other groups, no MCAO
+GSM6459988	Control2	Rattus norvegicus	naive_control					brain				none			bundled/restrained like other groups, no MCAO
+GSM6459989	Control3	Rattus norvegicus	naive_control					brain				none			bundled/restrained like other groups, no MCAO
+GSM6459990	Control4	Rattus norvegicus	naive_control					brain				none			bundled/restrained like other groups, no MCAO
+GSM6459991	Model1	Rattus norvegicus	stroke					brain				none			
+GSM6459992	Model2	Rattus norvegicus	stroke					brain				none			
+GSM6459993	Model3	Rattus norvegicus	stroke					brain				none			
+GSM6459994	Model4	Rattus norvegicus	stroke					brain				none			
+GSM6459995	Feijin1	Rattus norvegicus	stroke					brain				electroacupuncture			
+GSM6459996	Feijin2	Rattus norvegicus	stroke					brain				electroacupuncture			
+GSM6459997	Feijin3	Rattus norvegicus	stroke					brain				electroacupuncture			
+GSM6459998	Feijin4	Rattus norvegicus	stroke					brain				electroacupuncture			

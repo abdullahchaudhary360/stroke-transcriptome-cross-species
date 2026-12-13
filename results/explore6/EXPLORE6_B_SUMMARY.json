@@ -1,0 +1,514 @@
+{
+ "run": "2026-12-13T18:05:05",
+ "collectri_edges": 47405,
+ "collectri_tfs": 1186,
+ "progeny_pathways": [
+  "Androgen",
+  "EGFR",
+  "Estrogen",
+  "Hypoxia",
+  "JAK-STAT",
+  "MAPK",
+  "NFkB",
+  "PI3K",
+  "TGFb",
+  "TNFa",
+  "Trail",
+  "VEGF",
+  "WNT",
+  "p53"
+ ],
+ "tf_spearman": {
+  "mouse vs rat": 0.904747910621149,
+  "mouse vs human": 0.455535785841397,
+  "rat vs human": 0.4503572782196395,
+  "mouse vs macaque (M. fascicularis)": -0.3101824319578833
+ },
+ "n_shared_rodent_tfs": 156,
+ "shared_tfs_human_same_sign_pct": 91.66666666666666,
+ "top_shared_tfs_up": [
+  [
+   "RELA",
+   15.44,
+   14.76,
+   0.6,
+   1.0
+  ],
+  [
+   "NFKB1",
+   15.31,
+   14.56,
+   0.61,
+   1.0
+  ],
+  [
+   "REL",
+   14.92,
+   14.08,
+   0.6,
+   1.0
+  ],
+  [
+   "NFKB2",
+   14.87,
+   14.01,
+   0.58,
+   1.0
+  ],
+  [
+   "NFKB",
+   14.63,
+   13.7,
+   0.59,
+   1.0
+  ],
+  [
+   "RELB",
+   14.58,
+   13.67,
+   0.58,
+   1.0
+  ],
+  [
+   "JUN",
+   14.38,
+   13.06,
+   1.44,
+   1.0
+  ],
+  [
+   "STAT1",
+   12.48,
+   12.47,
+   0.33,
+   1.0
+  ],
+  [
+   "SP1",
+   12.61,
+   11.48,
+   0.33,
+   1.0
+  ],
+  [
+   "JUNB",
+   11.95,
+   11.72,
+   0.87,
+   1.0
+  ],
+  [
+   "SPI1",
+   11.77,
+   11.59,
+   -0.01,
+   1.0
+  ],
+  [
+   "JUND",
+   11.68,
+   11.15,
+   0.86,
+   1.0
+  ],
+  [
+   "AP1",
+   11.58,
+   11.21,
+   0.88,
+   1.0
+  ],
+  [
+   "STAT3",
+   11.7,
+   11.02,
+   0.55,
+   1.0
+  ],
+  [
+   "MYC",
+   11.84,
+   10.1,
+   0.36,
+   1.0
+  ]
+ ],
+ "top_shared_tfs_down": [
+  [
+   "NFIC",
+   2.65,
+   2.93,
+   0.1,
+   1.0
+  ],
+  [
+   "NRG1",
+   2.65,
+   2.9,
+   0.09,
+   1.0
+  ],
+  [
+   "HES1",
+   2.72,
+   2.58,
+   0.12,
+   1.0
+  ],
+  [
+   "MAFK",
+   2.58,
+   2.68,
+   0.06,
+   1.0
+  ],
+  [
+   "FOXC1",
+   2.63,
+   2.61,
+   0.07,
+   1.0
+  ],
+  [
+   "FOXF1",
+   2.56,
+   2.66,
+   0.03,
+   1.0
+  ],
+  [
+   "SIN3A",
+   -2.68,
+   -2.58,
+   -0.15,
+   1.0
+  ],
+  [
+   "HDAC1",
+   -3.08,
+   -3.14,
+   -0.1,
+   1.0
+  ],
+  [
+   "ETV3",
+   -3.33,
+   -3.6,
+   -0.13,
+   1.0
+  ],
+  [
+   "ZNF382",
+   -4.54,
+   -4.94,
+   -0.08,
+   1.0
+  ]
+ ],
+ "progeny_pooled": {
+  "human": {
+   "Androgen": 2.1,
+   "EGFR": -0.2,
+   "Estrogen": -0.0,
+   "Hypoxia": 0.2,
+   "JAK-STAT": 0.3,
+   "MAPK": 0.4,
+   "NFkB": 0.5,
+   "PI3K": 0.3,
+   "TGFb": 0.1,
+   "TNFa": 0.7,
+   "Trail": 0.2,
+   "VEGF": 0.1,
+   "WNT": -0.0,
+   "p53": 0.2
+  },
+  "macaque (M. fascicularis)": {
+   "Androgen": -0.1,
+   "EGFR": 0.1,
+   "Estrogen": -0.0,
+   "Hypoxia": 0.0,
+   "JAK-STAT": -0.1,
+   "MAPK": -0.0,
+   "NFkB": -0.1,
+   "PI3K": 0.1,
+   "TGFb": -0.1,
+   "TNFa": -0.1,
+   "Trail": 0.0,
+   "VEGF": -0.0,
+   "WNT": -0.0,
+   "p53": 0.0
+  },
+  "mouse": {
+   "Androgen": 1.9,
+   "EGFR": 9.9,
+   "Estrogen": 1.7,
+   "Hypoxia": 1.3,
+   "JAK-STAT": 15.1,
+   "MAPK": 9.0,
+   "NFkB": 18.2,
+   "PI3K": 6.6,
+   "TGFb": 5.1,
+   "TNFa": 16.7,
+   "Trail": -1.4,
+   "VEGF": 4.9,
+   "WNT": 2.5,
+   "p53": -2.2
+  },
+  "mouse acute": {
+   "Androgen": 2.2,
+   "EGFR": 12.4,
+   "Estrogen": 3.3,
+   "Hypoxia": -0.6,
+   "JAK-STAT": 10.5,
+   "MAPK": 14.0,
+   "NFkB": 16.8,
+   "PI3K": 9.9,
+   "TGFb": 5.0,
+   "TNFa": 16.1,
+   "Trail": -3.3,
+   "VEGF": 6.4,
+   "WNT": 1.7,
+   "p53": -0.8
+  },
+  "mouse chronic": {
+   "Androgen": 0.9,
+   "EGFR": 0.8,
+   "Estrogen": 0.8,
+   "Hypoxia": 2.3,
+   "JAK-STAT": 10.3,
+   "MAPK": -3.9,
+   "NFkB": 11.6,
+   "PI3K": -2.0,
+   "TGFb": 4.8,
+   "TNFa": 10.8,
+   "Trail": 2.8,
+   "VEGF": 1.3,
+   "WNT": 2.0,
+   "p53": 1.1
+  },
+  "mouse subacute": {
+   "Androgen": 0.6,
+   "EGFR": 7.1,
+   "Estrogen": 0.1,
+   "Hypoxia": 1.6,
+   "JAK-STAT": 17.2,
+   "MAPK": 4.2,
+   "NFkB": 15.7,
+   "PI3K": 4.4,
+   "TGFb": 3.6,
+   "TNFa": 14.0,
+   "Trail": -0.0,
+   "VEGF": 3.0,
+   "WNT": 3.0,
+   "p53": -4.1
+  },
+  "rat": {
+   "Androgen": 1.2,
+   "EGFR": 8.7,
+   "Estrogen": 1.1,
+   "Hypoxia": 0.9,
+   "JAK-STAT": 13.8,
+   "MAPK": 8.7,
+   "NFkB": 17.5,
+   "PI3K": 5.2,
+   "TGFb": 4.1,
+   "TNFa": 16.4,
+   "Trail": -0.6,
+   "VEGF": 5.2,
+   "WNT": 3.0,
+   "p53": -3.3
+  },
+  "rat acute": {
+   "Androgen": 2.0,
+   "EGFR": 14.0,
+   "Estrogen": 3.3,
+   "Hypoxia": 1.7,
+   "JAK-STAT": 8.9,
+   "MAPK": 13.9,
+   "NFkB": 17.1,
+   "PI3K": 8.1,
+   "TGFb": 5.2,
+   "TNFa": 16.1,
+   "Trail": -2.9,
+   "VEGF": 6.0,
+   "WNT": 1.8,
+   "p53": 0.3
+  },
+  "rat subacute": {
+   "Androgen": 0.1,
+   "EGFR": 0.0,
+   "Estrogen": -0.2,
+   "Hypoxia": 0.1,
+   "JAK-STAT": 1.3,
+   "MAPK": -0.0,
+   "NFkB": 1.2,
+   "PI3K": -0.1,
+   "TGFb": 0.5,
+   "TNFa": 1.2,
+   "Trail": 0.1,
+   "VEGF": 0.2,
+   "WNT": 0.2,
+   "p53": -0.3
+  }
+ },
+ "string_top_hubs": {
+  "down": [
+   [
+    "DLG4",
+    59,
+    "nerinetide (NA-1, Tat-NR2B9c)"
+   ],
+   [
+    "GRIN2B",
+    35,
+    "aptiganel (CNS-1102, Cerestat); selfotel (CGS 19755); gavestinel (GV150526); MK-801 (dizocilpine); magnesium sulfate; Neu2000 (nelonemdaz); ketamine"
+   ],
+   [
+    "GRIA1",
+    33,
+    "ZK200775 (printed \"ZK200755\" in the review); YM872 (zonampanel); piracetam"
+   ],
+   [
+    "CAMK2A",
+    32,
+    NaN
+   ],
+   [
+    "GRIN2A",
+    31,
+    "aptiganel (CNS-1102, Cerestat); selfotel (CGS 19755); gavestinel (GV150526); MK-801 (dizocilpine); magnesium sulfate; ketamine"
+   ],
+   [
+    "SNAP25",
+    30,
+    NaN
+   ],
+   [
+    "CACNG2",
+    30,
+    NaN
+   ],
+   [
+    "NRXN1",
+    24,
+    NaN
+   ],
+   [
+    "STXBP1",
+    23,
+    NaN
+   ],
+   [
+    "VAMP2",
+    23,
+    NaN
+   ],
+   [
+    "SLC17A7",
+    22,
+    NaN
+   ],
+   [
+    "STX1A",
+    22,
+    NaN
+   ],
+   [
+    "SKP1",
+    22,
+    NaN
+   ],
+   [
+    "CAMK2B",
+    22,
+    NaN
+   ],
+   [
+    "GABBR2",
+    21,
+    NaN
+   ]
+  ],
+  "up": [
+   [
+    "IL6",
+    110,
+    NaN
+   ],
+   [
+    "TP53",
+    97,
+    NaN
+   ],
+   [
+    "IL1B",
+    93,
+    NaN
+   ],
+   [
+    "STAT3",
+    89,
+    NaN
+   ],
+   [
+    "FN1",
+    79,
+    NaN
+   ],
+   [
+    "TLR4",
+    78,
+    "ApTOLL"
+   ],
+   [
+    "CD44",
+    72,
+    NaN
+   ],
+   [
+    "NFKB1",
+    67,
+    NaN
+   ],
+   [
+    "MYC",
+    62,
+    NaN
+   ],
+   [
+    "PTPRC",
+    56,
+    NaN
+   ],
+   [
+    "MYD88",
+    56,
+    NaN
+   ],
+   [
+    "CCNA2",
+    55,
+    NaN
+   ],
+   [
+    "ITGAM",
+    55,
+    "UK-279,276 (neutrophil inhibitory factor)"
+   ],
+   [
+    "PLK1",
+    53,
+    NaN
+   ],
+   [
+    "ICAM1",
+    52,
+    "enlimomab"
+   ]
+  ]
+ },
+ "string_edges": {
+  "down": 1494,
+  "up": 4874
+ }
+}

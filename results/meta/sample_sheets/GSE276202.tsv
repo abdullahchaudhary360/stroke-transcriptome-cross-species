@@ -1,0 +1,4 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM8493161	nuclei from stroke core	Mus musculus	stroke					brain	core					nuclei	
+GSM8493162	nuclei from peri-infarct	Mus musculus	stroke					brain	peri-infarct					nuclei	
+GSM8493163	nuclei from contralaesional intact brain	Mus musculus	stroke					brain	contralateral					nuclei	

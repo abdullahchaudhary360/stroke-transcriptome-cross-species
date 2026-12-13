@@ -1,0 +1,19 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM833451	3334	Rattus norvegicus	sham	2h after MCAO	2	acute	acute	brain	cortex	male		none			
+GSM833452	3335	Rattus norvegicus	stroke	2h after MCAO	2	acute	acute	brain	cortex	male		vehicle			
+GSM833453	3338	Rattus norvegicus	stroke	6h after MCAO	6	acute	acute	brain	cortex	male		vehicle			
+GSM833454	3339	Rattus norvegicus	stroke	6h after MCAO	6	acute	acute	brain	cortex	male		erythropoietin			
+GSM833455	3340	Rattus norvegicus	sham	2h after MCAO	2	acute	acute	brain	cortex	male		none			
+GSM833456	3341	Rattus norvegicus	stroke	2h after MCAO	2	acute	acute	brain	cortex	male		vehicle			
+GSM833457	3342	Rattus norvegicus	stroke	2h after MCAO	2	acute	acute	brain	cortex	male		erythropoietin			
+GSM833458	3343	Rattus norvegicus	sham	6h after MCAO	6	acute	acute	brain	cortex	male		none			
+GSM833459	3344	Rattus norvegicus	stroke	6h after MCAO	6	acute	acute	brain	cortex	male		vehicle			
+GSM833460	3345	Rattus norvegicus	stroke	6h after MCAO	6	acute	acute	brain	cortex	male		erythropoietin			
+GSM833461	3346	Rattus norvegicus	sham	2h after MCAO	2	acute	acute	brain	cortex	male		none			
+GSM833462	3347	Rattus norvegicus	stroke	2h after MCAO	2	acute	acute	brain	cortex	male		vehicle			
+GSM833463	3348	Rattus norvegicus	stroke	2h after MCAO	2	acute	acute	brain	cortex	male		erythropoietin			
+GSM833464	3349	Rattus norvegicus	sham	6h after MCAO	6	acute	acute	brain	cortex	male		none			
+GSM833465	3350	Rattus norvegicus	stroke	6h after MCAO	6	acute	acute	brain	cortex	male		vehicle			
+GSM833466	3351	Rattus norvegicus	stroke	6h after MCAO	6	acute	acute	brain	cortex	male		erythropoietin			
+GSM833467	3635	Rattus norvegicus	stroke	2h after MCAO	2	acute	acute	brain	cortex	male		erythropoietin			
+GSM833468	3636	Rattus norvegicus	sham	6h after MCAO	6	acute	acute	brain	cortex	male		none			

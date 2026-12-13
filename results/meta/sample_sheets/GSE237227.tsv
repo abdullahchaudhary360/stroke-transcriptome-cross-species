@@ -1,0 +1,13 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM7597464	DC1_S255_L004_R1_001	Mus musculus	stroke					brain	contralateral				Gt(ROSA)26Sortm1.1(rtTA,EGFP)NagyHprttm1(tetO-Dkk1)SpdlTg(TCF/Lef1-lacZ)34Efu/J		contralateral tissue of stroke animal
+GSM7597465	DC2_S256_L004_R1_001	Mus musculus	stroke					brain	contralateral				Gt(ROSA)26Sortm1.1(rtTA,EGFP)NagyHprttm1(tetO-Dkk1)SpdlTg(TCF/Lef1-lacZ)34Efu/J		contralateral tissue of stroke animal
+GSM7597466	DC3_S257_L004_R1_001	Mus musculus	stroke					brain	contralateral				Gt(ROSA)26Sortm1.1(rtTA,EGFP)NagyHprttm1(tetO-Dkk1)SpdlTg(TCF/Lef1-lacZ)34Efu/J		contralateral tissue of stroke animal
+GSM7597467	DI1_S258_L004_R1_001	Mus musculus	stroke					brain	ipsilateral				Gt(ROSA)26Sortm1.1(rtTA,EGFP)NagyHprttm1(tetO-Dkk1)SpdlTg(TCF/Lef1-lacZ)34Efu/J		
+GSM7597468	DI2_S259_L004_R1_001	Mus musculus	stroke					brain	ipsilateral				Gt(ROSA)26Sortm1.1(rtTA,EGFP)NagyHprttm1(tetO-Dkk1)SpdlTg(TCF/Lef1-lacZ)34Efu/J		
+GSM7597469	DI3_S260_L004_R1_001	Mus musculus	stroke					brain	ipsilateral				Gt(ROSA)26Sortm1.1(rtTA,EGFP)NagyHprttm1(tetO-Dkk1)SpdlTg(TCF/Lef1-lacZ)34Efu/J		
+GSM7597470	WC1_S249_L004_R1_001	Mus musculus	stroke					brain	contralateral						contralateral tissue of stroke animal
+GSM7597471	WC2_S250_L004_R1_001	Mus musculus	stroke					brain	contralateral						contralateral tissue of stroke animal
+GSM7597472	WC3_S251_L004_R1_001	Mus musculus	stroke					brain	contralateral						contralateral tissue of stroke animal
+GSM7597473	WI1_S252_L004_R1_001	Mus musculus	stroke					brain	ipsilateral						
+GSM7597474	WI2_S253_L004_R1_001	Mus musculus	stroke					brain	ipsilateral						
+GSM7597475	WI3_S254_L004_R1_001	Mus musculus	stroke					brain	ipsilateral						

@@ -1,0 +1,19 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM8606530	Trem2 knockout, replicate 1, contralateral site	Mus musculus	stroke					brain	contralateral			none	Trem2 knockout		contralateral tissue of stroke animal
+GSM8606531	Trem2 knockout, replicate 2, contralateral site	Mus musculus	stroke					brain	contralateral			none	Trem2 knockout		contralateral tissue of stroke animal
+GSM8606532	Trem2 knockout, replicate 3, contralateral site	Mus musculus	stroke					brain	contralateral			none	Trem2 knockout		contralateral tissue of stroke animal
+GSM8606533	Trem2 Wildtype, replicate 1, contralateral site	Mus musculus	stroke					brain	contralateral			none			contralateral tissue of stroke animal
+GSM8606534	Trem2 Wildtype, replicate 2, contralateral site	Mus musculus	stroke					brain	contralateral			none			contralateral tissue of stroke animal
+GSM8606535	Trem2 Wildtype, replicate 3, contralateral site	Mus musculus	stroke					brain	contralateral			none			contralateral tissue of stroke animal
+GSM8606536	Trem2 knockout, replicate 1, peri-infarction zone	Mus musculus	stroke					brain	peri-infarct			none	Trem2 knockout		
+GSM8606537	Trem2 knockout, replicate 2, peri-infarction zone	Mus musculus	stroke					brain	peri-infarct			none	Trem2 knockout		
+GSM8606538	Trem2 knockout, replicate 3, peri-infarction zone	Mus musculus	stroke					brain	peri-infarct			none	Trem2 knockout		
+GSM8606539	Trem2 Wildtype, replicate 1, peri-infarction zone	Mus musculus	stroke					brain	peri-infarct			none			
+GSM8606540	Trem2 Wildtype, replicate 2, peri-infarction zone	Mus musculus	stroke					brain	peri-infarct			none			
+GSM8606541	Trem2 Wildtype, replicate 3, peri-infarction zone	Mus musculus	stroke					brain	peri-infarct			none			
+GSM8606542	Trem2 knockout, replicate 1, infarction core	Mus musculus	stroke					brain	core			none	Trem2 knockout		
+GSM8606543	Trem2 knockout, replicate 2, infarction core	Mus musculus	stroke					brain	core			none	Trem2 knockout		
+GSM8606544	Trem2 knockout, replicate 3, infarction core	Mus musculus	stroke					brain	core			none	Trem2 knockout		
+GSM8606545	Trem2 Wildtype, replicate 1, infarction core	Mus musculus	stroke					brain	core			none			
+GSM8606546	Trem2 Wildtype, replicate 2, infarction core	Mus musculus	stroke					brain	core			none			
+GSM8606547	Trem2 Wildtype, replicate 3, infarction core	Mus musculus	stroke					brain	core			none			

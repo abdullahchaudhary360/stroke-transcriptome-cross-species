@@ -1,0 +1,9 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM6979486	ATGB12	Mus musculus	stroke	RNAseq of CD31' endothelial cells 1 day after ischemia (ipsilateral hemisphere)	24	acute	acute	brain	ipsilateral hemisphere					CD31	
+GSM6979487	ATGB14	Mus musculus	stroke	RNAseq of CD31' endothelial cells 1 day after ischemia (ipsilateral hemisphere)	24	acute	acute	brain	ipsilateral hemisphere					CD31	
+GSM6979488	ATGB18	Mus musculus	stroke	RNAseq of CD31' endothelial cells 1 day after ischemia (ipsilateral hemisphere)	24	acute	acute	brain	ipsilateral hemisphere					CD31	
+GSM6979489	ATGB19	Mus musculus	stroke	RNAseq of CD31' endothelial cells 1 day after ischemia (ipsilateral hemisphere)	24	acute	acute	brain	ipsilateral hemisphere					CD31	
+GSM6979490	ATGB23	Mus musculus	naive_control					brain						CD31	
+GSM6979491	ATGB24	Mus musculus	naive_control					brain						CD31	
+GSM6979492	ATGB25	Mus musculus	naive_control					brain						CD31	
+GSM6979493	ATGB26	Mus musculus	naive_control					brain						CD31	

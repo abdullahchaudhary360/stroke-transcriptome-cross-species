@@ -1,0 +1,4 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM6929212	cerebral ischemia and reperfusion group, No.19	Rattus norvegicus	stroke	8 weeks	1344	chronic	chronic	brain	cortex	male					
+GSM6929213	cerebral ischemia and reperfusion group, No.35	Rattus norvegicus	stroke	8 weeks	1344	chronic	chronic	brain	cortex	male					
+GSM6929214	cerebral ischemia and reperfusion group, No.70	Rattus norvegicus	stroke	8 weeks	1344	chronic	chronic	brain	cortex	male					

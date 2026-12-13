@@ -1,0 +1,13 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM9514178	scRNA-seq of mouse microglia, sham surgery, wild-type	Mus musculus	sham					brain				none		microglia	
+GSM9514179	scRNA-seq of mouse microglia, MCAO Day 14, Igf1-CreER;Ai14	Mus musculus	stroke	scRNA-seq of mouse microglia, MCAO Day 14, Igf1-CreER;Ai14	336	chronic	subacute	brain				none	Igf1-CreER; Ai14	microglia	
+GSM9514180	scRNA-seq of mouse microglia, MCAO Day 28, Zfp384 flox/flox control	Mus musculus	stroke	scRNA-seq of mouse microglia, MCAO Day 28, Zfp384 flox/flox control	672	chronic	chronic	brain				none	Zfp384flox/flox	microglia	
+GSM9514181	scRNA-seq of mouse microglia, MCAO Day 28, Zfp384 cKO	Mus musculus	stroke	scRNA-seq of mouse microglia, MCAO Day 28, Zfp384 cKO	672	chronic	chronic	brain				none	Zfp384 cKO (DBD deletion) (Cx3cr1-CreER; Zfp384 flox/flox)	microglia	
+GSM9514182	scRNA-seq of mouse microglia, MCAO Day 28, ASO control	Mus musculus		scRNA-seq of mouse microglia, MCAO Day 28, ASO control	672	chronic	chronic	brain				vehicle		microglia	
+GSM9514183	scRNA-seq of mouse microglia, MCAO Day 28, Zfp384 ASO	Mus musculus	stroke	scRNA-seq of mouse microglia, MCAO Day 28, Zfp384 ASO	672	chronic	chronic	brain				MCAO + ASO-Zfp384		microglia	
+GSM9514184	scRNA-seq of mouse brain cells, MCAO Day 28, ASO control	Mus musculus		scRNA-seq of mouse brain cells, MCAO Day 28, ASO control	672	chronic	chronic	brain				vehicle		brain cells	
+GSM9514185	scRNA-seq of mouse brain cells, MCAO Day 28, Zfp384 ASO	Mus musculus	stroke	scRNA-seq of mouse brain cells, MCAO Day 28, Zfp384 ASO	672	chronic	chronic	brain				MCAO + ASO-Zfp384		brain cells	
+GSM9514186	scRNA-seq of mouse microglia, MCAO Day 56, ASO control	Mus musculus		scRNA-seq of mouse microglia, MCAO Day 56, ASO control	1344	chronic	chronic	brain				vehicle		microglia	
+GSM9514187	scRNA-seq of mouse microglia, MCAO Day 56, Zfp384 ASO	Mus musculus	stroke	scRNA-seq of mouse microglia, MCAO Day 56, Zfp384 ASO	1344	chronic	chronic	brain				MCAO + ASO-Zfp384		microglia	
+GSM9514188	scRNA-seq of mouse brain cells, sham surgery, wild-type	Mus musculus	sham					brain				none		brain cells	
+GSM9514189	scRNA-seq of mouse brain cells, MCAO Day 14, wild-type	Mus musculus	stroke	scRNA-seq of mouse brain cells, MCAO Day 14, wild-type	336	chronic	subacute	brain				none		brain cells	

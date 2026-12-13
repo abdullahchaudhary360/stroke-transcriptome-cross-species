@@ -1,0 +1,5 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM2640506	WT vs Ndrg2KO_ipsilateral coretex 24h after pMCAO_rep1	Mus musculus	stroke	24h	24	acute	acute	brain	ipsilateral cortex		8 weeks	none			
+GSM2640507	WT vs Ndrg2KO_ipsilateral coretex 24h after pMCAO_rep2	Mus musculus	stroke	24h	24	acute	acute	brain	ipsilateral cortex		8 weeks	none			
+GSM2640508	WT vs Ndrg2KO_ipsilateral coretex 24h after pMCAO_rep3	Mus musculus	stroke	24h	24	acute	acute	brain	ipsilateral cortex		8 weeks	none			
+GSM2640509	WT vs Ndrg2KO_ipsilateral coretex 24h after pMCAO_rep4	Mus musculus	stroke	24h	24	acute	acute	brain	ipsilateral cortex		8 weeks	none			

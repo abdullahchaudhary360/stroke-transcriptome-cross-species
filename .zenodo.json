@@ -1,0 +1,31 @@
+{
+ "title": "Code and results: Species differences and failed stroke neuroprotection: a preregistered systematic review and meta-analysis of brain transcriptomes",
+ "upload_type": "software",
+ "license": "mit",
+ "access_right": "open",
+ "creators": [
+  {
+   "name": "Chaudhary, Abdullah"
+  },
+  {
+   "name": "Yang, Luxuan"
+  },
+  {
+   "name": "Jing, Zixuan"
+  },
+  {
+   "name": "Tao, Hui"
+  },
+  {
+   "name": "Ebrahimi Nezhad, Yasin"
+  }
+ ],
+ "keywords": [
+  "ischaemic stroke",
+  "transcriptome",
+  "meta-analysis",
+  "cross-species",
+  "neuroprotection"
+ ],
+ "description": "Analysis code, figure code, gene-level data, result tables and deviation log. Registration: OSF kmj4n."
+}

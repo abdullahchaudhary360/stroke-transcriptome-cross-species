@@ -1,0 +1,23 @@
+,value
+n_discovery_mouse,68
+n_validation_mouse,37
+n_discovery_rat,23
+n_validation_rat,18
+robust_genes_discovery,1135
+robust_genes_measured_in_both_validation,1135
+primary_same_sign_both_validation,0.9859030837004406
+ci_lo,0.9312775330396476
+ci_hi,0.986784140969163
+bootstrap_resamples,10000
+all_gene_proportion,0.6422067131937521
+all_genes_n,15045
+matched_null_p97_5,0.9268722466960353
+matched_null_mean,0.9128670484581497
+decision,replicated
+null_cells_drawn_with_replacement,"{""93"": [182, 169], ""94"": [149, 67]}"
+spearman_discovery_vs_validation_mouse,0.8349648764433605
+spearman_discovery_vs_validation_rat,0.7935926838948714
+discovery_robust_genes_measured_in_human,1135
+same_sign_in_human,0.8810572687224669
+bootstrap_seconds,62
+seed,20261209

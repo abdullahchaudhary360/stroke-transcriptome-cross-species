@@ -1,0 +1,11 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM8366275	Sample-C57-1	Mus musculus	naive_control					brain				none			
+GSM8366276	Sample-C57-2	Mus musculus	naive_control					brain				none			
+GSM8366277	Sample-C57-3	Mus musculus	naive_control					brain				none			
+GSM8366278	Sample-MCAO-4	Mus musculus	stroke					brain				none			
+GSM8366279	Sample-MCAO-5	Mus musculus	stroke					brain				none			
+GSM8366280	Sample-MCAO-6	Mus musculus	stroke					brain				none			
+GSM8366281	Sample-CuS-7	Mus musculus	stroke					brain				MCAO operation+Cu9S8-SNAP injection			
+GSM8366282	Sample-CuS-8	Mus musculus	stroke					brain				MCAO operation+Cu9S8-SNAP injection			
+GSM8366283	Sample-CuS-9	Mus musculus	stroke					brain				MCAO operation+Cu9S8-SNAP injection			
+GSM8366284	Sample-CuS-10	Mus musculus	stroke					brain				MCAO operation+Cu9S8-SNAP injection			

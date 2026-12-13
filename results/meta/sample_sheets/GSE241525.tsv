@@ -1,0 +1,12 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM7730186	naive.HP	Mus musculus	naive_control					brain	hippocampus			none			
+GSM7730187	PT1M.HP.L	Mus musculus	stroke	1 m after PT (infarcted side)	720	chronic	chronic	brain	hippocampus			none			
+GSM7730188	PT1M.HP.R	Mus musculus	stroke	1 m after PT (non-infarcted side)	720	chronic	chronic	brain	hippocampus			none			
+GSM7730189	PT1M.LEV.HP.L	Mus musculus	stroke	1 m after PT+LEV (infarcted side)	720	chronic	chronic	brain	hippocampus			1 m after PT+LEV (infarcted side)			
+GSM7730190	PT1M.LEV.HP.R	Mus musculus	stroke	1 m after PT+LEV (non-infarcted side)	720	chronic	chronic	brain	hippocampus			1 m after PT+LEV (non-infarcted side)			
+GSM7730191	PT2M.LEVW2W.HP.L	Mus musculus	stroke	2 m after PT+LEV withdrawal 2 w (infarcted side)	336	chronic	subacute	brain	hippocampus			2 m after PT+LEV withdrawal 2 w (infarcted side)			
+GSM7730192	PT2M.LEVW2W.HP.R	Mus musculus	stroke	2 m after PT+LEV withdrawal 2 w (non-infarcted side)	336	chronic	subacute	brain	hippocampus			2 m after PT+LEV withdrawal 2 w (non-infarcted side)			
+GSM7730193	PT7d.HP.L	Mus musculus	stroke	PT7d.HP.L	168	subacute	subacute	brain	hippocampus			none			
+GSM7730194	PT7d.HP.R	Mus musculus	stroke	PT7d.HP.R	168	subacute	subacute	brain	hippocampus			none			
+GSM7730195	PT7d.LEV.HP.L	Mus musculus	stroke	PT7d.LEV.HP.L	168	subacute	subacute	brain	hippocampus			7 d after PT+LEV (infarcted side)			
+GSM7730196	PT7d.LEV.HP.R	Mus musculus	stroke	PT7d.LEV.HP.R	168	subacute	subacute	brain	hippocampus			7 d after PT+LEV (non-infarcted side)			

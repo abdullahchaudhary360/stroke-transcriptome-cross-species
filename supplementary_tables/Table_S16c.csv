@@ -1,0 +1,15 @@
+result,before the checks (9 December 2026),final (13 December 2026)
+comparisons analysed,209.0,229.0
+datasets analysed,153.0,174.0
+human brain datasets,3.0,4.0
+mouse brain datasets,94.0,105.0
+rat brain datasets,35.0,41.0
+agreement mouse vs human brain (Spearman r),0.35,0.44
+agreement rat vs human brain (Spearman r),0.33,0.44
+agreement mouse vs human blood,-0.13,-0.15
+agreement rat vs human blood,-0.09,0.21
+robust rodent genes,3386.0,4468.0
+robust genes measured in human,3339.0,4460.0
+core genes (same sign in human),2534.0,3604.0
+same sign in human (%),75.9,80.8
+four-species genes,1735.0,2451.0

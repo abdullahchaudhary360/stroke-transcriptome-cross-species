@@ -1,0 +1,70 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM8351538	3F-Naive	Mus musculus	naive_control					brain	cortex			none		Neurons	
+GSM8351539	3G-Naive	Mus musculus	naive_control					brain	cortex			none		Neurons	
+GSM8351540	3H-Naive	Mus musculus	naive_control	3H-Naive	3	acute	acute	brain	cortex			none		Neurons	
+GSM8351541	3I-Naive	Mus musculus	naive_control					brain	cortex			none		Neurons	
+GSM8351542	3J-Naive	Mus musculus	naive_control					brain	cortex			none		Neurons	
+GSM8351543	4F-CCR5kd	Mus musculus	naive_control					brain	cortex			CCR5 knockdown		Neurons	
+GSM8351544	4H-CCR5kd	Mus musculus	naive_control	4H-CCR5kd	4	acute	acute	brain	cortex			CCR5 knockdown		Neurons	
+GSM8351545	4I-CCR5kd	Mus musculus	naive_control					brain	cortex			CCR5 knockdown		Neurons	
+GSM8351546	5F-CREB	Mus musculus	naive_control					brain	cortex			CREB over expression		Neurons	
+GSM8351547	5G-CREB	Mus musculus	naive_control					brain	cortex			CREB over expression		Neurons	
+GSM8351548	5H-CREB	Mus musculus	naive_control	5H-CREB	5	acute	acute	brain	cortex			CREB over expression		Neurons	
+GSM8351549	5I-CREB	Mus musculus	naive_control					brain	cortex			CREB over expression		Neurons	
+GSM8351550	5J-CREB	Mus musculus	naive_control					brain	cortex			CREB over expression		Neurons	
+GSM8351551	2F-Control-AAV-plus-stroke-acute	Mus musculus	stroke	2F-Control-AAV-plus-stroke-acute		acute	acute	brain	cortex			vehicle		Neurons	
+GSM8351552	2G-Control-AAV-plus-stroke-acute	Mus musculus	stroke	2G-Control-AAV-plus-stroke-acute		acute	acute	brain	cortex			vehicle		Neurons	
+GSM8351553	2H-Control-AAV-plus-stroke-acute	Mus musculus	stroke	2H-Control-AAV-plus-stroke-acute	2	acute	acute	brain	cortex			vehicle		Neurons	
+GSM8351554	2I-Control-AAV-plus-stroke-acute	Mus musculus	stroke	2I-Control-AAV-plus-stroke-acute		acute	acute	brain	cortex			vehicle		Neurons	
+GSM8351555	2J-Control-AAV-plus-stroke-acute	Mus musculus	stroke	2J-Control-AAV-plus-stroke-acute		acute	acute	brain	cortex			vehicle		Neurons	
+GSM8351556	6F-CCR5kd-plus-stroke-acute	Mus musculus	stroke	6F-CCR5kd-plus-stroke-acute		acute	acute	brain	cortex			Stroke 7d +CCR5 knockdown		Neurons	
+GSM8351557	6G-CCR5kd-plus-stroke-acute	Mus musculus	stroke	6G-CCR5kd-plus-stroke-acute		acute	acute	brain	cortex			Stroke 7d +CCR5 knockdown		Neurons	
+GSM8351558	6H-CCR5kd-plus-stroke-acute	Mus musculus	stroke	6H-CCR5kd-plus-stroke-acute	6	acute	acute	brain	cortex			Stroke 7d +CCR5 knockdown		Neurons	
+GSM8351559	6I-CCR5kd-plus-stroke-acute	Mus musculus	stroke	6I-CCR5kd-plus-stroke-acute		acute	acute	brain	cortex			Stroke 7d +CCR5 knockdown		Neurons	
+GSM8351560	6J-CCR5kd-plus-stroke-acute	Mus musculus	stroke	6J-CCR5kd-plus-stroke-acute		acute	acute	brain	cortex			Stroke 7d +CCR5 knockdown		Neurons	
+GSM8351561	7F-CREB-plus-stroke-chronic	Mus musculus	stroke	7F-CREB-plus-stroke-chronic		chronic	chronic	brain	cortex			Stroke 30d +CREB overexpression		Neurons	
+GSM8351562	7G-CREB-plus-stroke-chronic	Mus musculus	stroke	7G-CREB-plus-stroke-chronic		chronic	chronic	brain	cortex			Stroke 30d +CREB overexpression		Neurons	
+GSM8351563	7H-CREB-plus-stroke-chronic	Mus musculus	stroke	7H-CREB-plus-stroke-chronic	7	acute	acute	brain	cortex			Stroke 30d +CREB overexpression		Neurons	
+GSM8351564	7I-CREB-plus-stroke-chronic	Mus musculus	stroke	7I-CREB-plus-stroke-chronic		chronic	chronic	brain	cortex			Stroke 30d +CREB overexpression		Neurons	
+GSM8351565	7J-CREB-plus-stroke-chronic	Mus musculus	stroke	7J-CREB-plus-stroke-chronic		chronic	chronic	brain	cortex			Stroke 30d +CREB overexpression		Neurons	
+GSM8351566	8F-Control-LV-plus-stroke-chronic	Mus musculus	stroke	8F-Control-LV-plus-stroke-chronic		chronic	chronic	brain	cortex			vehicle		Neurons	
+GSM8351567	8G-Control-LV-plus-stroke-chronic	Mus musculus	stroke	8G-Control-LV-plus-stroke-chronic		chronic	chronic	brain	cortex			vehicle		Neurons	
+GSM8351568	8H-Control-LV-plus-stroke-chronic	Mus musculus	stroke	8H-Control-LV-plus-stroke-chronic	8	acute	acute	brain	cortex			vehicle		Neurons	
+GSM8351569	8J-Control-LV-plus-stroke-chronic	Mus musculus	stroke	8J-Control-LV-plus-stroke-chronic		chronic	chronic	brain	cortex			vehicle		Neurons	
+GSM8351570	11F-CCR5kd-plus-stroke-chronic	Mus musculus	stroke	11F-CCR5kd-plus-stroke-chronic		chronic	chronic	brain	cortex			Stroke 30d + CCR5 knockdown		Neurons	
+GSM8351571	11G-CCR5kd-plus-stroke-chronic	Mus musculus	stroke	11G-CCR5kd-plus-stroke-chronic		chronic	chronic	brain	cortex			Stroke 30d + CCR5 knockdown		Neurons	
+GSM8351572	11H-CCR5kd-plus-stroke-chronic	Mus musculus	stroke	11H-CCR5kd-plus-stroke-chronic	11	acute	acute	brain	cortex			Stroke 30d + CCR5 knockdown		Neurons	
+GSM8351573	11I-CCR5kd-plus-stroke-chronic	Mus musculus	stroke	11I-CCR5kd-plus-stroke-chronic		chronic	chronic	brain	cortex			Stroke 30d + CCR5 knockdown		Neurons	
+GSM8351574	11J-CCR5kd-plus-stroke-chronic	Mus musculus	stroke	11J-CCR5kd-plus-stroke-chronic		chronic	chronic	brain	cortex			Stroke 30d + CCR5 knockdown		Neurons	
+GSM8351575	3GG-Naive	Mus musculus	naive_control					brain	cortex			none		Microglia	
+GSM8351576	3HH-Naive	Mus musculus	naive_control					brain	cortex			none		Microglia	
+GSM8351577	3II-Naive	Mus musculus	naive_control					brain	cortex			none		Microglia	
+GSM8351578	3JJ-Naive	Mus musculus	naive_control					brain	cortex			none		Microglia	
+GSM8351579	4FF-CCR5kd	Mus musculus	naive_control					brain	cortex			CCR5 knockdown		Microglia	
+GSM8351580	4II-CCR5kd	Mus musculus	naive_control					brain	cortex			CCR5 knockdown		Microglia	
+GSM8351581	4GG-CCR5kd	Mus musculus	naive_control					brain	cortex			CCR5 knockdown		Microglia	
+GSM8351582	5HH-CREB	Mus musculus	naive_control					brain	cortex			CREB over expression		Microglia	
+GSM8351583	5II-CREB	Mus musculus	naive_control					brain	cortex			CREB over expression		Microglia	
+GSM8351584	2FF-Control-AAV-plus-stroke-acute	Mus musculus	stroke	2FF-Control-AAV-plus-stroke-acute		acute	acute	brain	cortex			vehicle		Microglia	
+GSM8351585	2GG-Control-AAV-plus-stroke-acute	Mus musculus	stroke	2GG-Control-AAV-plus-stroke-acute		acute	acute	brain	cortex			vehicle		Microglia	
+GSM8351586	2HH-Control-AAV-plus-stroke-acute	Mus musculus	stroke	2HH-Control-AAV-plus-stroke-acute		acute	acute	brain	cortex			vehicle		Microglia	
+GSM8351587	2II-Control-AAV-plus-stroke-acute	Mus musculus	stroke	2II-Control-AAV-plus-stroke-acute		acute	acute	brain	cortex			vehicle		Microglia	
+GSM8351588	2JJ-Control-AAV-plus-stroke-acute	Mus musculus	stroke	2JJ-Control-AAV-plus-stroke-acute		acute	acute	brain	cortex			vehicle		Microglia	
+GSM8351589	6FF-CCR5kd-plus-stroke-acute	Mus musculus	stroke	6FF-CCR5kd-plus-stroke-acute		acute	acute	brain	cortex			Stroke 7d +CCR5 knockdown		Microglia	
+GSM8351590	6GG-CCR5kd-plus-stroke-acute	Mus musculus	stroke	6GG-CCR5kd-plus-stroke-acute		acute	acute	brain	cortex			Stroke 7d +CCR5 knockdown		Microglia	
+GSM8351591	6II-CCR5kd-plus-stroke-acute	Mus musculus	stroke	6II-CCR5kd-plus-stroke-acute		acute	acute	brain	cortex			Stroke 7d +CCR5 knockdown		Microglia	
+GSM8351592	6JJ-CCR5kd-plus-stroke-acute	Mus musculus	stroke	6JJ-CCR5kd-plus-stroke-acute		acute	acute	brain	cortex			Stroke 7d +CCR5 knockdown		Microglia	
+GSM8351593	7FF-CREB-plus-stroke-chronic	Mus musculus	stroke	7FF-CREB-plus-stroke-chronic		chronic	chronic	brain	cortex			Stroke 30d +CREB overexpression		Microglia	
+GSM8351594	7GG-CREB-plus-stroke-chronic	Mus musculus	stroke	7GG-CREB-plus-stroke-chronic		chronic	chronic	brain	cortex			Stroke 30d +CREB overexpression		Microglia	
+GSM8351595	7HH-CREB-plus-stroke-chronic	Mus musculus	stroke	7HH-CREB-plus-stroke-chronic		chronic	chronic	brain	cortex			Stroke 30d +CREB overexpression		Microglia	
+GSM8351596	7II-CREB-plus-stroke-chronic	Mus musculus	stroke	7II-CREB-plus-stroke-chronic		chronic	chronic	brain	cortex			Stroke 30d +CREB overexpression		Microglia	
+GSM8351597	7JJ-CREB-plus-stroke-chronic	Mus musculus	stroke	7JJ-CREB-plus-stroke-chronic		chronic	chronic	brain	cortex			Stroke 30d +CREB overexpression		Microglia	
+GSM8351598	8FF-Control-LV-plus-stroke-chronic	Mus musculus	stroke	8FF-Control-LV-plus-stroke-chronic		chronic	chronic	brain	cortex			vehicle		Microglia	
+GSM8351599	8GG-Control-LV-plus-stroke-chronic	Mus musculus	stroke	8GG-Control-LV-plus-stroke-chronic		chronic	chronic	brain	cortex			vehicle		Microglia	
+GSM8351600	8HH-Control-LV-plus-stroke-chronic	Mus musculus	stroke	8HH-Control-LV-plus-stroke-chronic		chronic	chronic	brain	cortex			vehicle		Microglia	
+GSM8351601	8JJ-Control-LV-plus-stroke-chronic	Mus musculus	stroke	8JJ-Control-LV-plus-stroke-chronic		chronic	chronic	brain	cortex			vehicle		Microglia	
+GSM8351602	8II-Control-LV-plus-stroke-chronic	Mus musculus	stroke	8II-Control-LV-plus-stroke-chronic		chronic	chronic	brain	cortex			vehicle		Microglia	
+GSM8351603	11FF-CCR5kd-plus-stroke-chronic	Mus musculus	stroke	11FF-CCR5kd-plus-stroke-chronic		chronic	chronic	brain	cortex			Stroke 30d + CCR5 knockdown		Microglia	
+GSM8351604	11GG-CCR5kd-plus-stroke-chronic	Mus musculus	stroke	11GG-CCR5kd-plus-stroke-chronic		chronic	chronic	brain	cortex			Stroke 30d + CCR5 knockdown		Microglia	
+GSM8351605	11II-CCR5kd-plus-stroke-chronic	Mus musculus	stroke	11II-CCR5kd-plus-stroke-chronic		chronic	chronic	brain	cortex			Stroke 30d + CCR5 knockdown		Microglia	
+GSM8351606	11JJ-CCR5kd-plus-stroke-chronic	Mus musculus	stroke	11JJ-CCR5kd-plus-stroke-chronic		chronic	chronic	brain	cortex			Stroke 30d + CCR5 knockdown		Microglia	

@@ -1,0 +1,10 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM8118275	S1-4	Mus musculus	naive_control					brain				none			
+GSM8118276	S1-5	Mus musculus	naive_control					brain				none			
+GSM8118277	S1-6	Mus musculus	naive_control					brain				none			
+GSM8118278	S2-4	Mus musculus	stroke					brain				none			
+GSM8118279	S2-5	Mus musculus	stroke					brain				none			
+GSM8118280	S2-6	Mus musculus	stroke					brain				none			
+GSM8118281	S4-2	Mus musculus	stroke					brain				treated with hypidone hydrochloride after MCAO surgery			
+GSM8118282	S4-7	Mus musculus	stroke					brain				treated with hypidone hydrochloride after MCAO surgery			
+GSM8118283	S4-8	Mus musculus	stroke					brain				treated with hypidone hydrochloride after MCAO surgery			

@@ -1,0 +1,5 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM698132	SHAM (Cy3) x PMCAO (Cy5) 6h	Mus musculus	sham	6h	6	acute	acute	brain				none			
+GSM698133	SHAM (Cy5) x PMCAO (Cy3) 6h	Mus musculus	stroke	6h	6	acute	acute	brain				none			
+GSM698134	SHAM(Cy3) x PMCAO (Cy5) 24h	Mus musculus	sham	24h	24	acute	acute	brain				none			
+GSM698343	SHAM (Cy5) x PMCAO (Cy3) 24h	Mus musculus	stroke	24h	24	acute	acute	brain				none			

@@ -1,0 +1,24 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM9115297	ILC2s, base, rep1	Mus musculus	naive_control											ILC2s	
+GSM9115298	ILC2s, base, rep2	Mus musculus	naive_control											ILC2s	
+GSM9115299	ILC2s, base, rep3	Mus musculus	naive_control											ILC2s	
+GSM9115300	ILC2s, base, rep4	Mus musculus	naive_control											ILC2s	
+GSM9115301	ILC2s, base, rep5	Mus musculus	naive_control											ILC2s	
+GSM9115302	ILC2s, MCAO, blood, 1d, rep1	Mus musculus	stroke	ILC2s, MCAO, blood, 1d, rep1	24	acute	acute	blood						ILC2s	
+GSM9115303	ILC2s, MCAO, blood, 1d, rep2	Mus musculus	stroke	ILC2s, MCAO, blood, 1d, rep2	24	acute	acute	blood						ILC2s	
+GSM9115304	ILC2s, MCAO, blood, 1d, rep3	Mus musculus	stroke	ILC2s, MCAO, blood, 1d, rep3	24	acute	acute	blood						ILC2s	
+GSM9115305	ILC2s, MCAO, blood, 1d, rep4	Mus musculus	stroke	ILC2s, MCAO, blood, 1d, rep4	24	acute	acute	blood						ILC2s	
+GSM9115306	ILC2s, MCAO, blood, 1d, rep5	Mus musculus	stroke	ILC2s, MCAO, blood, 1d, rep5	24	acute	acute	blood						ILC2s	
+GSM9115307	ILC2s, MCAO, blood, 1d, rep6	Mus musculus	stroke	ILC2s, MCAO, blood, 1d, rep6	24	acute	acute	blood						ILC2s	
+GSM9115308	ILC2s, MCAO, blood, 5d, rep1	Mus musculus	stroke	ILC2s, MCAO, blood, 5d, rep1	120	subacute	subacute	blood						ILC2s	
+GSM9115309	ILC2s, MCAO, blood, 5d, rep2	Mus musculus	stroke	ILC2s, MCAO, blood, 5d, rep2	120	subacute	subacute	blood						ILC2s	
+GSM9115310	ILC2s, MCAO, blood, 5d, rep3	Mus musculus	stroke	ILC2s, MCAO, blood, 5d, rep3	120	subacute	subacute	blood						ILC2s	
+GSM9115311	ILC2s, MCAO, blood, 5d, rep4	Mus musculus	stroke	ILC2s, MCAO, blood, 5d, rep4	120	subacute	subacute	blood						ILC2s	
+GSM9115312	ILC2s, MCAO, blood, 5d, rep5	Mus musculus	stroke	ILC2s, MCAO, blood, 5d, rep5	120	subacute	subacute	blood						ILC2s	
+GSM9115313	ILC2s, MCAO, blood, 5d, rep6	Mus musculus	stroke	ILC2s, MCAO, blood, 5d, rep6	120	subacute	subacute	blood						ILC2s	
+GSM9115314	ILC2s, MCAO, brain, 5d, rep1	Mus musculus	stroke	ILC2s, MCAO, brain, 5d, rep1	120	subacute	subacute	brain						ILC2s	
+GSM9115315	ILC2s, MCAO, brain, 5d, rep2	Mus musculus	stroke	ILC2s, MCAO, brain, 5d, rep2	120	subacute	subacute	brain						ILC2s	
+GSM9115316	ILC2s, MCAO, brain, 5d, rep3	Mus musculus	stroke	ILC2s, MCAO, brain, 5d, rep3	120	subacute	subacute	brain						ILC2s	
+GSM9115317	ILC2s, MCAO, brain, 5d, rep4	Mus musculus	stroke	ILC2s, MCAO, brain, 5d, rep4	120	subacute	subacute	brain						ILC2s	
+GSM9115318	ILC2s, MCAO, brain, 5d, rep5	Mus musculus	stroke	ILC2s, MCAO, brain, 5d, rep5	120	subacute	subacute	brain						ILC2s	
+GSM9115319	ILC2s, MCAO, brain, 5d, rep6	Mus musculus	stroke	ILC2s, MCAO, brain, 5d, rep6	120	subacute	subacute	brain						ILC2s	

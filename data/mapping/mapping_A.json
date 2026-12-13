@@ -1,0 +1,506 @@
+{
+ "GSE114652_p1": {
+  "status": "no_per_sample_values",
+  "file": "GSE114652_trim9_sham_stroke.txt.gz",
+  "map": {},
+  "evidence": "Downloaded header: baseMean,log2FoldChange,lfcSE,stat,pvalue,padj,ensembl,mgi_symbol = DESeq2 results only; no per-sample columns. Needs SRA.",
+  "confidence": "high"
+ },
+ "GSE116878_p1": {
+  "status": "mapped",
+  "file": "GSE116878_Readcount.xlsx",
+  "map": {
+   "GSM3263256": "IFStroke_13",
+   "GSM3263257": "IFStroke_14",
+   "GSM3263258": "IFStroke_15",
+   "GSM3263244": "IFStroke_1",
+   "GSM3263245": "IFStroke_2",
+   "GSM3263246": "IFStroke_3"
+  },
+  "evidence": "GEO sample description names the column (e.g. GSM3263256 desc \"IFStroke_13\"); file header uses unpadded numbers (IFStroke_1..IFStroke_72, verified by downloading the full xlsx), so IFStroke_01->IFStroke_1. Columns 61-63 exist.",
+  "confidence": "high"
+ },
+ "GSE116878_p2": {
+  "status": "mapped",
+  "file": "GSE116878_Readcount.xlsx",
+  "map": {
+   "GSM3263268": "IFStroke_25",
+   "GSM3263269": "IFStroke_26",
+   "GSM3263270": "IFStroke_27",
+   "GSM3263280": "IFStroke_37",
+   "GSM3263281": "IFStroke_38",
+   "GSM3263282": "IFStroke_39",
+   "GSM3263292": "IFStroke_49",
+   "GSM3263293": "IFStroke_50",
+   "GSM3263294": "IFStroke_51",
+   "GSM3263244": "IFStroke_1",
+   "GSM3263245": "IFStroke_2",
+   "GSM3263246": "IFStroke_3"
+  },
+  "evidence": "GEO sample description names the column (e.g. GSM3263256 desc \"IFStroke_13\"); file header uses unpadded numbers (IFStroke_1..IFStroke_72, verified by downloading the full xlsx), so IFStroke_01->IFStroke_1. Columns 61-63 exist.",
+  "confidence": "high"
+ },
+ "GSE116878_p3": {
+  "status": "mapped",
+  "file": "GSE116878_Readcount.xlsx",
+  "map": {
+   "GSM3263304": "IFStroke_61",
+   "GSM3263305": "IFStroke_62",
+   "GSM3263306": "IFStroke_63",
+   "GSM3263244": "IFStroke_1",
+   "GSM3263245": "IFStroke_2",
+   "GSM3263246": "IFStroke_3"
+  },
+  "evidence": "GEO sample description names the column (e.g. GSM3263256 desc \"IFStroke_13\"); file header uses unpadded numbers (IFStroke_1..IFStroke_72, verified by downloading the full xlsx), so IFStroke_01->IFStroke_1. Columns 61-63 exist.",
+  "confidence": "high"
+ },
+ "GSE122345_p1": {
+  "status": "mapped",
+  "file": "GSE122345_control_ipsi_vs_control_contra.xlsx",
+  "map": {
+   "GSM3464399": "Read_count_A1",
+   "GSM3464405": "Read_count_D1",
+   "GSM3464407": "Read_count_E1",
+   "GSM3464413": "Read_count_H1",
+   "GSM3464400": "Read_count_A2",
+   "GSM3464406": "Read_count_D2",
+   "GSM3464408": "Read_count_E2",
+   "GSM3464414": "Read_count_H2"
+  },
+  "evidence": "Title prefix (A1,D1,E1,H1 ipsi; A2,D2,E2,H2 contra) = Read_count_<prefix>; GEO desc names this exact xlsx. Per-sample read counts present alongside DE stats.",
+  "confidence": "high"
+ },
+ "GSE131193_p1": {
+  "status": "mapped",
+  "file": "GSE131193_counts.matrix.norm_anno.txt.gz",
+  "map": {
+   "GSM3767319": "Stroke-1d-ipsilateral_1",
+   "GSM3767321": "Stroke-1d-ipsilateral_2",
+   "GSM3767323": "Stroke-1d-ipsilateral_3",
+   "GSM3767307": "Sham-1d-ipsilateral_1",
+   "GSM3767309": "Sham-1d-ipsilateral_2",
+   "GSM3767311": "Sham-1d-ipsilateral_3"
+  },
+  "evidence": "Title tMCAO/sham_<day>_<rep>_<side> -> column Stroke/Sham-<day>-<side>_<rep>; group, day, side and replicate all match uniquely (file has only Sham/Stroke groups). Note: GEO says values are library-size normalised counts, not raw.",
+  "confidence": "high"
+ },
+ "GSE131193_p2": {
+  "status": "mapped",
+  "file": "GSE131193_counts.matrix.norm_anno.txt.gz",
+  "map": {
+   "GSM3767325": "Stroke-7d-ipsilateral_1",
+   "GSM3767327": "Stroke-7d-ipsilateral_2",
+   "GSM3767329": "Stroke-7d-ipsilateral_3",
+   "GSM3767313": "Sham-7d-ipsilateral_1",
+   "GSM3767315": "Sham-7d-ipsilateral_2",
+   "GSM3767317": "Sham-7d-ipsilateral_3"
+  },
+  "evidence": "Title tMCAO/sham_<day>_<rep>_<side> -> column Stroke/Sham-<day>-<side>_<rep>; group, day, side and replicate all match uniquely (file has only Sham/Stroke groups). Note: GEO says values are library-size normalised counts, not raw.",
+  "confidence": "high"
+ },
+ "GSE135981_p1": {
+  "status": "mapped",
+  "file": "GSE135981_geo_counts.txt.gz",
+  "map": {
+   "GSM4038904": "bam/S27G-1.bam",
+   "GSM4038905": "bam/S27G-3.bam",
+   "GSM4038901": "bam/W-1.bam",
+   "GSM4038902": "bam/W-2.bam",
+   "GSM4038903": "bam/W-3.bam"
+  },
+  "evidence": "GEO desc gives the library name (S27G-1, S27G-3, W-1..W-3) which equals the bam/<name>.bam column.",
+  "confidence": "high"
+ },
+ "GSE142152_p1": {
+  "status": "mapped",
+  "file": [
+   "GSE142152_iM1.txt.gz",
+   "GSE142152_cM1.txt.gz"
+  ],
+  "map": {
+   "GSM4221551": "GSE142152_iM1.txt.gz::17",
+   "GSM4221552": "GSE142152_iM1.txt.gz::19",
+   "GSM4221553": "GSE142152_iM1.txt.gz::23",
+   "GSM4221554": "GSE142152_iM1.txt.gz::20",
+   "GSM4221555": "GSE142152_iM1.txt.gz::28",
+   "GSM4221556": "GSE142152_iM1.txt.gz::21",
+   "GSM4221557": "GSE142152_iM1.txt.gz::6",
+   "GSM4221558": "GSE142152_iM1.txt.gz::29",
+   "GSM4221559": "GSE142152_cM1.txt.gz::17",
+   "GSM4221560": "GSE142152_cM1.txt.gz::19",
+   "GSM4221561": "GSE142152_cM1.txt.gz::6",
+   "GSM4221562": "GSE142152_cM1.txt.gz::20",
+   "GSM4221563": "GSE142152_cM1.txt.gz::28",
+   "GSM4221564": "GSE142152_cM1.txt.gz::21",
+   "GSM4221565": "GSE142152_cM1.txt.gz::23",
+   "GSM4221566": "GSE142152_cM1.txt.gz::29"
+  },
+  "evidence": "Column = manuscript ID in title, file = iM1/cM1 per title. FLAG: GEO metadata is internally inconsistent for IDs 6 and 23 (iM1 ID23=SP4.4.2, ID6=SP2.7.1 but cM1 ID6=SP4.4.2, ID23=SP2.7.1), so animal identity of 6/23 is uncertain; harmless for an unpaired ipsi-vs-contra test, wrong if analysed paired by animal. Map values are \"file::column\".",
+  "confidence": "medium"
+ },
+ "GSE142445_p1": {
+  "status": "mapped",
+  "file": "GSE142445_RAW.tar",
+  "map": {
+   "GSM4227434": "TAR:GSM4227434_S2_filtered_gene_bc_matrices.tar.gz",
+   "GSM4227436": "TAR:GSM4227436_S4_filtered_gene_bc_matrices.tar.gz",
+   "GSM4227441": "TAR:GSM4227441_S9_filtered_gene_bc_matrices.tar.gz",
+   "GSM4227442": "TAR:GSM4227442_S10_filtered_gene_bc_matrices.tar.gz",
+   "GSM4227443": "TAR:GSM4227443_S11_filtered_gene_bc_matrices.tar.gz"
+  },
+  "evidence": "Tar member names start with the GSM id (per-sample 10x filtered matrices).",
+  "confidence": "high"
+ },
+ "GSE154098_p1": {
+  "status": "unresolved",
+  "file": "GSE154098_gene_all_fpkm.txt.gz",
+  "map": {},
+  "evidence": "Titles carry only animal suffixes (3B,6B,7A MCAO; 3A,6A,7A Panax; 4B,5B,9A sham); columns DSZ_3B,DSZ_6B,DSZ_7A,JHJY_4B,JHJY_5B,JJY_9A,NJY_6A,NJY_7A,s100_JY_3A. \"7A\" occurs in both DSZ_7A and NJY_7A and the prefixes are not defined on GEO (checked series SOFT). FLAG: stroke arm includes 3 Panax notoginseng-treated rats; FPKM only.",
+  "confidence": "high"
+ },
+ "GSE160500_p1": {
+  "status": "mapped",
+  "file": "GSE160500_all.sample.gene.count.fpkm.txt.gz",
+  "map": {
+   "GSM4874225": "M_4.count",
+   "GSM4874226": "M_6.count",
+   "GSM4874227": "M_10.count",
+   "GSM4874222": "CT_3.count",
+   "GSM4874223": "CT_4.count",
+   "GSM4874224": "CT_10.count"
+  },
+  "evidence": "GEO description gives sample code (M4,M6,M10 IR; CT3,CT4,CT10 sham) = column <code with underscore>.count (M_4.count etc.); unique. S_* columns are the AEGE-treated arm, not used.",
+  "confidence": "high"
+ },
+ "GSE165384_p1": {
+  "status": "no_per_sample_values",
+  "file": "GSE165384_Cerebral_ischemia_2_h_expressionprofile.txt.gz",
+  "map": {},
+  "evidence": "Only group-level readcount_M2/readcount_S2 plus log2FoldChange/pval/padj for 6 samples; no per-sample columns. Needs SRA.",
+  "confidence": "high"
+ },
+ "GSE171097_p1": {
+  "status": "mapped",
+  "file": "GSE171097_Tregs-Count.csv.gz",
+  "map": {
+   "GSM5218720": "Blood_M1_S6",
+   "GSM5218721": "Blood_M2_S7",
+   "GSM5218722": "Blood_S1_S12",
+   "GSM5218723": "Blood_S2_S13"
+  },
+  "evidence": "Tissue and replicate number match (blood 1/2); group letter M=tMCAO, S=sham is inferred from abbreviation (GEO series: tMCAO brain x2, tMCAO blood x2, sham blood x2; no explicit key). Human check needed.",
+  "confidence": "medium"
+ },
+ "GSE172456_p1": {
+  "status": "mapped",
+  "file": "GSE172456_Raw_gene_counts_matrix.csv.gz",
+  "map": {
+   "GSM5257097": "D1M1",
+   "GSM5257098": "D1M2",
+   "GSM5257095": "ShamM1",
+   "GSM5257096": "ShamM2"
+  },
+  "evidence": "Title \"Microglia dayN/Sham repK\" -> column DNMK / ShamMK; group and replicate both match uniquely. Raw counts per GEO.",
+  "confidence": "high"
+ },
+ "GSE172456_p2": {
+  "status": "mapped",
+  "file": "GSE172456_Raw_gene_counts_matrix.csv.gz",
+  "map": {
+   "GSM5257103": "D21M1",
+   "GSM5257104": "D21M2",
+   "GSM5257105": "D60M1",
+   "GSM5257106": "D60M2",
+   "GSM5257107": "D90M1",
+   "GSM5257108": "D90M2",
+   "GSM5257095": "ShamM1",
+   "GSM5257096": "ShamM2"
+  },
+  "evidence": "Title \"Microglia dayN/Sham repK\" -> column DNMK / ShamMK; group and replicate both match uniquely. Raw counts per GEO.",
+  "confidence": "high"
+ },
+ "GSE172456_p3": {
+  "status": "mapped",
+  "file": "GSE172456_Raw_gene_counts_matrix.csv.gz",
+  "map": {
+   "GSM5257099": "D3M1",
+   "GSM5257100": "D3M2",
+   "GSM5257101": "D7M1",
+   "GSM5257102": "D7M2",
+   "GSM5257095": "ShamM1",
+   "GSM5257096": "ShamM2"
+  },
+  "evidence": "Title \"Microglia dayN/Sham repK\" -> column DNMK / ShamMK; group and replicate both match uniquely. Raw counts per GEO.",
+  "confidence": "high"
+ },
+ "GSE175504_p1": {
+  "status": "unresolved",
+  "file": "GSE175504_Raw_Counts_All_samples.xlsx",
+  "map": {},
+  "evidence": "Titles are WT_IL/WT_CL rep1-3; columns carry animal IDs (231,233,276_WT_IL/CL). GEO SOFT gives no animal ID per GSM, so rep->animal is order-only. Arm membership is unambiguous (all 3 WT_IL vs 3 WT_CL), but per-GSM mapping and IL/CL pairing are not.",
+  "confidence": "high"
+ },
+ "GSE183439_p1": {
+  "status": "mapped",
+  "file": "GSE183439_ref_ont_gene_full_table.txt.gz",
+  "map": {
+   "GSM5557640": "B1_Count",
+   "GSM5557641": "B2_Count",
+   "GSM5557642": "B3_Count",
+   "GSM5557643": "B4_Count",
+   "GSM5557636": "A1_Count",
+   "GSM5557637": "A2_Count",
+   "GSM5557638": "A3_Count",
+   "GSM5557639": "A4_Count"
+  },
+  "evidence": "Worksheet columns were garbled because the header line starts with \"#ID\" (read as comment). Downloaded header: A1_Count..A4_Count, B1_Count..B4_Count, C1_Count..C4_Count (+CPM, edgeR). Title prefix A1-A4 sham, B1-B4 ischemia+Veh -> <prefix>_Count. Parse with comment char disabled.",
+  "confidence": "high"
+ },
+ "GSE190171_p1": {
+  "status": "mapped",
+  "file": "GSE190171_genes.rawcount.anno.xlsx",
+  "map": {
+   "GSM5717614": "postischemic_ctrl_#1",
+   "GSM5717615": "postischemic_ctrl_#2",
+   "GSM5717616": "postischemic_ctrl_#3",
+   "GSM5717617": "postischemic_ctrl_#4",
+   "GSM5717621": "sham_ctrl_#1_R1.fq.gz",
+   "GSM5717622": "sham_ctrl_#2_R1.fq.gz",
+   "GSM5717623": "sham_ctrl_#3_R1.fq.gz",
+   "GSM5717624": "sham_ctrl_#4_R1.fq.gz",
+   "GSM5717625": "sham_ctrl_#5_R1.fq.gz"
+  },
+  "evidence": "Title label postischemic_ctrl_N / sham_ctrl_N = column postischemic_ctrl_#N / sham_ctrl_#N(_R1.fq.gz); unique.",
+  "confidence": "high"
+ },
+ "GSE194326_p2": {
+  "status": "mapped",
+  "file": [
+   "GSE194326_PTS_+_RS_vs_RS.txt.gz",
+   "GSE194326_HDAC3_inhibitor_vs_NaCl.txt.gz"
+  ],
+  "map": {
+   "GSM5833514": "GSE194326_PTS_+_RS_vs_RS.txt.gz::A1PR_count",
+   "GSM5833515": "GSE194326_PTS_+_RS_vs_RS.txt.gz::A2PR_count",
+   "GSM5833516": "GSE194326_PTS_+_RS_vs_RS.txt.gz::B1RS_count",
+   "GSM5833517": "GSE194326_PTS_+_RS_vs_RS.txt.gz::B2RS_count",
+   "GSM5833520": "GSE194326_HDAC3_inhibitor_vs_NaCl.txt.gz::Nacl_1_count"
+  },
+  "evidence": "Bracketed codes in titles equal <code>_count columns. Mapping itself is explicit, BUT the stroke arm mixes two files from separate experiments (A1PR,A2PR from PTS+RS file; Nacl_1 from HDAC3 file, and NaCl rep2 left out): batch/normalisation confound, human must approve design. Map values \"file::column\".",
+  "confidence": "medium"
+ },
+ "GSE197341_p1": {
+  "status": "combined_single_cell",
+  "file": "GSE197341_expression_matrix.mtx.gz",
+  "map": {
+   "GSM5914839": "metadata.Samples==\"D28 1\"",
+   "GSM5914840": "metadata.Samples==\"D28 2\"",
+   "GSM5914841": "metadata.Samples==\"D28 3\"",
+   "GSM5914842": "metadata.Samples==\"D28 4\"",
+   "GSM5914826": "metadata.Samples==\"Sham 1\"",
+   "GSM5914827": "metadata.Samples==\"Sham 2\"",
+   "GSM5914828": "metadata.Samples==\"Sham 3\""
+  },
+  "evidence": "One Cell Ranger aggr snRNA matrix (+genes, CellIDS, metadata.txt.gz). metadata.txt.gz column \"Samples\" holds \"D3 1\"..\"D28 4\",\"Sham 1\"..\"Sham 3\" (17 labels = 17 GSMs; barcode suffixes -1..-18, -11 absent). Label = time + rep from title, explicit.",
+  "confidence": "high"
+ },
+ "GSE197341_p2": {
+  "status": "combined_single_cell",
+  "file": "GSE197341_expression_matrix.mtx.gz",
+  "map": {
+   "GSM5914829": "metadata.Samples==\"D3 1\"",
+   "GSM5914830": "metadata.Samples==\"D3 2\"",
+   "GSM5914831": "metadata.Samples==\"D3 3\"",
+   "GSM5914832": "metadata.Samples==\"D7 1\"",
+   "GSM5914833": "metadata.Samples==\"D7 2\"",
+   "GSM5914834": "metadata.Samples==\"D7 3\"",
+   "GSM5914835": "metadata.Samples==\"D7 4\"",
+   "GSM5914836": "metadata.Samples==\"D14 1\"",
+   "GSM5914837": "metadata.Samples==\"D14 2\"",
+   "GSM5914838": "metadata.Samples==\"D14 3\"",
+   "GSM5914826": "metadata.Samples==\"Sham 1\"",
+   "GSM5914827": "metadata.Samples==\"Sham 2\"",
+   "GSM5914828": "metadata.Samples==\"Sham 3\""
+  },
+  "evidence": "One Cell Ranger aggr snRNA matrix (+genes, CellIDS, metadata.txt.gz). metadata.txt.gz column \"Samples\" holds \"D3 1\"..\"D28 4\",\"Sham 1\"..\"Sham 3\" (17 labels = 17 GSMs; barcode suffixes -1..-18, -11 absent). Label = time + rep from title, explicit.",
+  "confidence": "high"
+ },
+ "GSE199066_p1": {
+  "status": "unresolved",
+  "file": "GSE199066_All.counts.exp.txt.gz",
+  "map": {},
+  "evidence": "Title codes LS1,LS2,LS3,PS1-3,LN1-3,PN1-3; file has LS1,LS2,LS4 (no LS3). GSM5963668 [LS3] has no matching column; LS4 is probably it but not stated anywhere. All others match exactly.",
+  "confidence": "high"
+ },
+ "GSE201054_p1": {
+  "status": "mapped",
+  "file": "GSE201054_Count_data.xlsx",
+  "map": {
+   "GSM6049684": "MCAO Blood N1",
+   "GSM6049685": "MCAO Blood N2",
+   "GSM6049686": "Sham Blood N1",
+   "GSM6049687": "Sham Blood N2"
+  },
+  "evidence": "Title \"WT tMCAO/sham blood k\" -> \"MCAO/Sham Blood Nk\"; group, tissue and replicate match uniquely.",
+  "confidence": "high"
+ },
+ "GSE202391_p1": {
+  "status": "mapped",
+  "file": "GSE202391_gene.description.txt.gz",
+  "map": {
+   "GSM6116758": "IR24_1_readcount",
+   "GSM6116760": "IR24_2_readcount",
+   "GSM6116761": "IR24_3_readcount",
+   "GSM6116763": "Sham_1_readcount",
+   "GSM6116764": "Sham_2_readcount",
+   "GSM6116766": "Sham_3_readcount"
+  },
+  "evidence": "Title IR24/Sham _repK -> IR24_K_readcount / Sham_K_readcount (header verified by download). Series has exactly these 6 GSMs.",
+  "confidence": "high"
+ },
+ "GSE207034_p1": {
+  "status": "mapped",
+  "file": "GSE207034_genes_fpkm_expression.txt.gz",
+  "map": {
+   "GSM6268640": "count.PT1",
+   "GSM6268641": "count.PT2",
+   "GSM6268642": "count.PT3",
+   "GSM6268637": "count.Sham1",
+   "GSM6268638": "count.Sham2",
+   "GSM6268639": "count.Sham3"
+  },
+  "evidence": "Title PT1-3/Sham1-3 = count.PT1.. / count.Sham1.. (raw count columns; FPKM.* also present).",
+  "confidence": "high"
+ },
+ "GSE211253_p1": {
+  "status": "unresolved",
+  "file": "GSE211253_Matrix.txt.gz",
+  "map": {},
+  "evidence": "GEO titles Control1-4, Model1-4, Feijin1-4 (12 GSMs); file columns MCAO1-4, EA1-4, Sham1-3 (11). Control arm has 4 GSMs but only 3 Sham columns; GEO \"Control\" is restraint without MCAO, not labelled sham. Model->MCAO is plausible but the control side cannot be mapped.",
+  "confidence": "high"
+ },
+ "GSE221379_p1": {
+  "status": "no_per_sample_values",
+  "file": "GSE221379_ProcessedDataFile_Log2FC_Z-Scores.xlsx",
+  "map": {},
+  "evidence": "Downloaded xlsx: sheets hold gene, log2FoldChange, FC, p-value, Z-score per gene only; no per-sample values. Needs SRA.",
+  "confidence": "high"
+ },
+ "GSE225110_p4": {
+  "status": "mapped",
+  "file": "GSE225110_RAW.tar",
+  "map": {
+   "GSM7039581": "TAR:GSM7039581_IP_107.genes.results.gz",
+   "GSM7039584": "TAR:GSM7039584_IP_110.genes.results.gz",
+   "GSM7039586": "TAR:GSM7039586_IP_149.genes.results.gz",
+   "GSM7039587": "TAR:GSM7039587_IP_151.genes.results.gz",
+   "GSM7039591": "TAR:GSM7039591_IP_182.genes.results.gz",
+   "GSM7039595": "TAR:GSM7039595_IP_196.genes.results.gz",
+   "GSM7039597": "TAR:GSM7039597_IP_210.genes.results.gz",
+   "GSM7039603": "TAR:GSM7039603_IP_221.genes.results.gz",
+   "GSM7039607": "TAR:GSM7039607_IP_241.genes.results.gz",
+   "GSM7039611": "TAR:GSM7039611_IP_252.genes.results.gz",
+   "GSM7039616": "TAR:GSM7039616_IP_93.genes.results.gz",
+   "GSM7039618": "TAR:GSM7039618_IP_98.genes.results.gz",
+   "GSM7039577": "TAR:GSM7039577_IP_100.genes.results.gz",
+   "GSM7039579": "TAR:GSM7039579_IP_104.genes.results.gz",
+   "GSM7039601": "TAR:GSM7039601_IP_218.genes.results.gz",
+   "GSM7039602": "TAR:GSM7039602_IP_219.genes.results.gz",
+   "GSM7039604": "TAR:GSM7039604_IP_223.genes.results.gz",
+   "GSM7039608": "TAR:GSM7039608_IP_243.genes.results.gz",
+   "GSM7039612": "TAR:GSM7039612_IP_253.genes.results.gz",
+   "GSM7039614": "TAR:GSM7039614_IP_88.genes.results.gz",
+   "GSM7039615": "TAR:GSM7039615_IP_91.genes.results.gz",
+   "GSM7039617": "TAR:GSM7039617_IP_97.genes.results.gz"
+  },
+  "evidence": "Worksheet list was truncated; full GEO filelist.txt shows members GSM70395xx_IP_<id>.genes.results.gz for every arm GSM, GSM id and IP id both match title.",
+  "confidence": "high"
+ },
+ "GSE225948_p1": {
+  "status": "mapped",
+  "file": "GSE225948_RAW.tar",
+  "map": {
+   "GSM7060837": "TAR:GSM7060837_Blood_GR18110702_counts.csv.gz",
+   "GSM7060838": "TAR:GSM7060838_Blood_GR18121902_counts.csv.gz",
+   "GSM7060839": "TAR:GSM7060839_Blood_GR190116_counts.csv.gz",
+   "GSM7060840": "TAR:GSM7060840_Blood_GR190410_counts.csv.gz",
+   "GSM7060833": "TAR:GSM7060833_Blood_GR18110701_counts.csv.gz",
+   "GSM7060834": "TAR:GSM7060834_Blood_GR18121901_counts.csv.gz",
+   "GSM7060835": "TAR:GSM7060835_Blood_GR190417_counts.csv.gz",
+   "GSM7060836": "TAR:GSM7060836_Blood_GR190522_counts.csv.gz"
+  },
+  "evidence": "Per-sample Drop-seq counts members start with the GSM id (blood GSM7060835-840 verified in GEO filelist.txt; worksheet list was truncated). Use *_counts.csv.gz.",
+  "confidence": "high"
+ },
+ "GSE225948_p3": {
+  "status": "mapped",
+  "file": "GSE225948_RAW.tar",
+  "map": {
+   "GSM7060819": "TAR:GSM7060819_Brain_GR180426_counts.csv.gz",
+   "GSM7060820": "TAR:GSM7060820_Brain_GR180614_counts.csv.gz",
+   "GSM7060821": "TAR:GSM7060821_Brain_GR180919_counts.csv.gz",
+   "GSM7060822": "TAR:GSM7060822_Brain_GR181024_counts.csv.gz",
+   "GSM7060829": "TAR:GSM7060829_Brain_aged_GR200723_counts.csv.gz",
+   "GSM7060830": "TAR:GSM7060830_Brain_aged_GR200716_counts.csv.gz",
+   "GSM7060831": "TAR:GSM7060831_Brain_aged_GR210225_counts.csv.gz",
+   "GSM7060815": "TAR:GSM7060815_Brain_GR180716_counts.csv.gz",
+   "GSM7060816": "TAR:GSM7060816_Brain_GR181128_counts.csv.gz",
+   "GSM7060817": "TAR:GSM7060817_Brain_GR181212_counts.csv.gz",
+   "GSM7060818": "TAR:GSM7060818_Brain_GR190110_counts.csv.gz",
+   "GSM7060827": "TAR:GSM7060827_Brain_aged_GR210708_counts.csv.gz",
+   "GSM7060828": "TAR:GSM7060828_Brain_aged_GR200728_counts.csv.gz"
+  },
+  "evidence": "Per-sample Drop-seq counts members start with the GSM id (blood GSM7060835-840 verified in GEO filelist.txt; worksheet list was truncated). Use *_counts.csv.gz. FLAG: arms pool young and aged (and male/female) brains.",
+  "confidence": "high"
+ },
+ "GSE226897_p1": {
+  "status": "mapped",
+  "file": "GSE226897_Processed_data.txt.gz",
+  "map": {
+   "GSM7086603": "M1",
+   "GSM7086604": "M3",
+   "GSM7086605": "M6",
+   "GSM7086600": "CK1",
+   "GSM7086601": "CK2",
+   "GSM7086602": "CK3"
+  },
+  "evidence": "GEO description = column code (M1,M3,M6 vehicle; CK1-3 sham). CAUTION: 2-row header, row 1 = \"FPKM\" block (first 15 cols) then \"COUNTS\" block (16 cols); each name appears twice. Use the COUNTS-block occurrence (2nd), header on row 2.",
+  "confidence": "medium"
+ },
+ "GSE227186_p1": {
+  "status": "mapped",
+  "file": [
+   "GSE227186_tMCAO_MG_CON.txt.gz",
+   "GSE227186_Sham_MG_CON.txt.gz"
+  ],
+  "map": {
+   "GSM7092898": "GSE227186_tMCAO_MG_CON.txt.gz::C155_count",
+   "GSM7092899": "GSE227186_tMCAO_MG_CON.txt.gz::C165_count",
+   "GSM7092900": "GSE227186_tMCAO_MG_CON.txt.gz::C169_count",
+   "GSM7092901": "GSE227186_tMCAO_MG_CON.txt.gz::C98_count",
+   "GSM7092891": "GSE227186_Sham_MG_CON.txt.gz::C141_count",
+   "GSM7092892": "GSE227186_Sham_MG_CON.txt.gz::C150_count",
+   "GSM7092893": "GSE227186_Sham_MG_CON.txt.gz::C166_count"
+  },
+  "evidence": "Bracket code in title (C155,C165,C169,C98; C141,C150,C166) = <code>_count in the file named in GEO desc. Map values \"file::column\".",
+  "confidence": "high"
+ },
+ "GSE234052_p1": {
+  "status": "combined_single_cell",
+  "file": [
+   "GSE234052_matrix.mtx.gz",
+   "GSE234052_barcodes.tsv.gz",
+   "GSE234052_features.tsv.gz"
+  ],
+  "map": {
+   "GSM7442825": "barcode suffix -2",
+   "GSM7442827": "barcode suffix -4",
+   "GSM7442829": "barcode suffix -6",
+   "GSM7442823": "barcode suffix -1",
+   "GSM7442826": "barcode suffix -3",
+   "GSM7442828": "barcode suffix -5"
+  },
+  "evidence": "Cell Ranger aggr matrix; GEO data_processing states suffix order: 1 Contra 1h, 2 IPSI 1h, 3 Contra 12h, 4 IPSI 12h, 5 Contra 24h, 6 IPSI 24h. n=1 per side per time point (ipsi vs contra of same brain).",
+  "confidence": "high"
+ }
+}

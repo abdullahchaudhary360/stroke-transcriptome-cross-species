@@ -1,0 +1,10 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM1257055	[1-1]	Rattus norvegicus	stroke					brain		male		salidroside			title/source hints at an intervention: check
+GSM1257056	[1-3]	Rattus norvegicus	stroke					brain		male					
+GSM1257057	[17-1]	Rattus norvegicus	stroke					brain		male					
+GSM1257058	[17-5]	Rattus norvegicus	stroke					brain		male		salidroside			title/source hints at an intervention: check
+GSM1257059	[5-1]	Rattus norvegicus	stroke					brain		male		salidroside			title/source hints at an intervention: check
+GSM1257060	[5-2]	Rattus norvegicus	stroke					brain		male					
+GSM1257061	[A]	Rattus norvegicus	sham					brain		male					
+GSM1257062	[B]	Rattus norvegicus	sham					brain		male					
+GSM1257063	[C]	Rattus norvegicus	sham					brain		male					

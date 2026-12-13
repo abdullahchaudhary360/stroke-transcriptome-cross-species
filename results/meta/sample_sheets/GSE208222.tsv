@@ -1,0 +1,3 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM6339290	contralateral, scRNAseq	Mus musculus	stroke					brain	contralateral			none		oligodendrocyte	contralateral tissue of stroke animal
+GSM6339291	ipsilateral, scRNAseq	Mus musculus	stroke					brain	ipsilateral			none		oligodendrocyte	

@@ -1,0 +1,7 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM7324416	CD11brGFP-CTL-1	Mus musculus	sham									none		CD11b	
+GSM7324417	CD11brGFP-CTL-2	Mus musculus	sham									none		CD11b	
+GSM7324418	CD11brGFP-CTL-3	Mus musculus	sham									none		CD11b	
+GSM7324419	CD11brGFP-Stroke-24h-1	Mus musculus	stroke	CD11brGFP-Stroke-24h-1	24	acute	acute					none		CD11b	
+GSM7324420	CD11brGFP-Stroke-24h-2	Mus musculus	stroke	CD11brGFP-Stroke-24h-2	24	acute	acute					none		CD11b	
+GSM7324421	CD11brGFP-Stroke-24h-3	Mus musculus	stroke	CD11brGFP-Stroke-24h-3	24	acute	acute					none		CD11b	

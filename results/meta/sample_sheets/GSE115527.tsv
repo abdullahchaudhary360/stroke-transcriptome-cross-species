@@ -1,0 +1,25 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM3181528	CREB1	Mus musculus	naive_control					brain	cortex			CREB/DREADD vector		neurons	
+GSM3181529	CREB2	Mus musculus	naive_control					brain	cortex			CREB/DREADD vector		neurons	
+GSM3181530	Control 1	Mus musculus	naive_control					brain	cortex			vehicle		neurons	
+GSM3181531	Control 2	Mus musculus	naive_control					brain	cortex			vehicle		neurons	
+GSM3181532	CREB stroke A1	Mus musculus	stroke	4 weeks (series design)	672	chronic	chronic	brain	cortex			CREB/DREADD vector		neurons	
+GSM3181533	CREB stroke A2	Mus musculus	stroke	4 weeks (series design)	672	chronic	chronic	brain	cortex			CREB/DREADD vector		neurons	
+GSM3181534	Control stroke A1	Mus musculus	stroke	4 weeks (series design)	672	chronic	chronic	brain	cortex			vehicle		neurons	
+GSM3181535	Control stroke A2	Mus musculus	stroke	4 weeks (series design)	672	chronic	chronic	brain	cortex			vehicle		neurons	
+GSM3181536	CREB stroke B1	Mus musculus	stroke	4 weeks (series design)	672	chronic	chronic	brain	cortex			CREB/DREADD vector		neurons	
+GSM3181537	CREB stroke B2	Mus musculus	stroke	4 weeks (series design)	672	chronic	chronic	brain	cortex			CREB/DREADD vector		neurons	
+GSM3181538	CREB stroke B3	Mus musculus	stroke	4 weeks (series design)	672	chronic	chronic	brain	cortex			CREB/DREADD vector		neurons	
+GSM3181539	CREB stroke B4	Mus musculus	stroke	4 weeks (series design)	672	chronic	chronic	brain	cortex			CREB/DREADD vector		neurons	
+GSM3181540	Control stroke B1	Mus musculus	stroke	4 weeks (series design)	672	chronic	chronic	brain	cortex			vehicle		neurons	
+GSM3181541	Control stroke B2	Mus musculus	stroke	4 weeks (series design)	672	chronic	chronic	brain	cortex			vehicle		neurons	
+GSM3181542	Control stroke B3	Mus musculus	stroke	4 weeks (series design)	672	chronic	chronic	brain	cortex			vehicle		neurons	
+GSM3181543	Control stroke B4	Mus musculus	stroke	4 weeks (series design)	672	chronic	chronic	brain	cortex			vehicle		neurons	
+GSM3181544	DRE_CREB_SALINE_1	Mus musculus	naive_control					brain	cortex			CREB/DREADD vector		neurons	
+GSM3181545	DRE_CREB_SALINE_2	Mus musculus	naive_control					brain	cortex			CREB/DREADD vector		neurons	
+GSM3181546	STR_DRE_CRE_SAL_1	Mus musculus	stroke	4 weeks (series design)	672	chronic	chronic	brain	cortex			CREB/DREADD vector		neurons	
+GSM3181547	STR_DRE_CRE_SAL_2	Mus musculus	stroke	4 weeks (series design)	672	chronic	chronic	brain	cortex			CREB/DREADD vector		neurons	
+GSM3181548	DRE_CREB_CNO_1	Mus musculus	naive_control					brain	cortex			CREB/DREADD vector		neurons	
+GSM3181549	DRE_CREB_CNO_2	Mus musculus	naive_control					brain	cortex			CREB/DREADD vector		neurons	
+GSM3181550	STR_DRE_CRE_CNO_1	Mus musculus	stroke	4 weeks (series design)	672	chronic	chronic	brain	cortex			CREB/DREADD vector		neurons	
+GSM3181551	STR_DRE_CRE_CNO_2	Mus musculus	stroke	4 weeks (series design)	672	chronic	chronic	brain	cortex			CREB/DREADD vector		neurons	

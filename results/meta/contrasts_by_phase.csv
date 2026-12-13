@@ -1,0 +1,435 @@
+accession,contrast_id,species,tissue,phase,n_stroke,n_control,control_type,covariates_available,status,reason
+GSE124026,GSE124026_p1,Homo sapiens,blood,,11,0,,,NO_VALID_CONTROL,not eligible on label inspection: all 11 samples are stroke patient pools (LAA vs cardioembolic); no control arm; no sham/naive/healthy/contralateral sample in the same tissue+cell type
+GSE25414,GSE25414_p0,Homo sapiens,,,0,0,,,NO_VALID_CONTROL,not eligible on label inspection: series summary: 12 HEALTHY subjects stratified by LRP1 rs7956957 genotype; no stroke samples
+GSE267023,GSE267023_p1,Homo sapiens,PBMC pbmcs,,16,0,,,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type
+GSE285659,GSE285659_p1,Homo sapiens,PBMC pbmcs,,6,0,,,NO_VALID_CONTROL,not eligible on label inspection: all PBMC libraries from stroke patients (intravascular vs systemic arterial blood of the same patients); no non-stroke control; no sham/naive/healthy/contralateral sample in the same tissue+cell type
+GSE296028,GSE296028_p0,Homo sapiens,,,0,0,,,NO_VALID_CONTROL,"not eligible on label inspection: thrombus tissue from thrombectomy, 3 stroke etiologies (Atero/Cardio/ESUS); no control, not brain/blood"
+GSE37587,GSE37587_p1,Homo sapiens,blood,,68,0,,sex;age,NO_VALID_CONTROL,not eligible on label inspection: stroke patients only (Baseline vs Follow-Up blood draws); no control arm; no sham/naive/healthy/contralateral sample in the same tissue+cell type
+GSE136036,GSE136036_p1,Macaca fuscata,brain svz,,9,9,naive_control,,NO_VALID_CONTROL,"not eligible on label inspection: macaque SVZ after transient GLOBAL ischaemia (brachiocephalic + left subclavian clipped 18 min, PMC7744782); excluded by protocol"
+GSE103781,GSE103781_p1,Mus musculus,brain hemisphere,subacute,1,1,"contralateral (paired, same animals)",,n<2 per arm,
+GSE104342,GSE104342_p0,Mus musculus,,,0,0,,,NO_VALID_CONTROL,"not eligible on label inspection: stroke macrophages only from heart/kidney/liver/lung; brain macrophages exist only for control, MI and sepsis"
+GSE105011,GSE105011_p1,Mus musculus,brain cd11b+,subacute,4,0,,,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type; separate non-primary arms: Psgl1-/- DsRed+ CD11b+ CD45hi cells
+GSE105132,GSE105132_p1,Mus musculus,brain ipsilateral hemisphere macrophage,,3,0,,sex;age,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type; separate non-primary arms: TREM1 Knockout
+GSE105132,GSE105132_p2,Mus musculus,brain ipsilateral hemisphere microglia,,6,0,,sex;age,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type; separate non-primary arms: TREM1 Knockout
+GSE105132,GSE105132_p3,Mus musculus,brain ipsilateral hemisphere neutrophil,,4,0,,sex;age,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type; separate non-primary arms: TREM1 Knockout
+GSE107127,GSE107127_p1,Mus musculus,brain ipsilateral cortex,acute,1,1,"contralateral (paired, same animals)",,n<2 per arm,; separate non-primary arms: P4H-TM deficient
+GSE109259,GSE109259_p1,Mus musculus,brain,subacute,1,1,sham,,n<2 per arm,; separate non-primary arms: DEREG
+GSE109259,GSE109259_p2,Mus musculus,brain non treg,subacute,1,0,,,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type; separate non-primary arms: DEREG
+GSE109259,GSE109259_p3,Mus musculus,brain treg,subacute,1,0,,,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type; separate non-primary arms: DEREG
+GSE120701,GSE120701_p0,Mus musculus,,,0,0,,,NO_VALID_CONTROL,only stroke arms differing by genotype/treatment; no sham/naive/contralateral comparator
+GSE131788,GSE131788_p1,Mus musculus,brain cortex,,3,0,,,NO_VALID_CONTROL,"not eligible on label inspection: both arms are stroke (SCFA vs vehicle, 14 d); no sham/naive comparator; no sham/naive/healthy/contralateral sample in the same tissue+cell type; separate non-primary arms: SCFA"
+GSE134110,GSE134110_p1,Mus musculus,brain caudate,acute,2,1,sham,,n<2 per arm,
+GSE134110,GSE134110_p2,Mus musculus,brain caudate,subacute,2,1,sham,,n<2 per arm,
+GSE136855,GSE136855_p1,Mus musculus,brain ipsilateral hemisphere,,1,0,,age,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type
+GSE136855,GSE136855_p2,Mus musculus,brain ipsilateral hemisphere cd11c-eyfp+,,6,0,,sex;age,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type
+GSE136855,GSE136855_p3,Mus musculus,brain ipsilateral hemisphere cx3cr1+ microglia,,3,0,,sex;age,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type
+GSE137534,GSE137534_p1,Mus musculus,brain ipsilateral hemisphere,acute,6,0,,sex;age,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type; separate non-primary arms: imatinib
+GSE141972,GSE141972_p1,Mus musculus,brain macrophage,,2,0,,,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type; separate non-primary arms: TAK1 mKO
+GSE141972,GSE141972_p2,Mus musculus,brain microglia,,3,0,,,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type; separate non-primary arms: TAK1 mKO
+GSE145973,GSE145973_p1,Mus musculus,brain cd45p,,1,1,naive_control,age,n<2 per arm,
+GSE146930,GSE146930_p1,Mus musculus,,,1,2,naive_control,age,n<2 per arm,
+GSE146930,GSE146930_p2,Mus musculus,brain ipsilateral,,1,1,naive_control,age,n<2 per arm,
+GSE147060,GSE147060_p1,Mus musculus,brain ipsilateral cortex,acute,1,1,sham,,n<2 per arm,
+GSE147060,GSE147060_p2,Mus musculus,brain ipsilateral cortex,chronic,1,1,sham,,n<2 per arm,
+GSE147060,GSE147060_p3,Mus musculus,brain ipsilateral cortex,subacute,3,1,sham,,n<2 per arm,
+GSE152871,GSE152871_p0,Mus musculus,,,0,0,,,NO_VALID_CONTROL,only stroke arms differing by genotype/treatment; no sham/naive/contralateral comparator
+GSE154383,GSE154383_p0,Mus musculus,,,0,0,,,NO_VALID_CONTROL,"not eligible on label inspection: GCI = 20-min common carotid artery occlusion (global cerebral ischaemia, excluded by protocol); also only KO vs flox-control, no sham"
+GSE154396,GSE154396_p1,Mus musculus,brain brain cd45+ cells,acute,2,1,naive_control,,n<2 per arm,; separate non-primary arms: Cd300a-fl/fl Lyz2-cre
+GSE159454,GSE159454_p0,Mus musculus,,,0,0,,,NO_VALID_CONTROL,not eligible on label inspection: the GEO samples are cultured embryonic neural stem cells +/- Wnt3a+Rspondin1 (in vitro); no stroke samples
+GSE168383,GSE168383_p0,Mus musculus,,,0,0,,,NO_VALID_CONTROL,"not eligible on label inspection: naive cortex of three mouse strains (C57BL6/J, C3H/HeJ, WSB/EiJ); no stroke samples"
+GSE171169,GSE171169_p1,Mus musculus,brain cd45+,subacute,4,0,,,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type
+GSE171393,GSE171393_p0,Mus musculus,,,0,0,,,NO_VALID_CONTROL,"not eligible on label inspection: titles '2VO treatment' vs sham: two-vessel (bilateral carotid) occlusion = global/chronic hypoperfusion, not focal ischaemia"
+GSE173713,GSE173713_p1,Mus musculus,brain,chronic,4,0,,age,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type; separate non-primary arms: HPBCD
+GSE174439,GSE174439_p1,Mus musculus,blood myeloid cells from blood,acute,2,0,,age,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type
+GSE189432,GSE189432_p1,Mus musculus,brain cd45iv-cd45+ tissue-resident leukocytes (trl),acute,2,1,naive_control,,n<2 per arm,
+GSE189432,GSE189432_p2,Mus musculus,brain cd45iv-cd45+ tissue-resident leukocytes (trl),subacute,1,1,naive_control,,n<2 per arm,
+GSE196737,GSE196737_p0,Mus musculus,,,0,0,,,NO_VALID_CONTROL,"not eligible on label inspection: all microglia 4 d after MCAO (young/old, renewed or not; paper PMC9906381); no non-ischaemic comparator"
+GSE206945,GSE206945_p1,Mus musculus,brain macrophage,,2,0,,age,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type
+GSE208222,GSE208222_p1,Mus musculus,brain ipsilateral oligodendrocyte,,1,1,"contralateral (paired, same animals)",,n<2 per arm,
+GSE21002,GSE21002_p1,Mus musculus,brain ipsilateral hemisphere,acute,1,1,naive_control,age,n<2 per arm,; separate non-primary arms: CD93 knockout
+GSE21002,GSE21002_p2,Mus musculus,brain ipsilateral hemisphere,subacute,1,1,naive_control,age,n<2 per arm,; separate non-primary arms: CD93 knockout
+GSE210674,GSE210674_p1,Mus musculus,brain cortex sorted astrocytes,chronic,1,0,,sex;age,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type; separate non-primary arms: exercise
+GSE210986,GSE210986_p1,Mus musculus,brain,,1,1,sham,,n<2 per arm,
+GSE213429,GSE213429_p1,Mus musculus,brain cortex,acute,3,0,,,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type
+GSE213429,GSE213429_p2,Mus musculus,brain cortex,subacute,3,0,,,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type
+GSE213608,GSE213608_p1,Mus musculus,brain peri-infarct,,3,0,,,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type; separate non-primary arms: MCAO-Gelsevirine (10 mg/kg)
+GSE216706,GSE216706_p1,Mus musculus,brain hippocampus,,3,0,,,NO_VALID_CONTROL,"not eligible on label inspection: hippocampus after MCAO, saline vs Visudyne only; no sham/naive/contralateral; no sham/naive/healthy/contralateral sample in the same tissue+cell type; separate non-primary arms: Visudyne"
+GSE225474,GSE225474_p0,Mus musculus,,,0,0,,,NO_VALID_CONTROL,"not eligible on label inspection: GEO samples are cultured primary brain endothelial cells (WT/Mertk-/-, +/- UNC2025) in vitro; no stroke samples"
+GSE226410,GSE226410_p1,Mus musculus,brain striatum,subacute,4,0,,,NO_VALID_CONTROL,"no sham/naive/healthy/contralateral sample in the same tissue+cell type; separate non-primary arms: STING-KO, cGAS-KO"
+GSE227651,GSE227651_p1,Mus musculus,brain single-cell (mixed),acute,1,1,sham,sex;age,n<2 per arm,
+GSE227651,GSE227651_p2,Mus musculus,brain single-cell (mixed),subacute,2,1,sham,sex;age,n<2 per arm,
+GSE230996,GSE230996_p1,Mus musculus,brain,subacute,3,1,sham,sex,n<2 per arm,; separate non-primary arms: Pla2g2e -/-
+GSE231400,GSE231400_p1,Mus musculus,brain cortex neurons,subacute,3,0,,sex,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type; separate non-primary arms: 15-H (title code)
+GSE231718,GSE231718_p1,Mus musculus,brain cortex neurons,subacute,3,0,,sex,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type; separate non-primary arms: Slc17a7-cre; Slc32a1-cre; Padi4flox/flox
+GSE231822,GSE231822_p0,Mus musculus,,,0,0,,,NO_VALID_CONTROL,not eligible on label inspection: stroke samples are bone marrow only; blood samples are steady-state (no post-stroke blood)
+GSE232429,GSE232429_p1,Mus musculus,brain cortex neurons,subacute,2,1,sham,sex,n<2 per arm,; separate non-primary arms: Slc17a7/Slc32a1-cre Padi4 cKO
+GSE233213,GSE233213_p1,Mus musculus,brain,,3,0,,,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type; separate non-primary arms: NeuroD1
+GSE233812,GSE233812_p1,Mus musculus,brain single-cell (mixed),acute,1,1,sham,sex;age,n<2 per arm,
+GSE233812,GSE233812_p2,Mus musculus,brain single-cell (mixed),subacute,2,1,sham,sex;age,n<2 per arm,
+GSE233813,GSE233813_p1,Mus musculus,brain single-cell (mixed),acute,1,1,sham,sex;age,n<2 per arm,
+GSE233813,GSE233813_p2,Mus musculus,brain single-cell (mixed),subacute,2,1,sham,sex;age,n<2 per arm,
+GSE233814,GSE233814_p1,Mus musculus,brain,acute,3,1,naive_control,sex;age,n<2 per arm,
+GSE233814,GSE233814_p2,Mus musculus,brain,subacute,1,1,naive_control,sex;age,n<2 per arm,
+GSE233918,GSE233918_p1,Mus musculus,brain,,1,1,sham,,n<2 per arm,; separate non-primary arms: AGNHW
+GSE241525,GSE241525_p1,Mus musculus,brain hippocampus,chronic,2,1,naive_control,,n<2 per arm,"; separate non-primary arms: 1 m after PT+LEV (infarcted side), 1 m after PT+LEV (non-infarcted side), 2 m after PT+LEV withdrawal 2 w (infarcted side), 2 m after PT+LEV withdrawal 2 w (non-infarcted side), 7 d after PT+LEV (infa"
+GSE241525,GSE241525_p2,Mus musculus,brain hippocampus,subacute,2,1,naive_control,,n<2 per arm,"; separate non-primary arms: 1 m after PT+LEV (infarcted side), 1 m after PT+LEV (non-infarcted side), 2 m after PT+LEV withdrawal 2 w (infarcted side), 2 m after PT+LEV withdrawal 2 w (non-infarcted side), 7 d after PT+LEV (infa"
+GSE241528,GSE241528_p1,Mus musculus,brain cortex,chronic,2,1,naive_control,,n<2 per arm,"; separate non-primary arms: 1 m after PT+LEV (infarcted side), 1 m after PT+LEV (non-infarcted side), 2 m after PT+LEV withdrawal 2 w (infarcted side), 2 m after PT+LEV withdrawal 2 w (non-infarcted side), 7 d after PT+LEV (infa"
+GSE241528,GSE241528_p2,Mus musculus,brain cortex,subacute,2,1,naive_control,,n<2 per arm,"; separate non-primary arms: 1 m after PT+LEV (infarcted side), 1 m after PT+LEV (non-infarcted side), 2 m after PT+LEV withdrawal 2 w (infarcted side), 2 m after PT+LEV withdrawal 2 w (non-infarcted side), 7 d after PT+LEV (infa"
+GSE244358,GSE244358_p0,Mus musculus,,,0,0,,,NO_VALID_CONTROL,not eligible on label inspection: series design: microglia from LPS- vs saline-treated mice 7 d after LPS start; no stroke samples
+GSE244576,GSE244576_p1,Mus musculus,brain,,2,1,sham,sex;age,n<2 per arm,; separate non-primary arms: ischemic model with QO-83
+GSE247474,GSE247474_p1,Mus musculus,brain single-cell (mixed),,1,1,sham,,n<2 per arm,
+GSE252622,GSE252622_p1,Mus musculus,brain macs beads purified cd11b+ microglia/macrophages from mice brains,,3,0,,,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type; separate non-primary arms: VEGFc AAV + tMCAO
+GSE252774,GSE252774_p0,Mus musculus,,,0,0,,,NO_VALID_CONTROL,not eligible on label inspection: series design: skull/meninges/brain after cranial photobiomodulation (UVB) vs none; no stroke samples
+GSE253051,GSE253051_p0,Mus musculus,,,0,0,,,NO_VALID_CONTROL,not eligible on label inspection: series design: brain nuclei AAV-VEGF-C vs AAV-CTRL; no stroke samples (and n=1 per region)
+GSE253928,GSE253928_p1,Mus musculus,brain,subacute,4,0,,sex;age,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type; separate non-primary arms: AGNHW
+GSE254161,GSE254161_p1,Mus musculus,brain cortex,acute,1,0,,,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type; separate non-primary arms: Cthrc1(creER); R26(DTA)
+GSE254161,GSE254161_p2,Mus musculus,brain cortex,chronic,1,0,,,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type; separate non-primary arms: Cthrc1(creER); R26(DTA)
+GSE254161,GSE254161_p3,Mus musculus,brain cortex,subacute,1,0,,,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type; separate non-primary arms: Cthrc1(creER); R26(DTA)
+GSE254163,GSE254163_p1,Mus musculus,brain single-cell (mixed),chronic,1,0,,,NO_VALID_CONTROL,"no sham/naive/healthy/contralateral sample in the same tissue+cell type; separate non-primary arms: ADWA11, Col1a2(creER); Tgfbr2(flox)"
+GSE254163,GSE254163_p2,Mus musculus,brain single-cell (mixed),subacute,1,0,,,NO_VALID_CONTROL,"no sham/naive/healthy/contralateral sample in the same tissue+cell type; separate non-primary arms: ADWA11, Col1a2(creER); Tgfbr2(flox)"
+GSE254550,GSE254550_p1,Mus musculus,brain meninges single-cell (mixed),,1,1,sham,,n<2 per arm,; separate non-primary arms: tMCAO+UVB (UVB treatment was performed after tMCAO)
+GSE256155,GSE256155_p0,Mus musculus,,,0,0,,,NO_VALID_CONTROL,only stroke arms differing by genotype/treatment; no sham/naive/contralateral comparator
+GSE260884,GSE260884_p1,Mus musculus,brain immune cells,acute,1,1,sham,sex,n<2 per arm,
+GSE260884,GSE260884_p2,Mus musculus,brain ipsilateral immune cells,chronic,1,1,sham,sex,n<2 per arm,
+GSE266033,GSE266033_p1,Mus musculus,brain ipsilateral hippocampus single-cell (mixed),,2,1,sham,sex;age,n<2 per arm,; separate non-primary arms: 5xFAD
+GSE267181,GSE267181_p1,Mus musculus,brain immune cells,subacute,1,0,,sex,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type; separate non-primary arms: day 3 after MCAO with OXT intranasally
+GSE267623,GSE267623_p0,Mus musculus,,,0,0,,,NO_VALID_CONTROL,not eligible on label inspection: CAM samples labelled only by age (2 vs 18 months); no stroke-vs-control contrast
+GSE267636,GSE267636_p1,Mus musculus,brain cd4 t cells,chronic,3,0,,sex,NO_VALID_CONTROL,not eligible on label inspection: one library per condition; 'Control Day3' brain T cells are from stroke mice (recurrent-stroke design); no non-stroke comparator; no sham/naive/healthy/contralateral sample in the same tissue+cell type
+GSE267636,GSE267636_p2,Mus musculus,brain cd4 t cells,subacute,3,0,,sex,NO_VALID_CONTROL,not eligible on label inspection: one library per condition; 'Control Day3' brain T cells are from stroke mice (recurrent-stroke design); no non-stroke comparator; no sham/naive/healthy/contralateral sample in the same tissue+cell type
+GSE270595,GSE270595_p1,Mus musculus,brain single-cell (mixed),,1,0,,,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type; separate non-primary arms: Hilpda cKO
+GSE272954,GSE272954_p1,Mus musculus,brain single-cell (mixed),acute,1,1,naive_control,,n<2 per arm,
+GSE272954,GSE272954_p2,Mus musculus,brain single-cell (mixed),subacute,1,1,naive_control,,n<2 per arm,
+GSE276202,GSE276202_p1,Mus musculus,brain core nuclei,,1,1,"contralateral (paired, same animals)",,n<2 per arm,
+GSE276202,GSE276202_p2,Mus musculus,brain peri-infarct nuclei,,1,1,"contralateral (paired, same animals)",,n<2 per arm,
+GSE277009,GSE277009_p0,Mus musculus,,,0,0,,,NO_VALID_CONTROL,not eligible on label inspection: BV2 microglial cell line with oxygen-glucose deprivation (in vitro)
+GSE279665,GSE279665_p0,Mus musculus,,,0,0,,,NO_VALID_CONTROL,not eligible on label inspection: series summary: physiological brain only; no stroke samples (time course is GSE279666)
+GSE279666,GSE279666_p1,Mus musculus,brain single-cell (mixed),subacute,2,1,sham,,n<2 per arm,
+GSE290191,GSE290191_p0,Mus musculus,,,0,0,,,NO_VALID_CONTROL,not eligible on label inspection: bone-marrow-derived macrophages transduced in vitro (Mafb vs control lentivirus); no stroke samples
+GSE290194,GSE290194_p1,Mus musculus,blood single-cell (mixed),subacute,4,0,,age,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type
+GSE290194,GSE290194_p2,Mus musculus,brain cd45h,subacute,2,0,,age,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type
+GSE291902,GSE291902_p1,Mus musculus,brain cortex unenriched,,4,0,,sex,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type; separate non-primary arms: Ancrod
+GSE293414,GSE293414_p0,Mus musculus,,,0,0,,,NO_VALID_CONTROL,"not eligible on label inspection: primary microglia/peritoneal macrophages WT vs KO (cultured), no stroke label"
+GSE293682,GSE293682_p1,Mus musculus,brain single-cell (mixed),chronic,2,0,,,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type; separate non-primary arms: Col1a2(creER); Cxcl12(flox)
+GSE295882,GSE295882_p0,Mus musculus,,,0,0,,,NO_VALID_CONTROL,not eligible on label inspection: ATAD3A astrocyte-KO vs fl/fl only; no sham/naive arm
+GSE300113,GSE300113_p0,Mus musculus,,,0,0,,,NO_VALID_CONTROL,"not eligible on label inspection: cerebrovasculature of TBI vs sham and Alzheimer models (NLGF, Tg350) vs WT; no ischaemic stroke samples"
+GSE300442,GSE300442_p1,Mus musculus,brain ipsilateral hemisphere endothelial cells,,1,1,sham,sex;age,n<2 per arm,; separate non-primary arms: PF-429242
+GSE300564,GSE300564_p1,Mus musculus,brain core cortex single-cell (mixed),chronic,3,1,sham,,n<2 per arm,
+GSE301044,GSE301044_p1,Mus musculus,brain brain cells,subacute,1,0,,,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type; separate non-primary arms: Lyz2cre Htr2b cKO
+GSE302993,GSE302993_p1,Mus musculus,blood ilc2s,acute,6,0,,,NO_VALID_CONTROL,not eligible on label inspection: adoptively transferred ILC2s vs pre-transfer ILC2s (cell-therapy arm); no sham/naive animal comparator; no sham/naive/healthy/contralateral sample in the same tissue+cell type
+GSE302993,GSE302993_p2,Mus musculus,blood ilc2s,subacute,6,0,,,NO_VALID_CONTROL,not eligible on label inspection: adoptively transferred ILC2s vs pre-transfer ILC2s (cell-therapy arm); no sham/naive animal comparator; no sham/naive/healthy/contralateral sample in the same tissue+cell type
+GSE302993,GSE302993_p3,Mus musculus,brain ilc2s,subacute,6,0,,,NO_VALID_CONTROL,not eligible on label inspection: adoptively transferred ILC2s vs pre-transfer ILC2s (cell-therapy arm); no sham/naive animal comparator; no sham/naive/healthy/contralateral sample in the same tissue+cell type
+GSE303092,GSE303092_p1,Mus musculus,brain brain cells,subacute,2,0,,,NO_VALID_CONTROL,"no sham/naive/healthy/contralateral sample in the same tissue+cell type; separate non-primary arms: IL2/IL2 Ab injections, ILC2s transfer"
+GSE303092,GSE303092_p2,Mus musculus,brain cd45high immune cells,subacute,2,0,,,NO_VALID_CONTROL,"no sham/naive/healthy/contralateral sample in the same tissue+cell type; separate non-primary arms: IL2/IL2 Ab injections, ILC2s transfer"
+GSE310324,GSE310324_p1,Mus musculus,PBMC single-cell (mixed),chronic,1,1,sham,,n<2 per arm,; separate non-primary arms: dMCAO Surgery; High fat diet for 6 weeks
+GSE310324,GSE310324_p2,Mus musculus,brain core cortex single-cell (mixed),chronic,1,1,sham,,n<2 per arm,; separate non-primary arms: dMCAO Surgery; High fat diet for 6 weeks
+GSE313515,GSE313515_p1,Mus musculus,brain all brain cell,,1,0,,,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type; separate non-primary arms: dMCAO+ICR
+GSE314676,GSE314676_p1,Mus musculus,brain,,3,0,,,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type; separate non-primary arms: PLEA
+GSE318159,GSE318159_p1,Mus musculus,brain choroid plexus cd45intcd11b+cd206-,subacute,5,0,,,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type; separate non-primary arms: Vehicle 7 days - 8  weeks later stroke
+GSE318159,GSE318159_p2,Mus musculus,brain choroid plexus cd45intcd11b+cd206int-high tdt+,subacute,3,0,,,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type; separate non-primary arms: Vehicle 7 days - 8  weeks later stroke
+GSE318159,GSE318159_p3,Mus musculus,brain choroid plexus cd45intcd11b+cd206int-high tdt-,subacute,5,0,,,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type; separate non-primary arms: Vehicle 7 days - 8  weeks later stroke
+GSE318800,GSE318800_p1,Mus musculus,brain brain cells,,2,0,,,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type; separate non-primary arms: Ms4a3 cKO
+GSE318960,GSE318960_p0,Mus musculus,,,0,0,,,NO_VALID_CONTROL,not eligible on label inspection: cerebrovasculature WT vs AppArcSwe (Alzheimer model); no stroke samples
+GSE319237,GSE319237_p1,Mus musculus,brain microglia,acute,1,1,sham,,n<2 per arm,"; separate non-primary arms: Cx3cr1-CreER;Yy1flox/flox, Igf1-Egfp, Yy1flox/flox"
+GSE319237,GSE319237_p2,Mus musculus,brain microglia,chronic,1,1,sham,,n<2 per arm,"; separate non-primary arms: Cx3cr1-CreER;Yy1flox/flox, Igf1-Egfp, Yy1flox/flox"
+GSE319237,GSE319237_p3,Mus musculus,brain microglia,subacute,2,1,sham,,n<2 per arm,"; separate non-primary arms: Cx3cr1-CreER;Yy1flox/flox, Igf1-Egfp, Yy1flox/flox"
+GSE319238,GSE319238_p1,Mus musculus,brain brain cells,subacute,1,1,sham,,n<2 per arm,"; separate non-primary arms: Igf1-CreER; Ai14, MCAO + ASO-Zfp384, Zfp384 cKO (DBD deletion) (Cx3cr1-CreER; Zfp384 flox/flox), Zfp384flox/flox"
+GSE326055,GSE326055_p0,Mus musculus,,,0,0,,,NO_VALID_CONTROL,GEO reports the series as private until Jan 10 2028; no sample metadata/data public
+GSE326118,GSE326118_p1,Mus musculus,brain single-cell (mixed),acute,1,1,sham,,n<2 per arm,
+GSE326241,GSE326241_p1,Mus musculus,brain single-cell (mixed),acute,1,1,sham,,n<2 per arm,
+GSE335511,GSE335511_p0,Mus musculus,,,0,0,,,NO_VALID_CONTROL,only stroke arms differing by genotype/treatment; no sham/naive/contralateral comparator
+GSE343642,GSE343642_p1,Mus musculus,blood immune cells,,2,2,naive_control,,NO_VALID_CONTROL,not eligible on label inspection: 1 MCAO-HT + 1 MCAO-NHT library; brain without control; blood control from the separate CD122-antibody experiment
+GSE343642,GSE343642_p2,Mus musculus,brain immune cells,,2,0,,,NO_VALID_CONTROL,not eligible on label inspection: 1 MCAO-HT + 1 MCAO-NHT library; brain without control; blood control from the separate CD122-antibody experiment; no sham/naive/healthy/contralateral sample in the same tissue+cell type
+GSE348719,GSE348719_p1,Mus musculus,brain cortex single-cell (mixed),chronic,1,1,naive_control,sex;age,n<2 per arm,
+GSE348719,GSE348719_p2,Mus musculus,brain cortex single-cell (mixed),subacute,1,1,naive_control,sex;age,n<2 per arm,
+GSE348719,GSE348719_p3,Mus musculus,brain white matter single-cell (mixed),chronic,1,1,naive_control,sex;age,n<2 per arm,
+GSE348719,GSE348719_p4,Mus musculus,brain white matter single-cell (mixed),subacute,1,1,naive_control,sex;age,n<2 per arm,
+GSE37565,GSE37565_p0,Mus musculus,,,0,0,,,NO_VALID_CONTROL,not eligible on label inspection: two-colour arrays pair PACAP vs saline within stroke or within sham; stroke vs sham never on one array (not estimable); 1 pool per arm
+GSE45703,GSE45703_p0,Mus musculus,,,0,0,,,NO_VALID_CONTROL,not eligible on label inspection: the GEO samples are PTZ (pentylenetetrazole seizure) vs sham in Tau+/+ and Tau-/- mice; no ischaemia samples
+GSE62884,GSE62884_p1,Mus musculus,core,acute,2,0,,,NO_VALID_CONTROL,two-colour arrays (Cy3/Cy5 per GSM); no sham/naive/healthy/contralateral sample in the same tissue+cell type; separate non-primary arms: PACAP
+GSE64811,GSE64811_p1,Mus musculus,brain invading macrophages,subacute,4,0,,,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type
+GSE64811,GSE64811_p2,Mus musculus,brain resident microglia,subacute,4,0,,,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type
+GSE67421,GSE67421_p1,Mus musculus,brain core,acute,1,1,naive_control,,n<2 per arm,two-colour arrays; core control is homologous region of healthy mouse
+GSE67421,GSE67421_p2,Mus musculus,brain peri-infarct,acute,1,1,naive_control,,n<2 per arm,two-colour arrays; core control is homologous region of healthy mouse
+GSE67833,GSE67833_p1,Mus musculus,brain svz single cell,,57,130,naive_control,sex;age,NO_VALID_CONTROL,"not eligible on label inspection: ischaemia arm is global ischaemia by bilateral common carotid occlusion (sample protocol), SVZ single cells; separate non-primary arms: Ischemic injured and Interferon gamma knockout"
+GSE81919,GSE81919_p1,Mus musculus,brain caudate,acute,2,0,,sex;age,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type
+GSE81919,GSE81919_p2,Mus musculus,brain caudate,subacute,2,0,,sex;age,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type
+GSE84327,GSE84327_p0,Mus musculus,,,0,0,,,NO_VALID_CONTROL,"not eligible on label inspection: series design: LPS vs saline i.p., brain monocytes 24 h later; no stroke samples"
+GSE8886,GSE8886_p1,Mus musculus,brain,acute,4,0,,,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type
+GSE95100,GSE95100_p1,Mus musculus,brain natural killer (nk) cells,acute,3,3,naive_control,,NO_VALID_CONTROL,"not eligible on label inspection: NanoString nCounter Mouse Inflammation panel (GPL23082): targeted panel, excluded by protocol s6"
+GSE95100,GSE95100_p2,Mus musculus,brain natural killer (nk) cells,subacute,3,3,naive_control,,NO_VALID_CONTROL,"not eligible on label inspection: NanoString nCounter Mouse Inflammation panel (GPL23082): targeted panel, excluded by protocol s6"
+GSE95853,GSE95853_p0,Mus musculus,,,0,0,,,NO_VALID_CONTROL,"not eligible on label inspection: samples are haematopoietic stem/progenitor cells (therapy product) treated vs naive, not stroke brain or blood"
+GSE99288,GSE99288_p1,Mus musculus,brain ipsilateral cortex,acute,4,0,,age,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type
+GSE212704,GSE212704_p1,Homo sapiens,brain ipsilateral hemisphere humanized t cells,subacute,1,1,healthy_control,age,n<2 per arm,
+GSE212704,GSE212704_p2,Homo sapiens,brain ipsilateral hemisphere mixure of humanized t cells and murine immune cells,subacute,1,1,healthy_control,age,n<2 per arm,
+GSE131774,GSE131774_p0,Rattus norvegicus,,,0,0,,,NO_VALID_CONTROL,not eligible on label inspection: primary OPC cultures IL-4 vs PBS (in vitro)
+GSE144547,GSE144547_p1,Rattus norvegicus,brain ipsilateral cortex,acute,1,1,sham,sex;age,n<2 per arm,
+GSE159453,GSE159453_p0,Rattus norvegicus,,,0,0,,,NO_VALID_CONTROL,not eligible on label inspection: primary cortical neurons under OGD +/- treatment (in vitro)
+GSE190355,GSE190355_p1,Rattus norvegicus,brain ipsilateral striatum,,3,0,,,NO_VALID_CONTROL,"no sham/naive/healthy/contralateral sample in the same tissue+cell type; separate non-primary arms: Neural progenitor transplantation group, Physical exercise, Physical exercise combine neural progenitor transplantation group"
+GSE222704,GSE222704_p1,Rattus norvegicus,brain cortex,chronic,3,0,,sex,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type
+GSE222705,GSE222705_p1,Rattus norvegicus,brain cortex,chronic,3,0,,sex,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type
+GSE232936,GSE232936_p1,Rattus norvegicus,brain hippocampus single-cell (mixed),,1,1,naive_control,,n<2 per arm,
+GSE24440,GSE24440_p1,Rattus norvegicus,brain non-sprouting neuron,chronic,5,0,,age,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type
+GSE24440,GSE24440_p2,Rattus norvegicus,brain non-sprouting neuron,subacute,5,0,,age,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type
+GSE24440,GSE24440_p3,Rattus norvegicus,brain sprouting neuron,chronic,5,0,,age,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type
+GSE24440,GSE24440_p4,Rattus norvegicus,brain sprouting neuron,subacute,5,0,,age,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type
+GSE24441,GSE24441_p1,Rattus norvegicus,brain non-sprouting neuron,chronic,5,0,,,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type
+GSE24441,GSE24441_p2,Rattus norvegicus,brain non-sprouting neuron,subacute,5,0,,,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type
+GSE24441,GSE24441_p3,Rattus norvegicus,brain sprouting neuron,chronic,5,0,,,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type
+GSE24441,GSE24441_p4,Rattus norvegicus,brain sprouting neuron,subacute,5,0,,,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type
+GSE246580,GSE246580_p0,Rattus norvegicus,,,0,0,,,NO_VALID_CONTROL,not eligible on label inspection: all rats had tMCAO (vehicle vs tPA vs tPA+LGKLSL neutrophils); no sham/naive
+GSE281830,GSE281830_p1,Rattus norvegicus,brain brain tissues,,1,1,sham,,n<2 per arm,; separate non-primary arms: ischemia/reperfusion in combination with left internal jugular vein occlusion
+GSE160290,GSE160290_p1,Rattus norvegicus,,,3,3,sham,,OK,
+GSE162955,GSE162955_p1,Homo sapiens,brain core,acute,3,3,"contralateral (paired, same animals)",sex;age,OK,
+GSE16561,GSE16561_p1,Homo sapiens,blood,acute,39,24,healthy_control,sex;age,OK,
+GSE199819,GSE199819_p1,Homo sapiens,PBMC,,4,3,healthy_control,age,OK,
+GSE202518,GSE202518_p1,Homo sapiens,blood,,12,4,healthy_control,,OK,
+GSE22255,GSE22255_p1,Homo sapiens,PBMC,chronic,20,20,healthy_control,sex;age,OK,
+GSE331114,GSE331114_p1,Homo sapiens,brain single-cell (mixed),,4,4,healthy_control,,OK,
+GSE56267,GSE56267_p1,Homo sapiens,brain cortex,,7,6,healthy_control,,OK,
+GSE58294,GSE58294_p1,Homo sapiens,blood,acute,23,23,healthy_control,,OK,
+GSE9391,GSE9391_p1,Homo sapiens,brain,,3,3,healthy_control,sex;age,OK,each GSM is one pooled sample per time category (short/mid/long-term); 3 vs 3 pools
+GSE186798,GSE186798_p1,Homo sapiens,brain astrocyte,chronic,20,10,healthy_control,sex,OK,"human post-mortem LCM cells, PSD + PSND pooled as stroke (stroke survivors, chronic); mouse BCAS arm excluded"
+GSE186798,GSE186798_p2,Homo sapiens,brain endothelial,chronic,20,10,healthy_control,sex,OK,"human post-mortem LCM cells, PSD + PSND pooled as stroke (stroke survivors, chronic); mouse BCAS arm excluded"
+GSE186798,GSE186798_p3,Homo sapiens,brain neurons,chronic,20,10,healthy_control,sex,OK,"human post-mortem LCM cells, PSD + PSND pooled as stroke (stroke survivors, chronic); mouse BCAS arm excluded"
+GSE283970,GSE283970_p1,Macaca fascicularis,brain core,,7,14,"contralateral (paired, same animals)",,OK,contralateral control pools both homotopic zones (core/peri); pair by animal and zone in analysis; separate non-primary arms: CsA
+GSE283970,GSE283970_p2,Macaca fascicularis,brain peri-infarct,,7,14,"contralateral (paired, same animals)",,OK,contralateral control pools both homotopic zones (core/peri); pair by animal and zone in analysis; separate non-primary arms: CsA
+GSE35589,GSE35589_p1,Macaca fascicularis,brain ipsilateral cortex,acute,6,6,"contralateral (paired, same animals)",,OK,; separate non-primary arms: TatNR2B9c
+GSE107452,GSE107452_p1,Macaca mulatta,blood,acute,6,2,naive_control,sex;age,OK,"only 2 monkeys (S1, S2): brain cuts and blood replicates are technical, collapse to animal (true n = 2 per arm)"
+GSE107452,GSE107452_p2,Macaca mulatta,brain ipsilateral hemisphere,,12,12,"contralateral (paired, same animals)",sex;age,OK,"only 2 monkeys (S1, S2): brain cuts and blood replicates are technical, collapse to animal (true n = 2 per arm)"
+GSE103782,GSE103782_p1,Mus musculus,brain ipsilateral hemisphere astrocyte (ribotag),,3,3,naive_control,,OK,
+GSE104036,GSE104036_p1,Mus musculus,brain ipsilateral cortex,acute,12,3,sham,age,OK,
+GSE104882,GSE104882_p1,Mus musculus,brain,,8,3,sham,,OK,"control-diet arm only; 'weeks' (6/15) = diet duration, pooled; separate non-primary arms: high-fat diet (comorbidity arm)"
+GSE106294,GSE106294_p1,Mus musculus,brain cortex,,3,3,naive_control,,OK,; separate non-primary arms: GDF10
+GSE107983,GSE107983_p1,Mus musculus,brain ipsilateral cortex microglia,,3,4,sham,sex,OK,; separate non-primary arms: TLR4-/-
+GSE107983,GSE107983_p2,Mus musculus,brain ipsilateral cortex microglia,subacute,1,1,sham,sex,n<2 per arm,; separate non-primary arms: TLR4-/-
+GSE110141,GSE110141_p1,Mus musculus,brain microglia,,2,2,naive_control,sex;age,OK,"; separate non-primary arms: ZEB1-knock down, ZEB1-overexpression"
+GSE112348,GSE112348_p1,Mus musculus,brain cortex,acute,9,3,sham,sex;age,OK,
+GSE114652,GSE114652_p1,Mus musculus,,,3,2,sham,,OK,
+GSE115527,GSE115527_p1,Mus musculus,brain cortex neurons,chronic,6,2,naive_control,,OK,"TOMATO_PT and TOMATO_STROKE = same photothrombotic procedure (series design), pooled; comparator = control virus without stroke; separate non-primary arms: CREB/DREADD vector"
+GSE116878,GSE116878_p1,Mus musculus,brain,,3,3,sham,age,OK,"; separate non-primary arms: IF12, IF16, every-other-day fasting"
+GSE116878,GSE116878_p2,Mus musculus,brain,acute,9,3,sham,age,OK,"; separate non-primary arms: IF12, IF16, every-other-day fasting"
+GSE116878,GSE116878_p3,Mus musculus,brain,subacute,3,3,sham,age,OK,"; separate non-primary arms: IF12, IF16, every-other-day fasting"
+GSE122345,GSE122345_p1,Mus musculus,brain ipsilateral endothelial,subacute,4,4,"contralateral (paired, same animals)",age,OK,; separate non-primary arms: chronic stress
+GSE131193,GSE131193_p1,Mus musculus,brain ipsilateral,acute,3,3,sham,sex;age,OK,
+GSE131193,GSE131193_p2,Mus musculus,brain ipsilateral,subacute,3,3,sham,sex;age,OK,
+GSE131712,GSE131712_p1,Mus musculus,brain ipsilateral cortex,acute,6,6,sham,,OK,
+GSE131712,GSE131712_p2,Mus musculus,brain ipsilateral cortex,chronic,6,6,sham,,OK,
+GSE133897,GSE133897_p1,Mus musculus,brain,acute,6,3,sham,sex,OK,
+GSE133897,GSE133897_p2,Mus musculus,brain,subacute,6,3,sham,sex,OK,
+GSE135981,GSE135981_p1,Mus musculus,,,2,3,naive_control,,OK,; separate non-primary arms: NeuroD1-GFP
+GSE136405,GSE136405_p1,Mus musculus,brain cortex,,3,3,sham,sex;age,OK,; separate non-primary arms: eRNA_06347 knockdown
+GSE136852,GSE136852_p1,Mus musculus,brain ipsilateral hemisphere cd11c-eyfp+,,3,0,,sex;age,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type
+GSE136852,GSE136852_p2,Mus musculus,brain ipsilateral hemisphere cd11c-eyfp+,subacute,1,0,,sex;age,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type
+GSE136852,GSE136852_p3,Mus musculus,brain ipsilateral hemisphere cx3cr1+ microglia,,4,4,naive_control,sex;age,OK,
+GSE137482,GSE137482_p1,Mus musculus,brain,,12,12,naive_control,age,OK,
+GSE137595,GSE137595_p1,Mus musculus,brain ipsilateral hemisphere,,8,4,sham,sex;age,OK,
+GSE138805,GSE138805_p1,Mus musculus,blood monocyte,,3,3,sham,,OK,
+GSE138805,GSE138805_p2,Mus musculus,brain macrophage,,3,0,,,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type
+GSE142152,GSE142152_p1,Mus musculus,brain ipsilateral cortex,,8,8,"contralateral (paired, same animals)",,OK,
+GSE142361,GSE142361_p1,Mus musculus,brain microglia,subacute,4,4,sham,age,OK,
+GSE142445,GSE142445_p1,Mus musculus,brain peri-infarct cortex,acute,2,3,naive_control,sex;age,OK,
+GSE142445,GSE142445_p2,Mus musculus,brain peri-infarct cortex,subacute,2,3,naive_control,sex;age,OK,
+GSE145265,GSE145265_p1,Mus musculus,brain microglia,subacute,4,4,sham,age,OK,
+GSE145839,GSE145839_p1,Mus musculus,brain ipsilateral astrocyte,,3,3,"contralateral (paired, same animals)",age,OK,"; separate non-primary arms: Gfap-CreERT2+/-;Nhe1f/f (Nhe1 Astro-KO), Tamoxifen"
+GSE155480,GSE155480_p1,Mus musculus,brain cd8 t cells,chronic,3,3,naive_control,,OK,
+GSE155480,GSE155480_p2,Mus musculus,brain cd8 t cells,subacute,3,3,naive_control,,OK,
+GSE163752,GSE163752_p1,Mus musculus,brain ipsilateral astrocyte,,6,6,"contralateral (paired, same animals)",,OK,
+GSE163752,GSE163752_p2,Mus musculus,brain ipsilateral endothelial,,6,6,"contralateral (paired, same animals)",,OK,
+GSE163752,GSE163752_p3,Mus musculus,brain ipsilateral microglia,,6,6,"contralateral (paired, same animals)",,OK,
+GSE163752,GSE163752_p4,Mus musculus,brain ipsilateral pericyte,,6,6,"contralateral (paired, same animals)",,OK,
+GSE165384,GSE165384_p1,Mus musculus,brain hippocampus,acute,3,3,sham,,OK,
+GSE168934,GSE168934_p1,Mus musculus,brain peri-infarct cortex,,8,4,naive_control,,OK,
+GSE171097,GSE171097_p1,Mus musculus,blood treg,,2,2,sham,age,OK,
+GSE171097,GSE171097_p2,Mus musculus,brain treg,,2,0,,age,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type
+GSE172456,GSE172456_p1,Mus musculus,brain cortex microglia,acute,2,2,sham,age,OK,
+GSE172456,GSE172456_p2,Mus musculus,brain cortex microglia,chronic,6,2,sham,age,OK,
+GSE172456,GSE172456_p3,Mus musculus,brain cortex microglia,subacute,4,2,sham,age,OK,
+GSE173544,GSE173544_p1,Mus musculus,brain,chronic,3,3,"contralateral (paired, same animals)",age,OK,
+GSE173714,GSE173714_p1,Mus musculus,brain peri-infarct,chronic,5,5,"contralateral (paired, same animals)",age,OK,; separate non-primary arms: HPBCD
+GSE174438,GSE174438_p1,Mus musculus,blood cd62l low neutrophils from blood,acute,8,8,naive_control,age,OK,
+GSE174574,GSE174574_p1,Mus musculus,brain,,3,3,sham,age,OK,
+GSE175504,GSE175504_p1,Mus musculus,brain ipsilateral hemisphere microglia,,3,3,"contralateral (paired, same animals)",,OK,; separate non-primary arms: Cx3cr1-CreER+/-; Nhe1f/f
+GSE183439,GSE183439_p1,Mus musculus,brain,acute,4,4,sham,age,OK,; separate non-primary arms: Lactate
+GSE184917,GSE184917_p1,Mus musculus,brain ipsilateral cortex,subacute,8,4,naive_control,,OK,; separate non-primary arms: C3a
+GSE190171,GSE190171_p1,Mus musculus,brain microglia,,4,5,sham,age,OK,; separate non-primary arms: Vdr-cKO
+GSE191183,GSE191183_p1,Mus musculus,brain cortex,acute,3,3,naive_control,,OK,
+GSE191183,GSE191183_p2,Mus musculus,brain cortex,subacute,3,3,naive_control,,OK,
+GSE194326,GSE194326_p1,Mus musculus,brain amygdala,chronic,1,0,,,NO_VALID_CONTROL,restraint stress in every animal: coded as comorbidity (s9.0); comparator = RS without stroke (no sham surgery); no sham/naive/healthy/contralateral sample in the same tissue+cell type; separate non-primary arms: HDAC inhibitor
+GSE194326,GSE194326_p2,Mus musculus,brain cortex,chronic,3,2,naive_control,,OK,restraint stress in every animal: coded as comorbidity (s9.0); comparator = RS without stroke (no sham surgery); separate non-primary arms: HDAC inhibitor
+GSE196266,GSE196266_p1,Mus musculus,brain ipsilateral hemisphere,,24,12,sham,sex;age,OK,; separate non-primary arms: BKS-Leprdb/db/JOrlRj
+GSE197341,GSE197341_p1,Mus musculus,brain cortex,chronic,4,3,sham,,OK,
+GSE197341,GSE197341_p2,Mus musculus,brain cortex,subacute,10,3,sham,,OK,
+GSE197731,GSE197731_p1,Mus musculus,brain ipsilateral hemisphere,acute,2,2,"contralateral (paired, same animals)",,OK,; separate non-primary arms: Prdx1 -/-
+GSE201054,GSE201054_p1,Mus musculus,blood cd8+,,2,2,sham,age,OK,
+GSE201054,GSE201054_p2,Mus musculus,brain cd8+,,2,0,,age,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type
+GSE202391,GSE202391_p1,Mus musculus,brain hippocampus,acute,3,3,sham,,OK,
+GSE207034,GSE207034_p1,Mus musculus,brain,chronic,3,3,sham,,OK,"; separate non-primary arms: Pushen (391mg/kg), Pushen (392mg/kg), Pushen (393mg/kg)"
+GSE208605,GSE208605_p1,Mus musculus,brain,,4,4,naive_control,,OK,"; separate non-primary arms: NSG, RAG, WT_IM, WT_IM_del"
+GSE213177,GSE213177_p1,Mus musculus,brain peri-infarct cortex,acute,6,6,"contralateral (paired, same animals)",,OK,"; separate non-primary arms: ciRS-7 KO1, ciRS-7 KO2, ciRS-7 KO3, ciRS-7 KO4, ciRS-7 KO5, ciRS-7 KO6"
+GSE220042,GSE220042_p1,Mus musculus,brain microglia,,3,3,sham,,OK,; separate non-primary arms: HDAC3 knockout
+GSE221379,GSE221379_p1,Mus musculus,brain microvessel,,4,4,sham,,OK,
+GSE223744,GSE223744_p1,Mus musculus,brain ipsilateral hemisphere cd31,acute,4,4,naive_control,,OK,
+GSE225110,GSE225110_p1,Mus musculus,brain astrocyte,acute,20,12,sham,sex,OK,
+GSE225110,GSE225110_p2,Mus musculus,brain astrocyte,subacute,16,16,sham,sex,OK,
+GSE225110,GSE225110_p3,Mus musculus,brain microglia,acute,11,9,sham,sex,OK,
+GSE225110,GSE225110_p4,Mus musculus,brain microglia,subacute,12,10,sham,sex,OK,
+GSE225110,GSE225110_p5,Mus musculus,brain whole brain input,acute,7,6,sham,sex,OK,
+GSE225110,GSE225110_p6,Mus musculus,brain whole brain input,subacute,6,7,sham,sex,OK,
+GSE225948,GSE225948_p1,Mus musculus,blood peripheral blood leukocytes,acute,4,4,sham,sex;age,OK,
+GSE225948,GSE225948_p2,Mus musculus,blood peripheral blood leukocytes,subacute,3,4,sham,sex;age,OK,
+GSE225948,GSE225948_p3,Mus musculus,"brain sorted cd45high, microglia, endothelial cells",acute,7,6,sham,sex;age,OK,
+GSE225948,GSE225948_p4,Mus musculus,"brain sorted cd45high, microglia, endothelial cells",subacute,5,6,sham,sex;age,OK,
+GSE226897,GSE226897_p1,Mus musculus,brain,,3,3,sham,,OK,"; separate non-primary arms: JA, JU, UA"
+GSE227186,GSE227186_p1,Mus musculus,brain,,4,3,sham,,OK,; separate non-primary arms: diphtheria toxin (microglia depletion)
+GSE23160,GSE23160_p1,Mus musculus,brain cortex,acute,12,4,sham,age,OK,
+GSE23160,GSE23160_p2,Mus musculus,brain striatum,acute,12,4,sham,age,OK,
+GSE23162,GSE23162_p1,Mus musculus,brain cortex,acute,12,4,sham,age,OK,
+GSE23162,GSE23162_p2,Mus musculus,brain striatum,acute,12,4,sham,age,OK,
+GSE232244,GSE232244_p1,Mus musculus,cd11b,acute,3,3,sham,,OK,
+GSE233811,GSE233811_p1,Mus musculus,brain,acute,14,12,sham,,OK,
+GSE233811,GSE233811_p2,Mus musculus,brain,subacute,10,8,sham,,OK,
+GSE234052,GSE234052_p1,Mus musculus,"brain ipsilateral endothelial cells, astrocytes, oligodendrocytes, microglia, immune cells, pericytes, neuronal progenitors",acute,3,3,"contralateral (paired, same animals)",sex;age,OK,
+GSE234865,GSE234865_p1,Mus musculus,brain ipsilateral hemisphere microglia,subacute (72h),3,2,sham,,OK,stroke arm = WT microglia GSM4217272-4 re-used from GSE141972 (series design); batch caveat
+GSE236006,GSE236006_p1,Mus musculus,brain striatum,,3,3,sham,,OK,; separate non-primary arms: tMCAO+SN-011
+GSE237227,GSE237227_p1,Mus musculus,brain ipsilateral,,3,3,"contralateral (paired, same animals)",,OK,"; separate non-primary arms: Gt(ROSA)26Sortm1.1(rtTA,EGFP)NagyHprttm1(tetO-Dkk1)SpdlTg(TCF/Lef1-lacZ)34Efu/J"
+GSE238125,GSE238125_p1,Mus musculus,brain cortex astrocyte,acute,2,2,sham,,OK,
+GSE238125,GSE238125_p2,Mus musculus,brain cortex astrocyte,chronic,4,2,sham,,OK,
+GSE238125,GSE238125_p3,Mus musculus,brain cortex astrocyte,subacute,4,2,sham,,OK,
+GSE240368,GSE240368_p1,Mus musculus,brain ipsilateral immune cells,subacute,2,2,"contralateral (paired, same animals)",,OK,
+GSE242163,GSE242163_p1,Mus musculus,brain ipsilateral brain meningeal tissue,acute,9,10,"contralateral (paired, same animals)",,OK,; separate non-primary arms: EphA4 EC-KO
+GSE244016,GSE244016_p1,Mus musculus,brain cortex,acute,3,3,sham,,OK,
+GSE244016,GSE244016_p2,Mus musculus,brain cortex,subacute,6,6,sham,,OK,
+GSE245386,GSE245386_p1,Mus musculus,brain,,5,6,sham,,OK,
+GSE247102,GSE247102_p1,Mus musculus,brain ipsilateral white matter single-cell (mixed),,2,2,"contralateral (paired, same animals)",,OK,; separate non-primary arms: Cx3cr1-CreER+/-;Nhe1f/f
+GSE248793,GSE248793_p1,Mus musculus,brain microglia,,4,4,sham,,OK,"; separate non-primary arms: MCAO+AS-exos, control exosomes"
+GSE253799,GSE253799_p1,Mus musculus,brain peri-infarct cortex,acute,3,3,sham,,OK,; separate non-primary arms: Matn3 knockout
+GSE254162,GSE254162_p1,Mus musculus,brain cortex single-cell (mixed),acute,2,2,naive_control,,OK,; separate non-primary arms: Col1a2(creER) or Cdh5(creER); Tgfbr2(flox)
+GSE254162,GSE254162_p2,Mus musculus,brain cortex single-cell (mixed),chronic,2,2,naive_control,,OK,; separate non-primary arms: Col1a2(creER) or Cdh5(creER); Tgfbr2(flox)
+GSE254162,GSE254162_p3,Mus musculus,brain cortex single-cell (mixed),subacute,2,2,naive_control,,OK,; separate non-primary arms: Col1a2(creER) or Cdh5(creER); Tgfbr2(flox)
+GSE260488,GSE260488_p1,Mus musculus,brain,,3,3,naive_control,,OK,; separate non-primary arms: treated with hypidone hydrochloride after MCAO surgery
+GSE261494,GSE261494_p1,Mus musculus,brain,,8,4,sham,sex;age,OK,
+GSE261613,GSE261613_p1,Mus musculus,brain,,6,6,sham,,OK,
+GSE263986,GSE263986_p1,Mus musculus,brain cortex astrocyte (ribotag ip),,28,5,sham,,OK,stroke zones 1-5 (and pooled zones 1-3) are pooled here: split by 'stroke zone' in analysis
+GSE263986,GSE263986_p2,Mus musculus,brain white matter astrocyte (ribotag ip),,28,5,sham,,OK,stroke zones 1-5 (and pooled zones 1-3) are pooled here: split by 'stroke zone' in analysis
+GSE263986,GSE263986_p3,Mus musculus,brain cortex input (whole tissue),,3,5,sham,,OK,stroke zones 1-5 (and pooled zones 1-3) are pooled here: split by 'stroke zone' in analysis
+GSE263986,GSE263986_p4,Mus musculus,brain white matter input (whole tissue),,3,5,sham,,OK,stroke zones 1-5 (and pooled zones 1-3) are pooled here: split by 'stroke zone' in analysis
+GSE265949,GSE265949_p1,Mus musculus,brain endothelial cell,,4,4,sham,,OK,; separate non-primary arms: YT-iKO
+GSE267240,GSE267240_p1,Mus musculus,brain microglial cells,subacute,2,2,sham,sex,OK,
+GSE268505,GSE268505_p1,Mus musculus,brain,,3,3,sham,sex,OK,
+GSE269173,GSE269173_p1,Mus musculus,brain microglia,,3,3,sham,,OK,
+GSE270766,GSE270766_p1,Mus musculus,brain cortex microglia,acute,5,4,naive_control,,OK,"; separate non-primary arms: Stroke 30d + CCR5 knockdown, Stroke 30d +CREB overexpression, Stroke 7d +CCR5 knockdown"
+GSE270766,GSE270766_p2,Mus musculus,brain cortex microglia,chronic,5,4,naive_control,,OK,"; separate non-primary arms: Stroke 30d + CCR5 knockdown, Stroke 30d +CREB overexpression, Stroke 7d +CCR5 knockdown"
+GSE270766,GSE270766_p3,Mus musculus,brain cortex neurons,acute,6,1,naive_control,,n<2 per arm,"; separate non-primary arms: Stroke 30d + CCR5 knockdown, Stroke 30d +CREB overexpression, Stroke 7d +CCR5 knockdown"
+GSE270766,GSE270766_p4,Mus musculus,brain cortex neurons,chronic,3,5,naive_control,,OK,"; separate non-primary arms: Stroke 30d + CCR5 knockdown, Stroke 30d +CREB overexpression, Stroke 7d +CCR5 knockdown"
+GSE270958,GSE270958_p1,Mus musculus,brain,,3,3,naive_control,,OK,; separate non-primary arms: MCAO operation+Cu9S8-SNAP injection
+GSE275939,GSE275939_p1,Mus musculus,brain svz facs-sorted,acute,2,2,naive_control,,OK,
+GSE275939,GSE275939_p2,Mus musculus,brain svz facs-sorted,subacute,2,2,naive_control,,OK,
+GSE278554,GSE278554_p1,Mus musculus,blood,,17,16,sham,sex;age,OK,; separate non-primary arms: MCAO+Recan
+GSE280846,GSE280846_p1,Mus musculus,brain core,,3,3,"contralateral (paired, same animals)",,OK,; separate non-primary arms: Trem2 knockout
+GSE280846,GSE280846_p2,Mus musculus,brain peri-infarct,,3,3,"contralateral (paired, same animals)",,OK,; separate non-primary arms: Trem2 knockout
+GSE28201,GSE28201_p1,Mus musculus,brain,acute,2,2,sham,,OK,
+GSE286075,GSE286075_p1,Mus musculus,brain ipsilateral astrocyte,acute,3,3,"contralateral (paired, same animals)",sex,OK,
+GSE287142,GSE287142_p1,Mus musculus,brain microglia/macrophages,subacute,3,6,naive_control,sex;age,OK,; separate non-primary arms: bexarotene
+GSE28731,GSE28731_p1,Mus musculus,brain ipsilateral hemisphere,acute,3,2,sham,sex,OK,; separate non-primary arms: Hsp72Tg
+GSE294912,GSE294912_p1,Mus musculus,brain ipsilateral,,4,4,"contralateral (paired, same animals)",,OK,; separate non-primary arms: BLZ945
+GSE294912,GSE294912_p2,Mus musculus,brain ipsilateral choroid plexus cams,,4,4,"contralateral (paired, same animals)",,OK,; separate non-primary arms: BLZ945
+GSE298799,GSE298799_p1,Mus musculus,brain white matter astrocyte,,6,6,naive_control,,OK,
+GSE298799,GSE298799_p2,Mus musculus,brain white matter ec,,7,5,naive_control,,OK,
+GSE298799,GSE298799_p3,Mus musculus,brain white matter microglia,,18,8,naive_control,,OK,
+GSE298799,GSE298799_p4,Mus musculus,brain white matter opc,,6,6,naive_control,,OK,
+GSE298799,GSE298799_p5,Mus musculus,brain white matter pericyte,,8,7,naive_control,,OK,
+GSE301448,GSE301448_p1,Mus musculus,brain ipsilateral cortex endothelial cells,,3,3,sham,,OK,"; separate non-primary arms: Ezh2 ECKO, Hdac2 ECKO"
+GSE302342,GSE302342_p1,Mus musculus,brain,,3,3,"contralateral (paired, same animals)",,OK,; separate non-primary arms: KO_Cort
+GSE303321,GSE303321_p1,Mus musculus,brain ipsilateral hemisphere,acute (24h),4,3,sham,,OK,WT tMCAO ipsilateral hemisphere (left or right: confirm before analysis) vs WT sham; GPR68-/- excluded
+GSE30655,GSE30655_p1,Mus musculus,brain ipsilateral hemisphere,acute,7,8,naive_control,sex,OK,; separate non-primary arms: beta2 adrenergic receptor knockout
+GSE311867,GSE311867_p1,Mus musculus,brain thalamus,subacute,6,3,sham,,OK,
+GSE313863,GSE313863_p1,Mus musculus,brain,,6,6,sham,,OK,
+GSE319066,GSE319066_p1,Mus musculus,brain brain cells,acute,2,2,sham,,OK,
+GSE319066,GSE319066_p2,Mus musculus,brain brain cells,subacute,2,2,sham,,OK,
+GSE32529,GSE32529_p1,Mus musculus,blood,acute,24,8,sham,,OK,"; separate non-primary arms: CpG 24h, CpG 3h, CpG 72h, CpG+ischemic challenge 24h, CpG+ischemic challenge 3h, brief ischemia+ischemic challenge 24h, brief ischemia+ischemic challenge 3h, saline+ischemic challenge 24h, saline+isch"
+GSE32529,GSE32529_p2,Mus musculus,blood,subacute,8,4,sham,,OK,"; separate non-primary arms: CpG 24h, CpG 3h, CpG 72h, CpG+ischemic challenge 24h, CpG+ischemic challenge 3h, brief ischemia+ischemic challenge 24h, brief ischemia+ischemic challenge 3h, saline+ischemic challenge 24h, saline+isch"
+GSE32529,GSE32529_p3,Mus musculus,brain ipsilateral cortex,acute,24,8,sham,,OK,"; separate non-primary arms: CpG 24h, CpG 3h, CpG 72h, CpG+ischemic challenge 24h, CpG+ischemic challenge 3h, brief ischemia+ischemic challenge 24h, brief ischemia+ischemic challenge 3h, saline+ischemic challenge 24h, saline+isch"
+GSE32529,GSE32529_p4,Mus musculus,brain ipsilateral cortex,subacute,8,4,sham,,OK,"; separate non-primary arms: CpG 24h, CpG 3h, CpG 72h, CpG+ischemic challenge 24h, CpG+ischemic challenge 3h, brief ischemia+ischemic challenge 24h, brief ischemia+ischemic challenge 3h, saline+ischemic challenge 24h, saline+isch"
+GSE325853,GSE325853_p1,Mus musculus,brain,acute,4,4,naive_control,sex;age,OK,; separate non-primary arms: TNFko
+GSE328360,GSE328360_p1,Mus musculus,brain,,4,4,sham,,OK,; separate non-primary arms: I/R + LJP
+GSE331241,GSE331241_p1,Mus musculus,brain,,4,4,sham,sex;age,OK,; separate non-primary arms: Knockdown
+GSE332910,GSE332910_p1,Mus musculus,brain mixed brain cells,acute,12,6,sham,,OK,
+GSE332910,GSE332910_p2,Mus musculus,brain mixed brain cells,subacute,12,6,sham,,OK,
+GSE335736,GSE335736_p1,Mus musculus,brain,,2,2,sham,,OK,"; separate non-primary arms: HIV infection (comorbidity arm), antiviral drug + HIV"
+GSE339378,GSE339378_p1,Mus musculus,"brain cortex astrocytes (ACSA-2+, scRNA)",subacute (168h),3,3,naive_control (Ctrl),,OK,"pooled samples, one per dissociation protocol (block); wells mapped by GEO sample-list.txt; tau arms excluded"
+GSE343620,GSE343620_p1,Mus musculus,blood t cell,,2,2,sham,,OK,; separate non-primary arms: CD122 antibody treated
+GSE349751,GSE349751_p1,Mus musculus,brain peri-infarct single cells,,3,3,sham,,OK,; separate non-primary arms: YZD-27
+GSE351752,GSE351752_p1,Mus musculus,brain,,3,3,sham,,OK,"; separate non-primary arms: Ang-PPPC, Ang-PPPC@irisin, Irisin"
+GSE35338,GSE35338_p1,Mus musculus,brain facs-purified astrocytes,acute,9,4,sham,sex;age,OK,
+GSE35338,GSE35338_p2,Mus musculus,brain facs-purified astrocytes,subacute,6,6,sham,sex;age,OK,
+GSE53737,GSE53737_p1,Mus musculus,brain oligodendrocyte,,15,10,naive_control,age,OK,
+GSE58720,GSE58720_p1,Mus musculus,brain,,3,3,sham,sex;age,OK,; separate non-primary arms: VEGF
+GSE5902,GSE5902_p1,Mus musculus,brain ipsilateral cortex,acute (1h+24h),11,11,"naive_control (two-colour, same array)",,OK,"WT ischaemic vs normal left cortex, 6+5 arrays, limma two-colour log-ratio; PACAP-/- arrays excluded"
+GSE60820,GSE60820_p1,Mus musculus,brain ipsilateral cortex,acute,5,5,"contralateral (paired, same animals)",sex,OK,
+GSE63,GSE63_p1,Mus musculus,brain,,3,3,naive_control,,OK,; separate non-primary arms: AEOL
+GSE74052,GSE74052_p1,Mus musculus,brain ipsilateral hemisphere facs sorted cd31+pdgfrb- brain endothelial cells,acute,4,2,naive_control,sex;age,OK,; separate non-primary arms: Gpr124 flox/-; ROSA-CreER+
+GSE77986,GSE77986_p1,Mus musculus,brain hemisphere,,5,3,sham,,OK,; separate non-primary arms: Clec4e-/-
+GSE93376,GSE93376_p1,Mus musculus,brain svz,,3,3,sham,sex,OK,
+GSE95401,GSE95401_p1,Mus musculus,brain endothelial,acute,3,3,naive_control,,OK,
+GSE95401,GSE95401_p2,Mus musculus,brain endothelial,chronic,3,3,naive_control,,OK,
+GSE95401,GSE95401_p3,Mus musculus,brain endothelial,subacute,3,3,naive_control,,OK,
+GSE163654,GSE163654_p1,Mus musculus,brain peri-infarct,acute,6,6,sham,,OK,
+GSE163654,GSE163654_p2,Rattus norvegicus,brain peri-infarct,acute,6,6,sham,,OK,
+GSE100235,GSE100235_p1,Rattus norvegicus,blood,acute,6,3,sham,sex,OK,
+GSE103661,GSE103661_p1,Rattus norvegicus,brain cortex,acute,3,4,sham,sex;age,OK,
+GSE106680,GSE106680_p1,Rattus norvegicus,brain,subacute,3,3,naive_control,,OK,; separate non-primary arms: ischemia/reperfusion + Danhong injection
+GSE106931,GSE106931_p1,Rattus norvegicus,brain cd163+ perivascular and meningeal macrophages (pv),,3,3,naive_control,sex;age,OK,
+GSE119121,GSE119121_p1,Rattus norvegicus,blood,acute,39,8,naive_control,sex;age,OK,paired design: T0 pre-stroke vs post-MCAO draws in the same 8 spontaneously hypertensive rats (comorbidity)
+GSE148350,GSE148350_p1,Rattus norvegicus,brain ipsilateral hemisphere microglia,subacute,12,6,sham,sex;age,OK,
+GSE154098,GSE154098_p1,Rattus norvegicus,brain,,6,3,sham,,OK,
+GSE160500,GSE160500_p1,Rattus norvegicus,brain,,3,3,sham,sex;age,OK,; separate non-primary arms: AEGE
+GSE162072,GSE162072_p1,Rattus norvegicus,brain,acute,11,6,naive_control,sex,OK,
+GSE163614,GSE163614_p1,Rattus norvegicus,brain,acute,3,3,sham,,OK,
+GSE166162,GSE166162_p1,Rattus norvegicus,brain peri-infarct cortex,,6,6,sham,sex;age,OK,
+GSE17929,GSE17929_p1,Rattus norvegicus,brain,,4,2,sham,,OK,
+GSE199066,GSE199066_p1,Rattus norvegicus,brain,,6,6,sham,age,OK,
+GSE199067,GSE199067_p1,Rattus norvegicus,brain,,3,3,sham,age,OK,
+GSE211253,GSE211253_p1,Rattus norvegicus,brain,,4,4,naive_control,,OK,; separate non-primary arms: electroacupuncture
+GSE21136,GSE21136_p1,Rattus norvegicus,blood,acute,12,6,sham,sex,OK,"stroke arm pools transient (2 h) and permanent MCAO, 6 each: split by model in analysis; sham = anaesthesia-only, 'Normal' = naive; separate non-primary arms: tissue plasminogen activator (tPA)"
+GSE212732,GSE212732_p1,Rattus norvegicus,brain cortex,acute,16,4,sham,sex;age,OK,
+GSE23651,GSE23651_p1,Rattus norvegicus,brain cortex,acute,16,8,sham,sex,OK,
+GSE246344,GSE246344_p1,Rattus norvegicus,brain hippocampus,subacute,3,3,naive_control,sex,OK,; separate non-primary arms: taVNS
+GSE250245,GSE250245_p1,Rattus norvegicus,brain ipsilateral single-cell (mixed),,2,2,sham,sex;age,OK,
+GSE262257,GSE262257_p1,Rattus norvegicus,brain cortex,,3,3,sham,sex,OK,"; separate non-primary arms: acupuncture + rt-PA, rt-PA"
+GSE272485,GSE272485_p1,Rattus norvegicus,brain,,11,8,naive_control,,OK,; separate non-primary arms: ketogenic diet
+GSE279377,GSE279377_p1,Rattus norvegicus,brain,,3,3,naive_control,,OK,; separate non-primary arms: NMN
+GSE283465,GSE283465_p1,Rattus norvegicus,brain core,acute,3,3,sham,,OK,
+GSE283465,GSE283465_p2,Rattus norvegicus,brain peri-infarct,acute,3,3,sham,,OK,
+GSE297583,GSE297583_p1,Rattus norvegicus,brain,acute,9,3,sham,,OK,
+GSE297583,GSE297583_p2,Rattus norvegicus,brain,subacute,6,3,sham,,OK,
+GSE324069,GSE324069_p1,Rattus norvegicus,brain,,3,3,sham,,OK,; separate non-primary arms: astaxanthin 45 mg/kg
+GSE33725,GSE33725_p1,Rattus norvegicus,brain cortex,acute,6,6,sham,sex,OK,; separate non-primary arms: erythropoietin
+GSE345807,GSE345807_p1,Rattus norvegicus,brain single-cell (mixed),chronic,4,2,sham,,OK,
+GSE36010,GSE36010_p1,Rattus norvegicus,brain core cortex,acute,4,4,sham,,OK,
+GSE36010,GSE36010_p2,Rattus norvegicus,brain core cortex,subacute,4,4,sham,,OK,
+GSE36010,GSE36010_p3,Rattus norvegicus,brain peri-infarct cortex,acute,4,4,sham,,OK,
+GSE36010,GSE36010_p4,Rattus norvegicus,brain peri-infarct cortex,subacute,4,4,sham,,OK,
+GSE38037,GSE38037_p1,Rattus norvegicus,brain cortex,,4,4,sham,,OK,'sham-operated' source on the tMCAO GSMs is a GEO error (paper Table 1: 4 MCAO vs 4 controls); time after MCAO not stated
+GSE4206,GSE4206_p1,Rattus norvegicus,,,4,4,sham,age,OK,
+GSE52001,GSE52001_p1,Rattus norvegicus,brain,,3,3,sham,sex,OK,; separate non-primary arms: salidroside
+GSE55260,GSE55260_p1,Rattus norvegicus,brain peri-infarct,subacute,4,2,naive_control,sex;age,OK,
+GSE61616,GSE61616_p1,Rattus norvegicus,brain hemisphere,,5,5,sham,sex,OK,; separate non-primary arms: Xuesaitong
+GSE78731,GSE78731_p1,Rattus norvegicus,brain,subacute,5,5,naive_control,,OK,; separate non-primary arms: Treatment with IV-hUMSC
+GSE81302,GSE81302_p1,Rattus norvegicus,brain hippocampus,acute,2,2,sham,sex;age,OK,; separate non-primary arms: undercut
+GSE81302,GSE81302_p2,Rattus norvegicus,brain hippocampus,subacute,1,1,sham,sex;age,n<2 per arm,; separate non-primary arms: undercut
+GSE86941,GSE86941_p1,Rattus norvegicus,brain macrophage,acute,3,0,,age,NO_VALID_CONTROL,no sham/naive/healthy/contralateral sample in the same tissue+cell type
+GSE86941,GSE86941_p2,Rattus norvegicus,brain microglia,acute,11,7,sham,age,OK,
+GSE97533,GSE97533_p1,Rattus norvegicus,blood,,3,3,sham,sex;age,OK,
+GSE97537,GSE97537_p1,Rattus norvegicus,brain,,7,5,sham,sex;age,OK,
+GSE99206,GSE99206_p1,Rattus norvegicus,brain cd163,,3,3,sham,age,OK,
+GSE210512,GSE210512_p1,Rattus,blood,acute,6,3,sham,,OK,
+GSE210512,GSE210512_p2,Rattus,brain,acute,6,3,sham,,OK,
+GSE104043,GSE104043_p0,Mus musculus,,,0,0,,,NO_VALID_CONTROL,not eligible on label inspection: Ribo-seq ribosome-protected fragments (translatome): secondary layer; total RNA-seq of the study is GSE104036
+GSE53737,GSE53737_p2,Mus musculus,brain oligodendrocyte,chronic,15,10,naive_control,age,OK,
+GSE102541,GSE102541_p1,Homo sapiens,blood,acute,6,3,healthy_control,,OK,
+GSE140275,GSE140275_p1,Homo sapiens,blood,acute,3,3,healthy_control,,OK,
+GSE180470,GSE180470_p1,Homo sapiens,blood,unknown,3,3,healthy_control,,OK,
+GSE122709,GSE122709_p1,Homo sapiens,blood,acute,5,5,healthy_control,,OK,
+GSE122709,GSE122709_p2,Homo sapiens,blood,subacute,5,5,healthy_control,,OK,
+GSE197829,GSE197829_p1,Homo sapiens,blood,unknown,6,3,healthy_control,,OK,
+GSE162955,GSE162955_p2,Homo sapiens,brain core,subacute,2,2,"contralateral (paired, same animals)",sex;age,OK,

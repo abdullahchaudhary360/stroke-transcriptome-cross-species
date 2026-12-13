@@ -1,0 +1,23 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM9123401	WT sham 1	Mus musculus	sham					brain							
+GSM9123402	WT sham 2	Mus musculus	sham					brain							
+GSM9123403	WT sham 3	Mus musculus	sham					brain							
+GSM9123404	WT mcao left 1	Mus musculus	stroke					brain	left (ipsi/contra not stated)						
+GSM9123405	WT mcao left 2	Mus musculus	stroke					brain	left (ipsi/contra not stated)						
+GSM9123406	WT mcao left 3	Mus musculus	stroke					brain	left (ipsi/contra not stated)						
+GSM9123407	WT mcao left 4	Mus musculus	stroke					brain	left (ipsi/contra not stated)						
+GSM9123408	WT mcao right 1	Mus musculus	stroke					brain	right (ipsi/contra not stated)						
+GSM9123409	WT mcao right 2	Mus musculus	stroke					brain	right (ipsi/contra not stated)						
+GSM9123410	WT mcao right 3	Mus musculus	stroke					brain	right (ipsi/contra not stated)						
+GSM9123411	WT mcao right 4	Mus musculus	stroke					brain	right (ipsi/contra not stated)						
+GSM9123412	GPR68-/- sham 1	Mus musculus	sham					brain					GPR68-/-		
+GSM9123413	GPR68-/- sham 2	Mus musculus	sham					brain					GPR68-/-		
+GSM9123414	GPR68-/- sham 3	Mus musculus	sham					brain					GPR68-/-		
+GSM9123415	GPR68-/- left 1	Mus musculus	stroke					brain	left (ipsi/contra not stated)				GPR68-/-		
+GSM9123416	GPR68-/- left 2	Mus musculus	stroke					brain	left (ipsi/contra not stated)				GPR68-/-		
+GSM9123417	GPR68-/- left 3	Mus musculus	stroke					brain	left (ipsi/contra not stated)				GPR68-/-		
+GSM9123418	GPR68-/- left 4	Mus musculus	stroke					brain	left (ipsi/contra not stated)				GPR68-/-		
+GSM9123419	GPR68-/- right 1	Mus musculus	stroke					brain	right (ipsi/contra not stated)				GPR68-/-		
+GSM9123420	GPR68-/- right 2	Mus musculus	stroke					brain	right (ipsi/contra not stated)				GPR68-/-		
+GSM9123421	GPR68-/- right 3	Mus musculus	stroke					brain	right (ipsi/contra not stated)				GPR68-/-		
+GSM9123422	GPR68-/- right 4	Mus musculus	stroke					brain	right (ipsi/contra not stated)				GPR68-/-		

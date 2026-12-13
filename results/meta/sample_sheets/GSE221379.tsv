@@ -1,0 +1,9 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM6862207	SHAM1	Mus musculus	sham					brain				none		microvessel	
+GSM6862208	SHAM2	Mus musculus	sham					brain				none		microvessel	
+GSM6862209	SHAM3	Mus musculus	sham					brain				none		microvessel	
+GSM6862210	SHAM4	Mus musculus	sham					brain				none		microvessel	
+GSM6862211	tMCAO5	Mus musculus	stroke					brain				none		microvessel	
+GSM6862212	tMCAO6	Mus musculus	stroke					brain				none		microvessel	
+GSM6862213	tMCAO7	Mus musculus	stroke					brain				none		microvessel	
+GSM6862214	tMCAO8	Mus musculus	stroke					brain				none		microvessel	

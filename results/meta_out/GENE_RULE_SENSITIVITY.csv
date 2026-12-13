@@ -1,0 +1,15 @@
+animal,rule,n_genes,spearman,pearson,pct_same_direction
+Mus_musculus,all genes measured in both (registered measure),16069,0.4417023109325874,0.40344560175171906,64.07368224531706
+Mus_musculus,significant in the animal (FDR < 0.05),8447,0.5774989938280007,0.5044087978089942,73.6237717532852
+Mus_musculus,"significant in human (p < 0.05, uncorrected)",1348,0.7082353317308183,0.610966056286196,77.37388724035608
+Mus_musculus,significant in human (FDR < 0.05),0,,,
+Mus_musculus,"significant in both (animal FDR < 0.05, human p < 0.05)",862,0.7835754434936615,0.6859223962150544,86.89095127610209
+Mus_musculus,cell-type marker genes removed,10889,0.3882145607908074,0.3277523793296844,62.540178161447336
+Mus_musculus,cell-type marker genes only,5180,0.531989605660469,0.4698011894728991,67.29729729729729
+Rattus_norvegicus,all genes measured in both (registered measure),15533,0.4388770919984208,0.4165880804276555,63.94128629369729
+Rattus_norvegicus,significant in the animal (FDR < 0.05),5887,0.6084160500189902,0.5677675200966117,76.79633089859011
+Rattus_norvegicus,"significant in human (p < 0.05, uncorrected)",1299,0.6923929212056978,0.610158314683767,77.13625866050808
+Rattus_norvegicus,significant in human (FDR < 0.05),0,,,
+Rattus_norvegicus,"significant in both (animal FDR < 0.05, human p < 0.05)",604,0.802892984042624,0.7340215876669081,91.55629139072848
+Rattus_norvegicus,cell-type marker genes removed,10470,0.38387064355169415,0.34865137910006905,62.16809933142311
+Rattus_norvegicus,cell-type marker genes only,5063,0.525409366586795,0.47459455048297866,67.6081374679044

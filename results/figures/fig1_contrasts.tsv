@@ -1,0 +1,266 @@
+contrast	accession	species	tissue	phase	platform	n_stroke	n_control	status	reason	method
+GSE103782_p1	GSE103782	Mus musculus	brain	subacute	bulk RNA-seq	3	3	analysed		limma (normalised table)
+GSE104036_p1	GSE104036	Mus musculus	brain	acute	bulk RNA-seq	12	3	analysed		DESeq2 (counts)
+GSE104882_p1	GSE104882	Mus musculus	brain	unknown	bulk RNA-seq	8	3	analysed		DESeq2 (counts)
+GSE116878_p3	GSE116878	Mus musculus	brain	subacute	bulk RNA-seq	3	3	analysed		DESeq2 (counts)
+GSE131193_p1	GSE131193	Mus musculus	brain	acute	bulk RNA-seq	3	3	analysed		DESeq2 (counts)
+GSE131193_p2	GSE131193	Mus musculus	brain	subacute	bulk RNA-seq	3	3	analysed		DESeq2 (counts)
+GSE133897_p1	GSE133897	Mus musculus	brain	acute	bulk RNA-seq	6	3	analysed		limma (normalised table)
+GSE133897_p2	GSE133897	Mus musculus	brain	subacute	bulk RNA-seq	6	3	analysed		limma (normalised table)
+GSE135981_p1	GSE135981	Mus musculus	brain	chronic	bulk RNA-seq	2	3	analysed		DESeq2 (counts)
+GSE136405_p1	GSE136405	Mus musculus	brain	acute	bulk RNA-seq	3	3	analysed		limma (normalised table)
+GSE136852_p3	GSE136852	Mus musculus	brain	subacute	bulk RNA-seq	4	4	analysed		DESeq2 (counts)
+GSE138805_p1	GSE138805	Mus musculus	blood	subacute	bulk RNA-seq	3	3	analysed		DESeq2 (counts)
+GSE142361_p1	GSE142361	Mus musculus	brain	subacute	bulk RNA-seq	4	4	analysed		limma (normalised table) + age covariate
+GSE142445_p1	GSE142445	Mus musculus	brain	acute	single-cell	2	3	analysed		DESeq2 (pseudobulk all cells)
+GSE142445_p2	GSE142445	Mus musculus	brain	subacute	single-cell	2	3	analysed		DESeq2 (pseudobulk all cells)
+GSE145265_p1	GSE145265	Mus musculus	brain	subacute	bulk RNA-seq	4	4	analysed		DESeq2 (counts) + age covariate
+GSE154098_p1	GSE154098	Rattus norvegicus	brain	unknown	bulk RNA-seq	2	3	analysed		limma (normalised table)
+GSE155480_p1	GSE155480	Mus musculus	brain	chronic	bulk RNA-seq	3	3	analysed		limma (normalised table)
+GSE155480_p2	GSE155480	Mus musculus	brain	subacute	bulk RNA-seq	3	3	analysed		limma (normalised table)
+GSE160290_p1	GSE160290	Rattus norvegicus	brain	unknown	bulk RNA-seq	3	3	analysed		limma (normalised table)
+GSE160500_p1	GSE160500	Rattus norvegicus	brain	unknown	bulk RNA-seq	3	3	analysed		DESeq2 (counts)
+GSE163614_p1	GSE163614	Rattus norvegicus	brain	acute	bulk RNA-seq	3	3	analysed		limma (normalised table)
+GSE163752_p1	GSE163752	Mus musculus	brain	acute	bulk RNA-seq	6	6	analysed		DESeq2 (counts) + individual block
+GSE163752_p2	GSE163752	Mus musculus	brain	acute	bulk RNA-seq	6	6	analysed		DESeq2 (counts) + individual block
+GSE163752_p3	GSE163752	Mus musculus	brain	acute	bulk RNA-seq	6	6	analysed		DESeq2 (counts) + individual block
+GSE163752_p4	GSE163752	Mus musculus	brain	acute	bulk RNA-seq	6	6	analysed		DESeq2 (counts) + individual block
+GSE171097_p1	GSE171097	Mus musculus	blood	subacute	bulk RNA-seq	2	2	analysed		DESeq2 (counts)
+GSE172456_p1	GSE172456	Mus musculus	brain	acute	bulk RNA-seq	2	2	analysed		DESeq2 (counts)
+GSE172456_p2	GSE172456	Mus musculus	brain	chronic	bulk RNA-seq	6	2	analysed		DESeq2 (counts)
+GSE172456_p3	GSE172456	Mus musculus	brain	subacute	bulk RNA-seq	4	2	analysed		DESeq2 (counts)
+GSE174438_p1	GSE174438	Mus musculus	blood	acute	bulk RNA-seq	8	8	analysed		DESeq2 (counts)
+GSE174574_p1	GSE174574	Mus musculus	brain	acute	single-cell	3	3	analysed		DESeq2 (pseudobulk all cells)
+GSE183439_p1	GSE183439	Mus musculus	brain	acute	bulk RNA-seq	4	4	analysed		DESeq2 (counts)
+GSE184917_p1	GSE184917	Mus musculus	brain	subacute	bulk RNA-seq	8	4	analysed		limma (normalised table)
+GSE190171_p1	GSE190171	Mus musculus	brain	subacute	bulk RNA-seq	4	5	analysed		DESeq2 (counts)
+GSE191183_p1	GSE191183	Mus musculus	brain	acute	bulk RNA-seq	3	3	analysed		DESeq2 (counts)
+GSE191183_p2	GSE191183	Mus musculus	brain	subacute	bulk RNA-seq	3	3	analysed		DESeq2 (counts)
+GSE197341_p1	GSE197341	Mus musculus	brain	chronic	bulk RNA-seq	4	3	analysed		DESeq2 (counts)
+GSE197341_p2	GSE197341	Mus musculus	brain	subacute	bulk RNA-seq	10	3	analysed		DESeq2 (counts)
+GSE199067_p1	GSE199067	Rattus norvegicus	brain	unknown	single-cell	3	3	analysed		DESeq2 (pseudobulk all cells)
+GSE201054_p1	GSE201054	Mus musculus	blood	subacute	bulk RNA-seq	2	2	analysed		DESeq2 (counts)
+GSE202391_p1	GSE202391	Mus musculus	brain	acute	bulk RNA-seq	3	3	analysed		DESeq2 (counts)
+GSE202518_p1	GSE202518	Homo sapiens	blood	unknown	bulk RNA-seq	12	4	analysed		limma (normalised table)
+GSE207034_p1	GSE207034	Mus musculus	brain	chronic	bulk RNA-seq	3	3	analysed		DESeq2 (counts)
+GSE208605_p1	GSE208605	Mus musculus	brain	chronic	bulk RNA-seq	4	4	analysed		DESeq2 (counts)
+GSE220042_p1	GSE220042	Mus musculus	brain	subacute	bulk RNA-seq	3	3	analysed		DESeq2 (counts)
+GSE225110_p1	GSE225110	Mus musculus	brain	acute	bulk RNA-seq	20	12	analysed		DESeq2 (counts)
+GSE225110_p2	GSE225110	Mus musculus	brain	subacute	bulk RNA-seq	16	16	analysed		DESeq2 (counts)
+GSE225110_p3	GSE225110	Mus musculus	brain	acute	bulk RNA-seq	11	9	analysed		DESeq2 (counts)
+GSE225110_p4	GSE225110	Mus musculus	brain	subacute	bulk RNA-seq	10	10	analysed		DESeq2 (counts)
+GSE225110_p5	GSE225110	Mus musculus	brain	acute	bulk RNA-seq	7	6	analysed		DESeq2 (counts)
+GSE225110_p6	GSE225110	Mus musculus	brain	subacute	bulk RNA-seq	6	7	analysed		DESeq2 (counts)
+GSE226897_p1	GSE226897	Mus musculus	brain	unknown	bulk RNA-seq	3	3	analysed		DESeq2 (counts)
+GSE227186_p1	GSE227186	Mus musculus	brain	unknown	bulk RNA-seq	4	3	analysed		DESeq2 (counts)
+GSE234052_p1	GSE234052	Mus musculus	brain	acute	single-cell	3	3	analysed		DESeq2 (counts) + individual block
+GSE236006_p1	GSE236006	Mus musculus	brain	unknown	bulk RNA-seq	3	3	analysed		DESeq2 (counts)
+GSE238125_p1	GSE238125	Mus musculus	brain	acute	bulk RNA-seq	2	2	analysed		DESeq2 (counts)
+GSE238125_p2	GSE238125	Mus musculus	brain	chronic	bulk RNA-seq	4	2	analysed		DESeq2 (counts)
+GSE238125_p3	GSE238125	Mus musculus	brain	subacute	bulk RNA-seq	4	2	analysed		DESeq2 (counts)
+GSE240368_p1	GSE240368	Mus musculus	brain	subacute	single-cell	3	3	analysed		DESeq2 (counts) + individual block
+GSE242163_p1	GSE242163	Mus musculus	brain	acute	bulk RNA-seq	4	4	analysed		limma (normalised table) + individual block
+GSE245386_p1	GSE245386	Mus musculus	brain	unknown	single-cell	2	3	analysed		DESeq2 (pseudobulk all cells)
+GSE247102_p1	GSE247102	Mus musculus	brain	subacute	single-cell	2	2	analysed		DESeq2 (pseudobulk all cells) + individual block
+GSE248793_p1	GSE248793	Mus musculus	brain	unknown	bulk RNA-seq	4	4	analysed		limma (normalised table)
+GSE253799_p1	GSE253799	Mus musculus	brain	acute	bulk RNA-seq	3	3	analysed		limma (normalised table)
+GSE260488_p1	GSE260488	Mus musculus	brain	unknown	bulk RNA-seq	3	3	analysed		DESeq2 (counts)
+GSE261494_p1	GSE261494	Mus musculus	brain	subacute	single-cell	7	4	analysed		DESeq2 (pseudobulk all cells) + age covariate
+GSE261613_p1	GSE261613	Mus musculus	brain	subacute	bulk RNA-seq	3	3	analysed		limma (normalised table)
+GSE262257_p1	GSE262257	Rattus norvegicus	brain	unknown	bulk RNA-seq	3	3	analysed		DESeq2 (counts)
+GSE263986_p1	GSE263986	Mus musculus	brain	unknown	bulk RNA-seq	3	5	analysed		DESeq2 (counts)
+GSE263986_p2	GSE263986	Mus musculus	brain	unknown	bulk RNA-seq	3	5	analysed		DESeq2 (counts)
+GSE263986_p3	GSE263986	Mus musculus	brain	unknown	bulk RNA-seq	3	5	analysed		DESeq2 (counts)
+GSE263986_p4	GSE263986	Mus musculus	brain	unknown	bulk RNA-seq	3	5	analysed		DESeq2 (counts)
+GSE265949_p1	GSE265949	Mus musculus	brain	subacute	bulk RNA-seq	4	4	analysed		DESeq2 (counts)
+GSE267240_p1	GSE267240	Mus musculus	brain	subacute	bulk RNA-seq	2	2	analysed		DESeq2 (pseudobulk all cells)
+GSE268505_p1	GSE268505	Mus musculus	brain	unknown	bulk RNA-seq	3	3	analysed		limma (normalised table)
+GSE269173_p1	GSE269173	Mus musculus	brain	unknown	bulk RNA-seq	3	3	analysed		DESeq2 (counts)
+GSE270766_p1	GSE270766	Mus musculus	brain	subacute	bulk RNA-seq	5	4	analysed		DESeq2 (counts)
+GSE270766_p2	GSE270766	Mus musculus	brain	chronic	bulk RNA-seq	5	4	analysed		DESeq2 (counts)
+GSE272485_p1	GSE272485	Rattus norvegicus	brain	subacute	bulk RNA-seq	11	8	analysed		DESeq2 (counts)
+GSE279377_p1	GSE279377	Rattus norvegicus	brain	unknown	bulk RNA-seq	3	3	analysed		limma (normalised table)
+GSE283465_p1	GSE283465	Rattus norvegicus	brain	acute	bulk RNA-seq	3	3	analysed		limma (normalised table)
+GSE283465_p2	GSE283465	Rattus norvegicus	brain	acute	bulk RNA-seq	3	3	analysed		limma (normalised table)
+GSE287142_p1	GSE287142	Mus musculus	brain	subacute	bulk RNA-seq	3	3	analysed		DESeq2 (counts)
+GSE297583_p1	GSE297583	Rattus norvegicus	brain	acute	bulk RNA-seq	9	3	analysed		limma (normalised table)
+GSE297583_p2	GSE297583	Rattus norvegicus	brain	subacute	bulk RNA-seq	6	3	analysed		limma (normalised table)
+GSE298799_p1	GSE298799	Mus musculus	brain	unknown	single-cell	6	6	analysed		DESeq2 (counts)
+GSE298799_p2	GSE298799	Mus musculus	brain	unknown	single-cell	7	5	analysed		DESeq2 (counts)
+GSE298799_p4	GSE298799	Mus musculus	brain	unknown	single-cell	6	6	analysed		DESeq2 (counts)
+GSE298799_p5	GSE298799	Mus musculus	brain	unknown	single-cell	8	7	analysed		DESeq2 (counts)
+GSE303321_p1	GSE303321	Mus musculus	brain	acute	bulk RNA-seq	4	3	analysed		DESeq2 (counts)
+GSE313863_p1	GSE313863	Mus musculus	brain	acute	bulk RNA-seq	6	6	analysed		limma (normalised table)
+GSE319066_p1	GSE319066	Mus musculus	brain	acute	single-cell	2	2	analysed		DESeq2 (pseudobulk all cells)
+GSE319066_p2	GSE319066	Mus musculus	brain	subacute	single-cell	2	2	analysed		DESeq2 (pseudobulk all cells)
+GSE324069_p1	GSE324069	Rattus norvegicus	brain	acute	bulk RNA-seq	3	3	analysed		limma (normalised table)
+GSE328360_p1	GSE328360	Mus musculus	brain	unknown	bulk RNA-seq	4	4	analysed		DESeq2 (counts)
+GSE331114_p1	GSE331114	Homo sapiens	brain	unknown	single-cell	4	4	analysed		DESeq2 (pseudobulk all cells)
+GSE332910_p1	GSE332910	Mus musculus	brain	acute	spatial	6	3	analysed		DESeq2 (pseudobulk all cells)
+GSE332910_p2	GSE332910	Mus musculus	brain	subacute	spatial	6	3	analysed		DESeq2 (pseudobulk all cells)
+GSE343620_p1	GSE343620	Mus musculus	blood	acute	bulk RNA-seq	2	2	analysed		DESeq2 (counts)
+GSE345807_p1	GSE345807	Rattus norvegicus	brain	chronic	bulk RNA-seq	4	2	analysed		DESeq2 (pseudobulk all cells)
+GSE349751_p1	GSE349751	Mus musculus	brain	subacute	single-cell	3	3	analysed		DESeq2 (counts)
+GSE351752_p1	GSE351752	Mus musculus	brain	acute	bulk RNA-seq	3	3	analysed		limma (normalised table)
+GSE95401_p1	GSE95401	Mus musculus	brain	acute	bulk RNA-seq	3	3	analysed		limma (normalised table)
+GSE95401_p2	GSE95401	Mus musculus	brain	chronic	bulk RNA-seq	3	3	analysed		limma (normalised table)
+GSE95401_p3	GSE95401	Mus musculus	brain	subacute	bulk RNA-seq	3	3	analysed		limma (normalised table)
+GSE137482_p1	GSE137482	Mus musculus	brain	subacute	bulk RNA-seq	11	12	analysed		DESeq2 (counts)
+GSE225948_p1	GSE225948	Mus musculus	blood	acute	single-cell	4	4	analysed		DESeq2 (pseudobulk all cells)
+GSE225948_p2	GSE225948	Mus musculus	blood	subacute	single-cell	3	4	analysed		DESeq2 (pseudobulk all cells)
+GSE225948_p3	GSE225948	Mus musculus	brain	acute	single-cell	7	6	analysed		DESeq2 (pseudobulk all cells) + age covariate
+GSE225948_p4	GSE225948	Mus musculus	brain	subacute	single-cell	5	6	analysed		DESeq2 (pseudobulk all cells) + age covariate
+GSE99206_p1	GSE99206	Rattus norvegicus	brain	unknown	bulk RNA-seq	3	3	analysed		DESeq2 (counts)
+GSE106680_p1	GSE106680	Rattus norvegicus	brain	subacute	microarray	3	3	analysed		limma (array, series matrix, quantile-normalised)
+GSE106931_p1	GSE106931	Rattus norvegicus	brain	acute	microarray	3	3	analysed		limma (array, series matrix, quantile-normalised)
+GSE110141_p1	GSE110141	Mus musculus	brain	unknown	microarray	2	2	analysed		limma (array, series matrix, quantile-normalised)
+GSE115527_p1	GSE115527	Mus musculus	brain	chronic	microarray	6	2	analysed		limma (array, series matrix, quantile-normalised)
+GSE148350_p1	GSE148350	Rattus norvegicus	brain	subacute	microarray	12	6	analysed		limma (array, series matrix, quantile-normalised)
+GSE163654_p1	GSE163654	Mus musculus	brain	acute	microarray	6	6	analysed		limma (array, series matrix, quantile-normalised)
+GSE163654_p2	GSE163654	Rattus norvegicus	brain	acute	microarray	6	6	analysed		limma (array, series matrix, quantile-normalised)
+GSE16561_p1	GSE16561	Homo sapiens	blood	unknown	microarray	39	24	analysed		limma (array, series matrix, quantile-normalised)
+GSE166162_p1	GSE166162	Rattus norvegicus	brain	subacute	microarray	6	6	analysed		limma (array, series matrix, quantile-normalised) + age covariate
+GSE186798_p1	GSE186798	Homo sapiens	brain	unknown	microarray	19	10	analysed		limma (array, series matrix, quantile-normalised)
+GSE186798_p2	GSE186798	Homo sapiens	brain	unknown	microarray	20	10	analysed		limma (array, series matrix, quantile-normalised)
+GSE186798_p3	GSE186798	Homo sapiens	brain	unknown	microarray	19	10	analysed		limma (array, series matrix, quantile-normalised)
+GSE21136_p1	GSE21136	Rattus norvegicus	blood	acute	microarray	12	6	analysed		limma (array, series matrix, quantile-normalised)
+GSE22255_p1	GSE22255	Homo sapiens	blood	unknown	microarray	20	20	analysed		limma (array, series matrix, quantile-normalised)
+GSE23160_p1	GSE23160	Mus musculus	brain	acute	microarray	12	4	analysed		limma (array, series matrix, quantile-normalised)
+GSE23160_p2	GSE23160	Mus musculus	brain	acute	microarray	12	4	analysed		limma (array, series matrix, quantile-normalised)
+GSE232244_p1	GSE232244	Mus musculus	brain	acute	microarray	3	3	analysed		limma (array, series matrix, quantile-normalised)
+GSE233811_p1	GSE233811	Mus musculus	brain	acute	bulk RNA-seq	14	12	analysed		DESeq2 (counts)
+GSE233811_p2	GSE233811	Mus musculus	brain	subacute	bulk RNA-seq	10	8	analysed		DESeq2 (counts)
+GSE23651_p1	GSE23651	Rattus norvegicus	brain	acute	microarray	8	8	analysed		limma (array, series matrix, quantile-normalised)
+GSE278554_p1	GSE278554	Mus musculus	blood	acute	microarray	17	15	analysed		limma (array, series matrix, quantile-normalised)
+GSE28731_p1	GSE28731	Mus musculus	brain	acute	microarray	3	2	analysed		limma (array, series matrix, quantile-normalised)
+GSE30655_p1	GSE30655	Mus musculus	brain	acute	microarray	7	3	analysed		limma (array, series matrix, quantile-normalised)
+GSE32529_p1	GSE32529	Mus musculus	blood	acute	microarray	22	8	analysed		limma (array, series matrix, quantile-normalised)
+GSE32529_p3	GSE32529	Mus musculus	brain	acute	microarray	22	8	analysed		limma (array, series matrix, quantile-normalised)
+GSE325853_p1	GSE325853	Mus musculus	brain	acute	microarray	4	4	analysed		limma (array, series matrix, quantile-normalised)
+GSE33725_p1	GSE33725	Rattus norvegicus	brain	acute	microarray	6	6	analysed		limma (array, series matrix, quantile-normalised)
+GSE35338_p1	GSE35338	Mus musculus	brain	acute	microarray	5	4	analysed		limma (array, series matrix, quantile-normalised)
+GSE35338_p2	GSE35338	Mus musculus	brain	subacute	microarray	6	6	analysed		limma (array, series matrix, quantile-normalised)
+GSE35589_p1	GSE35589	Macaca fascicularis	brain	acute	microarray	6	6	analysed		limma (array, series matrix, quantile-normalised) + individual block
+GSE36010_p1	GSE36010	Rattus norvegicus	brain	acute	microarray	4	4	analysed		limma (array, series matrix, quantile-normalised)
+GSE36010_p2	GSE36010	Rattus norvegicus	brain	subacute	microarray	4	4	analysed		limma (array, series matrix, quantile-normalised)
+GSE36010_p3	GSE36010	Rattus norvegicus	brain	acute	microarray	4	4	analysed		limma (array, series matrix, quantile-normalised)
+GSE36010_p4	GSE36010	Rattus norvegicus	brain	subacute	microarray	4	4	analysed		limma (array, series matrix, quantile-normalised)
+GSE38037_p1	GSE38037	Rattus norvegicus	brain	acute	microarray	4	4	analysed		limma (array, series matrix, quantile-normalised)
+GSE52001_p1	GSE52001	Rattus norvegicus	brain	subacute	microarray	3	3	analysed		limma (array, series matrix, quantile-normalised)
+GSE55260_p1	GSE55260	Rattus norvegicus	brain	subacute	microarray	4	2	analysed		limma (array, series matrix, quantile-normalised) + age covariate
+GSE58720_p1	GSE58720	Mus musculus	brain	acute	microarray	3	3	analysed		limma (array, series matrix, quantile-normalised)
+GSE60820_p1	GSE60820	Mus musculus	brain	acute	microarray	5	5	analysed		limma (array, series matrix, quantile-normalised) + individual block
+GSE61616_p1	GSE61616	Rattus norvegicus	brain	unknown	microarray	5	5	analysed		limma (array, series matrix, quantile-normalised)
+GSE63_p1	GSE63	Mus musculus	brain	acute	microarray	3	3	analysed		limma (array, series matrix, quantile-normalised)
+GSE77986_p1	GSE77986	Mus musculus	brain	acute	microarray	5	3	analysed		limma (array, series matrix, quantile-normalised)
+GSE78731_p1	GSE78731	Rattus norvegicus	brain	subacute	microarray	5	5	analysed		limma (array, series matrix, quantile-normalised)
+GSE81302_p1	GSE81302	Rattus norvegicus	brain	acute	microarray	2	2	analysed		limma (array, series matrix, quantile-normalised)
+GSE93376_p1	GSE93376	Mus musculus	brain	acute	microarray	3	3	analysed		limma (array, series matrix, quantile-normalised)
+GSE97533_p1	GSE97533	Rattus norvegicus	blood	acute	microarray	3	3	analysed		limma (array, series matrix, quantile-normalised)
+GSE97537_p1	GSE97537	Rattus norvegicus	brain	acute	microarray	7	5	analysed		limma (array, series matrix, quantile-normalised)
+GSE122345_p1	GSE122345	Mus musculus	brain	subacute	bulk RNA-seq	4	4	analysed		DESeq2 (counts) (paired design, individuals not reported -> unpaired, conservative)
+GSE145839_p1	GSE145839	Mus musculus	brain	acute	bulk RNA-seq	3	3	analysed		DESeq2 (counts) + individual block
+GSE173544_p1	GSE173544	Mus musculus	brain	chronic	bulk RNA-seq	3	3	analysed		DESeq2 (counts) + individual block
+GSE173714_p1	GSE173714	Mus musculus	brain	chronic	bulk RNA-seq	5	5	analysed		DESeq2 (counts) + individual block
+GSE175504_p1	GSE175504	Mus musculus	brain	subacute	bulk RNA-seq	3	3	analysed		DESeq2 (counts) + individual block
+GSE197731_p1	GSE197731	Mus musculus	brain	acute	single-cell	2	2	analysed		DESeq2 (pseudobulk all cells) + individual block
+GSE213177_p1	GSE213177	Mus musculus	brain	acute	bulk RNA-seq	6	6	analysed		limma (normalised table) + individual block
+GSE286075_p1	GSE286075	Mus musculus	brain	acute	bulk RNA-seq	3	3	analysed		DESeq2 (counts) + individual block
+GSE294912_p2	GSE294912	Mus musculus	brain	acute	single-cell	4	4	analysed		DESeq2 (counts) + individual block
+GSE302342_p1	GSE302342	Mus musculus	brain	acute	bulk RNA-seq	3	3	analysed		limma (normalised table) (paired design, individuals not reported -> unpaired, conservative)
+GSE223744_p1	GSE223744	Mus musculus	brain	acute	bulk RNA-seq	4	4	analysed		DESeq2 (counts)
+GSE246344_p1	GSE246344	Rattus norvegicus	brain	subacute	bulk RNA-seq	3	3	analysed		DESeq2 (counts)
+GSE280846_p1	GSE280846	Mus musculus	brain	subacute	bulk RNA-seq	3	3	analysed		DESeq2 (counts) + individual block
+GSE280846_p2	GSE280846	Mus musculus	brain	subacute	bulk RNA-seq	3	3	analysed		DESeq2 (counts) + individual block
+GSE283970_p1	GSE283970	Macaca fascicularis	brain	chronic	bulk RNA-seq	7	7	analysed		DESeq2 (counts) + individual block
+GSE283970_p2	GSE283970	Macaca fascicularis	brain	chronic	bulk RNA-seq	7	7	analysed		DESeq2 (counts) + individual block
+GSE196266_p1	GSE196266	Mus musculus	brain	acute	microarray	23	11	analysed		limma (array, series matrix, quantile-normalised) + covariate (female/male/old)
+GSE102541_p1	GSE102541	Homo sapiens	blood	acute	microarray	6	3	analysed		limma (array, series matrix, quantile-normalised)
+GSE122709_p1	GSE122709	Homo sapiens	blood	acute	bulk RNA-seq	5	5	analysed		DESeq2 (counts)
+GSE122709_p2	GSE122709	Homo sapiens	blood	subacute	bulk RNA-seq	5	5	analysed		DESeq2 (counts)
+GSE140275_p1	GSE140275	Homo sapiens	blood	acute	bulk RNA-seq	3	3	analysed		limma (normalised table)
+GSE162955_p1	GSE162955	Homo sapiens	brain	acute	microarray	3	3	analysed		limma (array, series matrix, quantile-normalised) + individual block
+GSE180470_p1	GSE180470	Homo sapiens	blood	unknown	bulk RNA-seq	3	3	analysed		limma (normalised table)
+GSE197829_p1	GSE197829	Homo sapiens	blood	unknown	bulk RNA-seq	6	3	analysed		DESeq2 (counts)
+GSE58294_p1	GSE58294	Homo sapiens	blood	acute	microarray	23	23	analysed		limma (array, series matrix, quantile-normalised)
+GSE162955_p2	GSE162955	Homo sapiens	brain	subacute	microarray	2	2	analysed		limma (array, series matrix, quantile-normalised) + individual block
+GSE212732_p1	GSE212732	Rattus norvegicus	brain	acute	microarray	11	4	analysed		limma (array, series matrix, quantile-normalised)
+GSE56267_p1	GSE56267	Homo sapiens	brain	unknown	bulk RNA-seq	7	6	analysed		DESeq2 (counts)
+GSE106294_p1	GSE106294	Mus musculus	brain	unknown	bulk RNA-seq	3	3	analysed		DESeq2 (counts)
+GSE301448_p1	GSE301448	Mus musculus	brain	subacute	bulk RNA-seq	3	3	analysed		DESeq2 (counts)
+GSE199066_p1	GSE199066	Rattus norvegicus	brain	unknown	bulk RNA-seq	3	3	analysed		DESeq2 (counts)
+GSE211253_p1	GSE211253	Rattus norvegicus	brain	unknown	bulk RNA-seq	4	3	analysed		DESeq2 (counts)
+GSE294912_p1	GSE294912	Mus musculus	brain	acute	single-cell	3	3	analysed		DESeq2 (counts) + individual block
+GSE112348_p1	GSE112348	Mus musculus	brain	acute	bulk RNA-seq	9	3	analysed		limma (normalised table)
+GSE178439_p1	GSE178439	Rattus norvegicus	brain	subacute	microarray	4	4	analysed		limma (array, series matrix, quantile-normalised)
+GSE223714_p1	GSE223714	Mus musculus	brain	acute	bulk RNA-seq	4	4	analysed		DESeq2 (counts)
+GSE266033_p1	GSE266033	Mus musculus	brain	subacute	single-cell	3	3	analysed		DESeq2 (pseudobulk all cells) + individual block
+GSE162072_p1	GSE162072	Rattus norvegicus	brain	acute	microarray	5	6	analysed		limma (array, series matrix, quantile-normalised)
+GSE250245_p1	GSE250245	Rattus norvegicus	brain	acute	single-cell	2	2	analysed		DESeq2 (pseudobulk all cells) + individual block
+GSE107983_p1	GSE107983	Mus musculus	brain	subacute	microarray	4	4	analysed		limma (array, series matrix, quantile-normalised)
+GSE131712_p1	GSE131712	Mus musculus	brain	acute	bulk RNA-seq	3	3	analysed		limma (normalised table)
+GSE131712_p2	GSE131712	Mus musculus	brain	chronic	bulk RNA-seq	3	3	analysed		limma (normalised table)
+GSE107452_p2	GSE107452	Macaca mulatta	brain	acute	microarray	2	2	analysed		limma (array, series matrix, quantile-normalised) + individual block
+GSE107452_p1	GSE107452	Macaca mulatta	blood	acute	microarray	2	2	analysed		limma (array, series matrix, quantile-normalised) + individual block
+GSE119121_p1	GSE119121	Rattus norvegicus	blood	acute	microarray	8	8	analysed		limma (array, series matrix, quantile-normalised) + individual block
+GSE116878_p2	GSE116878	Mus musculus	brain	acute	bulk RNA-seq	12	3	analysed		DESeq2 (counts)
+GSE244016_p1	GSE244016	Mus musculus	brain	acute	bulk RNA-seq	3	3	analysed		DESeq2 (counts)
+GSE244016_p2	GSE244016	Mus musculus	brain	subacute	bulk RNA-seq	6	3	analysed		DESeq2 (counts)
+GSE4206_p1	GSE4206	Rattus norvegicus	brain	acute	microarray	2	2	analysed		limma (array, series matrix, quantile-normalised)
+GSE298799_p3	GSE298799	Mus musculus	brain	unknown	single-cell	9	8	analysed		DESeq2 (counts)
+GSE210512_p1	GSE210512	Rattus norvegicus	blood	acute	microarray	3	3	analysed		limma (array, series matrix, quantile-normalised)
+GSE210512_p2	GSE210512	Rattus norvegicus	brain	acute	microarray	3	3	analysed		limma (array, series matrix, quantile-normalised)
+GSE227317_p1	GSE227317	Rattus norvegicus	brain	acute	bulk RNA-seq	5	5	analysed		limma (normalised table)
+GSE268634_p1	GSE268634	Rattus norvegicus	brain	unknown	bulk RNA-seq	3	3	analysed		DESeq2 (counts)
+GSE345907_p1	GSE345907	Rattus norvegicus	brain	subacute	bulk RNA-seq	3	3	analysed		DESeq2 (counts)
+GSE232014_p1	GSE232014	Mus musculus	brain	acute	bulk RNA-seq	3	3	analysed		DESeq2 (counts)
+GSE98319_p1	GSE98319	Mus musculus	brain	acute	microarray	3	3	analysed		limma (array, series matrix, quantile-normalised)
+GSE202659_p1	GSE202659	Mus musculus	brain	unknown	bulk RNA-seq	3	3	analysed		DESeq2 (counts)
+GSE252622_p1	GSE252622	Mus musculus	brain	subacute	bulk RNA-seq	3	3	analysed		limma (normalised table)
+GSE309181_p1	GSE309181	Mus musculus	brain	acute	bulk RNA-seq	3	3	analysed		DESeq2 (counts) + individual block
+GSE312001_p1	GSE312001	Mus musculus	brain	subacute	bulk RNA-seq	3	3	analysed		DESeq2 (counts)
+GSE120565_p1	GSE120565	Mus musculus	brain	acute	microarray	3	3	analysed		limma (array, series matrix, quantile-normalised) + individual block
+GSE160030_p1	GSE160030	Mus musculus	brain	acute	microarray	4	4	analysed		limma (array, series matrix, quantile-normalised)
+GSE146882_p1	GSE146882	Homo sapiens	blood	unknown	microarray	10	10	analysed		limma (array, series matrix, quantile-normalised)
+GSE236381_p1	GSE236381	Homo sapiens	blood	unknown	microarray	3	3	analysed		limma (array, series matrix, quantile-normalised)
+GSE158312_p1	GSE158312	Homo sapiens	blood	acute	bulk RNA-seq	20	4	analysed		DESeq2 (counts)
+GSE201258_p1	GSE201258	Rattus norvegicus	brain	subacute	microarray	3	3	analysed		limma (array, series matrix, quantile-normalised)
+GSE198710_p1	GSE198710	Homo sapiens	blood	unknown	microarray	5	5	analysed		limma (array, series matrix, quantile-normalised)
+GSE146930_p1	GSE146930	Mus musculus	brain	subacute	single-cell	2	2	analysed		DESeq2 (counts)
+GSE304010_p1	GSE304010	Mus musculus	brain	subacute	single-cell	2	2	analysed		DESeq2 (counts)
+GSE17929_p1	GSE17929	Mus musculus	brain			0	0	excluded	review_exclusion	
+GSE23162_p1	GSE23162	Mus musculus	brain			0	0	excluded	review_exclusion	
+GSE23162_p2	GSE23162	Mus musculus	brain			0	0	excluded	review_exclusion	
+GSE234865_p1	GSE234865	Mus musculus	brain			0	0	excluded	review_exclusion	
+GSE32529_p2	GSE32529	Mus musculus	brain			0	0	excluded	review_exclusion	
+GSE32529_p4	GSE32529	Mus musculus	brain			0	0	excluded	review_exclusion	
+GSE331241_p1	GSE331241	Mus musculus	brain			0	0	excluded	review_exclusion	
+GSE339378_p1	GSE339378	Mus musculus	brain			0	0	excluded	review_exclusion	
+GSE5902_p1	GSE5902	Mus musculus	brain			0	0	excluded	review_exclusion	
+GSE114652_p1	GSE114652	Mus musculus	brain			0	0	excluded	review_exclusion	
+GSE142152_p1	GSE142152	Mus musculus	brain			0	0	excluded	review_exclusion	
+GSE165384_p1	GSE165384	Mus musculus	brain			0	0	excluded	review_exclusion	
+GSE168934_p1	GSE168934	Mus musculus	brain			0	0	excluded	review_exclusion	
+GSE194326_p2	GSE194326	Mus musculus	brain			0	0	excluded	review_exclusion	
+GSE199819_p1	GSE199819	Mus musculus	brain			0	0	excluded	review_exclusion	
+GSE221379_p1	GSE221379	Mus musculus	brain			0	0	excluded	review_exclusion	
+GSE254162_p1	GSE254162	Mus musculus	brain			0	0	excluded	review_exclusion	
+GSE254162_p2	GSE254162	Mus musculus	brain			0	0	excluded	review_exclusion	
+GSE254162_p3	GSE254162	Mus musculus	brain			0	0	excluded	review_exclusion	
+GSE270958_p1	GSE270958	Mus musculus	brain			0	0	excluded	review_exclusion	
+GSE275939_p1	GSE275939	Mus musculus	brain			0	0	excluded	review_exclusion	
+GSE275939_p2	GSE275939	Mus musculus	brain			0	0	excluded	review_exclusion	
+GSE311867_p1	GSE311867	Mus musculus	brain			0	0	excluded	review_exclusion	
+GSE335736_p1	GSE335736	Mus musculus	brain			0	0	excluded	review_exclusion	
+GSE86941_p2	GSE86941	Mus musculus	brain			0	0	excluded	review_exclusion	
+GSE28201_p1	GSE28201	Mus musculus	brain			0	0	excluded	review_exclusion	
+GSE9391_p1	GSE9391	Mus musculus	brain			0	0	excluded	review_exclusion	
+GSE270766_p4	GSE270766	Mus musculus	brain			0	0	excluded	review_exclusion	
+GSE53737_p1	GSE53737	Mus musculus	brain			0	0	excluded	review_exclusion	
+GSE53737_p2	GSE53737	Mus musculus	brain			0	0	excluded	review_exclusion	
+GSE100235_p1	GSE100235	Mus musculus	brain			0	0	excluded	review_exclusion	
+GSE74052_p1	GSE74052	Mus musculus	brain			0	0	excluded	review_exclusion	
+GSE237227_p1	GSE237227	Mus musculus	brain			0	0	excluded	review_exclusion	
+GSE137595_p1	GSE137595	Mus musculus	brain			0	0	excluded	review_exclusion	
+GSE103661_p1	GSE103661	Mus musculus	brain			0	0	excluded	review_exclusion	
+GSE116878_p1	GSE116878	Mus musculus	brain			0	0	excluded	review_exclusion	

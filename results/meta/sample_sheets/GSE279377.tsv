@@ -1,0 +1,10 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM8568199	brain, Sham01	Rattus norvegicus	naive_control					brain				vehicle			
+GSM8568200	brain, Sham02	Rattus norvegicus	naive_control					brain				vehicle			
+GSM8568201	brain, Sham03	Rattus norvegicus	naive_control					brain				vehicle			
+GSM8568202	brain, IR01 (MCAO rats)	Rattus norvegicus	stroke					brain				vehicle			
+GSM8568203	brain, IR02 (MCAO rats)	Rattus norvegicus	stroke					brain				vehicle			
+GSM8568204	brain, IR03 (MCAO rats)	Rattus norvegicus	stroke					brain				vehicle			
+GSM8568205	brain, NMN01 (MCAO rats+NMN treatment)	Rattus norvegicus	stroke					brain				NMN			
+GSM8568206	brain, NMN02 (MCAO rats+NMN treatment)	Rattus norvegicus	stroke					brain				NMN			
+GSM8568207	brain, NMN03 (MCAO rats+NMN treatment)	Rattus norvegicus	stroke					brain				NMN			

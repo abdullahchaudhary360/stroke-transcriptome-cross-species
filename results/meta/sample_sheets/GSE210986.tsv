@@ -1,0 +1,3 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM6443690	sham-brain,  scRNAseq	Mus musculus	sham					brain				none			
+GSM6443691	MCAO-brain, scRNAseq	Mus musculus	stroke					brain				none			

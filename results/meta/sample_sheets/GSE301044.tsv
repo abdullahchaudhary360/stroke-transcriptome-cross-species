@@ -1,0 +1,3 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM9074155	HTR2B-fl/fl-MCAO3d	Mus musculus	stroke	HTR2B-fl/fl-MCAO3d	72	subacute	subacute	brain				none		brain cells	
+GSM9074156	HTR2B-cko-MCAO3d	Mus musculus	stroke	HTR2B-cko-MCAO3d	72	subacute	subacute	brain				none	Lyz2cre Htr2b cKO	brain cells	

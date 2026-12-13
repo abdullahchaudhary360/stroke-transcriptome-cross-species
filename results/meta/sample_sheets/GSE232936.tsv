@@ -1,0 +1,5 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM7395069	NC	Rattus norvegicus	naive_control					brain	hippocampus					single-cell (mixed)	
+GSM7395070	MCAO	Rattus norvegicus	stroke					brain	hippocampus					single-cell (mixed)	
+GSM7395071	DEPR	Rattus norvegicus						brain	hippocampus					single-cell (mixed)	
+GSM7395072	MD	Rattus norvegicus						brain	hippocampus					single-cell (mixed)	

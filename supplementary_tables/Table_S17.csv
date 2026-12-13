@@ -1,0 +1,36 @@
+accession,source,species,public_data,reason
+CRA001143,China GSA (CRA),Mus musculus,raw reads,"two sham samples carry duplicate titles (""sham 1 day_2"", ""sham 28 day_2"") but are distinct BioSamples (non-GEO screen, 16 Nov 2026)"
+CRA014412,China GSA (CRA),Rattus norvegicus,raw reads,"Dragon's blood+borneol arm (Treat_C) excluded; all groups pre-dosed 7 d (tMCAO group vehicle assumed by design, not explicit) (non-GEO screen, 16 Nov 2026)"
+CRA016057,China GSA (CRA),Mus musculus,raw reads,"CRA016057 has no time label itself (phase from paper chain); model arm probably same animals as PRJNA760242 Wu_Model (non-GEO screen, 16 Nov 2026)"
+OMIX001094,China OMIX,Mus musculus,processed counts (column key not documented),"column-name decoding (st=stroke, sh=sham, bpb=blood, spl=spleen, D=DNT) inferred from names + paper; spleen columns not used (non-GEO screen, 16 Nov 2026)"
+OMIX014345,China OMIX,,processed single-nucleus matrices,"sham shared with _p1; stereo-seq n=1 per time and snATAC not used; GB excludes sham (counted in _p1) (non-GEO screen, 16 Nov 2026)"
+PRJCA010295,China GSA (PRJCA),Rattus norvegicus,raw reads,"all rats SHR (spontaneously hypertensive) -> code as comorbidity; TMS(-) = MCAO without rTMS (non-GEO screen, 16 Nov 2026)"
+PRJNA1262095,NCBI/ENA BioProject,Mus musculus,raw reads,"PMID 40667795: ""sorted parenchymal EGFP+&CD31+ cells (contralateral and ipsilateral) ... from adult Cdh5CreERT2:Ai47 mice""; reporter line counts as WT; tamoxifen-labelled; scRNA parts n=1/arm not used (non-GEO screen, 16 Nov 2026)"
+CRA016385,China GSA (CRA),Mus musculus,raw reads,meets every criterion; model label (PT vs tMCAO) and harvest time only affect covariates (phase = unknown) (resolved 6 Dec 2026 from public metadata)
+E-MTAB-3148,ArrayExpress,,raw array files,"meets every criterion: untreated wild-type stroke arm and untreated sham arm, 4 rats each, raw data public (resolved 6 Dec 2026 from public metadata)"
+E-MEXP-2547,ArrayExpress,,raw array files,"ELIGIBLE (not analysed): mouse filament MCAO 30 min vs sham, 2 and 10 days, wild type and IL-6 knockout; ArrayExpress only, same handling as the 18 eligible non-GEO datasets"
+PRJNA1105125,NCBI/ENA BioProject,,raw reads,"sham shared with _p1 (different stratum) (non-GEO screen, 16 Nov 2026)"
+PRJNA1119923,NCBI/ENA BioProject,,raw reads,"vehicle = saline; peptide arms excluded (non-GEO screen, 16 Nov 2026)"
+PRJNA1128447,NCBI/ENA BioProject,,raw reads,"linked paper is circRNA analysis of same RNA-seq; mRNA quantifiable (library type not checked: total vs polyA) (non-GEO screen, 16 Nov 2026)"
+PRJNA916856,NCBI/ENA BioProject,,raw reads,"same lab/region as PRJNA1119923 but different animals and time (non-GEO screen, 16 Nov 2026)"
+PRJNA472446,NCBI/ENA BioProject,,raw reads,"Semax arms of same series are PRJNA491404 (excluded) (non-GEO screen, 16 Nov 2026)"
+PRJNA803984,NCBI/ENA BioProject,,raw reads,"3 sham-left and 3 contralateral samples not used (lower priority / side mismatch) (non-GEO screen, 16 Nov 2026)"
+PRJNA809756,NCBI/ENA BioProject,,raw reads,"sham shared with _p1 (different stratum) (non-GEO screen, 16 Nov 2026)"
+PRJNA525413,NCBI/ENA BioProject,Mus musculus,raw reads,"naive shared across strata (non-GEO screen, 16 Nov 2026)"
+PRJNA1018204,NCBI/ENA BioProject,Mus musculus,raw reads,"PBS-stroke (vehicle, 5) is a separate VB12 experiment without its own sham; not added. Steady-state PBS/VB12 arms are no-stroke (non-GEO screen, 16 Nov 2026)"
+PRJNA1144233,NCBI/ENA BioProject,Mus musculus,raw reads,"meets every criterion using only runs whose label agrees in every metadata layer: MCAo SRR30146520, SRR30146518 vs sham SRR30146528, SRR30146527, SRR30146525, SRR30146522. Do not use GEX2_HDACi* or any GEX3 run. Caveat: paper says n=3 mice per group, so distinct-mouse status of the 4 sham areas rests on the BioSample 'biological replicate' text (resolved 6 Dec 2026 from public metadata)"
+CRA017573,China GSA (CRA),Mus musculus,raw reads,"MCAO-V vs MCAO-EFV, CYP46a1-KI, Control, saline/cholesterol-injection arms not used (drug/KI/no-stroke or undefined control) (non-GEO screen, 16 Nov 2026)"
+CRA017588,China GSA (CRA),Mus musculus,raw reads,"Fig 4a ""n = 2 biological replicates per group"" but methods ""two mice were pooled per group"" - check pooling; processed matrices also in OMIX011437 (non-GEO screen, 16 Nov 2026)"
+PRJCA009100,China GSA (PRJCA),Mus musculus,raw reads,"meets every criterion (PT and pdMCAO are both focal ischaemia; harvest time is a covariate, phase = unknown). NOTE for merge: Table S11 row CRA006677 is wrongly excluded as 'not an ischaemic stroke transcriptome with controls' - it is the spatial layer of this study and should read 'copy of another record (PRJCA009100)' (resolved 6 Dec 2026 from public metadata)"
+PRJNA612400,NCBI/ENA BioProject,Mus musculus,raw reads,raw reads only
+PRJNA800260,NCBI/ENA BioProject,Rattus norvegicus,raw reads,meets every criterion (resolved 6 Dec 2026 from public metadata)
+E-MTAB-1,ArrayExpress,,raw array files,"meets every criterion (reference-design two-colour arrays: analyse log-ratios vs reference, one value per animal after averaging dye swaps) (resolved 6 Dec 2026 from public metadata)"
+E-TABM-655,ArrayExpress,,raw array files,meets every criterion; hemisphere side per array not labelled ('forebrains were halved') (resolved 6 Dec 2026 from public metadata)
+E-MEXP-2222,ArrayExpress,,raw array files,meets every criterion (resolved 6 Dec 2026 from public metadata)
+E-MTAB-12143,ArrayExpress,Rattus norvegicus,processed table (comparator type not stated),"meets every criterion; MCAO is inferred from the group's other YYTN papers (record only says ischaemic stroke I/R in rats); 'normal' = sham or naive, not stated (resolved 6 Dec 2026 from public metadata)"
+E-MTAB-6709,ArrayExpress,,raw reads,raw reads only (control AAV counted as vehicle)
+E-MTAB-8339,ArrayExpress,Rattus norvegicus,raw reads,raw reads only
+PRJNA1330736,NCBI/ENA BioProject,Homo sapiens,raw reads,human blood cells (5 v 5); raw reads only
+GSE247068,GEO,Mus musculus,raw reads,MeRIP input libraries; only peak files and raw reads are public
+GSE300516,GEO,Mus musculus,raw reads,MeRIP input libraries; raw reads only
+GSE78200,GEO,Rattus norvegicus,processed table,the record and the paper do not say which hemisphere is ischaemic

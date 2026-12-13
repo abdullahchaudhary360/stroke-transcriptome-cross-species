@@ -1,0 +1,10 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM9333682	Thalamus, sham1, Day7	Mus musculus	sham	Thalamus, sham1, Day7	168	subacute	subacute	brain	thalamus						
+GSM9333683	Thalamus, sham2, Day7	Mus musculus	sham	Thalamus, sham2, Day7	168	subacute	subacute	brain	thalamus						
+GSM9333684	Thalamus, sham3, Day7	Mus musculus	sham	Thalamus, sham3, Day7	168	subacute	subacute	brain	thalamus						
+GSM9333685	Thalamus, stroke1, Day7	Mus musculus	stroke	Thalamus, stroke1, Day7	168	subacute	subacute	brain	thalamus						
+GSM9333686	Thalamus, stroke2, Day7	Mus musculus	stroke	Thalamus, stroke2, Day7	168	subacute	subacute	brain	thalamus						
+GSM9333687	Thalamus, stroke3, Day7	Mus musculus	stroke	Thalamus, stroke3, Day7	168	subacute	subacute	brain	thalamus						
+GSM9333688	Thalamus, mmpp1, Day7	Mus musculus	stroke	Thalamus, mmpp1, Day7	168	subacute	subacute	brain	thalamus						stroke inferred: time-after label in a series with sham controls
+GSM9333689	Thalamus, mmpp2, Day7	Mus musculus	stroke	Thalamus, mmpp2, Day7	168	subacute	subacute	brain	thalamus						stroke inferred: time-after label in a series with sham controls
+GSM9333690	Thalamus, mmpp3, Day7	Mus musculus	stroke	Thalamus, mmpp3, Day7	168	subacute	subacute	brain	thalamus						stroke inferred: time-after label in a series with sham controls

@@ -1,0 +1,7 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM4982793	MCAO/R-1	Rattus norvegicus	stroke	24 h	24	acute	acute	brain							
+GSM4982794	MCAO/R-2	Rattus norvegicus	stroke	24 h	24	acute	acute	brain							
+GSM4982795	MCAO/R-3	Rattus norvegicus	stroke	24 h	24	acute	acute	brain							
+GSM4982796	Sham-1	Rattus norvegicus	sham	24 h	24	acute	acute	brain							
+GSM4982797	Sham-2	Rattus norvegicus	sham	24 h	24	acute	acute	brain							
+GSM4982798	Sham-3	Rattus norvegicus	sham	24 h	24	acute	acute	brain							

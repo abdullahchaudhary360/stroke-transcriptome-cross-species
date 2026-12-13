@@ -1,0 +1,3 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM6435315	Astrocytes, MCAO + non-exercise	Mus musculus	stroke	Cortices, non-exercise, 15 days after cerebral ischemia	360	chronic	chronic	brain	cortex	male	7 weeks	none		sorted astrocytes	
+GSM6435316	Astrocytes, MCAO + exercise	Mus musculus	stroke	Cortices, exercise, 15 days after cerebral ischemia	360	chronic	chronic	brain	cortex	male	7 weeks	exercise		sorted astrocytes	

@@ -1,0 +1,7 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM8808030	BMDMs treated with Mafb-lentivirus, rep1	Mus musculus						bone marrow				Mafb-lentivirus		bone marrow-derived macrophages	
+GSM8808031	BMDMs treated with Mafb-lentivirus, rep2	Mus musculus						bone marrow				Mafb-lentivirus		bone marrow-derived macrophages	
+GSM8808032	BMDMs treated with Mafb-lentivirus, rep3	Mus musculus						bone marrow				Mafb-lentivirus		bone marrow-derived macrophages	
+GSM8808033	BMDMs treated with Control-lentivirus, rep1	Mus musculus						bone marrow				vehicle		bone marrow-derived macrophages	
+GSM8808034	BMDMs treated with Control-lentivirus, rep2	Mus musculus						bone marrow				vehicle		bone marrow-derived macrophages	
+GSM8808035	BMDMs treated with Control-lentivirus, rep3	Mus musculus						bone marrow				vehicle		bone marrow-derived macrophages	

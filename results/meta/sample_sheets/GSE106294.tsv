@@ -1,0 +1,13 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM2835500	4-P4	Mus musculus	other					brain	cortex						postnatal day-4 developmental reference, not a control
+GSM2835501	5-P4	Mus musculus	other					brain	cortex						postnatal day-4 developmental reference, not a control
+GSM2835502	6-P4	Mus musculus	other					brain	cortex						postnatal day-4 developmental reference, not a control
+GSM2835503	WT-1	Mus musculus	naive_control					brain	cortex						
+GSM2835504	WT-2	Mus musculus	naive_control					brain	cortex						
+GSM2835505	WT-3	Mus musculus	naive_control					brain	cortex						
+GSM2835506	4-PT	Mus musculus	stroke					brain	cortex						
+GSM2835507	5-PT	Mus musculus	stroke					brain	cortex						
+GSM2835508	6-PT	Mus musculus	stroke					brain	cortex						
+GSM2835509	PT-GDF10-1	Mus musculus	stroke					brain	cortex			GDF10			title/source hints at an intervention: check
+GSM2835510	PT-GDF10-2	Mus musculus	stroke					brain	cortex			GDF10			title/source hints at an intervention: check
+GSM2835511	PT-GDF10-3	Mus musculus	stroke					brain	cortex			GDF10			title/source hints at an intervention: check

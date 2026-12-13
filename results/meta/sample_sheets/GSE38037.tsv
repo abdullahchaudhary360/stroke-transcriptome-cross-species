@@ -1,0 +1,9 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM932847	Control sham-operated cortex Replicate 1	Rattus norvegicus	sham					brain	cortex			none			
+GSM932848	Control sham-operated cortex Replicate 2	Rattus norvegicus	sham					brain	cortex			none			
+GSM932849	Control sham-operated cortex Replicate 3	Rattus norvegicus	sham					brain	cortex			none			
+GSM932850	Control sham-operated cortex Replicate 4	Rattus norvegicus	sham					brain	cortex			none			
+GSM932851	Expt. tMCAO cortex Replicate 1	Rattus norvegicus	stroke					brain	cortex			none			title says tMCAO but characteristics say sham (GEO metadata error)
+GSM932852	Expt. tMCAO cortex Replicate 2	Rattus norvegicus	stroke					brain	cortex			none			title says tMCAO but characteristics say sham (GEO metadata error)
+GSM932853	Expt. tMCAO cortex Replicate 3	Rattus norvegicus	stroke					brain	cortex			none			title says tMCAO but characteristics say sham (GEO metadata error)
+GSM932854	Expt. tMCAO cortex Replicate 4	Rattus norvegicus	stroke					brain	cortex			none			title says tMCAO but characteristics say sham (GEO metadata error)

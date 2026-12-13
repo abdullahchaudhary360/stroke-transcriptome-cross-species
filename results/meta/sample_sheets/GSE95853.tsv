@@ -1,0 +1,13 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM2527053	Naïve stem cells_1 (N1)	Mus musculus	naive_control									none		Naive stem cells	
+GSM2527054	Naïve stem cells_2 (N2)	Mus musculus	naive_control									none		Naive stem cells	
+GSM2527055	Naïve stem cells_3 (N3)	Mus musculus	naive_control									none		Naive stem cells	
+GSM2527056	Treated stem cells_4 (T4)	Mus musculus		Injected to a mouse i.v. and isolated from the brain 24 hours post injection	24	acute	acute	brain				Injected to a mouse i.v. and isolated from the brain 24 hours post injection		Treated stem cells	
+GSM2527057	Treated stem cells_5 (T5)	Mus musculus		Injected to a mouse i.v. and isolated from the brain 24 hours post injection	24	acute	acute	brain				Injected to a mouse i.v. and isolated from the brain 24 hours post injection		Treated stem cells	
+GSM2527058	Treated stem cells_6 (T6)	Mus musculus		Injected to a mouse i.v. and isolated from the brain 24 hours post injection	24	acute	acute	brain				Injected to a mouse i.v. and isolated from the brain 24 hours post injection		Treated stem cells	
+GSM2527059	Naïve stem cells_7 (N7)	Mus musculus	naive_control									none		Naive stem cells	
+GSM2527060	Naïve stem cells_8 (N8)	Mus musculus	naive_control									none		Naive stem cells	
+GSM2527061	Naïve stem cells_9 (N9)	Mus musculus	naive_control									none		Naive stem cells	
+GSM2527062	Treated stem cells_10 (T10)	Mus musculus		Injected to a mouse i.v. and isolated from the brain 24 hours post injection	24	acute	acute	brain				Injected to a mouse i.v. and isolated from the brain 24 hours post injection		Treated stem cells	
+GSM2527063	Treated stem cells_11 (T11)	Mus musculus		Injected to a mouse i.v. and isolated from the brain 24 hours post injection	24	acute	acute	brain				Injected to a mouse i.v. and isolated from the brain 24 hours post injection		Treated stem cells	
+GSM2527064	Treated stem cells_12 (T12)	Mus musculus		Injected to a mouse i.v. and isolated from the brain 24 hours post injection	24	acute	acute	brain				Injected to a mouse i.v. and isolated from the brain 24 hours post injection		Treated stem cells	

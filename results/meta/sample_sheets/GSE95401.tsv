@@ -1,0 +1,69 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM2509852	Brain Vascular 1	Mus musculus	naive_control	Healthy				brain						Endothelial (healthy cohort)	
+GSM2509853	Brain Vascular 2	Mus musculus	naive_control	Healthy				brain						Endothelial (healthy cohort)	
+GSM2509856	Heart Endo 1	Mus musculus	naive_control	Healthy				other organ						Endothelial	
+GSM2509857	Heart Endo 2	Mus musculus	naive_control	Healthy				other organ						Endothelial	
+GSM2509858	Kidney Endo 1	Mus musculus	naive_control	Healthy				other organ						Endothelial	
+GSM2509859	Kidney Endo 2	Mus musculus	naive_control	Healthy				other organ						Endothelial	
+GSM2509860	Lung Endo 1	Mus musculus	naive_control	Healthy				other organ							
+GSM2509861	Lung Endo 2	Mus musculus	naive_control	Healthy				other organ							
+GSM2509862	Liver Endo 1	Mus musculus	naive_control	Healthy				other organ						Endothelial	
+GSM2509863	Liver Endo 2	Mus musculus	naive_control	Healthy				other organ						Endothelial	
+GSM2509864	Whole Brain 1	Mus musculus	naive_control	Healthy				brain							
+GSM2509865	Whole Brain 2	Mus musculus	naive_control	Healthy				brain							
+GSM2509866	Whole Brain 3	Mus musculus	naive_control	Healthy				brain							
+GSM2509867	Whole Brain 4	Mus musculus	naive_control	Healthy				brain							
+GSM2509868	Epilepsy Control 1	Mus musculus	other	Control				brain						Endothelial	
+GSM2509869	Epilepsy Control 2	Mus musculus	other	Control				brain						Endothelial	
+GSM2509870	Epilepsy Control 3	Mus musculus	other	Control				brain						Endothelial	
+GSM2509871	Epilepsy Acute 1	Mus musculus	other	Acute		acute	acute	brain						Endothelial	
+GSM2509872	Epilepsy Acute 2	Mus musculus	other	Acute		acute	acute	brain						Endothelial	
+GSM2509873	Epilepsy Acute 3	Mus musculus	other	Acute		acute	acute	brain						Endothelial	
+GSM2509874	Epilepsy Subacute 1	Mus musculus	other	Subacute		subacute	subacute	brain						Endothelial	
+GSM2509875	Epilepsy Subacute 2	Mus musculus	other	Subacute		subacute	subacute	brain						Endothelial	
+GSM2509876	Epilepsy Subacute 3	Mus musculus	other	Subacute		subacute	subacute	brain						Endothelial	
+GSM2509877	Epilepsy Chronic 1	Mus musculus	other	Chronic		chronic	chronic	brain						Endothelial	
+GSM2509878	Epilepsy Chronic 2	Mus musculus	other	Chronic		chronic	chronic	brain						Endothelial	
+GSM2509879	Epilepsy Chronic 3	Mus musculus	other	Chronic		chronic	chronic	brain						Endothelial	
+GSM2509880	EAE Control 1	Mus musculus	other	Control					spinal cord					Endothelial	
+GSM2509881	EAE Control 2	Mus musculus	other	Control					spinal cord					Endothelial	
+GSM2509882	EAE Control 3	Mus musculus	other	Control					spinal cord					Endothelial	
+GSM2509883	EAE Acute 1	Mus musculus	other	Acute		acute	acute		spinal cord					Endothelial	
+GSM2509884	EAE Acute 2	Mus musculus	other	Acute		acute	acute		spinal cord					Endothelial	
+GSM2509885	EAE Acute 3	Mus musculus	other	Acute		acute	acute		spinal cord					Endothelial	
+GSM2509886	EAE Subacute 1	Mus musculus	other	Subacute		subacute	subacute		spinal cord					Endothelial	
+GSM2509887	EAE Subacute 2	Mus musculus	other	Subacute		subacute	subacute		spinal cord					Endothelial	
+GSM2509888	EAE Subacute 3	Mus musculus	other	Subacute		subacute	subacute		spinal cord					Endothelial	
+GSM2509889	EAE Chronic 1	Mus musculus	other	Chronic		chronic	chronic		spinal cord					Endothelial	
+GSM2509890	EAE Chronic 2	Mus musculus	other	Chronic		chronic	chronic		spinal cord					Endothelial	
+GSM2509891	EAE Chronic 3	Mus musculus	other	Chronic		chronic	chronic		spinal cord					Endothelial	
+GSM2509892	Stroke Control 1	Mus musculus	naive_control	Control				brain						Endothelial	MCAO cohort's own control
+GSM2509893	Stroke Control 2	Mus musculus	naive_control	Control				brain						Endothelial	MCAO cohort's own control
+GSM2509894	Stroke Control 3	Mus musculus	naive_control	Control				brain						Endothelial	MCAO cohort's own control
+GSM2509895	Stroke Acute 1	Mus musculus	stroke	Acute		acute	acute	brain						Endothelial	
+GSM2509896	Stroke Acute 2	Mus musculus	stroke	Acute		acute	acute	brain						Endothelial	
+GSM2509897	Stroke Acute 3	Mus musculus	stroke	Acute		acute	acute	brain						Endothelial	
+GSM2509898	Stroke Subacute 1	Mus musculus	stroke	Subacute		subacute	subacute	brain						Endothelial	
+GSM2509899	Stroke Subacute 2	Mus musculus	stroke	Subacute		subacute	subacute	brain						Endothelial	
+GSM2509900	Stroke Subacute 3	Mus musculus	stroke	Subacute		subacute	subacute	brain						Endothelial	
+GSM2509901	Stroke Chronic 1	Mus musculus	stroke	Chronic		chronic	chronic	brain						Endothelial	
+GSM2509902	Stroke Chronic 2	Mus musculus	stroke	Chronic		chronic	chronic	brain						Endothelial	
+GSM2509903	Stroke Chronic 3	Mus musculus	stroke	Chronic		chronic	chronic	brain						Endothelial	
+GSM2509904	TBI acute Control 1	Mus musculus	other	Control (acute)		acute	acute	brain						Endothelial	
+GSM2509905	TBI acute Control 2	Mus musculus	other	Control (acute)		acute	acute	brain						Endothelial	
+GSM2509906	TBI acute Control 3	Mus musculus	other	Control (acute)		acute	acute	brain						Endothelial	
+GSM2509907	TBI acute 1	Mus musculus	other	Acute		acute	acute	brain						Endothelial	
+GSM2509908	TBI acute 2	Mus musculus	other	Acute		acute	acute	brain						Endothelial	
+GSM2509909	TBI acute 3	Mus musculus	other	Acute		acute	acute	brain						Endothelial	
+GSM2509910	TBI Subacute Control 1	Mus musculus	other	Control (subacute)		subacute	subacute	brain						Endothelial	
+GSM2509911	TBI Subacute Control 2	Mus musculus	other	Control (subacute)		subacute	subacute	brain						Endothelial	
+GSM2509912	TBI subacute 1	Mus musculus	other	Subacute		subacute	subacute	brain						Endothelial	
+GSM2509913	TBI subacute 2	Mus musculus	other	Subacute		subacute	subacute	brain						Endothelial	
+GSM2509914	TBI subacute 3	Mus musculus	other	Subacute		subacute	subacute	brain						Endothelial	
+GSM2509915	TBI chronic control 1	Mus musculus	other	Control (chronic)		chronic	chronic	brain						Endothelial	
+GSM2509916	TBI chronic control 2	Mus musculus	other	Control (chronic)		chronic	chronic	brain						Endothelial	
+GSM2509917	TBI Chronic 1	Mus musculus	other	Chronic		chronic	chronic	brain						Endothelial	
+GSM2509918	TBI Chronic 2	Mus musculus	other	Chronic		chronic	chronic	brain						Endothelial	
+GSM2509919	TBI Chronic 3	Mus musculus	other	Chronic		chronic	chronic	brain						Endothelial	
+GSM4282578	brain endo 1	Mus musculus	other					brain		male	adult		Rosa-tdTomato; VE-Cadherin-CreERT2	endothelial cells	reporter-line baseline outside the MCAO cohort
+GSM4282579	brain endo 2	Mus musculus	other					brain		male	adult		Rosa-tdTomato; VE-Cadherin-CreERT2	endothelial cells	reporter-line baseline outside the MCAO cohort

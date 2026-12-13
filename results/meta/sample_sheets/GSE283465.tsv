@@ -1,0 +1,25 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM8662915	Synaptosome, 4c, rep1	Rattus norvegicus	other	4 h (series design)	4	acute	acute	brain	core						synaptosome (subcellular fraction), not primary
+GSM8662916	Synaptosome, 4c, rep2	Rattus norvegicus	other	4 h (series design)	4	acute	acute	brain	core						synaptosome (subcellular fraction), not primary
+GSM8662917	Synaptosome, 4c, rep3	Rattus norvegicus	other	4 h (series design)	4	acute	acute	brain	core						synaptosome (subcellular fraction), not primary
+GSM8662918	Synaptosome, 4p, rep1	Rattus norvegicus	other	4 h (series design)	4	acute	acute	brain	peri-infarct						synaptosome (subcellular fraction), not primary
+GSM8662919	Synaptosome, 4p, rep2	Rattus norvegicus	other	4 h (series design)	4	acute	acute	brain	peri-infarct						synaptosome (subcellular fraction), not primary
+GSM8662920	Synaptosome, 4p, rep3	Rattus norvegicus	other	4 h (series design)	4	acute	acute	brain	peri-infarct						synaptosome (subcellular fraction), not primary
+GSM8662921	Synaptosome, CA, rep1	Rattus norvegicus	other	4 h (series design)	4	acute	acute	brain							synaptosome (subcellular fraction), not primary
+GSM8662922	Synaptosome, CA, rep2	Rattus norvegicus	other	4 h (series design)	4	acute	acute	brain							synaptosome (subcellular fraction), not primary
+GSM8662923	Synaptosome, CA, rep3	Rattus norvegicus	other	4 h (series design)	4	acute	acute	brain							synaptosome (subcellular fraction), not primary
+GSM8662924	Synaptosome, 4z, rep1	Rattus norvegicus	other	4 h (series design)	4	acute	acute	brain	contralateral						synaptosome (subcellular fraction), not primary
+GSM8662925	Synaptosome, 4z, rep2	Rattus norvegicus	other	4 h (series design)	4	acute	acute	brain	contralateral						synaptosome (subcellular fraction), not primary
+GSM8662926	Synaptosome, 4z, rep3	Rattus norvegicus	other	4 h (series design)	4	acute	acute	brain	contralateral						synaptosome (subcellular fraction), not primary
+GSM8662927	Brain tissue, 4c, rep1	Rattus norvegicus	stroke	4 h (series design)	4	acute	acute	brain	core						
+GSM8662928	Brain tissue, 4c, rep2	Rattus norvegicus	stroke	4 h (series design)	4	acute	acute	brain	core						
+GSM8662929	Brain tissue, 4c, rep3	Rattus norvegicus	stroke	4 h (series design)	4	acute	acute	brain	core						
+GSM8662930	Brain tissue, 4p, rep1	Rattus norvegicus	stroke	4 h (series design)	4	acute	acute	brain	peri-infarct						
+GSM8662931	Brain tissue, 4p, rep2	Rattus norvegicus	stroke	4 h (series design)	4	acute	acute	brain	peri-infarct						
+GSM8662932	Brain tissue, 4p, rep3	Rattus norvegicus	stroke	4 h (series design)	4	acute	acute	brain	peri-infarct						
+GSM8662933	Brain tissue, CA, rep1	Rattus norvegicus	sham	4 h (series design)	4	acute	acute	brain							
+GSM8662934	Brain tissue, CA, rep2	Rattus norvegicus	sham	4 h (series design)	4	acute	acute	brain							
+GSM8662935	Brain tissue, CA, rep3	Rattus norvegicus	sham	4 h (series design)	4	acute	acute	brain							
+GSM8662936	Brain tissue, 4z, rep1	Rattus norvegicus	stroke	4 h (series design)	4	acute	acute	brain	contralateral						
+GSM8662937	Brain tissue, 4z, rep2	Rattus norvegicus	stroke	4 h (series design)	4	acute	acute	brain	contralateral						
+GSM8662938	Brain tissue, 4z, rep3	Rattus norvegicus	stroke	4 h (series design)	4	acute	acute	brain	contralateral						

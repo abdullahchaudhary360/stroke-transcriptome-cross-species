@@ -1,0 +1,12 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM3518971	CE-1: Cardioembolic_pool1	Homo sapiens	stroke					blood							
+GSM3518972	CE-2: Cardioembolic_pool2	Homo sapiens	stroke					blood							
+GSM3518973	CE-3: Cardioembolic_pool3	Homo sapiens	stroke					blood							
+GSM3518974	CE-4: Cardioembolic_pool4	Homo sapiens	stroke					blood							
+GSM3518975	CE-5: Cardioembolic_pool5	Homo sapiens	stroke					blood							
+GSM3518976	CE-6: Cardioembolic_pool6	Homo sapiens	stroke					blood							
+GSM3518977	CE-7: Cardioembolic_pool7	Homo sapiens	stroke					blood							
+GSM3518978	AT-1: Atheroesclerotic_pool1	Homo sapiens	stroke					blood							
+GSM3518979	AT-2: Atheroesclerotic_pool2	Homo sapiens	stroke					blood							
+GSM3518980	AT-3: Atheroesclerotic_pool3	Homo sapiens	stroke					blood							
+GSM3518981	AT-4: Atheroesclerotic_pool4	Homo sapiens	stroke					blood							

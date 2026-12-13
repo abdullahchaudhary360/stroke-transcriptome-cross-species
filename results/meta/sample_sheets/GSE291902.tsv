@@ -1,0 +1,9 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM8844181	Cortex, Single cell, Injured, Saline - biol rep 1	Mus musculus	stroke					brain	cortex	female		vehicle		Unenriched	
+GSM8844182	Cortex, Single cell, Injured, Ancrod - biol rep 1	Mus musculus	stroke					brain	cortex	female		Ancrod		Unenriched	
+GSM8844183	Cortex, Single cell, Injured, Ancrod - biol rep 2	Mus musculus	stroke					brain	cortex	female		Ancrod		Unenriched	
+GSM8844184	Cortex, Single cell, Injured, Ancrod - biol rep 3	Mus musculus	stroke					brain	cortex	female		Ancrod		Unenriched	
+GSM8844185	Cortex, Single cell, Injured, Saline - biol rep 2	Mus musculus	stroke					brain	cortex	female		vehicle		Unenriched	
+GSM8844186	Cortex, Single cell, Injured, Saline - biol rep 3	Mus musculus	stroke					brain	cortex	female		vehicle		Unenriched	
+GSM8844187	Cortex, Single cell, Injured, Ancrod - biol rep 4	Mus musculus	stroke					brain	cortex	female		Ancrod		Unenriched	
+GSM8844188	Cortex, Single cell, Injured, Saline - biol rep 4	Mus musculus	stroke					brain	cortex	female		vehicle		Unenriched	

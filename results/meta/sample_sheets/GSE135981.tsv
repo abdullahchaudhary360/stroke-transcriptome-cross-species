@@ -1,0 +1,8 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM4038901	no stroke healthy mouse, rep 1	Mus musculus	naive_control									vehicle			
+GSM4038902	no stroke healthy mouse, rep 2	Mus musculus	naive_control									vehicle			
+GSM4038903	no stroke healthy mouse, rep 3	Mus musculus	naive_control									vehicle			
+GSM4038904	control virus-infected stroke, rep 1	Mus musculus	stroke									vehicle			
+GSM4038905	control virus-infected stroke, rep 2	Mus musculus	stroke									vehicle			
+GSM4038906	ND1 virus-infected stroke, rep 1	Mus musculus	stroke									NeuroD1-GFP			
+GSM4038907	ND1 virus-infected stroke, rep 2	Mus musculus	stroke									NeuroD1-GFP			

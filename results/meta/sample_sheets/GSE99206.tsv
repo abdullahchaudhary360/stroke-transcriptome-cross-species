@@ -1,0 +1,7 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM2635756	MCAO1_CD163	Rattus norvegicus	stroke					brain			adult	none		CD163	
+GSM2635757	MCAO2_CD163	Rattus norvegicus	stroke					brain			adult	none		CD163	
+GSM2635758	MCAO3_CD163	Rattus norvegicus	stroke					brain			adult	none		CD163	
+GSM2635759	SH1_CD163	Rattus norvegicus	sham					brain			adult	none		CD163	
+GSM2635760	SH2_CD163	Rattus norvegicus	sham					brain			adult	none		CD163	
+GSM2635761	SH3_CD163	Rattus norvegicus	sham					brain			adult	none		CD163	

@@ -1,0 +1,7 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM2781800	Ctrl_Sample_3046	Mus musculus	naive_control					brain	hemisphere					astrocyte (RiboTag)	
+GSM2781801	Ctrl_Sample_3047	Mus musculus	naive_control					brain	hemisphere					astrocyte (RiboTag)	
+GSM2781802	Ctrl_Sample_3048	Mus musculus	naive_control					brain	hemisphere					astrocyte (RiboTag)	
+GSM2781803	stroke_Sample_3049	Mus musculus	stroke					brain	ipsilateral hemisphere					astrocyte (RiboTag)	
+GSM2781804	stroke_Sample_3050	Mus musculus	stroke					brain	ipsilateral hemisphere					astrocyte (RiboTag)	
+GSM2781805	stroke_Sample_3051	Mus musculus	stroke					brain	ipsilateral hemisphere					astrocyte (RiboTag)	

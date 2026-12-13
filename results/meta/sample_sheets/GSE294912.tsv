@@ -1,0 +1,33 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM8929187	A2_ipsi_CAM	Mus musculus	stroke					brain	ipsilateral choroid plexus			vehicle		CAMs	
+GSM8929188	A2_contra_CAM	Mus musculus	stroke					brain	contralateral choroid plexus			vehicle		CAMs	contralateral tissue of stroke animal (inferred)
+GSM8929189	A3_ipsi_CAM	Mus musculus	stroke					brain	ipsilateral choroid plexus			vehicle		CAMs	
+GSM8929190	A3_contra_CAM	Mus musculus	stroke					brain	contralateral choroid plexus			vehicle		CAMs	contralateral tissue of stroke animal (inferred)
+GSM8929191	A4_ipsi_CAM	Mus musculus	stroke					brain	ipsilateral choroid plexus			vehicle		CAMs	
+GSM8929192	A4_contra_CAM	Mus musculus	stroke					brain	contralateral choroid plexus			vehicle		CAMs	contralateral tissue of stroke animal (inferred)
+GSM8929193	B1_ipsi_CAM	Mus musculus	stroke					brain	ipsilateral choroid plexus			vehicle		CAMs	
+GSM8929194	B1_contra_CAM	Mus musculus	stroke					brain	contralateral choroid plexus			vehicle		CAMs	contralateral tissue of stroke animal (inferred)
+GSM8929195	C2_ipsi_CAM	Mus musculus	stroke					brain	ipsilateral choroid plexus			BLZ945		CAMs	
+GSM8929196	C2_contra_CAM	Mus musculus	stroke					brain	contralateral choroid plexus			BLZ945		CAMs	contralateral tissue of stroke animal (inferred)
+GSM8929197	C3_ipsi_CAM	Mus musculus	stroke					brain	ipsilateral choroid plexus			BLZ945		CAMs	
+GSM8929198	C3_contra_CAM	Mus musculus	stroke					brain	contralateral choroid plexus			BLZ945		CAMs	contralateral tissue of stroke animal (inferred)
+GSM8929199	C4_ipsi_CAM	Mus musculus	stroke					brain	ipsilateral choroid plexus			BLZ945		CAMs	
+GSM8929200	C4_contra_CAM	Mus musculus	stroke					brain	contralateral choroid plexus			BLZ945		CAMs	contralateral tissue of stroke animal (inferred)
+GSM8929201	D1_ipsi_CAM	Mus musculus	stroke	D1_ipsi_CAM	24	acute	acute	brain	ipsilateral choroid plexus			BLZ945		CAMs	
+GSM8929202	D1_contra_CAM	Mus musculus	stroke	D1_contra_CAM	24	acute	acute	brain	contralateral choroid plexus			BLZ945		CAMs	contralateral tissue of stroke animal (inferred)
+GSM8929203	A2_ipsi_tissue	Mus musculus	stroke					brain	ipsilateral			vehicle			
+GSM8929204	A2_contra_tissue	Mus musculus	stroke					brain	contralateral			vehicle			contralateral tissue of stroke animal (inferred)
+GSM8929205	A3_ipsi_tissue	Mus musculus	stroke					brain	ipsilateral			vehicle			
+GSM8929206	A3_contra_tissue	Mus musculus	stroke					brain	contralateral			vehicle			contralateral tissue of stroke animal (inferred)
+GSM8929207	A4_ipsi_tissue	Mus musculus	stroke					brain	ipsilateral			vehicle			
+GSM8929208	A4_contra_tissue	Mus musculus	stroke					brain	contralateral			vehicle			contralateral tissue of stroke animal (inferred)
+GSM8929209	B1_ipsi_tissue	Mus musculus	stroke					brain	ipsilateral			vehicle			
+GSM8929210	B1_contra_tissue	Mus musculus	stroke					brain	contralateral			vehicle			contralateral tissue of stroke animal (inferred)
+GSM8929211	C2_ipsi_tissue	Mus musculus	stroke					brain	ipsilateral			BLZ945			
+GSM8929212	C2_contra_tissue	Mus musculus	stroke					brain	contralateral			BLZ945			contralateral tissue of stroke animal (inferred)
+GSM8929213	C3_ipsi_tissue	Mus musculus	stroke					brain	ipsilateral			BLZ945			
+GSM8929214	C3_contra_tissue	Mus musculus	stroke					brain	contralateral			BLZ945			contralateral tissue of stroke animal (inferred)
+GSM8929215	C4_ipsi_tissue	Mus musculus	stroke					brain	ipsilateral			BLZ945			
+GSM8929216	C4_contra_tissue	Mus musculus	stroke					brain	contralateral			BLZ945			contralateral tissue of stroke animal (inferred)
+GSM8929217	D1_ipsi_tissue	Mus musculus	stroke	D1_ipsi_tissue	24	acute	acute	brain	ipsilateral			BLZ945			
+GSM8929218	D1_contra_tissue	Mus musculus	stroke	D1_contra_tissue	24	acute	acute	brain	contralateral			BLZ945			contralateral tissue of stroke animal (inferred)

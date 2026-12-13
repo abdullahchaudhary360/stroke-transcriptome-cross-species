@@ -1,0 +1,7 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM9507067	brain vasc WT 12 months rep 1	Mus musculus						brain		male	12 months			single-cell (mixed)	
+GSM9507068	brain vasc WT 12 months rep 2	Mus musculus						brain		male	12 months			single-cell (mixed)	
+GSM9507069	brain vasc WT 12 months rep 3	Mus musculus						brain		male	12 months			single-cell (mixed)	
+GSM9507070	brain vasc ArcSwe 12 months rep 1	Mus musculus						brain		male	12 months		AppArcSwe	single-cell (mixed)	
+GSM9507071	brain vasc ArcSwe 12 months rep 2	Mus musculus						brain		male	12 months		AppArcSwe	single-cell (mixed)	
+GSM9507072	brain vasc ArcSwe 12 months rep 3	Mus musculus						brain		male	12 months		AppArcSwe	single-cell (mixed)	

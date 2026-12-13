@@ -1,0 +1,31 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM2822935	WT neutrophil biological replicate 1	Mus musculus	stroke					brain	ipsilateral hemisphere	male	8-10 weeks			neutrophil	
+GSM2822936	WT neutrophil biological replicate 2	Mus musculus	stroke					brain	ipsilateral hemisphere	male	8-10 weeks			neutrophil	
+GSM2822937	WT neutrophil biological replicate 3	Mus musculus	stroke					brain	ipsilateral hemisphere	male	8-10 weeks			neutrophil	
+GSM2822938	WT neutrophil biological replicate 4	Mus musculus	stroke					brain	ipsilateral hemisphere	male	8-10 weeks			neutrophil	
+GSM2822939	TREM1 knockout neutrophil biological replicate 1	Mus musculus	stroke					brain	ipsilateral hemisphere	male	8-10 weeks		TREM1 Knockout	neutrophil	title/source hints at an intervention: check
+GSM2822940	TREM1 knockout neutrophil biological replicate 2	Mus musculus	stroke					brain	ipsilateral hemisphere	male	8-10 weeks		TREM1 Knockout	neutrophil	title/source hints at an intervention: check
+GSM2822941	TREM1 knockout neutrophil biological replicate 3	Mus musculus	stroke					brain	ipsilateral hemisphere	male	8-10 weeks		TREM1 Knockout	neutrophil	title/source hints at an intervention: check
+GSM2822942	TREM1 knockout neutrophil biological replicate 4	Mus musculus	stroke					brain	ipsilateral hemisphere	male	8-10 weeks		TREM1 Knockout	neutrophil	title/source hints at an intervention: check
+GSM2822943	TREM1 knockout neutrophil biological replicate 5	Mus musculus	stroke					brain	ipsilateral hemisphere	male	8-10 weeks		TREM1 Knockout	neutrophil	title/source hints at an intervention: check
+GSM2822944	WT Macrophage biological replicate 1	Mus musculus	stroke					brain	ipsilateral hemisphere	male	8-10 weeks			macrophage	
+GSM2822945	WT Macrophage biological replicate 2	Mus musculus	stroke					brain	ipsilateral hemisphere	male	8-10 weeks			macrophage	
+GSM2822946	WT Macrophage biological replicate 3	Mus musculus	stroke					brain	ipsilateral hemisphere	male	8-10 weeks			macrophage	
+GSM2822947	TREM1 knockout Macrophage biological replicate 1	Mus musculus	stroke					brain	ipsilateral hemisphere	male	8-10 weeks		TREM1 Knockout	macrophage	title/source hints at an intervention: check
+GSM2822948	TREM1 knockout Macrophage biological replicate 2	Mus musculus	stroke					brain	ipsilateral hemisphere	male	8-10 weeks		TREM1 Knockout	macrophage	title/source hints at an intervention: check
+GSM2822949	TREM1 knockout Macrophage biological replicate 3	Mus musculus	stroke					brain	ipsilateral hemisphere	male	8-10 weeks		TREM1 Knockout	macrophage	title/source hints at an intervention: check
+GSM2822950	TREM1 knockout Macrophage biological replicate 4	Mus musculus	stroke					brain	ipsilateral hemisphere	male	8-10 weeks		TREM1 Knockout	macrophage	title/source hints at an intervention: check
+GSM2822951	TREM1 knockout Macrophage biological replicate 5	Mus musculus	stroke					brain	ipsilateral hemisphere	male	8-10 weeks		TREM1 Knockout	macrophage	title/source hints at an intervention: check
+GSM2822952	TREM1 knockout Macrophage biological replicate 6	Mus musculus	stroke					brain	ipsilateral hemisphere	male	8-10 weeks		TREM1 Knockout	macrophage	title/source hints at an intervention: check
+GSM2822953	WT Microglia biological replicate 1	Mus musculus	stroke					brain	ipsilateral hemisphere	male	8-10 weeks			microglia	
+GSM2822954	WT Microglia biological replicate 2	Mus musculus	stroke					brain	ipsilateral hemisphere	male	8-10 weeks			microglia	
+GSM2822955	WT Microglia biological replicate 3	Mus musculus	stroke					brain	ipsilateral hemisphere	male	8-10 weeks			microglia	
+GSM2822956	WT Microglia biological replicate 4	Mus musculus	stroke					brain	ipsilateral hemisphere	male	8-10 weeks			microglia	
+GSM2822957	WT Microglia biological replicate 5	Mus musculus	stroke					brain	ipsilateral hemisphere	male	8-10 weeks			microglia	
+GSM2822958	WT Microglia biological replicate 6	Mus musculus	stroke					brain	ipsilateral hemisphere	male	8-10 weeks			microglia	
+GSM2822959	TREM1 knockout Microglia biological replicate 1	Mus musculus	stroke					brain	ipsilateral hemisphere	male	8-10 weeks		TREM1 Knockout	microglia	title/source hints at an intervention: check
+GSM2822960	TREM1 knockout Microglia biological replicate 2	Mus musculus	stroke					brain	ipsilateral hemisphere	male	8-10 weeks		TREM1 Knockout	microglia	title/source hints at an intervention: check
+GSM2822961	TREM1 knockout Microglia biological replicate 3	Mus musculus	stroke					brain	ipsilateral hemisphere	male	8-10 weeks		TREM1 Knockout	microglia	title/source hints at an intervention: check
+GSM2822962	TREM1 knockout Microglia biological replicate 4	Mus musculus	stroke					brain	ipsilateral hemisphere	male	8-10 weeks		TREM1 Knockout	microglia	title/source hints at an intervention: check
+GSM2822963	TREM1 knockout Microglia biological replicate 5	Mus musculus	stroke					brain	ipsilateral hemisphere	male	8-10 weeks		TREM1 Knockout	microglia	title/source hints at an intervention: check
+GSM2822964	TREM1 knockout Microglia biological replicate 6	Mus musculus	stroke					brain	ipsilateral hemisphere	male	8-10 weeks		TREM1 Knockout	microglia	title/source hints at an intervention: check

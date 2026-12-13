@@ -1,0 +1,11 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM1489412	Contralateral-6hrs-rep1	Mus musculus	stroke	Contralateral-6hrs-rep1	6	acute	acute	brain	contralateral cortex	male					contralateral tissue of stroke animal
+GSM1489413	Contralateral-6hrs-rep2	Mus musculus	stroke	Contralateral-6hrs-rep2	6	acute	acute	brain	contralateral cortex	male					contralateral tissue of stroke animal
+GSM1489414	Contralateral-6hrs-rep3	Mus musculus	stroke	Contralateral-6hrs-rep3	6	acute	acute	brain	contralateral cortex	male					contralateral tissue of stroke animal
+GSM1489415	Contralateral-6hrs-rep4	Mus musculus	stroke	Contralateral-6hrs-rep4	6	acute	acute	brain	contralateral cortex	male					contralateral tissue of stroke animal
+GSM1489416	Contralateral-6hrs-rep5	Mus musculus	stroke	Contralateral-6hrs-rep5	6	acute	acute	brain	contralateral cortex	male					contralateral tissue of stroke animal
+GSM1489417	Ipsilateral-6hrs-rep1	Mus musculus	stroke	Ipsilateral-6hrs-rep1	6	acute	acute	brain	ipsilateral cortex	male					
+GSM1489418	Ipsilateral-6hrs-rep2	Mus musculus	stroke	Ipsilateral-6hrs-rep2	6	acute	acute	brain	ipsilateral cortex	male					
+GSM1489419	Ipsilateral-6hrs-rep3	Mus musculus	stroke	Ipsilateral-6hrs-rep3	6	acute	acute	brain	ipsilateral cortex	male					
+GSM1489420	Ipsilateral-6hrs-rep4	Mus musculus	stroke	Ipsilateral-6hrs-rep4	6	acute	acute	brain	ipsilateral cortex	male					
+GSM1489421	Ipsilateral-6hrs-rep5	Mus musculus	stroke	Ipsilateral-6hrs-rep5	6	acute	acute	brain	ipsilateral cortex	male					

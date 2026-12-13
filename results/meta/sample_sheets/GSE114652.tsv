@@ -1,0 +1,6 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM3146515	sham1	Mus musculus	sham									none			
+GSM3146516	sham2	Mus musculus	sham									none			
+GSM3146517	stroke1	Mus musculus	stroke									none			
+GSM3146518	stroke2	Mus musculus	stroke									none			
+GSM3146519	stroke3	Mus musculus	stroke									none			

@@ -1,0 +1,3 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM9623628	Stroke mouse brain scATAC-seq, 48 hr	Mus musculus	stroke	Stroke mouse brain scATAC-seq, 48 hr	48	subacute	acute	brain						single-cell (mixed)	
+GSM9623629	Sham mouse brain scATAC-seq, 48 hr	Mus musculus	sham	Sham mouse brain scATAC-seq, 48 hr	48	subacute	acute	brain						single-cell (mixed)	

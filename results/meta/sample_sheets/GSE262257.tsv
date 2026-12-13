@@ -1,0 +1,13 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM8161184	Cerebral cortex, sham, 1	Rattus norvegicus	sham					brain	cortex	male		none			
+GSM8161185	Cerebral cortex, sham, 2	Rattus norvegicus	sham					brain	cortex	male		none			
+GSM8161186	Cerebral cortex, sham, 3	Rattus norvegicus	sham					brain	cortex	male		none			
+GSM8161187	Cerebral cortex, model, 1	Rattus norvegicus	stroke					brain	cortex	male		none			
+GSM8161188	Cerebral cortex, model, 2	Rattus norvegicus	stroke					brain	cortex	male		none			
+GSM8161189	Cerebral cortex, model, 3	Rattus norvegicus	stroke					brain	cortex	male		none			
+GSM8161190	Cerebral cortex, rt-PA thrombolytic, 1	Rattus norvegicus	stroke					brain	cortex	male		rt-PA			
+GSM8161191	Cerebral cortex, rt-PA thrombolytic, 2	Rattus norvegicus	stroke					brain	cortex	male		rt-PA			
+GSM8161192	Cerebral cortex, rt-PA thrombolytic, 3	Rattus norvegicus	stroke					brain	cortex	male		rt-PA			
+GSM8161193	Cerebral cortex, acupuncture + thrombolytic, 1	Rattus norvegicus	stroke					brain	cortex	male		acupuncture + rt-PA			
+GSM8161194	Cerebral cortex, acupuncture + thrombolytic, 2	Rattus norvegicus	stroke					brain	cortex	male		acupuncture + rt-PA			
+GSM8161195	Cerebral cortex, acupuncture + thrombolytic, 3	Rattus norvegicus	stroke					brain	cortex	male		acupuncture + rt-PA			

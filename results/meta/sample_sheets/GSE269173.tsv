@@ -1,0 +1,7 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM8307461	brain, sham, rep1	Mus musculus	sham					brain				none		microglia	
+GSM8307462	brain, sham, rep2	Mus musculus	sham					brain				none		microglia	
+GSM8307463	brain, sham, rep3	Mus musculus	sham					brain				none		microglia	
+GSM8307464	brain, tMCAO, rep1	Mus musculus	stroke					brain				none		microglia	
+GSM8307465	brain, tMCAO, rep2	Mus musculus	stroke					brain				none		microglia	
+GSM8307466	brain, tMCAO, rep3	Mus musculus	stroke					brain				none		microglia	

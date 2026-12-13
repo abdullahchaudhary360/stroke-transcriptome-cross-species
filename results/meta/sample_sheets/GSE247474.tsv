@@ -1,0 +1,3 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM7890532	D2(SHAM)	Mus musculus	sham	D2(SHAM)	48	subacute	acute	brain				none		single-cell (mixed)	
+GSM7890533	model-1(MCAO)	Mus musculus	stroke					brain						single-cell (mixed)	

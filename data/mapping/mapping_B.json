@@ -1,0 +1,535 @@
+{
+ "GSE237227_p1": {
+  "status": "mapped",
+  "file": "GSE237227_ElAli_RNA_TPM_normalized_data.txt.gz",
+  "map": {
+   "GSM7597473": "WI1flip",
+   "GSM7597474": "WI2flip",
+   "GSM7597475": "WI3flip",
+   "GSM7597470": "WC1flip",
+   "GSM7597471": "WC2flip",
+   "GSM7597472": "WC3flip"
+  },
+  "evidence": "Title prefix (WI1..WI3, WC1..WC3) is the unique leading token of column 'WIxflip'/'WCxflip'. Note: raw-count file GSE237227_ElAli_RNA_raw_data.txt.gz also exists on GEO (headers WI1, WI2flip, 'WI3flip/ (54146777.96398 total)', WC1flip..), preferable for count-based models.",
+  "confidence": "high"
+ },
+ "GSE238125_p1": {
+  "status": "mapped",
+  "file": "GSE238125_Raw_gene_counts_matrix.csv.gz",
+  "map": {
+   "GSM7658907": "D1A1",
+   "GSM7658908": "D1A2",
+   "GSM7658905": "ShamA1",
+   "GSM7658906": "ShamA2"
+  },
+  "evidence": "Explicit: GEO per-sample supplementary files are named GSM7658905_ShamA1.txt.gz, GSM7658907_D1A1.txt.gz, etc. (GSE238125 SOFT), linking each GSM to the column name.",
+  "confidence": "high"
+ },
+ "GSE238125_p2": {
+  "status": "mapped",
+  "file": "GSE238125_Raw_gene_counts_matrix.csv.gz",
+  "map": {
+   "GSM7658913": "D21A1",
+   "GSM7658914": "D21A2",
+   "GSM7658915": "D60A1",
+   "GSM7658916": "D60A2",
+   "GSM7658905": "ShamA1",
+   "GSM7658906": "ShamA2"
+  },
+  "evidence": "Explicit: GEO per-sample supplementary files are named GSM7658905_ShamA1.txt.gz, GSM7658907_D1A1.txt.gz, etc. (GSE238125 SOFT), linking each GSM to the column name.",
+  "confidence": "high"
+ },
+ "GSE238125_p3": {
+  "status": "mapped",
+  "file": "GSE238125_Raw_gene_counts_matrix.csv.gz",
+  "map": {
+   "GSM7658909": "D3A1",
+   "GSM7658910": "D3A2",
+   "GSM7658911": "D7A1",
+   "GSM7658912": "D7A2",
+   "GSM7658905": "ShamA1",
+   "GSM7658906": "ShamA2"
+  },
+  "evidence": "Explicit: GEO per-sample supplementary files are named GSM7658905_ShamA1.txt.gz, GSM7658907_D1A1.txt.gz, etc. (GSE238125 SOFT), linking each GSM to the column name.",
+  "confidence": "high"
+ },
+ "GSE240368_p1": {
+  "status": "combined_single_cell",
+  "file": "GSE240368_Myeloid_app.rds.gz",
+  "map": {},
+  "evidence": "Only file is a single 451 MB Seurat .rds (not opened; unreadable in worksheet), presumably combined object. *_HTO GSMs are hashtag libraries of the same captures as *_Cells, not independent samples; arms should be Cells-only and sample identity would come from HTO demultiplexing inside the object. Needs manual inspection.",
+  "confidence": "medium"
+ },
+ "GSE247102_p1": {
+  "status": "mapped",
+  "file": "GSE247102_RAW.tar",
+  "map": {
+   "GSM7883320": "TAR:GSM7883320_WTIL408_filtered_feature_bc_matrix_1_.h5",
+   "GSM7883321": "TAR:GSM7883321_WTIL461_filtered_feature_bc_matrix_1_.h5",
+   "GSM7883318": "TAR:GSM7883318_WTCL408_filtered_feature_bc_matrix_1_.h5",
+   "GSM7883319": "TAR:GSM7883319_WTCL426_filtered_feature_bc_matrix_1_.h5"
+  },
+  "evidence": "GSM id in tar member names. Note: IL vs CL are from the same animals (408 in both), paired design.",
+  "confidence": "high"
+ },
+ "GSE254162_p1": {
+  "status": "unresolved",
+  "file": "GSE254162_RAW.tar",
+  "map": {},
+  "evidence": "Not one-to-one: each GEX GSM has two tar matrices (Lesion+Parenchyma for stroke, Meninges+Parenchyma for rest), presumably CMO-demultiplexed regions; *_CMO GSMs have no own files ('processed data are linked to GEX sample') so they are not independent samples. Arm definition must be redone (GEX only, choose region).",
+  "confidence": "medium"
+ },
+ "GSE254162_p2": {
+  "status": "unresolved",
+  "file": "GSE254162_RAW.tar",
+  "map": {},
+  "evidence": "Not one-to-one: each GEX GSM has two tar matrices (Lesion+Parenchyma for stroke, Meninges+Parenchyma for rest), presumably CMO-demultiplexed regions; *_CMO GSMs have no own files ('processed data are linked to GEX sample') so they are not independent samples. Arm definition must be redone (GEX only, choose region).",
+  "confidence": "medium"
+ },
+ "GSE254162_p3": {
+  "status": "unresolved",
+  "file": "GSE254162_RAW.tar",
+  "map": {},
+  "evidence": "Not one-to-one: each GEX GSM has two tar matrices (Lesion+Parenchyma for stroke, Meninges+Parenchyma for rest), presumably CMO-demultiplexed regions; *_CMO GSMs have no own files ('processed data are linked to GEX sample') so they are not independent samples. Arm definition must be redone (GEX only, choose region).",
+  "confidence": "medium"
+ },
+ "GSE261613_p1": {
+  "status": "mapped",
+  "file": "GSE261613_1_genes_fpkm_expression.xlsx",
+  "map": {
+   "GSM8147459": "FPKM.P_Vector_1",
+   "GSM8147460": "FPKM.P_Vector_2",
+   "GSM8147461": "FPKM.P_Vector_3",
+   "GSM8147462": "FPKM.P_circ_1",
+   "GSM8147463": "FPKM.P_circ_2",
+   "GSM8147464": "FPKM.P_circ_3",
+   "GSM8147453": "FPKM.S_Vector_1",
+   "GSM8147454": "FPKM.S_Vector_2",
+   "GSM8147455": "FPKM.S_Vector_3",
+   "GSM8147456": "FPKM.S_circ_1",
+   "GSM8147457": "FPKM.S_circ_2",
+   "GSM8147458": "FPKM.S_circ_3"
+  },
+  "evidence": "Inferred from abbreviations: S=Sham, P=PT, circ=circSCMH1, plus replicate number; unique but not literal. Also GEO characteristics wrongly say 'PT stroke' for Sham samples, and the control arm includes Sham-circSCMH1 (treated) and the stroke arm PT-circSCMH1 (treated); check the arm definition.",
+  "confidence": "medium"
+ },
+ "GSE263986_p1": {
+  "status": "unresolved",
+  "file": "GSE263986_ProcessedData.xlsx",
+  "map": {},
+  "evidence": "Full header (82 count columns, downloaded): L1-5_1-5, Lb_1-3, Lip_1-3, LSb_1-5, LSip_1-5, M1-5_1-5, Mb_1-3, Mip_1-3, MSb_1-5, MSip_1-5. The structure fits the 82 GSMs (b=input?, ip=IP, S=uninjured?, 1-5=zone) but which of L/M is cortex vs white matter is not stated anywhere in GEO; no explicit link.",
+  "confidence": "medium"
+ },
+ "GSE263986_p2": {
+  "status": "unresolved",
+  "file": "GSE263986_ProcessedData.xlsx",
+  "map": {},
+  "evidence": "Full header (82 count columns, downloaded): L1-5_1-5, Lb_1-3, Lip_1-3, LSb_1-5, LSip_1-5, M1-5_1-5, Mb_1-3, Mip_1-3, MSb_1-5, MSip_1-5. The structure fits the 82 GSMs (b=input?, ip=IP, S=uninjured?, 1-5=zone) but which of L/M is cortex vs white matter is not stated anywhere in GEO; no explicit link.",
+  "confidence": "medium"
+ },
+ "GSE263986_p3": {
+  "status": "unresolved",
+  "file": "GSE263986_ProcessedData.xlsx",
+  "map": {},
+  "evidence": "Full header (82 count columns, downloaded): L1-5_1-5, Lb_1-3, Lip_1-3, LSb_1-5, LSip_1-5, M1-5_1-5, Mb_1-3, Mip_1-3, MSb_1-5, MSip_1-5. The structure fits the 82 GSMs (b=input?, ip=IP, S=uninjured?, 1-5=zone) but which of L/M is cortex vs white matter is not stated anywhere in GEO; no explicit link.",
+  "confidence": "medium"
+ },
+ "GSE263986_p4": {
+  "status": "unresolved",
+  "file": "GSE263986_ProcessedData.xlsx",
+  "map": {},
+  "evidence": "Full header (82 count columns, downloaded): L1-5_1-5, Lb_1-3, Lip_1-3, LSb_1-5, LSip_1-5, M1-5_1-5, Mb_1-3, Mip_1-3, MSb_1-5, MSip_1-5. The structure fits the 82 GSMs (b=input?, ip=IP, S=uninjured?, 1-5=zone) but which of L/M is cortex vs white matter is not stated anywhere in GEO; no explicit link.",
+  "confidence": "medium"
+ },
+ "GSE265949_p1": {
+  "status": "mapped",
+  "file": "GSE265949_raw_counts.tsv.gz",
+  "map": {
+   "GSM8232452": "WTMCAO1",
+   "GSM8232453": "WTMCAO2",
+   "GSM8232454": "WTMCAO3",
+   "GSM8232455": "WTMCAO4",
+   "GSM8232456": "WTSham1",
+   "GSM8232457": "WTSham2",
+   "GSM8232458": "WTSham3",
+   "GSM8232459": "WTSham4"
+  },
+  "evidence": "Treatment and replicate literal (MCAO/Sham + n). Genotype is 'CTRL' in GEO vs 'WT' in columns; inferred by elimination (the only other genotype YT-iKO = 'KO' columns).",
+  "confidence": "medium"
+ },
+ "GSE268505_p1": {
+  "status": "unresolved",
+  "file": "GSE268505_All.fpkm.anno.xlsx",
+  "map": {
+   "GSM8292111": "S1",
+   "GSM8292112": "S2",
+   "GSM8292113": "S3"
+  },
+  "evidence": "Sham titles S1-S3 equal the columns. Stroke GSM titles are S4-S6 but the columns are tMCAO-1..3 (in both files); S4->tMCAO-1 would be by order only. Also the .xls.gz is plain TSV with log2FC + the same 6 columns. Raw counts mentioned in GEO are not deposited.",
+  "confidence": "medium"
+ },
+ "GSE269173_p1": {
+  "status": "mapped",
+  "file": "GSE269173_raw.txt.gz",
+  "map": {
+   "GSM8307464": "M-1_Count",
+   "GSM8307465": "M-2_Count",
+   "GSM8307466": "M-3_Count",
+   "GSM8307461": "S-1_Count",
+   "GSM8307462": "S-2_Count",
+   "GSM8307463": "S-3_Count"
+  },
+  "evidence": "GEO description field gives sample IDs M-1..M-3 / S-1..S-3; the real header (starts with '#ID', so the worksheet loader dropped it as a comment) has M-1_Count.. and M-1_CPM... Load with comment=None. ONT long-read counts.",
+  "confidence": "high"
+ },
+ "GSE270958_p1": {
+  "status": "no_per_sample_values",
+  "file": "GSE270958_gene_exp_significant_with_symbol_GO_KEGG_MCAO_vs_Control.xls.gz",
+  "map": {},
+  "evidence": "Files are significant-DEG lists only (~4.3k filtered genes). They do carry per-sample columns C57_1-3, MCAO_4-6 (matching titles Sample-C57-1, Sample-MCAO-4), but only for DE-selected genes, so unusable as an unbiased per-sample matrix; needs SRA.",
+  "confidence": "high"
+ },
+ "GSE275939_p1": {
+  "status": "combined_single_cell",
+  "file": "GSE275939_svz_mat.mtx.gz",
+  "map": {},
+  "evidence": "One combined mCEL-Seq2 matrix (svz_mat.mtx + barcodes.tsv + genes.tsv + metadata.tsv). The cell name prefix gives the sample: '<orig.ident>_<library>_...' e.g. S1d_1_* = 'S1d, Library 1', SCtrl_2_* = 'SCtrl, Library 2'. Post-QC only: 658 cells in total (S1d_1 95, S1d_2 131, SCtrl_1 87, SCtrl_2 147).",
+  "confidence": "medium"
+ },
+ "GSE275939_p2": {
+  "status": "combined_single_cell",
+  "file": "GSE275939_svz_mat.mtx.gz",
+  "map": {},
+  "evidence": "Same combined matrix, prefix '<orig.ident>_<library>_'. But S7d Library 2 (GSM8488405) has no cells in barcodes/metadata (only S7d_1, 198 cells), so this arm cannot be one-to-one.",
+  "confidence": "medium"
+ },
+ "GSE283465_p1": {
+  "status": "mapped",
+  "file": "GSE283465_Brain_voomWithDreamWeights-normalised.txt.gz",
+  "map": {
+   "GSM8662927": "4c1",
+   "GSM8662928": "4c2",
+   "GSM8662929": "4c3",
+   "GSM8662933": "CA1",
+   "GSM8662934": "CA2",
+   "GSM8662935": "CA3"
+  },
+  "evidence": "The GEO library name brain_<X> equals column <X>, and GEO lists the column names and the file (Brain_...). The loader dropped CA1: the header has 13 names (CA1..4p3, gene) and the gene ID is the last column, so do not use index_col=0. Values are voom log-CPM, not counts.",
+  "confidence": "high"
+ },
+ "GSE283465_p2": {
+  "status": "mapped",
+  "file": "GSE283465_Brain_voomWithDreamWeights-normalised.txt.gz",
+  "map": {
+   "GSM8662930": "4p1",
+   "GSM8662931": "4p2",
+   "GSM8662932": "4p3",
+   "GSM8662933": "CA1",
+   "GSM8662934": "CA2",
+   "GSM8662935": "CA3"
+  },
+  "evidence": "The GEO library name brain_<X> equals column <X>, and GEO lists the column names and the file (Brain_...). The loader dropped CA1: the header has 13 names (CA1..4p3, gene) and the gene ID is the last column, so do not use index_col=0. Values are voom log-CPM, not counts.",
+  "confidence": "high"
+ },
+ "GSE287142_p1": {
+  "status": "mapped",
+  "file": "GSE287142_rawcount.csv.gz",
+  "map": {
+   "GSM8739605": "StrAV1",
+   "GSM8739606": "StrAV2",
+   "GSM8739607": "StrAV3",
+   "GSM8739593": "YV1",
+   "GSM8739594": "YV2",
+   "GSM8739595": "YV3",
+   "GSM8739599": "AV1",
+   "GSM8739600": "AV2",
+   "GSM8739601": "AV3"
+  },
+  "evidence": "Inferred from abbreviations: Y=young, A=aged, Str=stroked, V=vehicle, plus the replicate number (the series design also names YV/AV/StrAV in the DEG file names). The library names S1..S15 do not appear in the file. Also the control arm mixes young and aged naive mice, while the stroke mice are aged.",
+  "confidence": "medium"
+ },
+ "GSE294912_p1": {
+  "status": "unresolved",
+  "file": "GSE294912_Stroke_Milieu_counts_GEO.txt.gz",
+  "map": {
+   "GSM8929203": "S593_17_A2_I_S1_R1_001.fastq.gz",
+   "GSM8929204": "S593_18_A2_C_S2_R1_001.fastq.gz",
+   "GSM8929207": "S593_21_A4_I_S5_R1_001.fastq.gz",
+   "GSM8929208": "S593_22_A4_C_S6_R1_001.fastq.gz",
+   "GSM8929209": "S593_23_B1_I_S7_R1_001.fastq.gz",
+   "GSM8929210": "S593_24_B1_C_S8_R1_001.fastq.gz"
+  },
+  "evidence": "The library names match the columns exactly for 6/8 GSMs. CONFLICT for A3: GEO says GSM8929205 (A3 ipsi) = S593_19_A3_I_S3, GSM8929206 (A3 contra) = S593_20_A3_C_S4, but the file columns are S593_19_A3_C_S3 and S593_20_A3_I_S4 (I/C swapped). The header has no gene field, so the loader lost S593_17 to the index. Contact the authors or exclude A3.",
+  "confidence": "medium"
+ },
+ "GSE294912_p2": {
+  "status": "mapped",
+  "file": "GSE294912_Stroke_CAMs_counts_GEO.txt.gz",
+  "map": {
+   "GSM8929187": "S593_01_A2_ipsi_S25_R1_001.fastq.gz",
+   "GSM8929189": "S593_03_A3_ipsi_S27_R1_001.fastq.gz",
+   "GSM8929191": "S593_05_A4_ipsi_S29_R1_001.fastq.gz",
+   "GSM8929193": "S593_07_B1_ipsi_S31_R1_001.fastq.gz",
+   "GSM8929188": "S593_02_A2_contra_S26_R1_001.fastq.gz",
+   "GSM8929190": "S593_04_A3_contra_S28_R1_001.fastq.gz",
+   "GSM8929192": "S593_06_A4_contra_S30_R1_001.fastq.gz",
+   "GSM8929194": "S593_08_B1_contra_S32_R1_001.fastq.gz"
+  },
+  "evidence": "The GEO library name equals the column name exactly (full header checked; the first column S593_01_A2_ipsi was hidden by the loader because the header has no gene field). GEO flags GSM8929189 (A3_ipsi_CAM) as 'RNA degraded', so consider excluding it.",
+  "confidence": "high"
+ },
+ "GSE297583_p1": {
+  "status": "mapped",
+  "file": "GSE297583_brain_gene_fpkm_all_samples.xls.gz",
+  "map": {
+   "GSM8995147": "M_2h_1",
+   "GSM8995148": "M_2h_2",
+   "GSM8995149": "M_2h_3",
+   "GSM8995150": "MR_12h_1",
+   "GSM8995151": "MR_12h_2",
+   "GSM8995152": "MR_12h_3",
+   "GSM8995153": "MR_1d_1",
+   "GSM8995154": "MR_1d_2",
+   "GSM8995155": "MR_1d_3",
+   "GSM8995144": "Sham_0h_1",
+   "GSM8995145": "Sham_0h_2",
+   "GSM8995146": "Sham_0h_3"
+  },
+  "evidence": "GEO states the column name per sample ('Column name in brain_gene_fpkm_all_samples.xls: ...'); the downloaded header contains all of them. The .xls.gz is plain gzipped TSV (the worksheet could not read it). FPKM only.",
+  "confidence": "high"
+ },
+ "GSE297583_p2": {
+  "status": "mapped",
+  "file": "GSE297583_brain_gene_fpkm_all_samples.xls.gz",
+  "map": {
+   "GSM8995156": "MR_3d_1",
+   "GSM8995157": "MR_3d_2",
+   "GSM8995158": "MR_3d_3",
+   "GSM8995159": "MR_5d_1",
+   "GSM8995160": "MR_5d_2",
+   "GSM8995161": "MR_5d_3",
+   "GSM8995144": "Sham_0h_1",
+   "GSM8995145": "Sham_0h_2",
+   "GSM8995146": "Sham_0h_3"
+  },
+  "evidence": "GEO states the column name per sample ('Column name in brain_gene_fpkm_all_samples.xls: ...'); the downloaded header contains all of them. The .xls.gz is plain gzipped TSV (the worksheet could not read it). FPKM only.",
+  "confidence": "high"
+ },
+ "GSE298799_p3": {
+  "status": "mapped",
+  "file": "GSE298799_ProcessedData_microglia.xlsx",
+  "map": {
+   "GSM9054007": "Stroke_P2_2",
+   "GSM9054008": "Stroke_P2_5",
+   "GSM9054009": "Stroke_P2_6",
+   "GSM9054010": "Stroke_P2_9",
+   "GSM9054011": "Stroke_P2_10",
+   "GSM9054012": "Stroke_P2_11",
+   "GSM9054013": "Stroke_P2_15",
+   "GSM9054014": "Stroke_P2_16",
+   "GSM9054015": "Stroke_P2_17",
+   "GSM9054016": "Stroke_P4_18",
+   "GSM9054017": "Stroke_P4_19",
+   "GSM9054018": "Stroke_P4_20",
+   "GSM9054019": "Stroke_P4_21",
+   "GSM9054020": "Stroke_P4_22",
+   "GSM9054021": "Stroke_P4_23",
+   "GSM9054022": "Stroke_P4_24",
+   "GSM9054023": "Stroke_P4_25",
+   "GSM9054024": "Stroke_P4_26",
+   "GSM9053999": "Con_P2_1",
+   "GSM9054000": "Con_P2_3",
+   "GSM9054001": "Con_P2_4",
+   "GSM9054002": "Con_P2_7",
+   "GSM9054003": "Con_P2_8",
+   "GSM9054004": "Con_P2_12",
+   "GSM9054005": "Con_P2_13",
+   "GSM9054006": "Con_P2_14"
+  },
+  "evidence": "The GEO library name (e.g. Stroke_P2_2, Con_P2_1) equals the column name in the microglia file exactly. The stroke arm pools the P2 and P4 time points.",
+  "confidence": "high"
+ },
+ "GSE301448_p1": {
+  "status": "mapped",
+  "file": "GSE301448_Normalized_count.txt.gz",
+  "map": {
+   "GSM9083370": "Brain Cortical Endothelial cells from MCAO mice (Ipsilateral  side)-1",
+   "GSM9083371": "Brain Cortical Endothelial cells from MCAO mice (Ipsilateral  side)-2",
+   "GSM9083372": "Brain Cortical Endothelial cells from MCAO mice (Ipsilateral  side)-3",
+   "GSM9083364": "Brain Cortical Endothelial cells from Sham mice (Ipsilateral side)-1",
+   "GSM9083365": "Brain Cortical Endothelial cells from Sham mice (Ipsilateral side)-2",
+   "GSM9083366": "Brain Cortical Endothelial cells from Sham mice (Ipsilateral side)-3"
+  },
+  "evidence": "The column headers equal the GSM titles exactly, including the double spaces (checked). The header line starts with '#CHROM', so the worksheet loader dropped it as a comment: load with comment=None. DESeq2-normalised counts, not raw.",
+  "confidence": "high"
+ },
+ "GSE302342_p1": {
+  "status": "mapped",
+  "file": "GSE302342_All_Samples_RPKM.csv.gz",
+  "map": {
+   "GSM9102357": "WT_MCAO_2",
+   "GSM9102358": "WT_MCAO_3",
+   "GSM9102359": "WT_MCAO_4",
+   "GSM9102354": "WT_CL_1",
+   "GSM9102355": "WT_CL_2",
+   "GSM9102356": "WT_CL_3"
+  },
+  "evidence": "Genotype, group and replicate literal (WT_Cort_MCAO_Rep2 -> WT_MCAO_2). All 14 samples in the series are Cort, so the dropped 'Cort' token is not ambiguous. The column set matches the GEO titles one-to-one (WT MCAO reps 2-4 only). The control is contralateral (CL) of the same animals.",
+  "confidence": "high"
+ },
+ "GSE311867_p1": {
+  "status": "no_per_sample_values",
+  "file": "GSE311867_stroke_vs_sham.gene_DE.signi.addAnno.xls.gz",
+  "map": {},
+  "evidence": "Both files are significant-DE tables with only group MeanTPM, log2FC, p and q. GEO names a column in 'raw_counts_All_Samples.txt', but that file is not deposited. Needs SRA.",
+  "confidence": "high"
+ },
+ "GSE328360_p1": {
+  "status": "mapped",
+  "file": "GSE328360_gene_count_matrix.txt.gz",
+  "map": {
+   "GSM9679933": "P1_COUNT",
+   "GSM9679934": "P2_COUNT",
+   "GSM9679935": "P3_COUNT",
+   "GSM9679936": "P4_COUNT",
+   "GSM9679929": "S1_COUNT",
+   "GSM9679930": "S2_COUNT",
+   "GSM9679931": "S3_COUNT",
+   "GSM9679932": "S4_COUNT"
+  },
+  "evidence": "The GEO library name (P1..P4, S1..S4) is the unique prefix of column <lib>_COUNT, and the description confirms the group and replicate.",
+  "confidence": "high"
+ },
+ "GSE332910_p1": {
+  "status": "mapped",
+  "file": "GSE332910_RAW.tar",
+  "map": {
+   "GSM9755185": "TAR:GSM9755185_0h-1-ATAC.fragments.tsv.gz",
+   "GSM9755186": "TAR:GSM9755186_snRNA-seq_0h_1.tar.gz",
+   "GSM9755187": "TAR:GSM9755187_0h-2-ATAC.fragments.tsv.gz",
+   "GSM9755188": "TAR:GSM9755188_snRNA-seq_0h_2.tar.gz",
+   "GSM9755189": "TAR:GSM9755189_0h-3-ATAC.fragments.tsv.gz",
+   "GSM9755190": "TAR:GSM9755190_snRNA-seq_0h_3.tar.gz",
+   "GSM9755191": "TAR:GSM9755191_24h-1-ATAC.fragments.tsv.gz",
+   "GSM9755192": "TAR:GSM9755192_snRNA-seq_24h_1.tar.gz",
+   "GSM9755193": "TAR:GSM9755193_24h-2-ATAC.fragments.tsv.gz",
+   "GSM9755194": "TAR:GSM9755194_snRNA-seq_24h_2.tar.gz",
+   "GSM9755195": "TAR:GSM9755195_24h-3-ATAC.fragments.tsv.gz",
+   "GSM9755196": "TAR:GSM9755196_snRNA-seq_24h_3.tar.gz",
+   "GSM9755209": "TAR:GSM9755209_sham-1-ATAC.fragments.tsv.gz",
+   "GSM9755210": "TAR:GSM9755210_snRNA-seq_sham_1.tar.gz",
+   "GSM9755211": "TAR:GSM9755211_sham-2-ATAC.fragments.tsv.gz",
+   "GSM9755212": "TAR:GSM9755212_snRNA-seq_sham_2.tar.gz",
+   "GSM9755213": "TAR:GSM9755213_sham-3-ATAC.fragments.tsv.gz",
+   "GSM9755214": "TAR:GSM9755214_snRNA-seq_sham_3.tar.gz"
+  },
+  "evidence": "The GSM id is in the tar member names, so the mapping is certain. BUT each arm mixes ATAC GSMs (fragments.tsv) with RNA GSMs (snRNA-seq tar.gz); drop the ATAC GSMs from the arms before use. The p1 stroke arm also pools 0h and 24h.",
+  "confidence": "medium"
+ },
+ "GSE332910_p2": {
+  "status": "mapped",
+  "file": "GSE332910_RAW.tar",
+  "map": {
+   "GSM9755197": "TAR:GSM9755197_7d-1-ATAC.fragments.tsv.gz",
+   "GSM9755198": "TAR:GSM9755198_snRNA-seq_7d_1.tar.gz",
+   "GSM9755199": "TAR:GSM9755199_7d-2-ATAC.fragments.tsv.gz",
+   "GSM9755200": "TAR:GSM9755200_snRNA-seq_7d_2.tar.gz",
+   "GSM9755201": "TAR:GSM9755201_7d-3-ATAC.fragments.tsv.gz",
+   "GSM9755202": "TAR:GSM9755202_snRNA-seq_7d_3.tar.gz",
+   "GSM9755203": "TAR:GSM9755203_14d-1-ATAC.fragments.tsv.gz",
+   "GSM9755204": "TAR:GSM9755204_snRNA-seq_14d_1.tar.gz",
+   "GSM9755205": "TAR:GSM9755205_14d-2-ATAC.fragments.tsv.gz",
+   "GSM9755206": "TAR:GSM9755206_snRNA-seq_14d_2.tar.gz",
+   "GSM9755207": "TAR:GSM9755207_14d-3-ATAC.fragments.tsv.gz",
+   "GSM9755208": "TAR:GSM9755208_snRNA-seq_14d_3.tar.gz",
+   "GSM9755209": "TAR:GSM9755209_sham-1-ATAC.fragments.tsv.gz",
+   "GSM9755210": "TAR:GSM9755210_snRNA-seq_sham_1.tar.gz",
+   "GSM9755211": "TAR:GSM9755211_sham-2-ATAC.fragments.tsv.gz",
+   "GSM9755212": "TAR:GSM9755212_snRNA-seq_sham_2.tar.gz",
+   "GSM9755213": "TAR:GSM9755213_sham-3-ATAC.fragments.tsv.gz",
+   "GSM9755214": "TAR:GSM9755214_snRNA-seq_sham_3.tar.gz"
+  },
+  "evidence": "The GSM id is in the tar member names, so the mapping is certain. BUT each arm mixes ATAC GSMs (fragments.tsv) with RNA GSMs (snRNA-seq tar.gz); drop the ATAC GSMs from the arms before use. The p1 stroke arm also pools 0h and 24h.",
+  "confidence": "medium"
+ },
+ "GSE335736_p1": {
+  "status": "no_per_sample_values",
+  "file": "GSE335736_Processed_data_files.xlsx",
+  "map": {},
+  "evidence": "The file has only 50 rows (selected DE genes) with log2FC/Q and per-sample FPKM (M1/M2/S1/S2), so there is no genome-wide per-sample matrix. If it were used, M1 FPKM would be MCAO-1 (library M-1A) by abbreviation. Needs SRA.",
+  "confidence": "high"
+ },
+ "GSE343620_p1": {
+  "status": "mapped",
+  "file": "GSE343620_CD8Treg.xlsx",
+  "map": {
+   "GSM9958417": "MCAO1",
+   "GSM9958418": "MCAO2",
+   "GSM9958415": "Sham1",
+   "GSM9958416": "Sham2"
+  },
+  "evidence": "The file name matches the library prefix CD8Treg_; the group and replicate are literal (CD8Treg_MCAO_01 / 'MCAO, Rep1' -> MCAO1). Checked: 24.3k genes of raw counts.",
+  "confidence": "high"
+ },
+ "GSE345807_p1": {
+  "status": "mapped",
+  "file": "GSE345807_RAW.tar",
+  "map": {
+   "GSM10016727": "TAR:GSM10016727_b1_matrix.mtx.gz",
+   "GSM10016728": "TAR:GSM10016728_b2_matrix.mtx.gz",
+   "GSM10016729": "TAR:GSM10016729_b3_matrix.mtx.gz",
+   "GSM10016730": "TAR:GSM10016730_b4_matrix.mtx.gz",
+   "GSM10016725": "TAR:GSM10016725_h1_matrix.mtx.gz",
+   "GSM10016726": "TAR:GSM10016726_h2_matrix.mtx.gz"
+  },
+  "evidence": "GSM id in tar member names (matrix.mtx.gz shown; barcodes/features share the same prefix).",
+  "confidence": "high"
+ },
+ "GSE349751_p1": {
+  "status": "combined_single_cell",
+  "file": "GSE349751_filtered_feature_bc_matrix.h5",
+  "map": {},
+  "evidence": "One Cell Ranger aggr matrix. GEO also has GSE349751_aggregation.csv; by Cell Ranger convention the barcode suffix -N is the row order: sham_2=-1, sham_3=-2, vehicle_1=-3, YZD_27_1..3=-4..-6, vehicle_2=-7, vehicle_3=-8, sham_1=-9. GSM titles equal the sample_ids. Not opened (339 MB), so the suffixes still need checking.",
+  "confidence": "medium"
+ },
+ "GSE74052_p1": {
+  "status": "mapped",
+  "file": "GSE74052_rpkm_all.txt.gz",
+  "map": {
+   "GSM1908791": "WT-ST-1",
+   "GSM1908792": "WT-ST-2",
+   "GSM1908793": "WT-ST-3",
+   "GSM1908794": "WT-ST-4",
+   "GSM1908806": "WT-01",
+   "GSM1908807": "WT-02"
+  },
+  "evidence": "Group and replicate literal: WT-ST-0n -> WT-ST-n (only zero padding differs); WT-01_12-20weeks -> WT-01, a distinct string from WT1/WT2/WT-NS-1. The control (WT-01/02, normal adult) comes from a different sub-experiment than WT-NS (non-stroke), so check the arm choice. RPKM only.",
+  "confidence": "high"
+ },
+ "GSE86941_p2": {
+  "status": "mapped",
+  "file": "GSE86941_RAW.tar",
+  "map": {
+   "GSM3137215": "TAR:GSM3137215_Mg1_RSEM.txt.gz",
+   "GSM3137216": "TAR:GSM3137216_Mg2_RSEM.txt.gz",
+   "GSM3137217": "TAR:GSM3137217_Mg3_RSEM.txt.gz",
+   "GSM3137224": "TAR:GSM3137224_7D1_Mg_RSEM.txt.gz",
+   "GSM3137225": "TAR:GSM3137225_7D2_Mg_RSEM.txt.gz",
+   "GSM3137226": "TAR:GSM3137226_7D3_Mg_RSEM.txt.gz",
+   "GSM3137227": "TAR:GSM3137227_7D4_Mg_RSEM.txt.gz",
+   "GSM3137228": "TAR:GSM3137228_7D1_MO_RSEM.txt.gz",
+   "GSM3137229": "TAR:GSM3137229_7D2_MO_RSEM.txt.gz",
+   "GSM3137230": "TAR:GSM3137230_7D3_MO_RSEM.txt.gz",
+   "GSM3137231": "TAR:GSM3137231_7D4_MO_RSEM.txt.gz",
+   "GSM3137221": "TAR:GSM3137221_SH1_RSEM.txt.gz",
+   "GSM3137222": "TAR:GSM3137222_SH2_RSEM.txt.gz",
+   "GSM3137223": "TAR:GSM3137223_SH3_RSEM.txt.gz",
+   "GSM3137232": "TAR:GSM3137232_7D1_SH_RSEM.txt.gz",
+   "GSM3137233": "TAR:GSM3137233_7D2_SH_RSEM.txt.gz",
+   "GSM3137234": "TAR:GSM3137234_7D3_SH_RSEM.txt.gz",
+   "GSM3137235": "TAR:GSM3137235_7D4_SH_RSEM.txt.gz"
+  },
+  "evidence": "GSM id in tar member names (per-sample RSEM files). The stroke arm mixes Mg and MO populations and two time points; check the arm definition.",
+  "confidence": "high"
+ }
+}

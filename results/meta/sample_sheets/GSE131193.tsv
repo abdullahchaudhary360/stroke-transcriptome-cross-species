@@ -1,0 +1,25 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM3767306	sham_1d_1_contralateral	Mus musculus	sham	24 hrs after stroke onset	24	acute	acute	brain	contralateral	male	10 to 12 weeks				
+GSM3767307	sham_1d_1_ipsilateral	Mus musculus	sham	24 hrs after stroke onset	24	acute	acute	brain	ipsilateral	male	10 to 12 weeks				
+GSM3767308	sham_1d_2_contralateral	Mus musculus	sham	24 hrs after stroke onset	24	acute	acute	brain	contralateral	male	10 to 12 weeks				
+GSM3767309	sham_1d_2_ipsilateral	Mus musculus	sham	24 hrs after stroke onset	24	acute	acute	brain	ipsilateral	male	10 to 12 weeks				
+GSM3767310	sham_1d_3_contralateral	Mus musculus	sham	24 hrs after stroke onset	24	acute	acute	brain	contralateral	male	10 to 12 weeks				
+GSM3767311	sham_1d_3_ipsilateral	Mus musculus	sham	24 hrs after stroke onset	24	acute	acute	brain	ipsilateral	male	10 to 12 weeks				
+GSM3767312	sham_7d_1_contralateral	Mus musculus	sham	7 days after stroke onset	168	subacute	subacute	brain	contralateral	male	10 to 12 weeks				
+GSM3767313	sham_7d_1_ipsilateral	Mus musculus	sham	7 days after stroke onset	168	subacute	subacute	brain	ipsilateral	male	10 to 12 weeks				
+GSM3767314	sham_7d_2_contralateral	Mus musculus	sham	7 days after stroke onset	168	subacute	subacute	brain	contralateral	male	10 to 12 weeks				
+GSM3767315	sham_7d_2_ipsilateral	Mus musculus	sham	7 days after stroke onset	168	subacute	subacute	brain	ipsilateral	male	10 to 12 weeks				
+GSM3767316	sham_7d_3_contralateral	Mus musculus	sham	7 days after stroke onset	168	subacute	subacute	brain	contralateral	male	10 to 12 weeks				
+GSM3767317	sham_7d_3_ipsilateral	Mus musculus	sham	7 days after stroke onset	168	subacute	subacute	brain	ipsilateral	male	10 to 12 weeks				
+GSM3767318	tMCAO_1d_1_contralateral	Mus musculus	stroke	24 hrs after stroke onset	24	acute	acute	brain	contralateral	male	10 to 12 weeks				contralateral tissue of stroke animal
+GSM3767319	tMCAO_1d_1_ipsilateral	Mus musculus	stroke	24 hrs after stroke onset	24	acute	acute	brain	ipsilateral	male	10 to 12 weeks				
+GSM3767320	tMCAO_1d_2_contralateral	Mus musculus	stroke	24 hrs after stroke onset	24	acute	acute	brain	contralateral	male	10 to 12 weeks				contralateral tissue of stroke animal
+GSM3767321	tMCAO_1d_2_ipsilateral	Mus musculus	stroke	24 hrs after stroke onset	24	acute	acute	brain	ipsilateral	male	10 to 12 weeks				
+GSM3767322	tMCAO_1d_3_contralateral	Mus musculus	stroke	24 hrs after stroke onset	24	acute	acute	brain	contralateral	male	10 to 12 weeks				contralateral tissue of stroke animal
+GSM3767323	tMCAO_1d_3_ipsilateral	Mus musculus	stroke	24 hrs after stroke onset	24	acute	acute	brain	ipsilateral	male	10 to 12 weeks				
+GSM3767324	tMCAO_7d_1_contralateral	Mus musculus	stroke	7 days after stroke onset	168	subacute	subacute	brain	contralateral	male	10 to 12 weeks				contralateral tissue of stroke animal
+GSM3767325	tMCAO_7d_1_ipsilateral	Mus musculus	stroke	7 days after stroke onset	168	subacute	subacute	brain	ipsilateral	male	10 to 12 weeks				
+GSM3767326	tMCAO_7d_2_contralateral	Mus musculus	stroke	7 days after stroke onset	168	subacute	subacute	brain	contralateral	male	10 to 12 weeks				contralateral tissue of stroke animal
+GSM3767327	tMCAO_7d_2_ipsilateral	Mus musculus	stroke	7 days after stroke onset	168	subacute	subacute	brain	ipsilateral	male	10 to 12 weeks				
+GSM3767328	tMCAO_7d_3_contralateral	Mus musculus	stroke	7 days after stroke onset	168	subacute	subacute	brain	contralateral	male	10 to 12 weeks				contralateral tissue of stroke animal
+GSM3767329	tMCAO_7d_3_ipsilateral	Mus musculus	stroke	7 days after stroke onset	168	subacute	subacute	brain	ipsilateral	male	10 to 12 weeks				

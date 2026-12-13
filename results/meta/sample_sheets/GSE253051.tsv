@@ -1,0 +1,5 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM8012966	Cortical cells, AAV-CTRL,	Mus musculus	naive_control					brain	cortex		8 weeks old			Brain cells	
+GSM8012967	Striatal cells, AAV-VEGF-C,	Mus musculus						brain	striatum		8 weeks old			Brain cells	
+GSM8012968	Striatal cells, AAV-CTRL,	Mus musculus	naive_control					brain	striatum		8 weeks old			Brain cells	
+GSM8012969	Cortical cells, AAV-VEGF-C,	Mus musculus						brain	cortex		8 weeks old			Brain cells	

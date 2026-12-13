@@ -1,0 +1,7 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM7273114	day 4, Vehicle, replicate 1	Mus musculus	stroke	day 4	96	subacute	subacute	brain	cortex	male		none		Neurons	
+GSM7273115	day 4, Vehicle, replicate 2	Mus musculus	stroke	day 4	96	subacute	subacute	brain	cortex	male		none		Neurons	
+GSM7273116	day 4, Vehicle, replicate 3	Mus musculus	stroke	day 4	96	subacute	subacute	brain	cortex	male		none		Neurons	
+GSM7273117	day 4, 15-H, replicate 1	Mus musculus	stroke	day 4	96	subacute	subacute	brain	cortex	male		15-H (title code)		Neurons	
+GSM7273119	day 4, 15-H, replicate 2	Mus musculus	stroke	day 4	96	subacute	subacute	brain	cortex	male		15-H (title code)		Neurons	
+GSM7273120	day 4, 15-H, replicate 3	Mus musculus	stroke	day 4	96	subacute	subacute	brain	cortex	male		15-H (title code)		Neurons	

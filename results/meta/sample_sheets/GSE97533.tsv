@@ -1,0 +1,7 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM2571681	blood_MCAO operated_1 (mRNA)	Rattus norvegicus	stroke					blood		male	8 weeks old				title/source hints at an intervention: check
+GSM2571682	blood_MCAO operated_2 (mRNA)	Rattus norvegicus	stroke					blood		male	8 weeks old				title/source hints at an intervention: check
+GSM2571683	blood_MCAO operated_3 (mRNA)	Rattus norvegicus	stroke					blood		male	8 weeks old				title/source hints at an intervention: check
+GSM2571684	blood_Sham operated_1 (mRNA)	Rattus norvegicus	sham					blood		male	8 weeks old				
+GSM2571685	blood_Sham operated_2 (mRNA)	Rattus norvegicus	sham					blood		male	8 weeks old				
+GSM2571686	blood_Sham operated_3 (mRNA)	Rattus norvegicus	sham					blood		male	8 weeks old				

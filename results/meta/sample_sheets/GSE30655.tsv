@@ -1,0 +1,36 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM760487	FVB-SHAM-1	Mus musculus	sham	Control hemisphere, WT, 24H	24	acute	acute	brain	contralateral hemisphere	male					
+GSM760488	FVB-SHAM-2	Mus musculus	sham	Control hemisphere, WT, 24H	24	acute	acute	brain	contralateral hemisphere	male					
+GSM760489	FVB-SHAM-3	Mus musculus	sham	Control hemisphere, WT, 24H	24	acute	acute	brain	contralateral hemisphere	male					
+GSM760490	B2-SHAM-1	Mus musculus	sham	Control hemisphere, β2KO, 24H	24	acute	acute	brain	contralateral hemisphere	male			beta2 adrenergic receptor knockout		
+GSM760491	B2-SHAM-2	Mus musculus	sham	Control hemisphere, β2KO, 24H	24	acute	acute	brain	contralateral hemisphere	male			beta2 adrenergic receptor knockout		
+GSM760492	B2-SHAM-3	Mus musculus	sham	Control hemisphere, β2KO, 24H	24	acute	acute	brain	contralateral hemisphere	male			beta2 adrenergic receptor knockout		
+GSM760493	FVB-MCAO-1	Mus musculus	stroke	Ischemic hemisphere, WT, 24H	24	acute	acute	brain	ipsilateral hemisphere	male					
+GSM760494	FVB-MCAO-2	Mus musculus	stroke	Ischemic hemisphere, WT, 24H	24	acute	acute	brain	ipsilateral hemisphere	male					
+GSM760495	FVB-MCAO-3	Mus musculus	stroke	Ischemic hemisphere, WT, 24H	24	acute	acute	brain	ipsilateral hemisphere	male					
+GSM760496	FVB-MCAO-4	Mus musculus	stroke	Ischemic hemisphere, WT, 24H	24	acute	acute	brain	ipsilateral hemisphere	male					
+GSM760497	FVB-MCAO-5	Mus musculus	stroke	Ischemic hemisphere, WT, 24H	24	acute	acute	brain	ipsilateral hemisphere	male					
+GSM760498	FVB-MCAO-6	Mus musculus	stroke	Ischemic hemisphere, WT, 24H	24	acute	acute	brain	ipsilateral hemisphere	male					
+GSM760499	FVB-MCAO-7	Mus musculus	stroke	Ischemic hemisphere, WT, 24H	24	acute	acute	brain	ipsilateral hemisphere	male					
+GSM760500	B2-MCAO-1	Mus musculus	stroke	Ischemic hemisphere, β2KO, 24H	24	acute	acute	brain	ipsilateral hemisphere	male			beta2 adrenergic receptor knockout		
+GSM760501	B2-MCAO-2	Mus musculus	stroke	Ischemic hemisphere, β2KO, 24H	24	acute	acute	brain	ipsilateral hemisphere	male			beta2 adrenergic receptor knockout		
+GSM760502	B2-MCAO-3	Mus musculus	stroke	Ischemic hemisphere, β2KO, 24H	24	acute	acute	brain	ipsilateral hemisphere	male			beta2 adrenergic receptor knockout		
+GSM760503	B2-MCAO-4	Mus musculus	stroke	Ischemic hemisphere, β2KO, 24H	24	acute	acute	brain	ipsilateral hemisphere	male			beta2 adrenergic receptor knockout		
+GSM760504	B2-MCAO-5	Mus musculus	stroke	Ischemic hemisphere, β2KO, 24H	24	acute	acute	brain	ipsilateral hemisphere	male			beta2 adrenergic receptor knockout		
+GSM760505	B2-MCAO-6	Mus musculus	stroke	Ischemic hemisphere, β2KO, 24H	24	acute	acute	brain	ipsilateral hemisphere	male			beta2 adrenergic receptor knockout		
+GSM760506	B2-MCAO-7	Mus musculus	stroke	Ischemic hemisphere, β2KO, 24H	24	acute	acute	brain	ipsilateral hemisphere	male			beta2 adrenergic receptor knockout		
+GSM950601	FVB-NAIVE-1	Mus musculus	naive_control	Naive hemisphere, WT, 24H	24	acute	acute	brain	hemisphere	male					
+GSM950602	FVB-NAIVE-2	Mus musculus	naive_control	Naive hemisphere, WT, 24H	24	acute	acute	brain	hemisphere	male					
+GSM950603	FVB-NAIVE-3	Mus musculus	naive_control	Naive hemisphere, WT, 24H	24	acute	acute	brain	hemisphere	male					
+GSM950604	FVB-NAÏVE-4	Mus musculus	naive_control	Naive hemisphere, WT, 24H	24	acute	acute	brain	hemisphere	male					
+GSM950605	FVB-NAÏVE-5	Mus musculus	naive_control	Naive hemisphere, WT, 24H	24	acute	acute	brain	hemisphere	male					
+GSM950606	FVB-NAÏVE-6	Mus musculus	naive_control	Naive hemisphere, WT, 24H	24	acute	acute	brain	hemisphere	male					
+GSM950607	FVB-NAÏVE-7	Mus musculus	naive_control	Naive hemisphere, WT, 24H	24	acute	acute	brain	hemisphere	male					
+GSM950608	FVB-NAÏVE-8	Mus musculus	naive_control	Naive hemisphere, WT, 24H	24	acute	acute	brain	hemisphere	male					
+GSM950609	B2-NAÏVE-1	Mus musculus	naive_control	Naive hemisphere, β2KO, 24H	24	acute	acute	brain	hemisphere	male			beta2 adrenergic receptor knockout		
+GSM950610	B2-NAÏVE-2	Mus musculus	naive_control	Naive hemisphere, β2KO, 24H	24	acute	acute	brain	hemisphere	male			beta2 adrenergic receptor knockout		
+GSM950611	B2-NAÏVE-3	Mus musculus	naive_control	Naive hemisphere, β2KO, 24H	24	acute	acute	brain	hemisphere	male			beta2 adrenergic receptor knockout		
+GSM950612	B2-NAÏVE-4	Mus musculus	naive_control	Naive hemisphere, β2KO, 24H	24	acute	acute	brain	hemisphere	male			beta2 adrenergic receptor knockout		
+GSM950613	B2-NAÏVE-5	Mus musculus	naive_control	Naive hemisphere, β2KO, 24H	24	acute	acute	brain	hemisphere	male			beta2 adrenergic receptor knockout		
+GSM950614	B2-NAÏVE-6	Mus musculus	naive_control	Naive hemisphere, β2KO, 24H	24	acute	acute	brain	hemisphere	male			beta2 adrenergic receptor knockout		
+GSM950615	B2-NAÏVE-7	Mus musculus	naive_control	Naive hemisphere, β2KO, 24H	24	acute	acute	brain	hemisphere	male			beta2 adrenergic receptor knockout		

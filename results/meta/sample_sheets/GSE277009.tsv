@@ -1,0 +1,9 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM8511862	BV2 cells,control1(6h)	Mus musculus	other	BV2 cells,control1(6h)	6	acute	acute	brain				Oxygen–Glucose Deprivation and Reperfusion		microglia	
+GSM8511863	BV2 cells,control-1(9h)	Mus musculus	other	BV2 cells,control-1(9h)	9	acute	acute	brain				Oxygen–Glucose Deprivation and Reperfusion		microglia	
+GSM8511864	BV2 cells,control-2(9h)	Mus musculus	other	BV2 cells,control-2(9h)	9	acute	acute	brain				Oxygen–Glucose Deprivation and Reperfusion		microglia	
+GSM8511865	BV2 cells,control-3(9h)	Mus musculus	other	BV2 cells,control-3(9h)	9	acute	acute	brain				Oxygen–Glucose Deprivation and Reperfusion		microglia	
+GSM8511866	BV2 cells,10panx1(6h)	Mus musculus	other	BV2 cells,10panx1(6h)	6	acute	acute	brain				Oxygen–Glucose Deprivation and Reperfusion		microglia	
+GSM8511867	BV2 cells,10panx1-1(9h)	Mus musculus	other	BV2 cells,10panx1-1(9h)	9	acute	acute	brain				Oxygen–Glucose Deprivation and Reperfusion+10panx1		microglia	
+GSM8511868	BV2 cells,10panx1-2(9h)	Mus musculus	other	BV2 cells,10panx1-2(9h)	9	acute	acute	brain				Oxygen–Glucose Deprivation and Reperfusion+10panx1		microglia	
+GSM8511869	BV2 cells,10panx1-3(9h)	Mus musculus	other	BV2 cells,10panx1-3(9h)	9	acute	acute	brain				Oxygen–Glucose Deprivation and Reperfusion+10panx1		microglia	

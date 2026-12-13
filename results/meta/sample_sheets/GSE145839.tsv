@@ -1,0 +1,13 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM4337072	Wild-type Contralateral [296_CL]	Mus musculus	stroke					brain	contralateral		Post natal day 90-120	vehicle		Astrocyte	contralateral tissue of stroke animal (inferred)
+GSM4337073	Wild-type Ipsilateral [296_IL]	Mus musculus	stroke					brain	ipsilateral		Post natal day 90-120	vehicle		Astrocyte	
+GSM4337074	Wild-type Contralateral [297_CL]	Mus musculus	stroke					brain	contralateral		Post natal day 90-120	vehicle		Astrocyte	contralateral tissue of stroke animal (inferred)
+GSM4337075	Wild-type Ipsilateral [297_IL]	Mus musculus	stroke					brain	ipsilateral		Post natal day 90-120	vehicle		Astrocyte	
+GSM4337076	Wild-type Contralateral [474_CL]	Mus musculus	stroke					brain	contralateral		Post natal day 90-120	vehicle		Astrocyte	contralateral tissue of stroke animal (inferred)
+GSM4337077	Wild-type Ipsilateral [474_IL]	Mus musculus	stroke					brain	ipsilateral		Post natal day 90-120	vehicle		Astrocyte	
+GSM4337078	Nhe1 Astro-KO Contralateral [295_CL]	Mus musculus	stroke					brain	contralateral		Post natal day 90-120	Tamoxifen	Gfap-CreERT2+/-;Nhe1f/f (Nhe1 Astro-KO)	Astrocyte	contralateral tissue of stroke animal (inferred)
+GSM4337079	Nhe1 Astro-KO Ipsilateral [295_IL]	Mus musculus	stroke					brain	ipsilateral		Post natal day 90-120	Tamoxifen	Gfap-CreERT2+/-;Nhe1f/f (Nhe1 Astro-KO)	Astrocyte	
+GSM4337080	Nhe1 Astro-KO Contralateral [298_CL]	Mus musculus	stroke					brain	contralateral		Post natal day 90-120	Tamoxifen	Gfap-CreERT2+/-;Nhe1f/f (Nhe1 Astro-KO)	Astrocyte	contralateral tissue of stroke animal (inferred)
+GSM4337081	Nhe1 Astro-KO Ipsilateral [298_IL]	Mus musculus	stroke					brain	ipsilateral		Post natal day 90-120	Tamoxifen	Gfap-CreERT2+/-;Nhe1f/f (Nhe1 Astro-KO)	Astrocyte	
+GSM4337082	Nhe1 Astro-KO Contralateral [300_CL]	Mus musculus	stroke					brain	contralateral		Post natal day 90-120	Tamoxifen	Gfap-CreERT2+/-;Nhe1f/f (Nhe1 Astro-KO)	Astrocyte	contralateral tissue of stroke animal (inferred)
+GSM4337083	Nhe1 Astro-KO Ipsilateral [300_IL]	Mus musculus	stroke					brain	ipsilateral		Post natal day 90-120	Tamoxifen	Gfap-CreERT2+/-;Nhe1f/f (Nhe1 Astro-KO)	Astrocyte	

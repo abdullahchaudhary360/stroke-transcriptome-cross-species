@@ -1,0 +1,7 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM10016725	rat brain, sham-operated, day 21, biological replicate 1	Rattus norvegicus	sham	rat brain, sham-operated, day 21, biological replicate 1	504	chronic	chronic	brain				none		single-cell (mixed)	
+GSM10016726	rat brain, sham-operated, day 21, biological replicate 2	Rattus norvegicus	sham	rat brain, sham-operated, day 21, biological replicate 2	504	chronic	chronic	brain				none		single-cell (mixed)	
+GSM10016727	rat brain, MCAO, day 21, biological replicate 1	Rattus norvegicus	stroke	rat brain, MCAO, day 21, biological replicate 1	504	chronic	chronic	brain				none		single-cell (mixed)	
+GSM10016728	rat brain, MCAO, day 21, biological replicate 2	Rattus norvegicus	stroke	rat brain, MCAO, day 21, biological replicate 2	504	chronic	chronic	brain				none		single-cell (mixed)	
+GSM10016729	rat brain, MCAO, day 21, biological replicate 3	Rattus norvegicus	stroke	rat brain, MCAO, day 21, biological replicate 3	504	chronic	chronic	brain				none		single-cell (mixed)	
+GSM10016730	rat brain, MCAO, day 21, biological replicate 4	Rattus norvegicus	stroke	rat brain, MCAO, day 21, biological replicate 4	504	chronic	chronic	brain				none		single-cell (mixed)	

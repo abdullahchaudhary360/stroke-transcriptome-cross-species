@@ -1,0 +1,5 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM8035258	Cortex_Rest_2dpi	Mus musculus	stroke	0 and 2dpi	48	subacute	acute	brain	cortex						
+GSM8035259	Cortex_7dpi	Mus musculus	stroke	7dpi	168	subacute	subacute	brain	cortex						
+GSM8035260	Cortex_21dpi	Mus musculus	stroke	21dpi	504	chronic	chronic	brain	cortex						
+GSM8035261	Cortex_21dpi_Deleter	Mus musculus	stroke	21dpi	504	chronic	chronic	brain	cortex				Cthrc1(creER); R26(DTA)		

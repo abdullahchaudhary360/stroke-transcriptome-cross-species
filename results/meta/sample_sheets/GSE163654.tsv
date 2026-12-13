@@ -1,0 +1,25 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM4983540	Mouse 2h MCAO replicate 1	Mus musculus	stroke	2hrs after the indicated surgery	2	acute	acute	brain	peri-infarct			none			
+GSM4983541	Mouse 2h MCAO replicate 2	Mus musculus	stroke	2hrs after the indicated surgery	2	acute	acute	brain	peri-infarct			none			
+GSM4983542	Mouse 2h MCAO replicate 3	Mus musculus	stroke	2hrs after the indicated surgery	2	acute	acute	brain	peri-infarct			none			
+GSM4983543	Mouse 2h Sham replicate 1	Mus musculus	sham	2hrs after the indicated surgery	2	acute	acute	brain				none			
+GSM4983544	Mouse 2h Sham replicate 2	Mus musculus	sham	2hrs after the indicated surgery	2	acute	acute	brain				none			
+GSM4983545	Mouse 2h Sham replicate 3	Mus musculus	sham	2hrs after the indicated surgery	2	acute	acute	brain				none			
+GSM4983546	Rat 2h MCAO replicate 1	Rattus norvegicus	stroke	2hrs after the indicated surgery	2	acute	acute	brain	peri-infarct			none			
+GSM4983547	Rat 2h MCAO replicate 2	Rattus norvegicus	stroke	2hrs after the indicated surgery	2	acute	acute	brain	peri-infarct			none			
+GSM4983548	Rat 2h MCAO replicate 3	Rattus norvegicus	stroke	2hrs after the indicated surgery	2	acute	acute	brain	peri-infarct			none			
+GSM4983549	Rat 2h Sham replicate 1	Rattus norvegicus	sham	2hrs after the indicated surgery	2	acute	acute	brain				none			
+GSM4983550	Rat 2h Sham replicate 2	Rattus norvegicus	sham	2hrs after the indicated surgery	2	acute	acute	brain				none			
+GSM4983551	Rat 2h Sham replicate 3	Rattus norvegicus	sham	2hrs after the indicated surgery	2	acute	acute	brain				none			
+GSM4983552	Mouse 6h MCAO replicate 1	Mus musculus	stroke	2hrs after the indicated surgery	2	acute	acute	brain	peri-infarct			none			
+GSM4983553	Mouse 6h MCAO replicate 2	Mus musculus	stroke	2hrs after the indicated surgery	2	acute	acute	brain	peri-infarct			none			
+GSM4983554	Mouse 6h MCAO replicate 3	Mus musculus	stroke	2hrs after the indicated surgery	2	acute	acute	brain	peri-infarct			none			
+GSM4983555	Mouse 6h Sham replicate 1	Mus musculus	sham	2hrs after the indicated surgery	2	acute	acute	brain				none			
+GSM4983556	Mouse 6h Sham replicate 2	Mus musculus	sham	2hrs after the indicated surgery	2	acute	acute	brain				none			
+GSM4983557	Mouse 6h Sham replicate 3	Mus musculus	sham	2hrs after the indicated surgery	2	acute	acute	brain				none			
+GSM4983558	Rat 6h MCAO replicate 1	Rattus norvegicus	stroke	2hrs after the indicated surgery	2	acute	acute	brain	peri-infarct			none			
+GSM4983559	Rat 6h MCAO replicate 2	Rattus norvegicus	stroke	2hrs after the indicated surgery	2	acute	acute	brain	peri-infarct			none			
+GSM4983560	Rat 6h MCAO replicate 3	Rattus norvegicus	stroke	2hrs after the indicated surgery	2	acute	acute	brain	peri-infarct			none			
+GSM4983561	Rat 6h Sham replicate 1	Rattus norvegicus	sham	2hrs after the indicated surgery	2	acute	acute	brain				none			
+GSM4983562	Rat 6h Sham replicate 2	Rattus norvegicus	sham	2hrs after the indicated surgery	2	acute	acute	brain				none			
+GSM4983563	Rat 6h Sham replicate 3	Rattus norvegicus	sham	2hrs after the indicated surgery	2	acute	acute	brain				none			

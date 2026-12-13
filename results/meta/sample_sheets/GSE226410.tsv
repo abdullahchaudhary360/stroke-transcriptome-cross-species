@@ -1,0 +1,13 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM7074642	14d_cGAS-KO_1	Mus musculus	stroke	14d	336	chronic	subacute	brain	striatum			none	cGAS-KO		
+GSM7074643	14d_cGAS-KO_2	Mus musculus	stroke	14d	336	chronic	subacute	brain	striatum			none	cGAS-KO		
+GSM7074644	14d_STING-KO_1	Mus musculus	stroke	14d	336	chronic	subacute	brain	striatum			none	STING-KO		
+GSM7074645	14d_STING-KO_2	Mus musculus	stroke	14d	336	chronic	subacute	brain	striatum			none	STING-KO		
+GSM7074646	14d_WT_1	Mus musculus	stroke	14d	336	chronic	subacute	brain	striatum			none			
+GSM7074647	14d_WT_2	Mus musculus	stroke	14d	336	chronic	subacute	brain	striatum			none			
+GSM7074648	7d_cGAS-KO_1	Mus musculus	stroke	7d	168	subacute	subacute	brain	striatum			none	cGAS-KO		
+GSM7074649	7d_cGAS-KO_2	Mus musculus	stroke	7d	168	subacute	subacute	brain	striatum			none	cGAS-KO		
+GSM7074650	7d_STING-KO_1	Mus musculus	stroke	7d	168	subacute	subacute	brain	striatum			none	STING-KO		
+GSM7074651	7d_STING-KO_2	Mus musculus	stroke	7d	168	subacute	subacute	brain	striatum			none	STING-KO		
+GSM7074652	7d_WT_1	Mus musculus	stroke	7d	168	subacute	subacute	brain	striatum			none			
+GSM7074653	7d_WT_2	Mus musculus	stroke	7d	168	subacute	subacute	brain	striatum			none			

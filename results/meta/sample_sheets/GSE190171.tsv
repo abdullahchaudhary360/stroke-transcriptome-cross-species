@@ -1,0 +1,17 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM5717610	brain single cells, postischemic_cKO_1	Mus musculus	stroke					brain			10-12 weeks	none	Vdr-cKO	Microglia	
+GSM5717611	brain single cells, postischemic_cKO_2	Mus musculus	stroke					brain			10-12 weeks	none	Vdr-cKO	Microglia	
+GSM5717612	brain single cells, postischemic_cKO_3	Mus musculus	stroke					brain			10-12 weeks	none	Vdr-cKO	Microglia	
+GSM5717613	brain single cells, postischemic_cKO_4	Mus musculus	stroke					brain			10-12 weeks	none	Vdr-cKO	Microglia	
+GSM5717614	brain single cells, postischemic_ctrl_1	Mus musculus	stroke					brain			10-12 weeks	none		Microglia	
+GSM5717615	brain single cells, postischemic_ctrl_2	Mus musculus	stroke					brain			10-12 weeks	none		Microglia	
+GSM5717616	brain single cells, postischemic_ctrl_3	Mus musculus	stroke					brain			10-12 weeks	none		Microglia	
+GSM5717617	brain single cells, postischemic_ctrl_4	Mus musculus	stroke					brain			10-12 weeks	none		Microglia	
+GSM5717618	brain single cells, sham_cKO_1	Mus musculus	sham					brain			10-12 weeks	none	Vdr-cKO	Microglia	
+GSM5717619	brain single cells, sham_cKO_2	Mus musculus	sham					brain			10-12 weeks	none	Vdr-cKO	Microglia	
+GSM5717620	brain single cells, sham_cKO_3	Mus musculus	sham					brain			10-12 weeks	none	Vdr-cKO	Microglia	
+GSM5717621	brain single cells, sham_ctrl_1	Mus musculus	sham					brain			10-12 weeks	none		Microglia	
+GSM5717622	brain single cells, sham_ctrl_2	Mus musculus	sham					brain			10-12 weeks	none		Microglia	
+GSM5717623	brain single cells, sham_ctrl_3	Mus musculus	sham					brain			10-12 weeks	none		Microglia	
+GSM5717624	brain single cells, sham_ctrl_4	Mus musculus	sham					brain			10-12 weeks	none		Microglia	
+GSM5717625	brain single cells, sham_ctrl_5	Mus musculus	sham					brain			10-12 weeks	none		Microglia	

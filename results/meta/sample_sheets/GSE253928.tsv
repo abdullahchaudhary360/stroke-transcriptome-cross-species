@@ -1,0 +1,9 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM8030545	AGNHW-1	Mus musculus	stroke	Day5	120	subacute	subacute	brain		male	adult	AGNHW			
+GSM8030546	AGNHW-2	Mus musculus	stroke	Day5	120	subacute	subacute	brain		male	adult	AGNHW			
+GSM8030547	AGNHW-3	Mus musculus	stroke	Day5	120	subacute	subacute	brain		male	adult	AGNHW			
+GSM8030548	AGNHW-4	Mus musculus	stroke	Day5	120	subacute	subacute	brain		male	adult	AGNHW			
+GSM8030549	MCAO-1	Mus musculus	stroke	Day5	120	subacute	subacute	brain		male	adult	vehicle			
+GSM8030550	MCAO-2	Mus musculus	stroke	Day5	120	subacute	subacute	brain		male	adult	vehicle			
+GSM8030551	MCAO-3	Mus musculus	stroke	Day5	120	subacute	subacute	brain		male	adult	vehicle			
+GSM8030552	MCAO-4	Mus musculus	stroke	Day5	120	subacute	subacute	brain		male	adult	vehicle			

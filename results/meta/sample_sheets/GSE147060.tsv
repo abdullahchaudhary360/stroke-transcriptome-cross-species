@@ -1,0 +1,7 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM4413980	RNA-seq of mouse photothrombosis model(sham)	Mus musculus	sham					brain	ipsilateral cortex			none			
+GSM4413981	RNA-seq of mouse photothrombosis model(1d)	Mus musculus	stroke	RNA-seq of mouse photothrombosis model(1d)	24	acute	acute	brain	ipsilateral cortex			none			
+GSM4413982	RNA-seq of mouse photothrombosis model(3d)	Mus musculus	stroke	RNA-seq of mouse photothrombosis model(3d)	72	subacute	subacute	brain	ipsilateral cortex			none			
+GSM4413983	RNA-seq of mouse photothrombosis model(7d)	Mus musculus	stroke	RNA-seq of mouse photothrombosis model(7d)	168	subacute	subacute	brain	ipsilateral cortex			none			
+GSM4413984	RNA-seq of mouse photothrombosis model(14d)	Mus musculus	stroke	RNA-seq of mouse photothrombosis model(14d)	336	chronic	subacute	brain	ipsilateral cortex			none			
+GSM4413985	RNA-seq of mouse photothrombosis model(28d)	Mus musculus	stroke	RNA-seq of mouse photothrombosis model(28d)	672	chronic	chronic	brain	ipsilateral cortex			none			

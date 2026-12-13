@@ -1,0 +1,7 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM7976206	Sham_L	Rattus norvegicus	sham					brain		male	12 weeks old			single-cell (mixed)	
+GSM7976207	Sham_R	Rattus norvegicus	sham					brain		male	12 weeks old			single-cell (mixed)	
+GSM7976208	mMCAO_contra	Rattus norvegicus	stroke					brain	contralateral	male	12 weeks old			single-cell (mixed)	contralateral tissue of stroke animal
+GSM7976209	mMCAO_ipsi	Rattus norvegicus	stroke					brain	ipsilateral	male	12 weeks old			single-cell (mixed)	
+GSM7976210	sMCAO_contra	Rattus norvegicus	stroke					brain	contralateral	male	12 weeks old			single-cell (mixed)	contralateral tissue of stroke animal
+GSM7976211	sMCAO_ipsi	Rattus norvegicus	stroke					brain	ipsilateral	male	12 weeks old			single-cell (mixed)	

@@ -1,0 +1,9 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM4226322	Y_S_N1: young sham 1	Mus musculus	sham					brain			10-week old			microglia	
+GSM4226323	Y_S_N2: young sham 2	Mus musculus	sham					brain			10-week old			microglia	
+GSM4226324	Y_M_14d_N2: young MCAO 1	Mus musculus	stroke	Y_M_14d_N2: young MCAO 1	336	chronic	subacute	brain			10-week old			microglia	
+GSM4226325	Y_M_14d_N3: young MCAO 2	Mus musculus	stroke	Y_M_14d_N3: young MCAO 2	336	chronic	subacute	brain			10-week old			microglia	
+GSM4226326	A_S_N1: aged sham 1	Mus musculus	sham					brain			18-month old			microglia	
+GSM4226327	A_S_N3: aged sham 2	Mus musculus	sham					brain			18-month old			microglia	
+GSM4226328	A_M_14d_N1: aged MCAO 1	Mus musculus	stroke	A_M_14d_N1: aged MCAO 1	336	chronic	subacute	brain			18-month old			microglia	
+GSM4226329	A_M_14d_N2: aged MCAO 2	Mus musculus	stroke	A_M_14d_N2: aged MCAO 2	336	chronic	subacute	brain			18-month old			microglia	

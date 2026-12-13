@@ -1,0 +1,5 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM2861547	KO_c	Mus musculus	stroke	cortical tissue 24h after pMCAO	24	acute	acute	brain	contralateral cortex				P4H-TM deficient		contralateral tissue of stroke animal
+GSM2861548	KO_i	Mus musculus	stroke	cortical tissue 24h after pMCAO	24	acute	acute	brain	ipsilateral cortex				P4H-TM deficient		
+GSM2861549	WT_c	Mus musculus	stroke	cortical tissue 24h after pMCAO	24	acute	acute	brain	contralateral cortex						contralateral tissue of stroke animal
+GSM2861550	WT_i	Mus musculus	stroke	cortical tissue 24h after pMCAO	24	acute	acute	brain	ipsilateral cortex						

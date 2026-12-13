@@ -1,0 +1,175 @@
+accession,species,sex,sex_quote,age_text,age_min,age_max,age_unit,age_groups,age_class,region_text,notes,second_reader
+GSE102541,Homo sapiens,both sexes,gender: female | gender: male,age: 69 | age: 78 | age: 63 | age: 71 | age: 56 | age: 74 | age: 49 | age: 72 | age: 52,49,78,years,single,not classified (primate or human),Peripheral whole blood,"Age unit not written; human patients, years assumed. Individual ages, not age groups.",agrees on sex and age class
+GSE103782,Mus musculus,not stated,,,,,,,not stated,Mouse brain hemisphere middle section,Astrocyte RiboTag IP. '3 weeks after Tamoxifen induction' is not an age.,agrees on sex and age class
+GSE104036,Mus musculus,not stated,,7-8 weeks,7,8,weeks,single,young,cortex - ipsilateral hemisphere; cortex - contralateral hemisphere,also 'Adult mouse',agrees on sex and age class
+GSE104882,Mus musculus,not stated,,,,,,,not stated,,"'weeks: 6 | weeks: 15' is diet duration (fed for 6 or 15 weeks), not age. Tissue only 'Brain'.",agrees on sex and age class
+GSE106680,Rattus norvegicus,not stated,,,,,,,not stated,,only 'brain' stated; 14d is treatment duration,agrees on sex and age class
+GSE106931,Rattus norvegicus,male only,adult male Sprague-Dawley rats,adult,,,,single,adult (word only),CD163+ perivascular and meningeal macrophages (PV); right brain hemisphere,"Body weight given, no age number.",agrees on sex and age class
+GSE107452,Macaca mulatta,male only,gender: Male,12-13 years old,12,13,years,single,not classified (primate or human),Ipsilateral hemisphere (ischemia); Contralateral hemisphere; Peripheral blood,monkey; brain and blood both profiled,agrees on sex and age class
+GSE107983,Mus musculus,male only,12- to 14-week-old male,12- to 14-week-old,12,14,weeks,single,adult,microglia from ipsilateral cortex,,agrees on sex and age class
+GSE110141,Mus musculus,male only,gender: male,8 weeks,8,8,weeks,single,young,microglia,MACS-sorted from brains; brain region not stated,agrees on sex and age class
+GSE112348,Mus musculus,male only,gender: Male,age: 9 weeks,9,9,weeks,single,young,Cerebral cortex,,agrees on sex and age class
+GSE115527,Mus musculus,not stated,,adult,,,,single,adult (word only),Motor cortical neurons,FACS-isolated tdTomato+ neurons; 4/5 weeks are post-stroke/post-injection times,agrees on sex and age class
+GSE116878,Mus musculus,not stated,,age: 7 months,7,7,months,single,adult,Mid-coronal section of ipsilateral cerebrum,"'4 months' is fasting duration, not age.",agrees on sex and age class
+GSE119121,Rattus norvegicus,male only,gender: male,16 weeks,16,16,weeks,single,adult,whole blood,,agrees on sex and age class
+GSE122345,Mus musculus,not stated,,age: 14 weeks,14,14,weeks,single,adult,endothelial cells from the MCAo territory and the corresponding contralateral tissue,,agrees on sex and age class
+GSE122709,Homo sapiens,not stated,,healthy adults,,,,single,not classified (primate or human),peripheral blood mononuclear cells,"human; 'adults' said of controls only, no number",agrees on sex and age class
+GSE131193,Mus musculus,male only,male C57Bl/6J mice,age: 10 to 12 weeks,10,12,weeks,single,young,brain microvessels,Ipsilateral and contralateral microvessel fragments.,agrees on sex and age class
+GSE131712,Mus musculus,male only,Adult male C57BL/6J mice,8–10 weeks old,8,10,weeks,single,young,ipsilateral cortex,age at purchase; AAV injected four weeks before tMCAO,agrees on sex and age class
+GSE133897,Mus musculus,male only,"mice (9 week, male)",9 week,9,9,weeks,single,young,micro-punched focal/sham regions from the cerebral,Source names: right focal region / left contralateral sham region.,agrees on sex and age class
+GSE135981,Mus musculus,not stated,,,,,,,not stated,Cortical tissues,17 dpi is time after injury,agrees on sex and age class
+GSE136405,Mus musculus,male only,gender: Male,age: 9-12 weeks,9,12,weeks,single,young,Cerebral cortex,,agrees on sex and age class
+GSE136852,Mus musculus,male only,Sex: male,13-14 week old,13,14,weeks,single,adult,Brain Ipsilateral hemisphere (ischemic); Brain Control; Spleen,FACS-sorted CD11c-eYFP+ cells and CX3CR1+ microglia; also 'adult mice',agrees on sex and age class
+GSE137482,Mus musculus,female only,3 and 18 month old female mice,3 and 18 month old,3,18,months,multiple,multiple groups: adult to aged,Parietal cortex,,agrees on sex and age class
+GSE138805,Mus musculus,male only,"C57BL/6J mice (9 weeks old, male)",9 weeks old,9,9,weeks,single,young,blood monocytes | brain macrophages,Sorted CD11b+CD45high cells from blood and brain.,agrees on sex and age class
+GSE140275,Homo sapiens,not stated,,,,,,,not classified (primate or human),blood,human,agrees on sex and age class
+GSE142361,Mus musculus,male only,young (10-week-old) and aged (18-month-old) male mice,young (10-week-old) and aged (18-month-old),10,78,weeks,multiple,multiple groups: young to aged,microglia were FACS-isolated from the brains,Mixed units: 18 months converted to 78 weeks (x52/12).,agrees on sex and age class
+GSE142445,Mus musculus,both sexes,Sex: male | Sex: female,6 wks,6,6,weeks,single,young,cortical perilesional area; cortical coresponding to ipsilateral perilesional area,also 'adult mouse',agrees on sex and age class
+GSE145265,Mus musculus,male only,aged (18 months old) male C57BL/6 mice,Young adult (10 weeks old) and aged (18 months old),10,78,weeks,multiple,multiple groups: young to aged,microglia purified from cerebral hemispheres,Mixed units: 18 months converted to 78 weeks (x52/12).,agrees on sex and age class
+GSE145839,Mus musculus,not stated,,Post natal day 90-120,90,120,days,single,adult,Astrocytes,"isolated GFAP+ astrocytes; sample titles say Ipsilateral/Contralateral, region otherwise 'Brain'",agrees on sex and age class
+GSE148350,Rattus norvegicus,male only,Sex: male,3-month and 12-month old,3,12,months,multiple,multiple groups: adult to middle-aged,Microglia isolated from the contralateral/ipsilateral hemisphere,,agrees on sex and age class
+GSE154098,Rattus norvegicus,not stated,,,,,,,not stated,,only 'Brain tissue' stated,agrees on sex and age class
+GSE155480,Mus musculus,not stated,,,,,,,not stated,CD8 T cells; tissue: brain | tissue: blood,"Protocol text mentions spleens, samples are brain and blood. '3 days/30 days' are post-stroke times.",agrees on sex and age class
+GSE160290,Rattus norvegicus,not stated,,,,,,,not stated,hippocampus,,agrees on sex and age class
+GSE160500,Rattus norvegicus,male only,adult male Wistar rats,adult,,,,single,adult (word only),,Tissue only 'brain'.,agrees on sex and age class
+GSE162072,Rattus norvegicus,female only,Sex: female,,,,,,not stated,middle cerebral artery,"summary mentions tMCAO in female and male rats, but profiled samples are female MCAs; weight only, no age",agrees on sex and age class
+GSE162955,Homo sapiens,both sexes,gender: Female | gender: Male,age: 79 | age: 67 | age: 73 | age: 80 | age: 84,67,84,years,single,not classified (primate or human),infarct core (IC) and the healthy contralateral (CL) areas,"Age unit not written; human patients, years assumed.",agrees on sex and age class
+GSE163614,Rattus norvegicus,not stated,,,,,,,not stated,,only 'brain' stated; 24 h is a time point,agrees on sex and age class
+GSE163654,Mus musculus,male only,Adult male Sprague-Dawley rats (270-300g; age 8-12 weeks) and adult male C57 Black 6 mice,age 8-12 weeks | age 8-10 weeks,8,12,weeks,single,young,penumbras tissue of brains,"Rats 8-12 wk and mice 8-10 wk in one dataset (two species); both adult, treated as one age group.",agrees on sex and age class
+GSE163752,Mus musculus,male only,3-4 male C57BL6 adult mouse brains,adult,,,,single,adult (word only),contralateral hemisphere and ipsilateral stroke hemisphere,"NVU cells (EC, PC, AC, MG) isolated per hemisphere",agrees on sex and age class
+GSE16561,Homo sapiens,not stated,,,,,,,not classified (primate or human),,Record has no text except sample titles ('..._Stroke').,agrees on sex and age class
+GSE166162,Rattus norvegicus,male only,Sex: male,3-4 months; 18-20 months,3,20,months,multiple,multiple groups: adult to aged,The cortex or peri-infarct cortex,young and aged groups,agrees on sex and age class
+GSE171097,Mus musculus,male only,young male mice,age: 9-week old,9,9,weeks,single,young,Tregs were FACS-isolated ... from the brain and blood,Sorted CD4+CD25+Foxp3+ Tregs.,agrees on sex and age class
+GSE172456,Mus musculus,not stated,,8-10 weeks,8,10,weeks,single,young,Microglia; cerebral cortex,day 1-90 are post-stroke time points,agrees on sex and age class
+GSE173544,Mus musculus,not stated,,age: 3 months,3,3,months,single,adult,Stroke infarct | Contralateral cortex,"'7 weeks' is time after stroke, not age.",agrees on sex and age class
+GSE173714,Mus musculus,not stated,,18 months,18,18,months,single,aged,Stroke peri-infarct region; Contralateral hemisphere,7 weeks is time after stroke,agrees on sex and age class
+GSE174438,Mus musculus,not stated,,age: 3 months old | age: 18 months old,3,18,months,multiple,multiple groups: adult to aged,CD62L low neutrophils from blood,,agrees on sex and age class
+GSE174574,Mus musculus,not stated,,6-8 weeks,6,8,weeks,single,young,,only 'Brain' stated,agrees on sex and age class
+GSE175504,Mus musculus,not stated,,,,,,,not stated,microglial cells; contralateral hemisphere | ipsilateral hemisphere,"'30 days' is tamoxifen lead time, not age.",agrees on sex and age class
+GSE180470,Homo sapiens,male only,gender: male,age: 52 | age: 51 | age: 50,50,52,years,single,not classified (primate or human),Peripheral blood,"human; age unit not written, taken as years",agrees on sex and age class
+GSE183439,Mus musculus,not stated,,age: 8 wks,8,8,weeks,single,young,,Tissue only 'brain' / 'brain tissue'.,agrees on sex and age class
+GSE184917,Mus musculus,not stated,,,,,,,not stated,"ipsilesional (i.e., peri-infarct) and corresponding contralesional cortex",,agrees on sex and age class
+GSE186798,Homo sapiens,both sexes,gender: F | gender: M,,,,,,not classified (primate or human),"Laser capture microdissected neurons, astrocytes and endothelial cells","Human F/M plus mouse BCAS (gender n/a). 'over 65 years' is background, not cohort age. DLPFC/frontal white matter named as target.",agrees on sex and age class
+GSE190171,Mus musculus,not stated,,10-12 weeks,10,12,weeks,single,young,CD11b+CD45int microglia,sorted from brain single-cell suspensions; brain region not stated,agrees on sex and age class
+GSE191183,Mus musculus,not stated,,,,,,,not stated,brain cortex | Interparietal bone,Ischemic and peri-ischemic regions of cortex and skull.,agrees on sex and age class
+GSE196266,Mus musculus,both sexes,Sex: male | Sex: female,8-12 weeks; 18 months,8,78,weeks,multiple,multiple groups: young to aged,ipsilateral (IP) and contralateral (CL) brain hemispheres,mixed units: 18 months converted to 78 weeks (1 month = 4.345 weeks),agrees on sex and age class
+GSE197341,Mus musculus,not stated,,,,,,,not stated,Cerebral cortex,"'Adult' in title qualifies the cell type, not taken as stated animal age.",agrees on sex and age class
+GSE197731,Mus musculus,male only,C57B6L/J male mice,aged 8-9 weeks,8,9,weeks,single,young,contralateral hemisphere; ipsillateral hemisphere,"'aged' here is the age statement, not old animals",agrees on sex and age class
+GSE197829,Homo sapiens,not stated,,age: 63 | age: 50 | age: 56 | age: 68 | age: 47 | age: 59 | age: 55 | age: 57,47,68,years,single,not classified (primate or human),blood,"Age unit not written; human, years assumed. source_name says 'brain' but tissue field says blood.",agrees on sex and age class
+GSE199067,Rattus norvegicus,not stated,,post natal day 21,21,21,days,single,young,pons,region from title/summary (pontine infarction); tissue field says only Brain,agrees on sex and age class
+GSE201054,Mus musculus,male only,young male mice,age: 9-week old,9,9,weeks,single,young,TRLs were FACS-isolated ... from the brain and blood,Sorted CD8+CD122+CD49dlow T cells.,agrees on sex and age class
+GSE202391,Mus musculus,not stated,,56-day old,56,56,days,single,young,Hippocampus,,agrees on sex and age class
+GSE202518,Homo sapiens,not stated,,,,,,,not classified (primate or human),whole blood,"Control sample titles carry codes 69f, 70m, 76m, 83m (likely age+sex) but not explicit; nothing for patients.",agrees on sex and age class
+GSE207034,Mus musculus,not stated,,,,,,,not stated,peri-infarct cortex,28 day is time after PT,agrees on sex and age class
+GSE208605,Mus musculus,not stated,,,,,,,not stated,injured brain regions,"Sample titles contain f/m codes (e.g. Imm2_1f_1, Imm2_1m_3), meaning not stated. '21 days' is time after injury.",agrees on sex and age class
+GSE210512,Rattus,not stated,,,,,,,not stated,"brain, spleen and blood",brain region not specified; white blood cells separated from whole blood,agrees on sex and age class
+GSE21136,Rattus norvegicus,male only,gender: Male,,,,,,not stated,Whole blood,"Only body weight (280-350 grams), no age.",agrees on sex and age class
+GSE212732,Rattus norvegicus,male only,gender: male,adult,,,,single,adult (word only),brain (cortex),,agrees on sex and age class
+GSE213177,Mus musculus,male only,performed in 3-4 months old male,3-4 months old,3,4,months,single,adult,contralateral (CL) and peri-ischemic (PI) cortex,,agrees on sex and age class
+GSE220042,Mus musculus,not stated,,,,,,,not stated,microglia,microglia from brain; brain region not stated,agrees on sex and age class
+GSE22255,Homo sapiens,both sexes,gender: female | gender: male,age-at-examination: 68 | 73 | 65 | 45 | 48 | 47 | 69 | 72 | 66 | 52 | 53 | 50 | 71 | 70 | 54 | 49 | 74 | 46,45,74,years,single,not classified (primate or human),peripheral blood mononuclear cells,"Used age-at-examination; age-at-onset also listed (43-73), lowest number overall would be 43. Unit not written, years assumed.",agrees on sex and age class
+GSE223744,Mus musculus,male only,young (3-4 months) male mice,young (3-4 months),3,4,months,single,adult,CD31' endothelial cells 1 day after ischemia (ipsilateral hemisphere),,agrees on sex and age class
+GSE225110,Mus musculus,both sexes,"adult, male and female mice",adult,,,,single,adult (word only),Astrocyte IP and microglia-derived mRNA transcripts; whole brain input,RiboTag; tissue field only 'Brain'.,agrees on sex and age class
+GSE225948,Mus musculus,both sexes,Sex: male | Sex: female,8-10 week old; 17-20 month old,8,87,weeks,multiple,multiple groups: young to aged,"Sorted CD45high, microglia, endothelial cells; Peripheral blood leukocytes",mixed units: 20 months converted to 87 weeks (1 month = 4.345 weeks); brain region not stated,agrees on sex and age class
+GSE226897,Mus musculus,not stated,,,,,,,not stated,,Tissue only 'brain'.,agrees on sex and age class
+GSE227186,Mus musculus,male only,Six- to eight-week-old male mice,Six- to eight-week-old; 7-8 weeks,6,8,weeks,single,young,,"inconsistent: tamoxifen at 7-8 wk + 30 d before DT, yet surgery text says 6-8 wk; only 'brain'",agrees on sex and age class
+GSE23160,Mus musculus,male only,Male WT mice,age: 8-10 weeks,8,10,weeks,single,young,right striatum and cortex (corresponded to infarct area),,agrees on sex and age class
+GSE232244,Mus musculus,male only,Each group contains 6 mice with only males,2-3 months old,2,3,months,single,young,microglial ribosomes,CONTRADICTION: overall design says 'equal ratio of male/female'; tissue not named (TRAP ribosome-associated mRNAs),agrees on sex and age class
+GSE233811,Mus musculus,male only,male mouse brains,,,,,,not stated,forebrain hemispheres (bregma from ~ +3 to -4 mm),Sex stated in shared summary (spatial and single-cell); this is the bulk sub-series.,agrees on sex and age class
+GSE234052,Mus musculus,male only,Sex: male,8-12w,8,12,weeks,single,young,ipsilateral or contralateral cortex,live non-neuronal single cells,agrees on sex and age class
+GSE236006,Mus musculus,not stated,,,,,,,not stated,striatum,,agrees on sex and age class
+GSE23651,Rattus norvegicus,male only,gender: Male,,,,,,not stated,Right cortex,"weight only, no age; protocol says left MCA occluded",agrees on sex and age class
+GSE238125,Mus musculus,not stated,,,,,,,not stated,Astrocyte; cerebral cortex,day 1-60 are post-stroke time points,agrees on sex and age class
+GSE240368,Mus musculus,not stated,,,,,,,not stated,Mononuclear phagocytes (CD45+CD3-CD19-Ly6G-) were isolated from ipsilateral and contralateral brain regions,,agrees on sex and age class
+GSE242163,Mus musculus,male only,CD1 male mice,8-10 weeks of age,8,10,weeks,single,young,contralateral and ipsilateral meningeal brain layer,,agrees on sex and age class
+GSE244016,Mus musculus,male only,adult male C57BL/6 mice,adult,,,,single,adult (word only),Cerebral Cortex,,agrees on sex and age class
+GSE245386,Mus musculus,not stated,,,,,,,not stated,,only 'brain' stated,agrees on sex and age class
+GSE246344,Rattus norvegicus,male only,gender: male,,,,,,not stated,hippocampus,"'2 weeks' is treatment duration, not age.",agrees on sex and age class
+GSE247102,Mus musculus,both sexes,Both genotypes of mice (male or female),postnatal day 30-40 (P30-40),30,40,days,single,young,brain white matter (ipsilateral to stroke); brain white matter (contralateral to stroke),age is at tamoxifen start; stroke after 5 d dosing + 30-day wait; corpus collosum and external capsule,agrees on sex and age class
+GSE248793,Mus musculus,not stated,,,,,,,not stated,Microglia sorted,Brain region of the sorted microglia not stated. '12 weeks' is diet duration.,agrees on sex and age class
+GSE250245,Rattus norvegicus,male only,Sex: male,12 weeks old,12,12,weeks,single,young,Left and right hemispheres,"right = ipsilateral, left = contralateral; snRNAseq",agrees on sex and age class
+GSE253799,Mus musculus,not stated,,,,,,,not stated,peri-infarct area of the ischemic cerebral cortex,Sham: cerebral cortex.,agrees on sex and age class
+GSE260488,Mus musculus,not stated,,,,,,,not stated,,only 'brain' stated; 7 days is treatment duration,agrees on sex and age class
+GSE261494,Mus musculus,both sexes,Both sexes were used for scRNA-seq,young and aged,,,,multiple,"stated, not classifiable","3 mm-thick blocks (from a region spanning +1 to -2 mm from bregma), covering the cortical infarction and secondary thalamic injury site",No age number. Sex is in a field labelled genotype.,agrees on sex and age class
+GSE261613,Mus musculus,not stated,,,,,,,not stated,,only 'brain' stated,agrees on sex and age class
+GSE262257,Rattus norvegicus,male only,Sex: male,,,,,,not stated,Cerebral cortex,,agrees on sex and age class
+GSE263986,Mus musculus,not stated,,,,,,,not stated,White matter; Cortex,laser-captured stroke zones 1-5; astrocyte ribosome IP and input,agrees on sex and age class
+GSE265949,Mus musculus,not stated,,,,,,,not stated,CD31+ brain endothelial cells (bEC),'adult angiogenesis' in summary is not a stated animal age.,agrees on sex and age class
+GSE267240,Mus musculus,both sexes,Sex: Female | Sex: Male,,,,,,not stated,microglial cells,sorted ZsGreen positive cells from brain; brain region not stated,agrees on sex and age class
+GSE268505,Mus musculus,male only,Sex: Male,,,,,,not stated,,Tissue only 'Brain'.,agrees on sex and age class
+GSE269173,Mus musculus,not stated,,,,,,,not stated,microglia,microglia from brain; brain region not stated,agrees on sex and age class
+GSE270766,Mus musculus,not stated,,,,,,,not stated,Cortical neurons and microglia were FAC-sorted,"Letters in sample titles (3F, 3G...) are IDs, not sex.",agrees on sex and age class
+GSE272485,Rattus norvegicus,male only,"young (3 months, 320–350 g) male Wistar rats",3 months,3,3,months,single,adult,,age at start; 2 months of diet before MCAO + 2 weeks after; only 'brain' stated,agrees on sex and age class
+GSE278554,Mus musculus,both sexes,male (n=20) and female (n=24) mice,"young (3-6 months old, n=20) and aged (18-24 months old, n=24)",3,24,months,multiple,multiple groups: adult to aged,Blood,,agrees on sex and age class
+GSE279377,Rattus norvegicus,not stated,,,,,,,not stated,,only 'rat brain' stated,agrees on sex and age class
+GSE280846,Mus musculus,male only,"All the mice were male, 8-10 weeks old",8-10 weeks old,8,10,weeks,single,young,"infarction core (I), peri-infarction zone (P) and contralateral site (C)",Also 'adult'.,agrees on sex and age class
+GSE283465,Rattus norvegicus,male only,adult male Sprague Dawley rats,adult,,,,single,adult (word only),"ischemic core (4c), surrounding penumbra (4p), and contralateral hemisphere (4z)","whole-brain tissues and synaptosomes from frontal cortex; weight only, no age number",agrees on sex and age class
+GSE283970,Macaca fascicularis,not stated,,,,,,,not classified (primate or human),lesion | peri lesional | contralateral mirror area,"Macaque. 'day-30', 'day 7' are post-stroke times.",agrees on sex and age class
+GSE286075,Mus musculus,male only,Sex: male,10-12 week old,10,12,weeks,single,young,contralateral and ipsilateral tissue,astrocyte RiboTag IP from isolated brain microvessels (endfeet); brain region not stated,agrees on sex and age class
+GSE287142,Mus musculus,male only,Sex: male,young (2-4 months old) and aged (18-20 months old),2,20,months,multiple,multiple groups: young to aged,microglia/macrophages isolated from the brains,,agrees on sex and age class
+GSE28731,Mus musculus,male only,gender: male,,,,,,not stated,ischemic or control hemisphere,,agrees on sex and age class
+GSE294912,Mus musculus,not stated,,,,,,,not stated,whole tissue sections of contralateral and ipsilateral hemispheres; CAMs sorted from contralateral and ipsilateral hemisphere,"'Eight weeks' is time after treatment, not age.",agrees on sex and age class
+GSE297583,Rattus norvegicus,male only,six-week-old specific pathogen-free (SPF) male Sprague-Dawley rats,six-week-old,6,6,weeks,single,young,brain and lung tissues,brain region not specified,agrees on sex and age class
+GSE298799,Mus musculus,not stated,,,,,,,not stated,mouse cerebral white matter,"Cell-type specific: EC, pericyte, OPC, astrocyte, microglia.",agrees on sex and age class
+GSE302342,Mus musculus,not stated,,Young (12 weeks old) and middle-aged (6 months old),12,26,weeks,multiple,multiple groups: young to adult,,"mixed units: 6 months = 26 weeks; samples not labelled by age, may hold one group only; only 'brain' stated",agrees on sex and age class
+GSE303321,Mus musculus,not stated,,,,,,,not stated,,"Tissue only 'brain'; sample titles say 'mcao left' / 'mcao right' (side, not further explained).",agrees on sex and age class
+GSE30655,Mus musculus,male only,gender: male,,,,,,not stated,ischemic brain hemisphere; control brain hemisphere; naive brain hemisphere,,agrees on sex and age class
+GSE313863,Mus musculus,male only,healthy male C57BL/6J mice,,,,,,not stated,ischemic penumbra of the ipsilateral cortex,,agrees on sex and age class
+GSE319066,Mus musculus,not stated,,,,,,,not stated,ipsilateral brain hemispheres,single-cell suspensions,agrees on sex and age class
+GSE324069,Rattus norvegicus,male only,Male Sprague-Dawley rats,,,,,,not stated,,Tissue only 'Rat brain' / 'brain tissues'.,agrees on sex and age class
+GSE32529,Mus musculus,not stated,,,,,,,not stated,ipsilateral brain cortex; whole blood,,agrees on sex and age class
+GSE325853,Mus musculus,male only,Sex: Male,8 weeks of age,8,8,weeks,single,young,whole brain tissue,Also 'adult male' in title.,agrees on sex and age class
+GSE328360,Mus musculus,not stated,,,,,,,not stated,,only 'ischemic brain tissues' / 'Brain' stated,agrees on sex and age class
+GSE331114,Homo sapiens,not stated,,,,,,,not classified (primate or human),brain parenchyma,Design also names skull bone marrow; samples listed in this record are brain.,agrees on sex and age class
+GSE332910,Mus musculus,not stated,,,,,,,not stated,striatum,,agrees on sex and age class
+GSE33725,Rattus norvegicus,male only,gender: male,,,,,,not stated,cerebral cortex,"Only body weight (250-280 grams), no age.",agrees on sex and age class
+GSE343620,Mus musculus,male only,Adult male C57BL/6J mice,Adult,,,,single,adult (word only),Peripheral blood neutrophils; CD8 regulatory T cells,includes in vitro cultured cells,agrees on sex and age class
+GSE345807,Rattus norvegicus,not stated,,adult,,,,single,adult (word only),hemisphere tissue,Which hemisphere not stated. '21 days' is time after surgery.,agrees on sex and age class
+GSE349751,Mus musculus,not stated,,,,,,,not stated,Peri-infarct brain tissue,,agrees on sex and age class
+GSE351752,Mus musculus,not stated,,adult,,,,single,adult (word only),,"Tissue only 'brain'. Weight 20-25g, no age number.",agrees on sex and age class
+GSE35338,Mus musculus,male only,gender: male,young adult,,,,single,young (word only),FACS-purified astrocytes,from whole control and injured brains; brain region not stated,agrees on sex and age class
+GSE35589,Macaca fascicularis,not stated,,,,,,,not classified (primate or human),cortex sampled from ischemic right side or left non-ischemic side,Macaque.,agrees on sex and age class
+GSE36010,Rattus norvegicus,not stated,,Adult,,,,single,adult (word only),"core, periinfarct and contralateral cortex",ipsilateral cortex in sham/healthy animals,agrees on sex and age class
+GSE38037,Rattus norvegicus,not stated,,,,,,,not stated,Brain - cortex,Cortex from a 4 mm thick ipsilateral brain section.,agrees on sex and age class
+GSE4206,Rattus norvegicus,male only,strain: male wistar rats,7 weeks,7,7,weeks,single,young,ischemic brain areas,also 'adult rats'; region wording is vague,agrees on sex and age class
+GSE52001,Rattus norvegicus,male only,gender: male,,,,,,not stated,,"Only 'Ischemic brain' / tissue: brain, no region. '6 d' is treatment duration.",agrees on sex and age class
+GSE55260,Rattus norvegicus,male only,gender: male,3 to 4 months; 19 to 20 months; 3 to 5 months; 18 to 20 months,3,20,months,multiple,multiple groups: adult to aged,periinfarcted brain area,young and aged groups; title says ipsilateral cortex,agrees on sex and age class
+GSE58294,Homo sapiens,not stated,,,,,,,not classified (primate or human),Blood,Human; no sex or age fields in the record.,agrees on sex and age class
+GSE58720,Mus musculus,male only,gender: male,50d | developmental stage: 52d | developmental stage: 53d; 7~8 W,49,56,days,single,young,peri-infarct areas,mixed units: 7~8 W converted to 49-56 days; sample-level ages 50-53 d,agrees on sex and age class
+GSE60820,Mus musculus,male only,Swiss male mice,,,,,,not stated,Cerebral cortex,"Ipsilateral (ischemia) and contralateral hemisphere. Only body weight 30-35 g, no age.",agrees on sex and age class
+GSE61616,Rattus norvegicus,male only,gender: male,,,,,,not stated,right hemisphere in brain,7 days is treatment duration,agrees on sex and age class
+GSE63,Mus musculus,not stated,,,,,,,not stated,,Record has no text except sample titles.,agrees on sex and age class
+GSE77986,Mus musculus,not stated,,,,,,,not stated,ipsilesional hemispheres (with cerebellum and brainstem removed) pooled for microglia isolation,"Birth dates (09-10/2014) and collection dates (06-07/2015) listed, about 8-9 months, but no age is stated. Sham: whole forebrain.",agrees on sex and age class
+GSE78731,Rattus norvegicus,not stated,,Rat at 8 weeks,8,8,weeks,single,young,ipsilateral hemisphere,,agrees on sex and age class
+GSE81302,Rattus norvegicus,male only,gender: male,age: adult,,,,single,adult (word only),ipsilateral hippocampi,Stroke samples = hippocampus; undercut (trauma) samples = neocortex.,agrees on sex and age class
+GSE93376,Mus musculus,male only,gender: male,Adult,,,,single,adult (word only),subventricular zone ipsilateral to the lesion,,agrees on sex and age class
+GSE95401,Mus musculus,male only,Sex: male,developmental stage: adult,,,,single,adult (word only),endothelial cells; tissue: forebrain,"Dataset also holds ECs of heart, kidney, lung, liver, spinal cord and whole brain.",agrees on sex and age class
+GSE97533,Rattus norvegicus,male only,gender: male,8 weeks old,8,8,weeks,single,young,blood,,agrees on sex and age class
+GSE97537,Rattus norvegicus,male only,gender: male,age: 8 weeks old,8,8,weeks,single,young,left hemisphere of the brain,,agrees on sex and age class
+GSE99206,Rattus norvegicus,not stated,,adult,,,,single,adult (word only),CD11b+CD163+ sorted cells,sorted from brain; brain region not stated,agrees on sex and age class
+GSE56267,Homo sapiens,not stated,,,,,,,not classified (primate or human),healthy cortex | cortical ischemic stroke tissue,added 13 Dec 2026 (rerun); read from GEO,not yet
+GSE106294,Mus musculus,not stated,,adult,,,,,adult (word only),cortical neurons (FACS sorted),added 13 Dec 2026 (rerun); read from GEO,not yet
+GSE301448,Mus musculus,not stated,,adult mice,,,,,adult (word only),"endothelial cells, ipsilateral cortex",added 13 Dec 2026 (rerun); read from GEO,not yet
+GSE199066,Rattus norvegicus,not stated,,post natal day 21,,,,,young,brain,added 13 Dec 2026 (rerun); read from GEO,not yet
+GSE211253,Rattus norvegicus,not stated,,,,,,,not stated,brain tissue,added 13 Dec 2026 (rerun); read from GEO,not yet
+GSE178439,Rattus norvegicus,male only,strain: male,,,,,,not stated,brain,added 13 Dec 2026 (screening correction); read from GEO,not yet
+GSE223714,Mus musculus,male only,title: young male mice,young male mice,,,,,young,ipsilateral cortex,added 13 Dec 2026 (screening correction); read from GEO,not yet
+GSE266033,Mus musculus,both sexes,Sex: Female | Sex: Male,12 months old,12,12,months,single,middle-aged,Hippocampus,added 13 Dec 2026 (screening correction); read from GEO,not yet
+GSE227317,Rattus norvegicus,male only,Sex: Male,,,,,,not stated,cortex,added 13 Dec 2026 (second screening); read from GEO,not yet
+GSE268634,Rattus norvegicus,not stated,,,,,,,not stated,cortex,added 13 Dec 2026 (second screening); read from GEO,not yet
+GSE345907,Rattus norvegicus,male only,nine male Sprague-Dawley rats,,,,,,not stated,cortex,added 13 Dec 2026 (second screening); read from GEO,not yet
+GSE232014,Mus musculus,male only,Sex: male,adult,,,,,adult,brain,added 13 Dec 2026 (second screening); read from GEO,not yet
+GSE98319,Mus musculus,male only,gender: male,8 weeks,,,,,young,cortex,added 13 Dec 2026 (second screening); read from GEO,not yet
+GSE202659,Mus musculus,male only,Sex: Male,8-10 weeks old,,,,,young,hemisphere,added 13 Dec 2026 (second screening); read from GEO,not yet
+GSE252622,Mus musculus,not stated,,,,,,,not stated,hemisphere,added 13 Dec 2026 (second screening); read from GEO,not yet
+GSE309181,Mus musculus,male only,12 week-old male mice,12 week-old,,,,,adult,hemisphere,added 13 Dec 2026 (second screening); read from GEO,not yet
+GSE312001,Mus musculus,not stated,,,,,,,not stated,white matter,added 13 Dec 2026 (second screening); read from GEO,not yet
+GSE120565,Mus musculus,not stated,,,,,,,not stated,hemisphere,added 13 Dec 2026 (second screening); read from GEO,not yet
+GSE160030,Mus musculus,male only,gender: male,,,,,,not stated,peri-infarct,added 13 Dec 2026 (second screening); read from GEO,not yet
+GSE201258,Rattus norvegicus,male only,gender: male,,,,,,not stated,cortex,added 13 Dec 2026 (second screening); read from GEO,not yet
+GSE146930,Mus musculus,both sexes,pooled male and female,2-5 months,,,,,"stated, not classifiable",hemisphere,added 13 Dec 2026 (second screening); read from GEO,not yet
+GSE304010,Mus musculus,not stated,,,,,,,not stated,cortex,added 13 Dec 2026 (second screening); read from GEO,not yet
+GSE198710,Homo sapiens,not stated,,,,,,,not classified (primate or human),Whole blood,added 13 Dec 2026 (second screening); read from GEO,not yet
+GSE146882,Homo sapiens,both sexes,gender: female | gender: male,"stroke 33-60, control 22-32 years",,,,,not classified (primate or human),Whole blood,added 13 Dec 2026 (second screening); read from GEO,not yet
+GSE236381,Homo sapiens,both sexes,gender: Male | gender: Female,45-64 years,,,,,not classified (primate or human),Peripheral blood neutrophils,added 13 Dec 2026 (second screening); read from GEO,not yet
+GSE158312,Homo sapiens,male only,Sex: male,"stroke 54-80, control 40-65 years",,,,,not classified (primate or human),Whole blood,added 13 Dec 2026 (second screening); read from GEO,not yet

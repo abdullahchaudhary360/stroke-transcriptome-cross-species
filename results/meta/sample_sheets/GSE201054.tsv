@@ -1,0 +1,7 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM6049682	WT tMCAO brain 1	Mus musculus	stroke					brain			9-week old	none		CD8+	
+GSM6049683	WT tMCAO brain 2	Mus musculus	stroke					brain			9-week old	none		CD8+	
+GSM6049684	WT tMCAO blood 1	Mus musculus	stroke					blood			9-week old	none		CD8+	
+GSM6049685	WT tMCAO blood 2	Mus musculus	stroke					blood			9-week old	none		CD8+	
+GSM6049686	WT sham blood 1	Mus musculus	sham					blood			9-week old	none		CD8+	
+GSM6049687	WT sham blood 2	Mus musculus	sham					blood			9-week old	none		CD8+	

@@ -1,0 +1,10 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM4048286	Sham1	Mus musculus	sham					brain	cortex	male	9-12 weeks	none			
+GSM4048287	Sham2	Mus musculus	sham					brain	cortex	male	9-12 weeks	none			
+GSM4048288	Sham3	Mus musculus	sham					brain	cortex	male	9-12 weeks	none			
+GSM4048289	Negative_control1	Mus musculus	stroke					brain	cortex	male	9-12 weeks	vehicle			
+GSM4048290	Negative_control2	Mus musculus	stroke					brain	cortex	male	9-12 weeks	vehicle			
+GSM4048291	Negative_control3	Mus musculus	stroke					brain	cortex	male	9-12 weeks	vehicle			
+GSM4048292	Knock_down2	Mus musculus	stroke					brain	cortex	male	9-12 weeks	eRNA_06347 knockdown			
+GSM4048293	Knock_down3	Mus musculus	stroke					brain	cortex	male	9-12 weeks	eRNA_06347 knockdown			
+GSM4048294	Knock_down4	Mus musculus	stroke					brain	cortex	male	9-12 weeks	eRNA_06347 knockdown			

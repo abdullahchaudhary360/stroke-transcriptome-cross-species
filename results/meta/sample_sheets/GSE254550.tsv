@@ -1,0 +1,8 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM8045768	Sham_meninges	Mus musculus	sham					brain	meninges			none		single-cell (mixed)	
+GSM8045769	Sham_skull	Mus musculus	sham					other organ				none		single-cell (mixed)	
+GSM8045770	tMCAO_meninges	Mus musculus	stroke					brain	meninges			none		single-cell (mixed)	
+GSM8045771	tMCAO_skull	Mus musculus	stroke					other organ				none		single-cell (mixed)	
+GSM8045772	UVB_brain	Mus musculus	stroke					brain				tMCAO+UVB (UVB treatment was performed after tMCAO)		single-cell (mixed)	
+GSM8045773	UVB_meninges	Mus musculus	stroke					brain	meninges			tMCAO+UVB (UVB treatment was performed after tMCAO)		single-cell (mixed)	
+GSM8045774	UVB_skull	Mus musculus	stroke					other organ				tMCAO+UVB (UVB treatment was performed after tMCAO)		single-cell (mixed)	

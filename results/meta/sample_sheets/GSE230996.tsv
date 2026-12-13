@@ -1,0 +1,8 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM7247498	Brain_day3_WT_rep1	Mus musculus	stroke	Brain_day3_WT_rep1	72	subacute	subacute	brain		male					
+GSM7247500	Brain_day3_WT_rep2	Mus musculus	stroke	Brain_day3_WT_rep2	72	subacute	subacute	brain		male					
+GSM7247502	Brain_day3_WT_rep3	Mus musculus	stroke	Brain_day3_WT_rep3	72	subacute	subacute	brain		male					
+GSM7247505	Brain_sham_WT_rep_1	Mus musculus	sham					brain		male					
+GSM7247507	Brain_day3_KO_rep1	Mus musculus	stroke	Brain_day3_KO_rep1	72	subacute	subacute	brain		male			Pla2g2e -/-		title/source hints at an intervention: check
+GSM7247508	Brain_day3_KO_rep2	Mus musculus	stroke	Brain_day3_KO_rep2	72	subacute	subacute	brain		male			Pla2g2e -/-		title/source hints at an intervention: check
+GSM7247509	Brain_day3_KO_rep3	Mus musculus	stroke	Brain_day3_KO_rep3	72	subacute	subacute	brain		male			Pla2g2e -/-		title/source hints at an intervention: check

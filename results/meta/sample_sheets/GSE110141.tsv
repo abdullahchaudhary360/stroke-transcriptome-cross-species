@@ -1,0 +1,13 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM2978434	wt-microglia-after mcao-rep1	Mus musculus	stroke					brain		male	8 weeks	none		microglia	
+GSM2978435	wt-microglia-after mcao-rep2	Mus musculus	stroke					brain		male	8 weeks	none		microglia	
+GSM2978436	zeb1-tg-microglia-after mcao-rep1	Mus musculus	stroke					brain		male	8 weeks	none	ZEB1-overexpression	microglia	
+GSM2978437	zeb1-tg-microglia-after mcao-rep2	Mus musculus	stroke					brain		male	8 weeks	none	ZEB1-overexpression	microglia	
+GSM2978438	zeb1-kd-microglia-after mcao-rep1	Mus musculus	stroke					brain		male	8 weeks	none	ZEB1-knock down	microglia	
+GSM2978439	zeb1-kd-microglia-after mcao-rep2	Mus musculus	stroke					brain		male	8 weeks	none	ZEB1-knock down	microglia	
+GSM2978440	wt-microglia-before mcao-rep1	Mus musculus	naive_control					brain		male	8 weeks	none		microglia	
+GSM2978441	wt-microglia-before mcao-rep2	Mus musculus	naive_control					brain		male	8 weeks	none		microglia	
+GSM2978442	zeb1-tg-microglia-before mcao-rep1	Mus musculus	naive_control					brain		male	8 weeks	none	ZEB1-overexpression	microglia	
+GSM2978443	zeb1-tg-microglia-before mcao-rep2	Mus musculus	naive_control					brain		male	8 weeks	none	ZEB1-overexpression	microglia	
+GSM2978444	zeb1-kd-microglia-before mcao-rep1	Mus musculus	naive_control					brain		male	8 weeks	none	ZEB1-knock down	microglia	
+GSM2978445	zeb1-kd-microglia-before mcao-rep2	Mus musculus	naive_control					brain		male	8 weeks	none	ZEB1-knock down	microglia	

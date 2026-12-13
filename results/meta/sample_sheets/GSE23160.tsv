@@ -1,0 +1,33 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM570185	Cortex-Sham-Rep1_WT-MCAO	Mus musculus	sham					brain	cortex		8-10 weeks	none			
+GSM570186	Cortex-Sham-Rep2_WT-MCAO	Mus musculus	sham					brain	cortex		8-10 weeks	none			
+GSM570187	Cortex-Sham-Rep3_WT-MCAO	Mus musculus	sham					brain	cortex		8-10 weeks	none			
+GSM570188	Cortex-Sham-Rep4_WT-MCAO	Mus musculus	sham					brain	cortex		8-10 weeks	none			
+GSM570189	Cortex-I/R-2h-Rep1_WT-MCAO	Mus musculus	stroke	Cortex-I/R-2h-Rep1_WT-MCAO	2	acute	acute	brain	cortex		8-10 weeks	none			
+GSM570190	Cortex-I/R-2h-Rep2_WT-MCAO	Mus musculus	stroke	Cortex-I/R-2h-Rep2_WT-MCAO	2	acute	acute	brain	cortex		8-10 weeks	none			
+GSM570191	Cortex-I/R-2h-Rep3_WT-MCAO	Mus musculus	stroke	Cortex-I/R-2h-Rep3_WT-MCAO	2	acute	acute	brain	cortex		8-10 weeks	none			
+GSM570192	Cortex-I/R-2h-Rep4_WT-MCAO	Mus musculus	stroke	Cortex-I/R-2h-Rep4_WT-MCAO	2	acute	acute	brain	cortex		8-10 weeks	none			
+GSM570193	Cortex-I/R-8h-Rep1_WT-MCAO	Mus musculus	stroke	Cortex-I/R-8h-Rep1_WT-MCAO	8	acute	acute	brain	cortex		8-10 weeks	none			
+GSM570194	Cortex-I/R-8h-Rep2_WT-MCAO	Mus musculus	stroke	Cortex-I/R-8h-Rep2_WT-MCAO	8	acute	acute	brain	cortex		8-10 weeks	none			
+GSM570195	Cortex-I/R-8h-Rep3_WT-MCAO	Mus musculus	stroke	Cortex-I/R-8h-Rep3_WT-MCAO	8	acute	acute	brain	cortex		8-10 weeks	none			
+GSM570196	Cortex-I/R-8h-Rep4_WT-MCAO	Mus musculus	stroke	Cortex-I/R-8h-Rep4_WT-MCAO	8	acute	acute	brain	cortex		8-10 weeks	none			
+GSM570197	Cortex-I/R-24h-Rep1_WT-MCAO	Mus musculus	stroke	Cortex-I/R-24h-Rep1_WT-MCAO	24	acute	acute	brain	cortex		8-10 weeks	none			
+GSM570198	Cortex-I/R-24h-Rep2_WT-MCAO	Mus musculus	stroke	Cortex-I/R-24h-Rep2_WT-MCAO	24	acute	acute	brain	cortex		8-10 weeks	none			
+GSM570199	Cortex-I/R-24h-Rep3_WT-MCAO	Mus musculus	stroke	Cortex-I/R-24h-Rep3_WT-MCAO	24	acute	acute	brain	cortex		8-10 weeks	none			
+GSM570200	Cortex-I/R-24h-Rep4_WT-MCAO	Mus musculus	stroke	Cortex-I/R-24h-Rep4_WT-MCAO	24	acute	acute	brain	cortex		8-10 weeks	none			
+GSM570201	Striatum-Sham-Rep1_WT-MCAO	Mus musculus	sham					brain	striatum		8-10 weeks	none			
+GSM570202	Striatum-Sham-Rep2_WT-MCAO	Mus musculus	sham					brain	striatum		8-10 weeks	none			
+GSM570203	Striatum-Sham-Rep3_WT-MCAO	Mus musculus	sham					brain	striatum		8-10 weeks	none			
+GSM570204	Striatum-Sham-Rep4_WT-MCAO	Mus musculus	sham					brain	striatum		8-10 weeks	none			
+GSM570205	Striatum-I/R-2h-Rep1_WT-MCAO	Mus musculus	stroke	Striatum-I/R-2h-Rep1_WT-MCAO	2	acute	acute	brain	striatum		8-10 weeks	none			
+GSM570206	Striatum-I/R-2h-Rep2_WT-MCAO	Mus musculus	stroke	Striatum-I/R-2h-Rep2_WT-MCAO	2	acute	acute	brain	striatum		8-10 weeks	none			
+GSM570207	Striatum-I/R-2h-Rep3_WT-MCAO	Mus musculus	stroke	Striatum-I/R-2h-Rep3_WT-MCAO	2	acute	acute	brain	striatum		8-10 weeks	none			
+GSM570208	Striatum-I/R-2h-Rep4_WT-MCAO	Mus musculus	stroke	Striatum-I/R-2h-Rep4_WT-MCAO	2	acute	acute	brain	striatum		8-10 weeks	none			
+GSM570209	Striatum-I/R-8h-Rep1_WT-MCAO	Mus musculus	stroke	Striatum-I/R-8h-Rep1_WT-MCAO	8	acute	acute	brain	striatum		8-10 weeks	none			
+GSM570210	Striatum-I/R-8h-Rep2_WT-MCAO	Mus musculus	stroke	Striatum-I/R-8h-Rep2_WT-MCAO	8	acute	acute	brain	striatum		8-10 weeks	none			
+GSM570211	Striatum-I/R-8h-Rep3_WT-MCAO	Mus musculus	stroke	Striatum-I/R-8h-Rep3_WT-MCAO	8	acute	acute	brain	striatum		8-10 weeks	none			
+GSM570212	Striatum-I/R-8h-Rep4_WT-MCAO	Mus musculus	stroke	Striatum-I/R-8h-Rep4_WT-MCAO	8	acute	acute	brain	striatum		8-10 weeks	none			
+GSM570213	Striatum-I/R-24h-Rep1_WT-MCAO	Mus musculus	stroke	Striatum-I/R-24h-Rep1_WT-MCAO	24	acute	acute	brain	striatum		8-10 weeks	none			
+GSM570214	Striatum-I/R-24h-Rep2_WT-MCAO	Mus musculus	stroke	Striatum-I/R-24h-Rep2_WT-MCAO	24	acute	acute	brain	striatum		8-10 weeks	none			
+GSM570215	Striatum-I/R-24h-Rep3_WT-MCAO	Mus musculus	stroke	Striatum-I/R-24h-Rep3_WT-MCAO	24	acute	acute	brain	striatum		8-10 weeks	none			
+GSM570216	Striatum-I/R-24h-Rep4_WT-MCAO	Mus musculus	stroke	Striatum-I/R-24h-Rep4_WT-MCAO	24	acute	acute	brain	striatum		8-10 weeks	none			

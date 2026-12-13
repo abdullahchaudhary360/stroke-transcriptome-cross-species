@@ -1,0 +1,8 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM5987862	HD_MC1	Homo sapiens	healthy_control					PBMC			70				
+GSM5987863	HD_MC2	Homo sapiens	healthy_control					PBMC			71				
+GSM5987864	HD_MC3	Homo sapiens	healthy_control					PBMC			85				
+GSM5987865	SP_MC1	Homo sapiens	stroke					PBMC			73				stroke patients with severe atherosclerosis (series design)
+GSM5987866	SP_MC2	Homo sapiens	stroke					PBMC			40				stroke patients with severe atherosclerosis (series design)
+GSM5987867	SP_MC3	Homo sapiens	stroke					PBMC			24				stroke patients with severe atherosclerosis (series design)
+GSM5987868	SP_MC4	Homo sapiens	stroke					PBMC			20				stroke patients with severe atherosclerosis (series design)

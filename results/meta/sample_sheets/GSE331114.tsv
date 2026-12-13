@@ -1,0 +1,9 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM9739251	scRNA-seq of brain 01	Homo sapiens	stroke					brain						single-cell (mixed)	
+GSM9739252	scRNA-seq of brain 02	Homo sapiens	stroke					brain						single-cell (mixed)	
+GSM9739253	scRNA-seq of brain 03	Homo sapiens	stroke					brain						single-cell (mixed)	
+GSM9739254	scRNA-seq of brain 04	Homo sapiens	stroke					brain						single-cell (mixed)	
+GSM9739255	scRNA-seq of brain 05	Homo sapiens	healthy_control					brain						single-cell (mixed)	
+GSM9739256	scRNA-seq of brain 06	Homo sapiens	healthy_control					brain						single-cell (mixed)	
+GSM9739257	scRNA-seq of brain 07	Homo sapiens	healthy_control					brain						single-cell (mixed)	
+GSM9739258	scRNA-seq of brain 08	Homo sapiens	healthy_control					brain						single-cell (mixed)	

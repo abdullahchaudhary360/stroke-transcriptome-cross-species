@@ -1,0 +1,101 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM5661240	PSND LCM Astrocytes_1	Homo sapiens	stroke					brain		female				Astrocyte	post-stroke non-dementia
+GSM5661241	PSD LCM Astrocytes_1	Homo sapiens	stroke					brain		male				Astrocyte	post-stroke dementia
+GSM5661242	PSD LCM Astrocytes_2	Homo sapiens	stroke					brain		female				Astrocyte	post-stroke dementia
+GSM5661243	Control LCM Astrocytes_1	Homo sapiens	healthy_control					brain		male				Astrocyte	
+GSM5661244	PSD LCM Astrocytes_3	Homo sapiens	stroke					brain		female				Astrocyte	post-stroke dementia
+GSM5661245	PSND LCM Astrocytes_2	Homo sapiens	stroke					brain		male				Astrocyte	post-stroke non-dementia
+GSM5661246	Control LCM Astrocytes_2	Homo sapiens	healthy_control					brain		female				Astrocyte	
+GSM5661247	Control LCM Astrocytes_3	Homo sapiens	healthy_control					brain		male				Astrocyte	
+GSM5661248	Control LCM Astrocytes_4	Homo sapiens	healthy_control					brain		female				Astrocyte	
+GSM5661249	PSD LCM Astrocytes_4	Homo sapiens	stroke					brain		male				Astrocyte	post-stroke dementia
+GSM5661250	PSND LCM Astrocytes_3	Homo sapiens	stroke					brain		male				Astrocyte	post-stroke non-dementia
+GSM5661251	PSND LCM Astrocytes_4	Homo sapiens	stroke					brain		female				Astrocyte	post-stroke non-dementia
+GSM5661252	PSND LCM Astrocytes_5	Homo sapiens	stroke					brain		male				Astrocyte	post-stroke non-dementia
+GSM5661253	PSND LCM Astrocytes_6	Homo sapiens	stroke					brain		female				Astrocyte	post-stroke non-dementia
+GSM5661254	PSD LCM Astrocytes_5	Homo sapiens	stroke					brain		male				Astrocyte	post-stroke dementia
+GSM5661255	Control LCM Astrocytes	Homo sapiens	healthy_control					brain		female				Astrocyte	
+GSM5661256	PSD LCM Astrocytes_6	Homo sapiens	stroke					brain		male				Astrocyte	post-stroke dementia
+GSM5661257	Control LCM Astrocytes_5	Homo sapiens	healthy_control					brain		female				Astrocyte	
+GSM5661258	PSD LCM Astrocytes_7	Homo sapiens	stroke					brain		male				Astrocyte	post-stroke dementia
+GSM5661259	PSND LCM Astrocytes_7	Homo sapiens	stroke					brain		male				Astrocyte	post-stroke non-dementia
+GSM5661260	PSD LCM Astrocytes_8	Homo sapiens	stroke					brain		female				Astrocyte	post-stroke dementia
+GSM5661261	Control LCM Astrocytes_6	Homo sapiens	healthy_control					brain		female				Astrocyte	
+GSM5661262	PSND LCM Astrocytes_8	Homo sapiens	stroke					brain		female				Astrocyte	post-stroke non-dementia
+GSM5661263	Control LCM Astrocytes_7	Homo sapiens	healthy_control					brain		female				Astrocyte	
+GSM5661264	Control LCM Astrocytes_8	Homo sapiens	healthy_control					brain		female				Astrocyte	
+GSM5661265	PSD LCM Astrocytes_9	Homo sapiens	stroke					brain		male				Astrocyte	post-stroke dementia
+GSM5661266	Control LCM Astrocytes_9	Homo sapiens	healthy_control					brain		female				Astrocyte	
+GSM5661267	PSD LCM Astrocytes_10	Homo sapiens	stroke					brain		female				Astrocyte	post-stroke dementia
+GSM5661268	PSND LCM Astrocytes_9	Homo sapiens	stroke					brain		female				Astrocyte	post-stroke non-dementia
+GSM5661269	PSND LCM Astrocytes_10	Homo sapiens	stroke					brain		male				Astrocyte	post-stroke non-dementia
+GSM5661270	PSND LCM Neurons_1	Homo sapiens	stroke					brain		female				neurons	post-stroke non-dementia
+GSM5661271	PSD LCM Neurons_1	Homo sapiens	stroke					brain		male				neurons	post-stroke dementia
+GSM5661272	PSD LCM Neurons_2	Homo sapiens	stroke					brain		female				neurons	post-stroke dementia
+GSM5661273	Control LCM Neurons_1	Homo sapiens	healthy_control					brain		male				neurons	
+GSM5661274	PSD LCM Neurons_3	Homo sapiens	stroke					brain		female				neurons	post-stroke dementia
+GSM5661275	PSND LCM Neurons_2	Homo sapiens	stroke					brain		male				neurons	post-stroke non-dementia
+GSM5661276	Control LCM Neurons_2	Homo sapiens	healthy_control					brain		female				neurons	
+GSM5661277	Control LCM Neurons_3	Homo sapiens	healthy_control					brain		male				neurons	
+GSM5661278	Control LCM Neurons_4	Homo sapiens	healthy_control					brain		female				neurons	
+GSM5661279	PSD LCM Neurons_4	Homo sapiens	stroke					brain		male				neurons	post-stroke dementia
+GSM5661280	PSND LCM Neurons_3	Homo sapiens	stroke					brain		male				neurons	post-stroke non-dementia
+GSM5661281	PSND LCM Neurons_4	Homo sapiens	stroke					brain		female				neurons	post-stroke non-dementia
+GSM5661282	PSND LCM Neurons_5	Homo sapiens	stroke					brain		male				neurons	post-stroke non-dementia
+GSM5661283	PSND LCM Neurons_6	Homo sapiens	stroke					brain		female				neurons	post-stroke non-dementia
+GSM5661284	PSD LCM Neurons_5	Homo sapiens	stroke					brain		male				neurons	post-stroke dementia
+GSM5661285	Control LCM Neurons_5	Homo sapiens	healthy_control					brain		female				neurons	
+GSM5661286	PSD LCM Neurons_6	Homo sapiens	stroke					brain		male				neurons	post-stroke dementia
+GSM5661287	Control LCM Neurons_6	Homo sapiens	healthy_control					brain		female				neurons	
+GSM5661288	PSD LCM Neurons_7	Homo sapiens	stroke					brain		male				neurons	post-stroke dementia
+GSM5661289	PSND LCM Neurons_7	Homo sapiens	stroke					brain		male				neurons	post-stroke non-dementia
+GSM5661290	PSD LCM Neurons_8	Homo sapiens	stroke					brain		female				neurons	post-stroke dementia
+GSM5661291	Control LCM Neurons_7	Homo sapiens	healthy_control					brain		female				neurons	
+GSM5661292	PSND LCM Neurons_8	Homo sapiens	stroke					brain		female				neurons	post-stroke non-dementia
+GSM5661293	Control LCM Neurons_8	Homo sapiens	healthy_control					brain		female				neurons	
+GSM5661294	Control LCM Neurons_9	Homo sapiens	healthy_control					brain		female				neurons	
+GSM5661295	PSD LCM Neurons_9	Homo sapiens	stroke					brain		male				neurons	post-stroke dementia
+GSM5661296	Control LCM Neurons_10	Homo sapiens	healthy_control					brain		female				neurons	
+GSM5661297	PSD LCM Neurons_10	Homo sapiens	stroke					brain		female				neurons	post-stroke dementia
+GSM5661298	PSND LCM Neurons_9	Homo sapiens	stroke					brain		female				neurons	post-stroke non-dementia
+GSM5661299	PSND LCM Neurons_10	Homo sapiens	stroke					brain		male				neurons	post-stroke non-dementia
+GSM5661300	PSND LCM EndCells_1	Homo sapiens	stroke					brain		female				endothelial	post-stroke non-dementia
+GSM5661301	PSD LCM EndCells_1	Homo sapiens	stroke					brain		male				endothelial	post-stroke dementia
+GSM5661302	PSD LCM EndCells_2	Homo sapiens	stroke					brain		female				endothelial	post-stroke dementia
+GSM5661303	Control LCM EndCells_1	Homo sapiens	healthy_control					brain		male				endothelial	
+GSM5661304	PSD LCM EndCells_3	Homo sapiens	stroke					brain		female				endothelial	post-stroke dementia
+GSM5661305	PSND LCM EndCells_2	Homo sapiens	stroke					brain		male				endothelial	post-stroke non-dementia
+GSM5661306	Control LCM EndCells_2	Homo sapiens	healthy_control					brain		female				endothelial	
+GSM5661307	Control LCM EndCells_3	Homo sapiens	healthy_control					brain		male				endothelial	
+GSM5661308	Control LCM EndCells_4	Homo sapiens	healthy_control					brain		female				endothelial	
+GSM5661309	PSD LCM EndCells_4	Homo sapiens	stroke					brain		male				endothelial	post-stroke dementia
+GSM5661310	PSND LCM EndCells_3	Homo sapiens	stroke					brain		male				endothelial	post-stroke non-dementia
+GSM5661311	PSND LCM EndCells_4	Homo sapiens	stroke					brain		female				endothelial	post-stroke non-dementia
+GSM5661312	PSND LCM EndCells_5	Homo sapiens	stroke					brain		male				endothelial	post-stroke non-dementia
+GSM5661313	PSND LCM EndCells_6	Homo sapiens	stroke					brain		female				endothelial	post-stroke non-dementia
+GSM5661314	PSD LCM EndCells_5	Homo sapiens	stroke					brain		male				endothelial	post-stroke dementia
+GSM5661315	Control LCM EndCells_5	Homo sapiens	healthy_control					brain		female				endothelial	
+GSM5661316	PSD LCM EndCells_6	Homo sapiens	stroke					brain		male				endothelial	post-stroke dementia
+GSM5661317	Control LCM EndCells_6	Homo sapiens	healthy_control					brain		female				endothelial	
+GSM5661318	PSD LCM EndCells_7	Homo sapiens	stroke					brain		male				endothelial	post-stroke dementia
+GSM5661319	PSND LCM EndCells_7	Homo sapiens	stroke					brain		male				endothelial	post-stroke non-dementia
+GSM5661320	PSD LCM EndCells_8	Homo sapiens	stroke					brain		female				endothelial	post-stroke dementia
+GSM5661321	Control LCM EndCells_7	Homo sapiens	healthy_control					brain		female				endothelial	
+GSM5661322	PSND LCM EndCells_8	Homo sapiens	stroke					brain		female				endothelial	post-stroke non-dementia
+GSM5661323	Control LCM EndCells_8	Homo sapiens	healthy_control					brain		female				endothelial	
+GSM5661324	Control LCM EndCells_9	Homo sapiens	healthy_control					brain		female				endothelial	
+GSM5661325	PSD LCM EndCells_9	Homo sapiens	stroke					brain		male				endothelial	post-stroke dementia
+GSM5661326	Control LCM EndCells_10	Homo sapiens	healthy_control					brain		female				endothelial	
+GSM5661327	PSD LCM EndCells_10	Homo sapiens	stroke					brain		female				endothelial	post-stroke dementia
+GSM5661328	PSND LCM EndCells_9	Homo sapiens	stroke					brain		female				endothelial	post-stroke non-dementia
+GSM5661329	PSND LCM EndCells_10	Homo sapiens	stroke					brain		male				endothelial	post-stroke non-dementia
+GSM5661330	SHAM LCM Neurons_1	Mus musculus	other					brain						neurons	sham for the BCAS arm
+GSM5661331	BCAS LCM Neurons_1	Mus musculus	other					brain						neurons	BCAS = bilateral carotid artery stenosis (chronic hypoperfusion), not focal ischaemia
+GSM5661332	SHAM LCM Neurons_2	Mus musculus	other					brain						neurons	sham for the BCAS arm
+GSM5661333	BCAS LCM Neurons_2	Mus musculus	other					brain						neurons	BCAS = bilateral carotid artery stenosis (chronic hypoperfusion), not focal ischaemia
+GSM5661334	SHAM LCM Neurons_3	Mus musculus	other					brain						neurons	sham for the BCAS arm
+GSM5661335	BCAS LCM Neurons_3	Mus musculus	other					brain						neurons	BCAS = bilateral carotid artery stenosis (chronic hypoperfusion), not focal ischaemia
+GSM5661336	SHAM LCM Neurons_4	Mus musculus	other					brain						neurons	sham for the BCAS arm
+GSM5661337	BCAS LCM Neurons_4	Mus musculus	other					brain						neurons	BCAS = bilateral carotid artery stenosis (chronic hypoperfusion), not focal ischaemia
+GSM5661338	SHAM LCM Neurons_5	Mus musculus	other					brain						neurons	sham for the BCAS arm
+GSM5661339	BCAS LCM Neurons_5	Mus musculus	other					brain						neurons	BCAS = bilateral carotid artery stenosis (chronic hypoperfusion), not focal ischaemia

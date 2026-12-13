@@ -1,0 +1,5 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM5220257	5d after tMCAO 1	Mus musculus	stroke	5d	120	subacute	subacute	brain						CD45+	title/source hints at an intervention: check
+GSM5220258	5d after tMCAO 2	Mus musculus	stroke	5d	120	subacute	subacute	brain						CD45+	title/source hints at an intervention: check
+GSM5220259	14d after tMCAO 1	Mus musculus	stroke	14d	336	chronic	subacute	brain						CD45+	title/source hints at an intervention: check
+GSM5220260	14d after tMCAO 2	Mus musculus	stroke	14d	336	chronic	subacute	brain						CD45+	title/source hints at an intervention: check

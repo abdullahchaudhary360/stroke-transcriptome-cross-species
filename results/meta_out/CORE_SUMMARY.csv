@@ -1,0 +1,3 @@
+tissue,macaque_datasets,rodent_significant_same_sign,of_those_measured_in_human,core,prop_same_sign_in_human,binom_p_two_sided,binom_ci_lo,binom_ci_hi,perm_null_mean,perm_p_more_than_chance,four_species,three_species_macaque_discordant,three_species_not_in_macaque,human_supported_core,core_up,core_down
+brain,3,4468,4460,3604,0.8080717488789237,0.0,0.7962016070874166,0.8195370568257521,2219.1761,9.999000099990002e-05,2451,832,321,464,1802,1802
+blood,1,0,0,0,,,,,,,0,0,0,0,0,0

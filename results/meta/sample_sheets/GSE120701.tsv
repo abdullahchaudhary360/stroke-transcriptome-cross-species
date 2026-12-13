@@ -1,0 +1,21 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM3408715	18774+18772 BrKo_ GFP-negativ	Mus musculus	stroke					brain					Cxcr4-GFP	microglia	all mice had stroke (lineage tracing); no non-stroke arm
+GSM3408716	18774+18772 BrKo_ GFP-positiv	Mus musculus	stroke					brain					Cxcr4-GFP	monocytes	all mice had stroke (lineage tracing); no non-stroke arm
+GSM3408717	5xpool BrKo_ GFP-negativ	Mus musculus	stroke					brain					Cxcr4-GFP	microglia	all mice had stroke (lineage tracing); no non-stroke arm
+GSM3408718	5xpool BrKo_ GFP-positiv	Mus musculus	stroke					brain					Cxcr4-GFP	monocytes	all mice had stroke (lineage tracing); no non-stroke arm
+GSM3408719	18889 BrKo_ GFP-negativ	Mus musculus	stroke					brain					Cxcr4-GFP	microglia	all mice had stroke (lineage tracing); no non-stroke arm
+GSM3408720	18889 BrKo_ GFP-positiv	Mus musculus	stroke					brain					Cxcr4-GFP	monocytes	all mice had stroke (lineage tracing); no non-stroke arm
+GSM3408721	19619 BrKo_ GFP-negativ	Mus musculus	stroke					brain					Cxcr4-GFP	microglia	all mice had stroke (lineage tracing); no non-stroke arm
+GSM3408722	19619 BrKo_ GFP-positiv	Mus musculus	stroke					brain					Cxcr4-GFP	monocytes	all mice had stroke (lineage tracing); no non-stroke arm
+GSM3408723	19447 BrC_ TdT-negativ	Mus musculus	stroke					brain					Cxcr4CreER contol	microglia	all mice had stroke (lineage tracing); no non-stroke arm
+GSM3408724	19447 BrC_ TdT-positiv	Mus musculus	stroke					brain					Cxcr4CreER contol	monocytes	all mice had stroke (lineage tracing); no non-stroke arm
+GSM3408725	19448 BrC_ TdT-positiv	Mus musculus	stroke					brain					Cxcr4CreER contol	monocytes	all mice had stroke (lineage tracing); no non-stroke arm
+GSM3408726	19439 BrC_ TdT-negativ	Mus musculus	stroke					brain					Cxcr4CreER contol	microglia	all mice had stroke (lineage tracing); no non-stroke arm
+GSM3408727	19446 BrC_ TdT-negativ	Mus musculus	stroke					brain					Cxcr4CreER contol	microglia	all mice had stroke (lineage tracing); no non-stroke arm
+GSM3408728	19446 BrC_ TdT-positiv	Mus musculus	stroke					brain					Cxcr4CreER contol	monocytes	all mice had stroke (lineage tracing); no non-stroke arm
+GSM3408729	19131 BrKo_ TdT-negativ	Mus musculus	stroke					brain					Cxcr4CreER KO	microglia	all mice had stroke (lineage tracing); no non-stroke arm
+GSM3408730	19010 BrKo_ TdT-negativ	Mus musculus	stroke					brain					Cxcr4CreER KO	microglia	all mice had stroke (lineage tracing); no non-stroke arm
+GSM3408731	19010 BrKo_ TdT-positiv	Mus musculus	stroke					brain					Cxcr4CreER KO	monocytes	all mice had stroke (lineage tracing); no non-stroke arm
+GSM3408732	19139 BrKo_ TdT-positiv	Mus musculus	stroke					brain					Cxcr4CreER KO	monocytes	all mice had stroke (lineage tracing); no non-stroke arm
+GSM3408733	19417 BrKo_ TdT-negativ	Mus musculus	stroke					brain					Cxcr4CreER KO	microglia	all mice had stroke (lineage tracing); no non-stroke arm
+GSM3408734	19417 BrKo_ TdT-positiv	Mus musculus	stroke					brain					Cxcr4CreER KO	monocytes	all mice had stroke (lineage tracing); no non-stroke arm

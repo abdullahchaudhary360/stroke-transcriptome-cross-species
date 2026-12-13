@@ -1,0 +1,28 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM2788034	sham RNAseq, replicate 1	Mus musculus	sham	n/a				brain	cortex		7-8 weeks				
+GSM2788035	sham RNAseq, replicate 2	Mus musculus	sham	n/a				brain	cortex		7-8 weeks				
+GSM2788036	sham RNAseq, replicate 3	Mus musculus	sham	n/a				brain	cortex		7-8 weeks				
+GSM2788037	3hr MCAO contralateral RNAseq, replicate 1	Mus musculus	stroke	3hr	3	acute	acute	brain	contralateral cortex		7-8 weeks				contralateral tissue of stroke animal
+GSM2788038	3hr MCAO contralateral RNAseq, replicate 2	Mus musculus	stroke	3hr	3	acute	acute	brain	contralateral cortex		7-8 weeks				contralateral tissue of stroke animal
+GSM2788039	3hr MCAO contralateral RNAseq, replicate 3	Mus musculus	stroke	3hr	3	acute	acute	brain	contralateral cortex		7-8 weeks				contralateral tissue of stroke animal
+GSM2788040	6hr MCAO contralateral RNAseq, replicate 1	Mus musculus	stroke	6hr	6	acute	acute	brain	contralateral cortex		7-8 weeks				contralateral tissue of stroke animal
+GSM2788041	6hr MCAO contralateral RNAseq, replicate 2	Mus musculus	stroke	6hr	6	acute	acute	brain	contralateral cortex		7-8 weeks				contralateral tissue of stroke animal
+GSM2788042	6hr MCAO contralateral RNAseq, replicate 3	Mus musculus	stroke	6hr	6	acute	acute	brain	contralateral cortex		7-8 weeks				contralateral tissue of stroke animal
+GSM2788043	12hr MCAO contralateral RNAseq, replicate 1	Mus musculus	stroke	12hr	12	acute	acute	brain	contralateral cortex		7-8 weeks				contralateral tissue of stroke animal
+GSM2788044	12hr MCAO contralateral RNAseq, replicate 2	Mus musculus	stroke	12hr	12	acute	acute	brain	contralateral cortex		7-8 weeks				contralateral tissue of stroke animal
+GSM2788045	12hr MCAO contralateral RNAseq, replicate 3	Mus musculus	stroke	12hr	12	acute	acute	brain	contralateral cortex		7-8 weeks				contralateral tissue of stroke animal
+GSM2788046	24hr MCAO contralateral RNAseq, replicate 1	Mus musculus	stroke	24hr	24	acute	acute	brain	contralateral cortex		7-8 weeks				contralateral tissue of stroke animal
+GSM2788047	24hr MCAO contralateral RNAseq, replicate 2	Mus musculus	stroke	24hr	24	acute	acute	brain	contralateral cortex		7-8 weeks				contralateral tissue of stroke animal
+GSM2788048	24hr MCAO contralateral RNAseq, replicate 3	Mus musculus	stroke	24hr	24	acute	acute	brain	contralateral cortex		7-8 weeks				contralateral tissue of stroke animal
+GSM2788049	3hr MCAO ipsilateral RNAseq, replicate 1	Mus musculus	stroke	3hr	3	acute	acute	brain	ipsilateral cortex		7-8 weeks				
+GSM2788050	3hr MCAO ipsilateral RNAseq, replicate 2	Mus musculus	stroke	3hr	3	acute	acute	brain	ipsilateral cortex		7-8 weeks				
+GSM2788051	3hr MCAO ipsilateral RNAseq, replicate 3	Mus musculus	stroke	3hr	3	acute	acute	brain	ipsilateral cortex		7-8 weeks				
+GSM2788052	6hr MCAO ipsilateral RNAseq, replicate 1	Mus musculus	stroke	6hr	6	acute	acute	brain	ipsilateral cortex		7-8 weeks				
+GSM2788053	6hr MCAO ipsilateral RNAseq, replicate 2	Mus musculus	stroke	6hr	6	acute	acute	brain	ipsilateral cortex		7-8 weeks				
+GSM2788054	6hr MCAO ipsilateral RNAseq, replicate 3	Mus musculus	stroke	6hr	6	acute	acute	brain	ipsilateral cortex		7-8 weeks				
+GSM2788055	12hr MCAO ipsilateral RNAseq, replicate 1	Mus musculus	stroke	12hr	12	acute	acute	brain	ipsilateral cortex		7-8 weeks				
+GSM2788056	12hr MCAO ipsilateral RNAseq, replicate 2	Mus musculus	stroke	12hr	12	acute	acute	brain	ipsilateral cortex		7-8 weeks				
+GSM2788057	12hr MCAO ipsilateral RNAseq, replicate 3	Mus musculus	stroke	12hr	12	acute	acute	brain	ipsilateral cortex		7-8 weeks				
+GSM2788058	24hr MCAO ipsilateral RNAseq, replicate 1	Mus musculus	stroke	24hr	24	acute	acute	brain	ipsilateral cortex		7-8 weeks				
+GSM2788059	24hr MCAO ipsilateral RNAseq, replicate 2	Mus musculus	stroke	24hr	24	acute	acute	brain	ipsilateral cortex		7-8 weeks				
+GSM2788060	24hr MCAO ipsilateral RNAseq, replicate 3	Mus musculus	stroke	24hr	24	acute	acute	brain	ipsilateral cortex		7-8 weeks				

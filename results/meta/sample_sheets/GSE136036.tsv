@@ -1,0 +1,19 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM4039821	A1MK501	Macaca fuscata	naive_control					brain	svz			none			
+GSM4039822	A1MK503	Macaca fuscata	stroke					brain	svz			none			
+GSM4039823	A1MK504	Macaca fuscata	naive_control					brain	svz			none			
+GSM4039824	A1MK506	Macaca fuscata	stroke					brain	svz			none			
+GSM4039825	A1MK507	Macaca fuscata	stroke					brain	svz			none			
+GSM4039826	A1MK508	Macaca fuscata	naive_control					brain	svz			none			
+GSM4039827	A2MK501	Macaca fuscata	naive_control					brain	svz			none			
+GSM4039828	A2MK503	Macaca fuscata	stroke					brain	svz			none			
+GSM4039829	A2MK504	Macaca fuscata	naive_control					brain	svz			none			
+GSM4039830	A2MK506	Macaca fuscata	stroke					brain	svz			none			
+GSM4039831	A2MK507	Macaca fuscata	stroke					brain	svz			none			
+GSM4039832	A2MK508	Macaca fuscata	naive_control					brain	svz			none			
+GSM4039833	A3MK501	Macaca fuscata	naive_control					brain	svz			none			
+GSM4039834	A3MK503	Macaca fuscata	stroke					brain	svz			none			
+GSM4039835	A3MK504	Macaca fuscata	naive_control					brain	svz			none			
+GSM4039836	A3MK506	Macaca fuscata	stroke					brain	svz			none			
+GSM4039837	A3MK507	Macaca fuscata	stroke					brain	svz			none			
+GSM4039838	A3MK508	Macaca fuscata	naive_control					brain	svz			none			

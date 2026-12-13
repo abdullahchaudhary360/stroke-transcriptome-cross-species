@@ -1,0 +1,11 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM711828	WT-SHAM-1	Mus musculus	sham	Control hemisphere, 24H	24	acute	acute	brain	hemisphere	male		none			
+GSM711829	WT-SHAM-2	Mus musculus	sham	Control hemisphere, 24H	24	acute	acute	brain	hemisphere	male		none			
+GSM711830	HSP-SHAM-1	Mus musculus	sham	Control hemisphere, 24H	24	acute	acute	brain	hemisphere	male		none	Hsp72Tg		
+GSM711831	HSP-SHAM-2	Mus musculus	sham	Control hemisphere, 24H	24	acute	acute	brain	hemisphere	male		none	Hsp72Tg		
+GSM711832	WT-MCAO-1	Mus musculus	stroke	Ischemic hemisphere 24H	24	acute	acute	brain	ipsilateral hemisphere	male		none			
+GSM711833	WT-MCAO-2	Mus musculus	stroke	Ischemic hemisphere 24H	24	acute	acute	brain	ipsilateral hemisphere	male		none			
+GSM711834	WT-MCAO-3	Mus musculus	stroke	Ischemic hemisphere 24H	24	acute	acute	brain	ipsilateral hemisphere	male		none			
+GSM711835	HSP-MCAO-1	Mus musculus	stroke	Ischemic hemisphere 24H	24	acute	acute	brain	ipsilateral hemisphere	male		none	Hsp72Tg		
+GSM711836	HSP-MCAO-2	Mus musculus	stroke	Ischemic hemisphere 24H	24	acute	acute	brain	ipsilateral hemisphere	male		none	Hsp72Tg		
+GSM711837	HSP-MCAO-3	Mus musculus	stroke	Ischemic hemisphere 24H	24	acute	acute	brain	ipsilateral hemisphere	male		none	Hsp72Tg		

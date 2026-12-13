@@ -1,0 +1,12 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM7841714	KOC1	Mus musculus	sham					brain							
+GSM7841715	KOC2	Mus musculus	sham					brain							
+GSM7841716	KOC5	Mus musculus	sham					brain							
+GSM7841717	KOM1	Mus musculus	stroke					brain							
+GSM7841718	KOM2	Mus musculus	stroke					brain							
+GSM7841719	KOM5	Mus musculus	stroke					brain							
+GSM7841720	WTC1	Mus musculus	sham					brain							
+GSM7841721	WTC2	Mus musculus	sham					brain							
+GSM7841722	WTC3	Mus musculus	sham					brain							
+GSM7841723	WTM1	Mus musculus	stroke					brain							
+GSM7841724	WTM2	Mus musculus	stroke					brain							

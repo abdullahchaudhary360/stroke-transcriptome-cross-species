@@ -1,0 +1,133 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM7039487	Astrocyte IP, female, sham, 3 days (110_IP)	Mus musculus	sham	3 days	72	subacute	subacute	brain		female		none		Astrocyte	
+GSM7039488	Astrocyte IP, female, stroke, 3 days (111_IP)	Mus musculus	stroke	3 days	72	subacute	subacute	brain		female		none		Astrocyte	
+GSM7039489	Astrocyte IP, female, stroke, 3 days (114_IP)	Mus musculus	stroke	3 days	72	subacute	subacute	brain		female		none		Astrocyte	
+GSM7039490	Astrocyte IP, male, stroke, 3 days (133_IP)	Mus musculus	stroke	3 days	72	subacute	subacute	brain		male		none		Astrocyte	
+GSM7039491	Astrocyte whole brain input, female, stroke, 3 days (157_Input)	Mus musculus	stroke	3 days	72	subacute	subacute	brain		female		none		whole brain input	
+GSM7039492	Astrocyte IP, female, stroke, 3 days (157_IP)	Mus musculus	stroke	3 days	72	subacute	subacute	brain		female		none		Astrocyte	
+GSM7039493	Astrocyte IP, female, stroke, 3 days (159_IP)	Mus musculus	stroke	3 days	72	subacute	subacute	brain		female		none		Astrocyte	
+GSM7039494	Astrocyte IP, male, sham, 3 days (161_IP)	Mus musculus	sham	3 days	72	subacute	subacute	brain		male		none		Astrocyte	
+GSM7039495	Astrocyte whole brain input, male, sham, 3 days (182_Input)	Mus musculus	sham	3 days	72	subacute	subacute	brain		male		none		whole brain input	
+GSM7039496	Astrocyte IP, male, sham, 3 days (182_IP)	Mus musculus	sham	3 days	72	subacute	subacute	brain		male		none		Astrocyte	
+GSM7039497	Astrocyte IP, male, sham, 3 days (183_IP)	Mus musculus	sham	3 days	72	subacute	subacute	brain		male		none		Astrocyte	
+GSM7039498	Astrocyte IP, male, sham, 3 days (184_IP)	Mus musculus	sham	3 days	72	subacute	subacute	brain		male		none		Astrocyte	
+GSM7039499	Astrocyte IP, male, stroke, 3 days (191_IP)	Mus musculus	stroke	3 days	72	subacute	subacute	brain		male		none		Astrocyte	
+GSM7039500	Astrocyte IP, male, sham, 3 days (193_IP)	Mus musculus	sham	3 days	72	subacute	subacute	brain		male		none		Astrocyte	
+GSM7039501	Astrocyte whole brain input, female, sham, 3 days (196_Input)	Mus musculus	sham	3 days	72	subacute	subacute	brain		female		none		whole brain input	
+GSM7039502	Astrocyte IP, female, sham, 3 days (196_IP)	Mus musculus	sham	3 days	72	subacute	subacute	brain		female		none		Astrocyte	
+GSM7039503	Astrocyte IP, female, stroke, 3 days (198_IP)	Mus musculus	stroke	3 days	72	subacute	subacute	brain		female		none		Astrocyte	
+GSM7039504	Astrocyte IP, female, sham, 3 days (202_IP)	Mus musculus	sham	3 days	72	subacute	subacute	brain		female		none		Astrocyte	
+GSM7039505	Astrocyte IP, female, stroke, 3 days (203_IP)	Mus musculus	stroke	3 days	72	subacute	subacute	brain		female		none		Astrocyte	
+GSM7039506	Astrocyte whole brain input, female, sham, 4 hours (222_Input)	Mus musculus	sham	4 hours	4	acute	acute	brain		female		none		whole brain input	
+GSM7039507	Astrocyte IP, female, sham, 4 hours (222_IP)	Mus musculus	sham	4 hours	4	acute	acute	brain		female		none		Astrocyte	
+GSM7039508	Astrocyte whole brain input, female, stroke, 4 hours (223_Input)	Mus musculus	stroke	4 hours	4	acute	acute	brain		female		none		whole brain input	
+GSM7039509	Astrocyte IP, female, stroke, 4 hours (223_IP)	Mus musculus	stroke	4 hours	4	acute	acute	brain		female		none		Astrocyte	
+GSM7039510	Astrocyte IP, male, sham, 4 hours (228_IP)	Mus musculus	sham	4 hours	4	acute	acute	brain		male		none		Astrocyte	
+GSM7039511	Astrocyte IP, male, sham, 4 hours (230_IP)	Mus musculus	sham	4 hours	4	acute	acute	brain		male		none		Astrocyte	
+GSM7039512	Astrocyte IP, female, stroke, 4 hours (277_IP)	Mus musculus	stroke	4 hours	4	acute	acute	brain		female		none		Astrocyte	
+GSM7039513	Astrocyte IP, male, stroke, 4 hours (287_IP)	Mus musculus	stroke	4 hours	4	acute	acute	brain		male		none		Astrocyte	
+GSM7039514	Astrocyte IP, male, stroke, 4 hours (288_IP)	Mus musculus	stroke	4 hours	4	acute	acute	brain		male		none		Astrocyte	
+GSM7039515	Astrocyte IP, male, stroke, 4 hours (289_IP)	Mus musculus	stroke	4 hours	4	acute	acute	brain		male		none		Astrocyte	
+GSM7039516	Astrocyte IP, female, sham, 3 days (300_IP)	Mus musculus	sham	3 days	72	subacute	subacute	brain		female		none		Astrocyte	
+GSM7039517	Astrocyte whole brain input, male, stroke, 3 days (305_Input)	Mus musculus	stroke	3 days	72	subacute	subacute	brain		male		none		whole brain input	
+GSM7039518	Astrocyte IP, male, stroke, 3 days (305_IP)	Mus musculus	stroke	3 days	72	subacute	subacute	brain		male		none		Astrocyte	
+GSM7039519	Astrocyte IP, male, stroke, 3 days (306_IP)	Mus musculus	stroke	3 days	72	subacute	subacute	brain		male		none		Astrocyte	
+GSM7039520	Astrocyte IP, female, sham, 3 days (311_IP)	Mus musculus	sham	3 days	72	subacute	subacute	brain		female		none		Astrocyte	
+GSM7039521	Astrocyte IP, female, sham, 3 days (317_IP)	Mus musculus	sham	3 days	72	subacute	subacute	brain		female		none		Astrocyte	
+GSM7039522	Astrocyte IP, male, sham, 4 hours (326_IP)	Mus musculus	sham	4 hours	4	acute	acute	brain		male		none		Astrocyte	
+GSM7039523	Astrocyte whole brain input, male, stroke, 4 hours (331_Input)	Mus musculus	stroke	4 hours	4	acute	acute	brain		male		none		whole brain input	
+GSM7039524	Astrocyte IP, male, stroke, 4 hours (331_IP)	Mus musculus	stroke	4 hours	4	acute	acute	brain		male		none		Astrocyte	
+GSM7039525	Astrocyte IP, female, stroke, 4 hours (338_IP)	Mus musculus	stroke	4 hours	4	acute	acute	brain		female		none		Astrocyte	
+GSM7039526	Astrocyte IP, male, stroke, 4 hours (350_IP)	Mus musculus	stroke	4 hours	4	acute	acute	brain		male		none		Astrocyte	
+GSM7039527	Astrocyte IP, female, stroke, 4 hours (355_IP)	Mus musculus	stroke	4 hours	4	acute	acute	brain		female		none		Astrocyte	
+GSM7039528	Astrocyte IP, female, stroke, 4 hours (357_IP)	Mus musculus	stroke	4 hours	4	acute	acute	brain		female		none		Astrocyte	
+GSM7039529	Astrocyte whole brain input, male, sham, 4 hours (363_Input)	Mus musculus	sham	4 hours	4	acute	acute	brain		male		none		whole brain input	
+GSM7039530	Astrocyte IP, male, sham, 4 hours (363_IP)	Mus musculus	sham	4 hours	4	acute	acute	brain		male		none		Astrocyte	
+GSM7039531	Astrocyte IP, female, stroke, 4 hours (364_IP)	Mus musculus	stroke	4 hours	4	acute	acute	brain		female		none		Astrocyte	
+GSM7039532	Astrocyte IP, male, sham, 3 days (368_IP)	Mus musculus	sham	3 days	72	subacute	subacute	brain		male		none		Astrocyte	
+GSM7039533	Astrocyte IP, male, stroke, 3 days (371_IP)	Mus musculus	stroke	3 days	72	subacute	subacute	brain		male		none		Astrocyte	
+GSM7039534	Astrocyte IP, male, stroke, 3 days (373_IP)	Mus musculus	stroke	3 days	72	subacute	subacute	brain		male		none		Astrocyte	
+GSM7039535	Astrocyte IP, male, stroke, 4 hours (378_IP)	Mus musculus	stroke	4 hours	4	acute	acute	brain		male		none		Astrocyte	
+GSM7039536	Astrocyte IP, female, sham, 4 hours (478_IP)	Mus musculus	sham	4 hours	4	acute	acute	brain		female		none		Astrocyte	
+GSM7039537	Astrocyte IP, male, sham, 4 hours (480_IP)	Mus musculus	sham	4 hours	4	acute	acute	brain		male		none		Astrocyte	
+GSM7039538	Astrocyte IP, male, stroke, 4 hours (481_IP)	Mus musculus	stroke	4 hours	4	acute	acute	brain		male		none		Astrocyte	
+GSM7039539	Astrocyte IP, male, stroke, 4 hours (483_IP)	Mus musculus	stroke	4 hours	4	acute	acute	brain		male		none		Astrocyte	
+GSM7039540	Astrocyte IP, female, stroke, 4 hours (484_IP)	Mus musculus	stroke	4 hours	4	acute	acute	brain		female		none		Astrocyte	
+GSM7039541	Astrocyte IP, female, stroke, 4 hours (490_IP)	Mus musculus	stroke	4 hours	4	acute	acute	brain		female		none		Astrocyte	
+GSM7039542	Astrocyte IP, female, sham, 4 hours (491_IP)	Mus musculus	sham	4 hours	4	acute	acute	brain		female		none		Astrocyte	
+GSM7039543	Astrocyte IP, male, stroke, 4 hours (495_IP)	Mus musculus	stroke	4 hours	4	acute	acute	brain		male		none		Astrocyte	
+GSM7039544	Astrocyte IP, male, sham, 4 hours (497_IP)	Mus musculus	sham	4 hours	4	acute	acute	brain		male		none		Astrocyte	
+GSM7039545	Astrocyte IP, female, sham, 4 hours (499_IP)	Mus musculus	sham	4 hours	4	acute	acute	brain		female		none		Astrocyte	
+GSM7039546	Astrocyte IP, female, stroke, 4 hours (502_IP)	Mus musculus	stroke	4 hours	4	acute	acute	brain		female		none		Astrocyte	
+GSM7039547	Astrocyte IP, male, sham, 4 hours (506_IP)	Mus musculus	sham	4 hours	4	acute	acute	brain		male		none		Astrocyte	
+GSM7039548	Astrocyte IP, female, sham, 3 days (523_IP)	Mus musculus	sham	3 days	72	subacute	subacute	brain		female		none		Astrocyte	
+GSM7039549	Astrocyte IP, female, stroke, 3 days (526_IP)	Mus musculus	stroke	3 days	72	subacute	subacute	brain		female		none		Astrocyte	
+GSM7039550	Astrocyte whole brain input, male, stroke, 3 days (527_Input)	Mus musculus	stroke	3 days	72	subacute	subacute	brain		male		none		whole brain input	
+GSM7039551	Astrocyte IP, male, stroke, 3 days (527_IP)	Mus musculus	stroke	3 days	72	subacute	subacute	brain		male		none		Astrocyte	
+GSM7039552	Astrocyte IP, female, stroke, 3 days (529_IP)	Mus musculus	stroke	3 days	72	subacute	subacute	brain		female		none		Astrocyte	
+GSM7039553	Astrocyte IP, female, sham, 3 days (530_IP)	Mus musculus	sham	3 days	72	subacute	subacute	brain		female		none		Astrocyte	
+GSM7039554	Astrocyte whole brain input, male, sham, 3 days (531_Input)	Mus musculus	sham	3 days	72	subacute	subacute	brain		male		none		whole brain input	
+GSM7039555	Astrocyte IP, male, sham, 3 days (531_IP)	Mus musculus	sham	3 days	72	subacute	subacute	brain		male		none		Astrocyte	
+GSM7039556	Astrocyte IP, male, sham, 3 days (534_IP)	Mus musculus	sham	3 days	72	subacute	subacute	brain		male		none		Astrocyte	
+GSM7039557	Astrocyte IP, male, stroke, 3 days (535_IP)	Mus musculus	stroke	3 days	72	subacute	subacute	brain		male		none		Astrocyte	
+GSM7039558	Astrocyte whole brain input, male, stroke, 4 hours (536_Input)	Mus musculus	stroke	4 hours	4	acute	acute	brain		male		none		whole brain input	
+GSM7039559	Astrocyte IP, male, stroke, 4 hours (536_IP)	Mus musculus	stroke	4 hours	4	acute	acute	brain		male		none		Astrocyte	
+GSM7039560	Astrocyte IP, female, stroke, 4 hours (541_IP)	Mus musculus	stroke	4 hours	4	acute	acute	brain		female		none		Astrocyte	
+GSM7039561	Astrocyte whole brain input, male, sham, 4 hours (542_Input)	Mus musculus	sham	4 hours	4	acute	acute	brain		male		none		whole brain input	
+GSM7039562	Astrocyte IP, male, sham, 4 hours (542_IP)	Mus musculus	sham	4 hours	4	acute	acute	brain		male		none		Astrocyte	
+GSM7039563	Microglia whole brain input, male, sham, 4 hours (input_109)	Mus musculus	sham	4 hours	4	acute	acute	brain		male		none		whole brain input	
+GSM7039564	Microglia whole brain input, female, stroke, 4 hours (input_143)	Mus musculus	stroke	4 hours	4	acute	acute	brain		female		none		whole brain input	
+GSM7039565	Microglia whole brain input, male, stroke, 4 hours (input_166)	Mus musculus	stroke	4 hours	4	acute	acute	brain		male		none		whole brain input	
+GSM7039566	Microglia whole brain input, male, stroke, 4 hours (input_185)	Mus musculus	stroke	4 hours	4	acute	acute	brain		male		none		whole brain input	
+GSM7039567	Microglia whole brain input, female, stroke, 4 hours (input_217)	Mus musculus	stroke	4 hours	4	acute	acute	brain		female		none		whole brain input	
+GSM7039568	Microglia whole brain input, female, sham, 4 hours (input_239)	Mus musculus	sham	4 hours	4	acute	acute	brain		female		none		whole brain input	
+GSM7039569	Microglia whole brain input, female, sham, 4 hours (input_240)	Mus musculus	sham	4 hours	4	acute	acute	brain		female		none		whole brain input	
+GSM7039570	Microglia whole brain input, female, sham, 3 days (input_88)	Mus musculus	sham	3 days	72	subacute	subacute	brain		female		none		whole brain input	
+GSM7039571	Microglia whole brain input, male, stroke, 3 days (input_89)	Mus musculus	stroke	3 days	72	subacute	subacute	brain		male		none		whole brain input	
+GSM7039572	Microglia whole brain input, male, sham, 3 days (input_91)	Mus musculus	sham	3 days	72	subacute	subacute	brain		male		none		whole brain input	
+GSM7039573	Microglia whole brain input, female, sham, 3 days (input_92)	Mus musculus	sham	3 days	72	subacute	subacute	brain		female		none		whole brain input	
+GSM7039574	Microglia whole brain input, female, stroke, 3 days (input_93)	Mus musculus	stroke	3 days	72	subacute	subacute	brain		female		none		whole brain input	
+GSM7039575	Microglia whole brain input, male, sham, 3 days (input_97)	Mus musculus	sham	3 days	72	subacute	subacute	brain		male		none		whole brain input	
+GSM7039576	Microglia whole brain input, male, stroke, 3 days (input_98)	Mus musculus	stroke	3 days	72	subacute	subacute	brain		male		none		whole brain input	
+GSM7039577	Microglia IP, female, sham, 3 days (IP_100)	Mus musculus	sham	3 days	72	subacute	subacute	brain		female		none		Microglia	
+GSM7039578	Microglia IP, female, stroke, 4 hours (IP_101)	Mus musculus	stroke	4 hours	4	acute	acute	brain		female		none		Microglia	
+GSM7039579	Microglia IP, male, sham, 3 days (IP_104)	Mus musculus	sham	3 days	72	subacute	subacute	brain		male		none		Microglia	
+GSM7039580	Microglia IP, male, stroke, 4 hours (IP_105)	Mus musculus	stroke	4 hours	4	acute	acute	brain		male		none		Microglia	
+GSM7039581	Microglia IP, male, stroke, 3 days (IP_107)	Mus musculus	stroke	3 days	72	subacute	subacute	brain		male		none		Microglia	
+GSM7039582	Microglia IP, male, sham, 4 hours (IP_108)	Mus musculus	sham	4 hours	4	acute	acute	brain		male		none		Microglia	
+GSM7039583	Microglia IP, male, sham, 4 hours (IP_109)	Mus musculus	sham	4 hours	4	acute	acute	brain		male		none		Microglia	
+GSM7039584	Microglia IP, female, stroke, 3 days (IP_110)	Mus musculus	stroke	3 days	72	subacute	subacute	brain		female		none		Microglia	
+GSM7039585	Microglia IP, female, stroke, 4 hours (IP_143)	Mus musculus	stroke	4 hours	4	acute	acute	brain		female		none		Microglia	
+GSM7039586	Microglia IP, male, stroke, 3 days (IP_149)	Mus musculus	stroke	3 days	72	subacute	subacute	brain		male		none		Microglia	
+GSM7039587	Microglia IP, female, stroke, 3 days (IP_151)	Mus musculus	stroke	3 days	72	subacute	subacute	brain		female		none		Microglia	
+GSM7039588	Microglia IP, male, sham, 4 hours (IP_153)	Mus musculus	sham	4 hours	4	acute	acute	brain		male		none		Microglia	
+GSM7039589	Microglia IP, male, stroke, 4 hours (IP_166)	Mus musculus	stroke	4 hours	4	acute	acute	brain		male		none		Microglia	
+GSM7039590	Microglia IP, female, stroke, 4 hours (IP_181)	Mus musculus	stroke	4 hours	4	acute	acute	brain		female		none		Microglia	
+GSM7039591	Microglia IP, female, stroke, 3 days (IP_182)	Mus musculus	stroke	3 days	72	subacute	subacute	brain		female		none		Microglia	
+GSM7039592	Microglia IP, male, stroke, 4 hours (IP_185)	Mus musculus	stroke	4 hours	4	acute	acute	brain		male		none		Microglia	
+GSM7039593	Microglia IP, male, stroke, 4 hours (IP_188)	Mus musculus	stroke	4 hours	4	acute	acute	brain		male		none		Microglia	
+GSM7039594	Microglia IP, female, stroke, 4 hours (IP_192)	Mus musculus	stroke	4 hours	4	acute	acute	brain		female		none		Microglia	
+GSM7039595	Microglia IP, male, stroke, 3 days (IP_196)	Mus musculus	stroke	3 days	72	subacute	subacute	brain		male		none		Microglia	
+GSM7039596	Microglia IP, male, sham, 4 hours (IP_200)	Mus musculus	sham	4 hours	4	acute	acute	brain		male		none		Microglia	
+GSM7039597	Microglia IP, female, stroke, 3 days (IP_210)	Mus musculus	stroke	3 days	72	subacute	subacute	brain		female		none		Microglia	
+GSM7039598	Microglia IP, female, stroke, 4 hours (IP_215)	Mus musculus	stroke	4 hours	4	acute	acute	brain		female		none		Microglia	
+GSM7039599	Microglia IP, female, sham, 4 hours (IP_216)	Mus musculus	sham	4 hours	4	acute	acute	brain		female		none		Microglia	
+GSM7039600	Microglia IP, female, stroke, 4 hours (IP_217)	Mus musculus	stroke	4 hours	4	acute	acute	brain		female		none		Microglia	
+GSM7039601	Microglia IP, female, sham, 3 days (IP_218)	Mus musculus	sham	3 days	72	subacute	subacute	brain		female		none		Microglia	
+GSM7039602	Microglia IP, female, sham, 3 days (IP_219)	Mus musculus	sham	3 days	72	subacute	subacute	brain		female		none		Microglia	
+GSM7039603	Microglia IP, male, stroke, 3 days (IP_221)	Mus musculus	stroke	3 days	72	subacute	subacute	brain		male		none		Microglia	
+GSM7039604	Microglia IP, male, sham, 3 days (IP_223)	Mus musculus	sham	3 days	72	subacute	subacute	brain		male		none		Microglia	
+GSM7039605	Microglia IP, female, sham, 4 hours (IP_239)	Mus musculus	sham	4 hours	4	acute	acute	brain		female		none		Microglia	
+GSM7039606	Microglia IP, female, sham, 4 hours (IP_240)	Mus musculus	sham	4 hours	4	acute	acute	brain		female		none		Microglia	
+GSM7039607	Microglia IP, female, stroke, 3 days (IP_241)	Mus musculus	stroke	3 days	72	subacute	subacute	brain		female		none		Microglia	
+GSM7039608	Microglia IP, female, sham, 3 days (IP_243)	Mus musculus	sham	3 days	72	subacute	subacute	brain		female		none		Microglia	
+GSM7039609	Microglia IP, male, sham, 4 hours (IP_248)	Mus musculus	sham	4 hours	4	acute	acute	brain		male		none		Microglia	
+GSM7039610	Microglia IP, male, stroke, 4 hours (IP_251)	Mus musculus	stroke	4 hours	4	acute	acute	brain		male		none		Microglia	
+GSM7039611	Microglia IP, male, stroke, 3 days (IP_252)	Mus musculus	stroke	3 days	72	subacute	subacute	brain		male		none		Microglia	
+GSM7039612	Microglia IP, male, sham, 3 days (IP_253)	Mus musculus	sham	3 days	72	subacute	subacute	brain		male		none		Microglia	
+GSM7039613	Microglia IP, female, sham, 4 hours (IP_257)	Mus musculus	sham	4 hours	4	acute	acute	brain		female		none		Microglia	
+GSM7039614	Microglia IP, female, sham, 3 days (IP_88)	Mus musculus	sham	3 days	72	subacute	subacute	brain		female		none		Microglia	
+GSM7039615	Microglia IP, male, sham, 3 days (IP_91)	Mus musculus	sham	3 days	72	subacute	subacute	brain		male		none		Microglia	
+GSM7039616	Microglia IP, female, stroke, 3 days (IP_93)	Mus musculus	stroke	3 days	72	subacute	subacute	brain		female		none		Microglia	
+GSM7039617	Microglia IP, male, sham, 3 days (IP_97)	Mus musculus	sham	3 days	72	subacute	subacute	brain		male		none		Microglia	
+GSM7039618	Microglia IP, male, stroke, 3 days (IP_98)	Mus musculus	stroke	3 days	72	subacute	subacute	brain		male		none		Microglia	

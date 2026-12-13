@@ -1,0 +1,57 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM2795648	Brain.Control-1	Mus musculus	naive_control	Day 8	192	chronic	subacute	brain						macrophage	
+GSM2795649	Brain.Control-2	Mus musculus	naive_control	Day 8	192	chronic	subacute	brain						macrophage	
+GSM2795650	Brain.Control-3	Mus musculus	naive_control	Day 8	192	chronic	subacute	brain						macrophage	
+GSM2795651	Brain.MI-1	Mus musculus	other	Day 8	192	chronic	subacute	brain						macrophage	
+GSM2795652	Brain.MI-2	Mus musculus	other	Day 8	192	chronic	subacute	brain						macrophage	
+GSM2795653	Brain.MI-3	Mus musculus	other	Day 8	192	chronic	subacute	brain						macrophage	
+GSM2795654	Brain.Sepsis-1	Mus musculus	other	Day 8	192	chronic	subacute	brain						macrophage	
+GSM2795655	Brain.Sepsis-2	Mus musculus	other	Day 8	192	chronic	subacute	brain						macrophage	
+GSM2795656	Brain.Sepsis-3	Mus musculus	other	Day 8	192	chronic	subacute	brain						macrophage	
+GSM2795657	Heart.Control-1	Mus musculus	naive_control	Day 2	48	subacute	acute	other organ						macrophage	
+GSM2795658	Heart.Control-2	Mus musculus	naive_control	Day 5	120	subacute	subacute	other organ						macrophage	
+GSM2795659	Heart.Control-3	Mus musculus	naive_control	Day 5	120	subacute	subacute	other organ						macrophage	
+GSM2795660	Heart.Sepsis-1	Mus musculus	other	Day 2	48	subacute	acute	other organ						macrophage	
+GSM2795661	Heart.Sepsis-2	Mus musculus	other	Day 5	120	subacute	subacute	other organ						macrophage	
+GSM2795662	Heart.Sepsis-3	Mus musculus	other	Day 5	120	subacute	subacute	other organ						macrophage	
+GSM2795663	Heart.Stroke-1	Mus musculus	stroke	Day 2	48	subacute	acute	other organ						macrophage	
+GSM2795664	Heart.Stroke-2	Mus musculus	stroke	Day 5	120	subacute	subacute	other organ						macrophage	
+GSM2795665	Heart.Stroke-3	Mus musculus	stroke	Day 5	120	subacute	subacute	other organ						macrophage	
+GSM2795666	Kidney.Control-1	Mus musculus	naive_control	Day 1	24	acute	acute	other organ						macrophage	
+GSM2795667	Kidney.Control-2	Mus musculus	naive_control	Day 5	120	subacute	subacute	other organ						macrophage	
+GSM2795668	Kidney.Control-3	Mus musculus	naive_control	Day 5	120	subacute	subacute	other organ						macrophage	
+GSM2795669	Kidney.Control-4	Mus musculus	naive_control	Day 8	192	chronic	subacute	other organ						macrophage	
+GSM2795670	Kidney.MI-1	Mus musculus	other	Day 1	24	acute	acute	other organ						macrophage	
+GSM2795671	Kidney.MI-2	Mus musculus	other	Day 5	120	subacute	subacute	other organ						macrophage	
+GSM2795672	Kidney.MI-3	Mus musculus	other	Day 5	120	subacute	subacute	other organ						macrophage	
+GSM2795673	Kidney.Sepsis-1	Mus musculus	other	Day 1	24	acute	acute	other organ						macrophage	
+GSM2795674	Kidney.Sepsis-2	Mus musculus	other	Day 6	144	subacute	subacute	other organ						macrophage	
+GSM2795675	Kidney.Sepsis-3	Mus musculus	other	Day 5	120	subacute	subacute	other organ						macrophage	
+GSM2795676	Kidney.Stroke-1	Mus musculus	stroke	Day 1	24	acute	acute	other organ						macrophage	
+GSM2795677	Kidney.Stroke-2	Mus musculus	stroke	Day 5	120	subacute	subacute	other organ						macrophage	
+GSM2795678	Kidney.Stroke-3	Mus musculus	stroke	Day 5	120	subacute	subacute	other organ						macrophage	
+GSM2795679	Liver.Control-1	Mus musculus	naive_control	Day 4	96	subacute	subacute	other organ						macrophage	
+GSM2795680	Liver.Control-2	Mus musculus	naive_control	Day 1	24	acute	acute	other organ						macrophage	
+GSM2795681	Liver.Control-3	Mus musculus	naive_control	Day 4	96	subacute	subacute	other organ						macrophage	
+GSM2795682	Liver.MI-1	Mus musculus	other	Day 1	24	acute	acute	other organ						macrophage	
+GSM2795683	Liver.MI-2	Mus musculus	other	Day 4	96	subacute	subacute	other organ						macrophage	
+GSM2795684	Liver.MI-3	Mus musculus	other	Day 4	96	subacute	subacute	other organ						macrophage	
+GSM2795685	Liver.Sepsis-1	Mus musculus	other	Day 1	24	acute	acute	other organ						macrophage	
+GSM2795686	Liver.Sepsis-2	Mus musculus	other	Day 4	96	subacute	subacute	other organ						macrophage	
+GSM2795687	Liver.Sepsis-3	Mus musculus	other	Day 4	96	subacute	subacute	other organ						macrophage	
+GSM2795688	Liver.Stroke-1	Mus musculus	stroke	Day 1	24	acute	acute	other organ						macrophage	
+GSM2795689	Liver.Stroke-2	Mus musculus	stroke	Day 4	96	subacute	subacute	other organ						macrophage	
+GSM2795690	Liver.Stroke-3	Mus musculus	stroke	Day 4	96	subacute	subacute	other organ						macrophage	
+GSM2795691	Lung.Control-1	Mus musculus	naive_control	Day 1	24	acute	acute	other organ						macrophage	
+GSM2795692	Lung.Control-2	Mus musculus	naive_control	Day 6	144	subacute	subacute	other organ						macrophage	
+GSM2795693	Lung.Control-3	Mus musculus	naive_control	Day 4	96	subacute	subacute	other organ						macrophage	
+GSM2795694	Lung.Control-4	Mus musculus	naive_control	Day 8	192	chronic	subacute	other organ						macrophage	
+GSM2795695	Lung.MI-1	Mus musculus	other	Day 1	24	acute	acute	other organ						macrophage	
+GSM2795696	Lung.MI-2	Mus musculus	other	Day 4	96	subacute	subacute	other organ						macrophage	
+GSM2795697	Lung.MI-3	Mus musculus	other	Day 6	144	subacute	subacute	other organ						macrophage	
+GSM2795698	Lung.Sepsis-1	Mus musculus	other	Day 1	24	acute	acute	other organ						macrophage	
+GSM2795699	Lung.Sepsis-2	Mus musculus	other	Day 6	144	subacute	subacute	other organ						macrophage	
+GSM2795700	Lung.Sepsis-3	Mus musculus	other	Day 4	96	subacute	subacute	other organ						macrophage	
+GSM2795701	Lung.Stroke-1	Mus musculus	stroke	Day 1	24	acute	acute	other organ						macrophage	
+GSM2795702	Lung.Stroke-2	Mus musculus	stroke	Day 4	96	subacute	subacute	other organ						macrophage	
+GSM2795703	Lung.Stroke-3	Mus musculus	stroke	Day 6	144	subacute	subacute	other organ						macrophage	

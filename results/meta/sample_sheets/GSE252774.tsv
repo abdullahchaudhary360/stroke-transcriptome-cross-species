@@ -1,0 +1,28 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM8006818	NB_1	Mus musculus						brain				untreatment with UVB			
+GSM8006819	NB_2	Mus musculus						brain				untreatment with UVB			
+GSM8006820	NB_3	Mus musculus						brain				untreatment with UVB			
+GSM8006821	NM_1	Mus musculus						brain	meninges			untreatment with UVB			
+GSM8006822	NM_2	Mus musculus						brain	meninges			untreatment with UVB			
+GSM8006823	NM_3	Mus musculus						brain	meninges			untreatment with UVB			
+GSM8006824	NS_1	Mus musculus						other organ				untreatment with UVB			
+GSM8006825	NS_2	Mus musculus						other organ				untreatment with UVB			
+GSM8006826	NS_3	Mus musculus						other organ				untreatment with UVB			
+GSM8006827	UVB0_1	Mus musculus		0.5 h after photobiomodulation of the skull	0.5	acute	acute	brain				0.5 h after photobiomodulation of the skull			
+GSM8006828	UVB0_2	Mus musculus		0.5 h after photobiomodulation of the skull	0.5	acute	acute	brain				0.5 h after photobiomodulation of the skull			
+GSM8006829	UVB0_3	Mus musculus		0.5 h after photobiomodulation of the skull	0.5	acute	acute	brain				0.5 h after photobiomodulation of the skull			
+GSM8006830	UVM0_1	Mus musculus		0.5 h after photobiomodulation of the skull	0.5	acute	acute	brain	meninges			0.5 h after photobiomodulation of the skull			
+GSM8006831	UVM0_2	Mus musculus		0.5 h after photobiomodulation of the skull	0.5	acute	acute	brain	meninges			0.5 h after photobiomodulation of the skull			
+GSM8006832	UVM0_3	Mus musculus		0.5 h after photobiomodulation of the skull	0.5	acute	acute	brain	meninges			0.5 h after photobiomodulation of the skull			
+GSM8006833	UVS0_1	Mus musculus		0.5 h after photobiomodulation of the skull	0.5	acute	acute	other organ				0.5 h after photobiomodulation of the skull			
+GSM8006834	UVS0_2	Mus musculus		0.5 h after photobiomodulation of the skull	0.5	acute	acute	other organ				0.5 h after photobiomodulation of the skull			
+GSM8006835	UVS0_3	Mus musculus		0.5 h after photobiomodulation of the skull	0.5	acute	acute	other organ				0.5 h after photobiomodulation of the skull			
+GSM8006836	UVB1_1	Mus musculus		24 h after photobiomodulation of the skull	24	acute	acute	brain				24 h after photobiomodulation of the skull			
+GSM8006837	UVB1_2	Mus musculus		24 h after photobiomodulation of the skull	24	acute	acute	brain				24 h after photobiomodulation of the skull			
+GSM8006838	UVB1_3	Mus musculus		24 h after photobiomodulation of the skull	24	acute	acute	brain				24 h after photobiomodulation of the skull			
+GSM8006839	UVM1_1	Mus musculus		24 h after photobiomodulation of the skull	24	acute	acute	brain	meninges			24 h after photobiomodulation of the skull			
+GSM8006840	UVM1_2	Mus musculus		24 h after photobiomodulation of the skull	24	acute	acute	brain	meninges			24 h after photobiomodulation of the skull			
+GSM8006841	UVM1_3	Mus musculus		24 h after photobiomodulation of the skull	24	acute	acute	brain	meninges			24 h after photobiomodulation of the skull			
+GSM8006842	UVS1_1	Mus musculus		24 h after photobiomodulation of the skull	24	acute	acute	other organ				24 h after photobiomodulation of the skull			
+GSM8006843	UVS1_2	Mus musculus		24 h after photobiomodulation of the skull	24	acute	acute	other organ				24 h after photobiomodulation of the skull			
+GSM8006844	UVS1_3	Mus musculus		24 h after photobiomodulation of the skull	24	acute	acute	other organ				24 h after photobiomodulation of the skull			

@@ -1,0 +1,13 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM4968878	16_contralateral	Homo sapiens	stroke					brain	contralateral	female	79				contralateral tissue of stroke animal
+GSM4968879	16_infarct_core	Homo sapiens	stroke					brain	core	female	79				
+GSM4968880	22_contralateral	Homo sapiens	stroke					brain	contralateral	male	67				contralateral tissue of stroke animal
+GSM4968881	22_infarct_core	Homo sapiens	stroke					brain	core	male	67				
+GSM4968882	32_contralateral	Homo sapiens	stroke					brain	contralateral	male	73				contralateral tissue of stroke animal
+GSM4968883	32_infarct_core	Homo sapiens	stroke					brain	core	male	73				
+GSM4968884	33_contralateral	Homo sapiens	stroke					brain	contralateral	male	80				contralateral tissue of stroke animal
+GSM4968885	33_infarct_core	Homo sapiens	stroke					brain	core	male	80				
+GSM4968886	35_contralateral	Homo sapiens	stroke					brain	contralateral	male	84				contralateral tissue of stroke animal
+GSM4968887	35_infarct_core	Homo sapiens	stroke					brain	core	male	84				
+GSM4968888	36_contralateral	Homo sapiens	stroke					brain	contralateral	female	73				contralateral tissue of stroke animal
+GSM4968889	36_infarct_core	Homo sapiens	stroke					brain	core	female	73				

@@ -1,0 +1,230 @@
+contrast,accession,species,tissue,phase,n_stroke,n_control,method,id_type,genes,sig_fdr05,status,note
+GSE103782_p1,GSE103782,Mus musculus,brain,subacute,3,3,limma (normalised table),symbol/other,12968,183,ok,
+GSE104036_p1,GSE104036,Mus musculus,brain,acute,12,3,DESeq2 (counts),symbol/other,21461,1292,ok,
+GSE104882_p1,GSE104882,Mus musculus,brain,unknown,8,3,DESeq2 (counts),ensembl,26126,3132,ok,
+GSE116878_p3,GSE116878,Mus musculus,brain,subacute,3,3,DESeq2 (counts),ensembl,23552,1209,ok,
+GSE131193_p1,GSE131193,Mus musculus,brain,acute,3,3,DESeq2 (counts),ensembl,17251,5418,ok,
+GSE131193_p2,GSE131193,Mus musculus,brain,subacute,3,3,DESeq2 (counts),ensembl,17249,2253,ok,
+GSE133897_p1,GSE133897,Mus musculus,brain,acute,6,3,limma (normalised table),symbol/other,32400,21,ok,
+GSE133897_p2,GSE133897,Mus musculus,brain,subacute,6,3,limma (normalised table),symbol/other,32600,611,ok,
+GSE135981_p1,GSE135981,Mus musculus,brain,chronic,2,3,DESeq2 (counts),symbol/other,19158,6558,ok,
+GSE136405_p1,GSE136405,Mus musculus,brain,acute,3,3,limma (normalised table),symbol/other,34100,12337,ok,
+GSE136852_p3,GSE136852,Mus musculus,brain,subacute,4,4,DESeq2 (counts),ensembl,26355,7787,ok,
+GSE138805_p1,GSE138805,Mus musculus,blood,subacute,3,3,DESeq2 (counts),ensembl,23335,188,ok,
+GSE142361_p1,GSE142361,Mus musculus,brain,subacute,4,4,limma (normalised table) + age covariate,symbol/other,17120,0,ok,
+GSE142445_p1,GSE142445,Mus musculus,brain,acute,2,3,DESeq2 (pseudobulk all cells),symbol/other,20265,448,ok,
+GSE142445_p2,GSE142445,Mus musculus,brain,subacute,2,3,DESeq2 (pseudobulk all cells),symbol/other,19702,308,ok,
+GSE145265_p1,GSE145265,Mus musculus,brain,subacute,4,4,DESeq2 (counts) + age covariate,symbol/other,17034,80,ok,
+GSE154098_p1,GSE154098,Rattus norvegicus,brain,unknown,2,3,limma (normalised table),ensembl,21307,2,ok,
+GSE155480_p1,GSE155480,Mus musculus,brain,chronic,3,3,limma (normalised table),symbol/other,23603,0,ok,
+GSE155480_p2,GSE155480,Mus musculus,brain,subacute,3,3,limma (normalised table),symbol/other,23799,0,ok,
+GSE160290_p1,GSE160290,Rattus norvegicus,brain,unknown,3,3,limma (normalised table),ensembl,15246,0,ok,
+GSE160500_p1,GSE160500,Rattus norvegicus,brain,unknown,3,3,DESeq2 (counts),ensembl,21044,557,ok,
+GSE163614_p1,GSE163614,Rattus norvegicus,brain,acute,3,3,limma (normalised table),ensembl,17006,1424,ok,
+GSE163752_p1,GSE163752,Mus musculus,brain,acute,6,6,DESeq2 (counts) + individual block,ensembl,24031,1052,ok,
+GSE163752_p2,GSE163752,Mus musculus,brain,acute,6,6,DESeq2 (counts) + individual block,ensembl,21910,840,ok,
+GSE163752_p3,GSE163752,Mus musculus,brain,acute,6,6,DESeq2 (counts) + individual block,ensembl,22661,8318,ok,
+GSE163752_p4,GSE163752,Mus musculus,brain,acute,6,6,DESeq2 (counts) + individual block,ensembl,22558,8239,ok,
+GSE171097_p1,GSE171097,Mus musculus,blood,subacute,2,2,DESeq2 (counts),symbol/other,26518,3317,ok,
+GSE172456_p1,GSE172456,Mus musculus,brain,acute,2,2,DESeq2 (counts),symbol/other,13879,1101,ok,
+GSE172456_p2,GSE172456,Mus musculus,brain,chronic,6,2,DESeq2 (counts),symbol/other,14080,3338,ok,
+GSE172456_p3,GSE172456,Mus musculus,brain,subacute,4,2,DESeq2 (counts),symbol/other,14060,3700,ok,
+GSE174438_p1,GSE174438,Mus musculus,blood,acute,8,8,DESeq2 (counts),symbol/other,35091,4009,ok,
+GSE174574_p1,GSE174574,Mus musculus,brain,acute,3,3,DESeq2 (pseudobulk all cells),symbol/other,21398,7840,ok,
+GSE183439_p1,GSE183439,Mus musculus,brain,acute,4,4,DESeq2 (counts),symbol/other,27508,495,ok,
+GSE184917_p1,GSE184917,Mus musculus,brain,subacute,8,4,limma (normalised table),ensembl,22354,2551,ok,
+GSE190171_p1,GSE190171,Mus musculus,brain,subacute,4,5,DESeq2 (counts),ensembl,30048,10830,ok,
+GSE191183_p1,GSE191183,Mus musculus,brain,acute,3,3,DESeq2 (counts),symbol/other,25918,4354,ok,
+GSE191183_p2,GSE191183,Mus musculus,brain,subacute,3,3,DESeq2 (counts),symbol/other,25188,2672,ok,
+GSE197341_p1,GSE197341,Mus musculus,brain,chronic,4,3,DESeq2 (counts),symbol/other,20785,388,ok,
+GSE197341_p2,GSE197341,Mus musculus,brain,subacute,10,3,DESeq2 (counts),symbol/other,20785,960,ok,
+GSE199067_p1,GSE199067,Rattus norvegicus,brain,unknown,3,3,DESeq2 (pseudobulk all cells),symbol/other,19182,11009,ok,
+GSE201054_p1,GSE201054,Mus musculus,blood,subacute,2,2,DESeq2 (counts),symbol/other,14755,168,ok,
+GSE202391_p1,GSE202391,Mus musculus,brain,acute,3,3,DESeq2 (counts),symbol/other,28949,8266,ok,
+GSE202518_p1,GSE202518,Homo sapiens,blood,unknown,12,4,limma (normalised table),symbol/other,20044,560,ok,
+GSE207034_p1,GSE207034,Mus musculus,brain,chronic,3,3,DESeq2 (counts),ensembl,34104,6045,ok,
+GSE208605_p1,GSE208605,Mus musculus,brain,chronic,4,4,DESeq2 (counts),ensembl,20789,5150,ok,
+GSE220042_p1,GSE220042,Mus musculus,brain,subacute,3,3,DESeq2 (counts),ensembl,30393,5568,ok,
+GSE225110_p1,GSE225110,Mus musculus,brain,acute,20,12,DESeq2 (counts),ensembl,28595,1946,ok,
+GSE225110_p2,GSE225110,Mus musculus,brain,subacute,16,16,DESeq2 (counts),ensembl,28524,8576,ok,
+GSE225110_p3,GSE225110,Mus musculus,brain,acute,11,9,DESeq2 (counts),ensembl,27138,2222,ok,
+GSE225110_p4,GSE225110,Mus musculus,brain,subacute,10,10,DESeq2 (counts),ensembl,26959,6848,ok,
+GSE225110_p5,GSE225110,Mus musculus,brain,acute,7,6,DESeq2 (counts),ensembl,29321,85,ok,
+GSE225110_p6,GSE225110,Mus musculus,brain,subacute,6,7,DESeq2 (counts),ensembl,29759,1125,ok,
+GSE226897_p1,GSE226897,Mus musculus,brain,unknown,3,3,DESeq2 (counts),symbol/other,18090,4571,ok,
+GSE227186_p1,GSE227186,Mus musculus,brain,unknown,4,3,DESeq2 (counts),symbol/other,22243,2013,ok,
+GSE234052_p1,GSE234052,Mus musculus,brain,acute,3,3,DESeq2 (counts) + individual block,ensembl,23130,583,ok,
+GSE236006_p1,GSE236006,Mus musculus,brain,unknown,3,3,DESeq2 (counts),ensembl,30886,85,ok,
+GSE238125_p1,GSE238125,Mus musculus,brain,acute,2,2,DESeq2 (counts),symbol/other,15638,4865,ok,
+GSE238125_p2,GSE238125,Mus musculus,brain,chronic,4,2,DESeq2 (counts),symbol/other,15752,7356,ok,
+GSE238125_p3,GSE238125,Mus musculus,brain,subacute,4,2,DESeq2 (counts),symbol/other,15736,6191,ok,
+GSE240368_p1,GSE240368,Mus musculus,brain,subacute,3,3,DESeq2 (counts) + individual block,symbol/other,14226,2542,ok,
+GSE242163_p1,GSE242163,Mus musculus,brain,acute,4,4,limma (normalised table) + individual block,ensembl,31521,3069,ok,
+GSE245386_p1,GSE245386,Mus musculus,brain,unknown,2,3,DESeq2 (pseudobulk all cells),symbol/other,27892,4394,ok,
+GSE247102_p1,GSE247102,Mus musculus,brain,subacute,2,2,DESeq2 (pseudobulk all cells) + individual block,symbol/other,22788,289,ok,
+GSE248793_p1,GSE248793,Mus musculus,brain,unknown,4,4,limma (normalised table),symbol/other,13376,3364,ok,
+GSE253799_p1,GSE253799,Mus musculus,brain,acute,3,3,limma (normalised table),ensembl,34851,275,ok,
+GSE260488_p1,GSE260488,Mus musculus,brain,unknown,3,3,DESeq2 (counts),symbol/other,17896,2960,ok,
+GSE261494_p1,GSE261494,Mus musculus,brain,subacute,7,4,DESeq2 (pseudobulk all cells) + age covariate,symbol/other,21471,3488,ok,
+GSE261613_p1,GSE261613,Mus musculus,brain,subacute,3,3,limma (normalised table),ensembl,30798,8155,ok,
+GSE262257_p1,GSE262257,Rattus norvegicus,brain,unknown,3,3,DESeq2 (counts),symbol/other,15511,6980,ok,
+GSE263986_p1,GSE263986,Mus musculus,brain,unknown,3,5,DESeq2 (counts),ensembl,27416,27,ok,
+GSE263986_p2,GSE263986,Mus musculus,brain,unknown,3,5,DESeq2 (counts),ensembl,24451,226,ok,
+GSE263986_p3,GSE263986,Mus musculus,brain,unknown,3,5,DESeq2 (counts),ensembl,38611,28,ok,
+GSE263986_p4,GSE263986,Mus musculus,brain,unknown,3,5,DESeq2 (counts),ensembl,29039,375,ok,
+GSE265949_p1,GSE265949,Mus musculus,brain,subacute,4,4,DESeq2 (counts),ensembl,37003,294,ok,
+GSE267240_p1,GSE267240,Mus musculus,brain,subacute,2,2,DESeq2 (pseudobulk all cells),symbol/other,23887,5834,ok,
+GSE268505_p1,GSE268505,Mus musculus,brain,unknown,3,3,limma (normalised table),ensembl,36452,2174,ok,
+GSE269173_p1,GSE269173,Mus musculus,brain,unknown,3,3,DESeq2 (counts),symbol/other,31736,1730,ok,
+GSE270766_p1,GSE270766,Mus musculus,brain,subacute,5,4,DESeq2 (counts),ensembl,35205,131,ok,transcripts->genes (97.3% mapped); 79850 duplicate ids merged
+GSE270766_p2,GSE270766,Mus musculus,brain,chronic,5,4,DESeq2 (counts),ensembl,35013,3361,ok,transcripts->genes (97.3% mapped); 79850 duplicate ids merged
+GSE272485_p1,GSE272485,Rattus norvegicus,brain,subacute,11,8,DESeq2 (counts),ensembl,22000,11437,ok,
+GSE279377_p1,GSE279377,Rattus norvegicus,brain,unknown,3,3,limma (normalised table),symbol/other,12037,756,ok,
+GSE283465_p1,GSE283465,Rattus norvegicus,brain,acute,3,3,limma (normalised table),ensembl,14640,426,ok,
+GSE283465_p2,GSE283465,Rattus norvegicus,brain,acute,3,3,limma (normalised table),ensembl,14640,55,ok,
+GSE287142_p1,GSE287142,Mus musculus,brain,subacute,3,3,DESeq2 (counts),ensembl,27888,6947,ok,
+GSE297583_p1,GSE297583,Rattus norvegicus,brain,acute,9,3,limma (normalised table),symbol/other,28770,199,ok,
+GSE297583_p2,GSE297583,Rattus norvegicus,brain,subacute,6,3,limma (normalised table),symbol/other,28333,0,ok,
+GSE298799_p1,GSE298799,Mus musculus,brain,unknown,6,6,DESeq2 (counts),ensembl,38098,2696,ok,
+GSE298799_p2,GSE298799,Mus musculus,brain,unknown,7,5,DESeq2 (counts),ensembl,39268,2805,ok,
+GSE298799_p4,GSE298799,Mus musculus,brain,unknown,6,6,DESeq2 (counts),ensembl,34546,4495,ok,
+GSE298799_p5,GSE298799,Mus musculus,brain,unknown,8,7,DESeq2 (counts),ensembl,41654,8218,ok,
+GSE303321_p1,GSE303321,Mus musculus,brain,acute,4,3,DESeq2 (counts),ensembl,26096,6505,ok,
+GSE313863_p1,GSE313863,Mus musculus,brain,acute,6,6,limma (normalised table),ensembl,14317,6773,ok,
+GSE319066_p1,GSE319066,Mus musculus,brain,acute,2,2,DESeq2 (pseudobulk all cells),symbol/other,27343,5883,ok,
+GSE319066_p2,GSE319066,Mus musculus,brain,subacute,2,2,DESeq2 (pseudobulk all cells),symbol/other,27189,11452,ok,
+GSE324069_p1,GSE324069,Rattus norvegicus,brain,acute,3,3,limma (normalised table),symbol/other,18837,360,ok,
+GSE328360_p1,GSE328360,Mus musculus,brain,unknown,4,4,DESeq2 (counts),symbol/other,29302,6449,ok,
+GSE331114_p1,GSE331114,Homo sapiens,brain,unknown,4,4,DESeq2 (pseudobulk all cells),symbol/other,32680,282,ok,
+GSE332910_p1,GSE332910,Mus musculus,brain,acute,6,3,DESeq2 (pseudobulk all cells),symbol/other,31502,33,ok,
+GSE332910_p2,GSE332910,Mus musculus,brain,subacute,6,3,DESeq2 (pseudobulk all cells),symbol/other,31514,44,ok,
+GSE343620_p1,GSE343620,Mus musculus,blood,acute,2,2,DESeq2 (counts),ensembl,22509,139,ok,
+GSE345807_p1,GSE345807,Rattus norvegicus,brain,chronic,4,2,DESeq2 (pseudobulk all cells),symbol/other,24248,5397,ok,
+GSE349751_p1,GSE349751,Mus musculus,brain,subacute,3,3,DESeq2 (counts),ensembl,24944,12335,ok,
+GSE351752_p1,GSE351752,Mus musculus,brain,acute,3,3,limma (normalised table),ensembl,34734,53,ok,
+GSE95401_p1,GSE95401,Mus musculus,brain,acute,3,3,limma (normalised table),symbol/other,22926,0,ok,
+GSE95401_p2,GSE95401,Mus musculus,brain,chronic,3,3,limma (normalised table),symbol/other,22671,3,ok,
+GSE95401_p3,GSE95401,Mus musculus,brain,subacute,3,3,limma (normalised table),symbol/other,23148,691,ok,
+GSE137482_p1,GSE137482,Mus musculus,brain,subacute,11,12,DESeq2 (counts),ensembl,26036,8611,ok,92 spike-in/summary rows removed
+GSE225948_p1,GSE225948,Mus musculus,blood,acute,4,4,DESeq2 (pseudobulk all cells),symbol/other,16200,0,ok,
+GSE225948_p2,GSE225948,Mus musculus,blood,subacute,3,4,DESeq2 (pseudobulk all cells),symbol/other,16325,74,ok,
+GSE225948_p3,GSE225948,Mus musculus,brain,acute,7,6,DESeq2 (pseudobulk all cells) + age covariate,symbol/other,25404,5573,ok,
+GSE225948_p4,GSE225948,Mus musculus,brain,subacute,5,6,DESeq2 (pseudobulk all cells) + age covariate,symbol/other,23639,2560,ok,
+GSE99206_p1,GSE99206,Rattus norvegicus,brain,unknown,3,3,DESeq2 (counts),ensembl,15835,5226,ok,"transcripts->genes (80.3% of ids, 92.7% of reads mapped); 2183 duplicate ids merged"
+GSE106680_p1,GSE106680,Rattus norvegicus,brain,subacute,3,3,"limma (array, series matrix, quantile-normalised)",probe,30386,11079,ok,121 vendor control probes removed
+GSE106931_p1,GSE106931,Rattus norvegicus,brain,acute,3,3,"limma (array, series matrix, quantile-normalised)",probe,31042,7824,ok,57 vendor control probes removed
+GSE110141_p1,GSE110141,Mus musculus,brain,unknown,2,2,"limma (array, series matrix, quantile-normalised)",probe,30648,17780,ok,121 vendor control probes removed
+GSE115527_p1,GSE115527,Mus musculus,brain,chronic,6,2,"limma (array, series matrix, quantile-normalised)",probe,25697,0,ok,
+GSE148350_p1,GSE148350,Rattus norvegicus,brain,subacute,12,6,"limma (array, series matrix, quantile-normalised)",probe,29214,5304,ok,
+GSE163654_p1,GSE163654,Mus musculus,brain,acute,6,6,"limma (array, series matrix, quantile-normalised)",probe,41345,96,ok,
+GSE163654_p2,GSE163654,Rattus norvegicus,brain,acute,6,6,"limma (array, series matrix, quantile-normalised)",probe,36685,25,ok,
+GSE16561_p1,GSE16561,Homo sapiens,blood,acute,39,24,"limma (array, series matrix, quantile-normalised)",probe,24531,4980,ok,
+GSE166162_p1,GSE166162,Rattus norvegicus,brain,subacute,6,6,"limma (array, series matrix, quantile-normalised) + age covariate",probe,31042,26,ok,57 vendor control probes removed
+GSE186798_p1,GSE186798,Homo sapiens,brain,chronic,19,10,"limma (array, series matrix, quantile-normalised)",probe,21511,0,ok,2840 vendor control probes removed
+GSE186798_p2,GSE186798,Homo sapiens,brain,chronic,20,10,"limma (array, series matrix, quantile-normalised)",probe,21511,0,ok,2840 vendor control probes removed
+GSE186798_p3,GSE186798,Homo sapiens,brain,chronic,19,10,"limma (array, series matrix, quantile-normalised)",probe,21511,0,ok,2840 vendor control probes removed
+GSE21136_p1,GSE21136,Rattus norvegicus,blood,acute,12,6,"limma (array, series matrix, quantile-normalised)",probe,31042,757,ok,57 vendor control probes removed
+GSE22255_p1,GSE22255,Homo sapiens,blood,chronic,20,20,"limma (array, series matrix, quantile-normalised)",probe,54613,0,ok,62 vendor control probes removed
+GSE23160_p1,GSE23160,Mus musculus,brain,acute,12,4,"limma (array, series matrix, quantile-normalised)",probe,25697,67,ok,
+GSE23160_p2,GSE23160,Mus musculus,brain,acute,12,4,"limma (array, series matrix, quantile-normalised)",probe,25697,33,ok,
+GSE232244_p1,GSE232244,Mus musculus,brain,acute,3,3,"limma (array, series matrix, quantile-normalised)",probe,41345,38,ok,
+GSE233811_p1,GSE233811,Mus musculus,brain,acute,14,12,DESeq2 (counts),ensembl,25187,1098,ok,92 spike-in/summary rows removed
+GSE233811_p2,GSE233811,Mus musculus,brain,subacute,10,8,DESeq2 (counts),ensembl,23865,2580,ok,92 spike-in/summary rows removed
+GSE23651_p1,GSE23651,Rattus norvegicus,brain,acute,8,8,"limma (array, series matrix, quantile-normalised)",probe,22523,0,ok,
+GSE278554_p1,GSE278554,Mus musculus,blood,acute,17,15,"limma (array, series matrix, quantile-normalised)",probe,23839,44,ok,5290 vendor control probes removed
+GSE28731_p1,GSE28731,Mus musculus,brain,acute,3,2,"limma (array, series matrix, quantile-normalised)",probe,45037,1260,ok,64 vendor control probes removed
+GSE30655_p1,GSE30655,Mus musculus,brain,acute,7,3,"limma (array, series matrix, quantile-normalised)",probe,45037,4755,ok,64 vendor control probes removed
+GSE32529_p1,GSE32529,Mus musculus,blood,acute,22,8,"limma (array, series matrix, quantile-normalised)",probe,45037,21,ok,64 vendor control probes removed
+GSE32529_p3,GSE32529,Mus musculus,brain,acute,22,8,"limma (array, series matrix, quantile-normalised)",probe,45037,5197,ok,64 vendor control probes removed
+GSE325853_p1,GSE325853,Mus musculus,brain,acute,4,4,"limma (array, series matrix, quantile-normalised)",probe,28944,48,ok,
+GSE33725_p1,GSE33725,Rattus norvegicus,brain,acute,6,6,"limma (array, series matrix, quantile-normalised)",probe,41012,361,ok,
+GSE35338_p1,GSE35338,Mus musculus,brain,acute,5,4,"limma (array, series matrix, quantile-normalised)",probe,45036,9736,ok,
+GSE35338_p2,GSE35338,Mus musculus,brain,subacute,6,6,"limma (array, series matrix, quantile-normalised)",probe,45037,4,ok,
+GSE35589_p1,GSE35589,Macaca fascicularis,brain,acute,6,6,"limma (array, series matrix, quantile-normalised) + individual block",probe,41128,0,ok,; values are log10 test/reference ratios (GEO VALUE definition) -> x log2(10)
+GSE36010_p1,GSE36010,Rattus norvegicus,brain,acute,4,4,"limma (array, series matrix, quantile-normalised)",probe,20391,4758,ok,
+GSE36010_p2,GSE36010,Rattus norvegicus,brain,subacute,4,4,"limma (array, series matrix, quantile-normalised)",probe,20391,9366,ok,
+GSE36010_p3,GSE36010,Rattus norvegicus,brain,acute,4,4,"limma (array, series matrix, quantile-normalised)",probe,20391,5415,ok,
+GSE36010_p4,GSE36010,Rattus norvegicus,brain,subacute,4,4,"limma (array, series matrix, quantile-normalised)",probe,20391,0,ok,
+GSE38037_p1,GSE38037,Rattus norvegicus,brain,acute,4,4,"limma (array, series matrix, quantile-normalised)",probe,23355,3583,ok,; values are log10 test/reference ratios (GEO VALUE definition) -> x log2(10)
+GSE52001_p1,GSE52001,Rattus norvegicus,brain,subacute,3,3,"limma (array, series matrix, quantile-normalised)",probe,19477,936,ok,
+GSE55260_p1,GSE55260,Rattus norvegicus,brain,subacute,4,2,"limma (array, series matrix, quantile-normalised) + age covariate",probe,28826,2106,ok,
+GSE58720_p1,GSE58720,Mus musculus,brain,acute,3,3,"limma (array, series matrix, quantile-normalised)",probe,55700,1559,ok,121 vendor control probes removed
+GSE60820_p1,GSE60820,Mus musculus,brain,acute,5,5,"limma (array, series matrix, quantile-normalised) + individual block",probe,235743,4092,ok,121 vendor control probes removed
+GSE61616_p1,GSE61616,Rattus norvegicus,brain,unknown,5,5,"limma (array, series matrix, quantile-normalised)",probe,31042,11416,ok,57 vendor control probes removed
+GSE63_p1,GSE63,Mus musculus,brain,acute,3,3,"limma (array, series matrix, quantile-normalised)",probe,5224,9,ok,18 vendor control probes removed
+GSE77986_p1,GSE77986,Mus musculus,brain,acute,5,3,"limma (array, series matrix, quantile-normalised)",probe,41345,2803,ok,
+GSE78731_p1,GSE78731,Rattus norvegicus,brain,subacute,5,5,"limma (array, series matrix, quantile-normalised)",probe,30367,5010,ok,
+GSE81302_p1,GSE81302,Rattus norvegicus,brain,acute,2,2,"limma (array, series matrix, quantile-normalised)",probe,36685,0,ok,
+GSE93376_p1,GSE93376,Mus musculus,brain,acute,3,3,"limma (array, series matrix, quantile-normalised)",probe,45037,248,ok,64 vendor control probes removed
+GSE97533_p1,GSE97533,Rattus norvegicus,blood,acute,3,3,"limma (array, series matrix, quantile-normalised)",probe,31042,62,ok,57 vendor control probes removed
+GSE97537_p1,GSE97537,Rattus norvegicus,brain,acute,7,5,"limma (array, series matrix, quantile-normalised)",probe,31042,9029,ok,57 vendor control probes removed
+GSE122345_p1,GSE122345,Mus musculus,brain,subacute,4,4,"DESeq2 (counts) (paired design, individuals not reported -> unpaired, conservative)",symbol/other,42162,353,ok,
+GSE145839_p1,GSE145839,Mus musculus,brain,acute,3,3,DESeq2 (counts) + individual block,symbol/other,21675,3499,ok,
+GSE173544_p1,GSE173544,Mus musculus,brain,chronic,3,3,DESeq2 (counts) + individual block,ensembl,27012,9557,ok,
+GSE173714_p1,GSE173714,Mus musculus,brain,chronic,5,5,DESeq2 (counts) + individual block,ensembl,28051,3364,ok,
+GSE175504_p1,GSE175504,Mus musculus,brain,subacute,3,3,DESeq2 (counts) + individual block,ensembl,47262,2,ok,
+GSE197731_p1,GSE197731,Mus musculus,brain,acute,2,2,DESeq2 (pseudobulk all cells) + individual block,symbol/other,19366,2461,ok,
+GSE213177_p1,GSE213177,Mus musculus,brain,acute,6,6,limma (normalised table) + individual block,symbol/other,14682,7560,ok,
+GSE286075_p1,GSE286075,Mus musculus,brain,acute,3,3,DESeq2 (counts) + individual block,ensembl,21195,391,ok,
+GSE294912_p2,GSE294912,Mus musculus,brain,acute,4,4,DESeq2 (counts) + individual block,symbol/other,21637,671,ok,
+GSE302342_p1,GSE302342,Mus musculus,brain,acute,3,3,"limma (normalised table) (paired design, individuals not reported -> unpaired, conservative)",symbol/other,44623,0,ok,
+GSE223744_p1,GSE223744,Mus musculus,brain,acute,4,4,DESeq2 (counts),ensembl,43591,5075,ok,estimated counts rounded
+GSE246344_p1,GSE246344,Rattus norvegicus,brain,subacute,3,3,DESeq2 (counts),symbol/other,18469,1686,ok,estimated counts rounded
+GSE280846_p1,GSE280846,Mus musculus,brain,subacute,3,3,DESeq2 (counts) + individual block,symbol/other,18107,1641,ok,estimated counts rounded
+GSE280846_p2,GSE280846,Mus musculus,brain,subacute,3,3,DESeq2 (counts) + individual block,symbol/other,18038,2785,ok,estimated counts rounded
+GSE283970_p1,GSE283970,Macaca fascicularis,brain,chronic,7,7,DESeq2 (counts) + individual block,ensembl,26105,920,ok,estimated counts rounded
+GSE283970_p2,GSE283970,Macaca fascicularis,brain,chronic,7,7,DESeq2 (counts) + individual block,ensembl,26029,0,ok,estimated counts rounded
+GSE196266_p1,GSE196266,Mus musculus,brain,acute,23,11,"limma (array, series matrix, quantile-normalised) + covariate (female/male/old)",probe,23839,109,ok,5290 vendor control probes removed
+GSE102541_p1,GSE102541,Homo sapiens,blood,acute,6,3,"limma (array, series matrix, quantile-normalised)",probe,125631,31863,ok,38 vendor control probes removed
+GSE122709_p1,GSE122709,Homo sapiens,blood,acute,5,5,DESeq2 (counts),symbol/other,31780,7420,ok,
+GSE122709_p2,GSE122709,Homo sapiens,blood,subacute,5,5,DESeq2 (counts),symbol/other,31598,11314,ok,
+GSE140275_p1,GSE140275,Homo sapiens,blood,acute,3,3,limma (normalised table),ensembl,16986,12227,ok,
+GSE162955_p1,GSE162955,Homo sapiens,brain,acute,3,3,"limma (array, series matrix, quantile-normalised) + individual block",probe,68452,0,ok,123 vendor control probes removed
+GSE180470_p1,GSE180470,Homo sapiens,blood,unknown,3,3,limma (normalised table),ensembl,20521,0,ok,18 duplicate ids merged
+GSE197829_p1,GSE197829,Homo sapiens,blood,unknown,6,3,DESeq2 (counts),ensembl,16721,9,ok,
+GSE58294_p1,GSE58294,Homo sapiens,blood,acute,23,23,"limma (array, series matrix, quantile-normalised)",probe,54613,14611,ok,62 vendor control probes removed
+GSE162955_p2,GSE162955,Homo sapiens,brain,subacute,2,2,"limma (array, series matrix, quantile-normalised) + individual block",probe,68452,0,ok,123 vendor control probes removed
+GSE212732_p1,GSE212732,Rattus norvegicus,brain,acute,11,4,"limma (array, series matrix, quantile-normalised)",probe,36685,2143,ok,
+GSE56267_p1,GSE56267,Homo sapiens,brain,unknown,7,6,DESeq2 (counts),symbol/other,39183,11,ok,
+GSE106294_p1,GSE106294,Mus musculus,brain,unknown,3,3,DESeq2 (counts),symbol/other,22540,816,ok,
+GSE301448_p1,GSE301448,Mus musculus,brain,subacute,3,3,DESeq2 (counts),symbol/other,21235,1430,ok,
+GSE199066_p1,GSE199066,Rattus norvegicus,brain,unknown,3,3,DESeq2 (counts),symbol/other,23612,3520,ok,
+GSE211253_p1,GSE211253,Rattus norvegicus,brain,unknown,4,3,DESeq2 (counts),symbol/other,18506,3036,ok,4 duplicate ids merged; estimated counts rounded
+GSE294912_p1,GSE294912,Mus musculus,brain,acute,3,3,DESeq2 (counts) + individual block,symbol/other,21779,107,ok,correction 13 Dec 2026; 
+GSE112348_p1,GSE112348,Mus musculus,brain,acute,9,3,limma (normalised table),symbol/other,27790,88,ok,correction 13 Dec 2026; 
+GSE178439_p1,GSE178439,Rattus norvegicus,brain,subacute,4,4,"limma (array, series matrix, quantile-normalised)",symbol/other,33254,3,ok,correction 13 Dec 2026; 
+GSE223714_p1,GSE223714,Mus musculus,brain,acute,4,4,DESeq2 (counts),symbol/other,27245,1668,ok,correction 13 Dec 2026; 
+GSE266033_p1,GSE266033,Mus musculus,brain,subacute,3,3,DESeq2 (pseudobulk all cells) + individual block,symbol/other,25191,1,ok,correction 13 Dec 2026; 
+GSE162072_p1,GSE162072,Rattus norvegicus,brain,acute,5,6,"limma (array, series matrix, quantile-normalised)",probe,13810,5328,ok,sample-group audit 13 Dec 2026; 
+GSE250245_p1,GSE250245,Rattus norvegicus,brain,acute,2,2,DESeq2 (pseudobulk all cells) + individual block,symbol/other,23593,1255,ok,sample-group audit 13 Dec 2026; 
+GSE107983_p1,GSE107983,Mus musculus,brain,subacute,4,4,"limma (array, series matrix, quantile-normalised)",probe,35556,1432,ok,sample-group audit 13 Dec 2026; 
+GSE131712_p1,GSE131712,Mus musculus,brain,acute,3,3,limma (normalised table),symbol/other,33837,2625,ok,sample-group audit 13 Dec 2026; 
+GSE131712_p2,GSE131712,Mus musculus,brain,chronic,3,3,limma (normalised table),symbol/other,32796,3,ok,sample-group audit 13 Dec 2026; 
+GSE107452_p2,GSE107452,Macaca mulatta,brain,acute,2,2,"limma (array, series matrix, quantile-normalised) + individual block",probe,16476,30,ok,sample-group audit 13 Dec 2026; 
+GSE107452_p1,GSE107452,Macaca mulatta,blood,acute,2,2,"limma (array, series matrix, quantile-normalised) + individual block",probe,16476,0,ok,sample-group audit 13 Dec 2026; 
+GSE119121_p1,GSE119121,Rattus norvegicus,blood,acute,8,8,"limma (array, series matrix, quantile-normalised) + individual block",probe,27596,11061,ok,sample-group audit 13 Dec 2026; 
+GSE116878_p2,GSE116878,Mus musculus,brain,acute,12,3,DESeq2 (counts),symbol/other,25879,18,ok,sample-group audit 13 Dec 2026; 
+GSE244016_p1,GSE244016,Mus musculus,brain,acute,3,3,DESeq2 (counts),symbol/other,34946,1361,ok,sample-group audit 13 Dec 2026; 
+GSE244016_p2,GSE244016,Mus musculus,brain,subacute,6,3,DESeq2 (counts),symbol/other,38101,1454,ok,sample-group audit 13 Dec 2026; 
+GSE4206_p1,GSE4206,Rattus norvegicus,brain,acute,2,2,"limma (array, series matrix, quantile-normalised)",probe,15866,0,ok,sample-group audit 13 Dec 2026; 
+GSE298799_p3,GSE298799,Mus musculus,brain,unknown,9,8,DESeq2 (counts),symbol/other,28005,262,ok,sample-group audit 13 Dec 2026; 
+GSE210512_p1,GSE210512,Rattus norvegicus,blood,acute,3,3,"limma (array, series matrix, quantile-normalised)",probe,27596,0,ok,sample-group audit 13 Dec 2026; 
+GSE210512_p2,GSE210512,Rattus norvegicus,brain,acute,3,3,"limma (array, series matrix, quantile-normalised)",probe,27596,197,ok,sample-group audit 13 Dec 2026; 
+GSE227317_p1,GSE227317,Rattus norvegicus,brain,acute,5,5,limma (normalised table),ensembl,15924,1870,ok,"added after the second screening, 13 Dec 2026; transcripts->genes (82.5% of ids, 92.9% of reads mapped)"
+GSE268634_p1,GSE268634,Rattus norvegicus,brain,unknown,3,3,DESeq2 (counts),ensembl,26350,10142,ok,"added after the second screening, 13 Dec 2026; transcripts->genes (92.6% of ids, 90.8% of reads mapped)"
+GSE345907_p1,GSE345907,Rattus norvegicus,brain,subacute,3,3,DESeq2 (counts),ensembl,17670,5703,ok,"added after the second screening, 13 Dec 2026"
+GSE232014_p1,GSE232014,Mus musculus,brain,acute,3,3,DESeq2 (counts),symbol/other,54371,555,ok,"added after the second screening, 13 Dec 2026"
+GSE98319_p1,GSE98319,Mus musculus,brain,acute,3,3,"limma (array, series matrix, quantile-normalised)",probe,19776,373,ok,"added after the second screening, 13 Dec 2026"
+GSE202659_p1,GSE202659,Mus musculus,brain,unknown,3,3,DESeq2 (counts),ensembl,32366,1116,ok,"added after the second screening, 13 Dec 2026"
+GSE252622_p1,GSE252622,Mus musculus,brain,subacute,3,3,limma (normalised table),ensembl,23975,2755,ok,"added after the second screening, 13 Dec 2026"
+GSE309181_p1,GSE309181,Mus musculus,brain,acute,3,3,DESeq2 (counts) + individual block,symbol/other,17808,3572,ok,"added after the second screening, 13 Dec 2026"
+GSE312001_p1,GSE312001,Mus musculus,brain,subacute,3,3,DESeq2 (counts),symbol/other,23597,655,ok,"added after the second screening, 13 Dec 2026; 74 duplicate ids merged"
+GSE120565_p1,GSE120565,Mus musculus,brain,acute,3,3,"limma (array, series matrix, quantile-normalised) + individual block",probe,23746,81,ok,"added after the second screening, 13 Dec 2026"
+GSE160030_p1,GSE160030,Mus musculus,brain,acute,4,4,"limma (array, series matrix, quantile-normalised)",probe,25696,4584,ok,"added after the second screening, 13 Dec 2026"
+GSE146882_p1,GSE146882,Homo sapiens,blood,unknown,10,10,"limma (array, series matrix, quantile-normalised)",probe,18497,6,ok,"added after the second screening, 13 Dec 2026"
+GSE236381_p1,GSE236381,Homo sapiens,blood,unknown,3,3,"limma (array, series matrix, quantile-normalised)",probe,39525,0,ok,"added after the second screening, 13 Dec 2026"
+GSE158312_p1,GSE158312,Homo sapiens,blood,acute,20,4,DESeq2 (counts),ensembl,29358,202,ok,"added after the second screening, 13 Dec 2026"
+GSE201258_p1,GSE201258,Rattus norvegicus,brain,subacute,3,3,"limma (array, series matrix, quantile-normalised)",probe,24371,0,ok,"added after the second screening, 13 Dec 2026"
+GSE198710_p1,GSE198710,Homo sapiens,blood,unknown,5,5,"limma (array, series matrix, quantile-normalised)",probe,18889,1660,ok,"added after the second screening, 13 Dec 2026"
+GSE146930_p1,GSE146930,Mus musculus,brain,subacute,2,2,DESeq2 (counts),ensembl,19144,197,ok,"added after the second screening, 13 Dec 2026"
+GSE304010_p1,GSE304010,Mus musculus,brain,subacute,2,2,DESeq2 (counts),ensembl,35675,971,ok,"added after the second screening, 13 Dec 2026"

@@ -1,0 +1,7 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM5269475	WT_infarct_rep1	Mus musculus	stroke	7 weeks	1176	chronic	chronic	brain			3 months				
+GSM5269476	WT_infarct_rep2	Mus musculus	stroke	7 weeks	1176	chronic	chronic	brain			3 months				
+GSM5269477	WT_infarct_rep3	Mus musculus	stroke	7 weeks	1176	chronic	chronic	brain			3 months				
+GSM5269478	WT_contra_rep1	Mus musculus	stroke	7 weeks	1176	chronic	chronic	brain	contralateral cortex		3 months				contralateral tissue of stroke animal (inferred)
+GSM5269479	WT_contra_rep2	Mus musculus	stroke	7 weeks	1176	chronic	chronic	brain	contralateral cortex		3 months				contralateral tissue of stroke animal (inferred)
+GSM5269480	WT_contra_rep3	Mus musculus	stroke	7 weeks	1176	chronic	chronic	brain	contralateral cortex		3 months				contralateral tissue of stroke animal (inferred)

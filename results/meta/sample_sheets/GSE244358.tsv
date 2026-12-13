@@ -1,0 +1,7 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM7814173	CD11b+ cells, Control_1	Mus musculus	naive_control					brain	cortex			vehicle		Microglia	
+GSM7814174	CD11b+ cells, Control_2	Mus musculus	naive_control					brain	cortex			vehicle		Microglia	
+GSM7814175	CD11b+ cells, Control_3	Mus musculus	naive_control					brain	cortex			vehicle		Microglia	
+GSM7814176	CD11b+ cells, LPS4x_1	Mus musculus	other					brain	cortex			LPS		Microglia	
+GSM7814177	CD11b+ cells, LPS4x_2	Mus musculus	other					brain	cortex			LPS		Microglia	
+GSM7814178	CD11b+ cells, LPS4x_3	Mus musculus	other					brain	cortex			LPS		Microglia	

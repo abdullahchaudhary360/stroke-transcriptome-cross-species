@@ -1,0 +1,6 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM8086566	CD3+ T cells, untrained, UES-WH s010	Mus musculus	stroke					brain				untrained		CD3+ T cells	assumed all post-stroke (trained vs untrained); no non-stroke arm in labels
+GSM8086567	CD3+ T cells, trained, UES-WH s011	Mus musculus	stroke					brain				trained		CD3+ T cells	assumed all post-stroke (trained vs untrained); no non-stroke arm in labels
+GSM8086568	CD3+ T cells, trained, UES-WH s012	Mus musculus	stroke					brain				trained		CD3+ T cells	assumed all post-stroke (trained vs untrained); no non-stroke arm in labels
+GSM8086569	CD3+ T cells, untrained, UES-WH s013	Mus musculus	stroke					brain				untrained		CD3+ T cells	assumed all post-stroke (trained vs untrained); no non-stroke arm in labels
+GSM8086570	CD3+ T cells, trained, UES-WH s014	Mus musculus	stroke					brain				trained		CD3+ T cells	assumed all post-stroke (trained vs untrained); no non-stroke arm in labels

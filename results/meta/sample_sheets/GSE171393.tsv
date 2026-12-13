@@ -1,0 +1,5 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM5224821	sham treatment rep1	Mus musculus	naive_control					brain	hippocampus		12 weeks	none			
+GSM5224822	sham treatment rep2	Mus musculus	naive_control					brain	hippocampus		12 weeks	none			
+GSM5224823	2VO treatment rep1	Mus musculus						brain	hippocampus		12 weeks	none			
+GSM5224824	2VO treatment rep2	Mus musculus						brain	hippocampus		12 weeks	none			

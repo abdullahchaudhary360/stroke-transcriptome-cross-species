@@ -1,0 +1,33 @@
+{
+ "GSE303321_p1": {
+  "status": "mapped",
+  "confidence": "high",
+  "file": "GSE303321_readcount_genename.xls.gz",
+  "map": {
+   "GSM9123401": "A1",
+   "GSM9123402": "A2",
+   "GSM9123403": "A3",
+   "GSM9123404": "B1",
+   "GSM9123405": "B2",
+   "GSM9123406": "B3",
+   "GSM9123407": "B4"
+  },
+  "evidence": "GEO !Sample_description 'Library name: A1..C4' equals the count-table columns (GSM9123401-03 = WT sham A1-3; GSM9123404-07 = WT mcao left B1-4). Side: pre-declared rule (mean log2CPM of Hmox1, Lcn2, Spp1, Cd14, Hspa1a): left B1-4 = 7.02/8.32/6.16/8.02 vs sham A1-3 <= 2.87 and right C1-4 2.51-2.89 -> left = ipsilateral in all 4 animals; right hemisphere not used."
+ },
+ "GSE74052_p1": {
+  "status": "mapped",
+  "confidence": "high",
+  "file": "GSE74052_rpkm_all.txt.gz",
+  "map": {
+   "GSM1908787": "WT-NS-1",
+   "GSM1908788": "WT-NS-2",
+   "GSM1908789": "WT-NS-3",
+   "GSM1908790": "WT-NS-4",
+   "GSM1908791": "WT-ST-1",
+   "GSM1908792": "WT-ST-2",
+   "GSM1908793": "WT-ST-3",
+   "GSM1908794": "WT-ST-4"
+  },
+  "evidence": "GEO titles WT-NS-0n / WT-ST-0n equal file columns WT-NS-n / WT-ST-n (only zero padding differs; same rule as mapping_B). Control = matched WT non-stroke (arm fix 2026-11-16, overrides_E); WT-01/02 (other sub-experiment) no longer used. RPKM only."
+ }
+}

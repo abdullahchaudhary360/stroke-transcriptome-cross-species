@@ -1,0 +1,225 @@
+{
+ "GSE171097_p1": {
+  "status": "mapped",
+  "confidence": "high",
+  "file": "GSE171097_Tregs-Count.csv.gz",
+  "map": {
+   "GSM5218720": "Blood_M1_S6",
+   "GSM5218721": "Blood_M2_S7",
+   "GSM5218722": "Blood_S1_S12",
+   "GSM5218723": "Blood_S2_S13"
+  },
+  "evidence": "SRA submitted file names (efetch db=sra on each GSM's SRX): GSM5218720 'tMCAO blood 1' = Blood_M1_S6_R1_001.fastq.gz, GSM5218721 = Blood_M2_S7, GSM5218722 'sham blood 1' = Blood_S1_S12, GSM5218723 = Blood_S2_S13; brain samples = Brain_1_S5/Brain_2_S4. GEO characteristics tissue/treatment."
+ },
+ "GSE226897_p1": {
+  "status": "mapped",
+  "confidence": "high",
+  "file": "GSE226897_Processed_data.txt.gz",
+  "map": {
+   "GSM7086603": "M1.1",
+   "GSM7086604": "M3.1",
+   "GSM7086605": "M6.1",
+   "GSM7086600": "CK1.1",
+   "GSM7086601": "CK2.1",
+   "GSM7086602": "CK3.1"
+  },
+  "evidence": "Downloaded file: row 1 has 'FPKM' at col 1 and 'COUNTS' at col 16; COUNTS block (cols 16-31) = CK1 CK2 CK3 JA1 JA2 JA4 JU2 JU3 JU5 JU6 M1 M3 M6 UA2 UA4 UA5, all integers. SRA submitted file names (efetch db=sra on each GSM's SRX): GSM7086600 = CK1.R1.fq.gz, GSM7086603 = M1.R1.fq.gz, etc. | 2026-11-16: columns written as loader names: the COUNTS block repeats the FPKM names, so the counts copy of M1 is 'M1.1' (col 26)."
+ },
+ "GSE261613_p1": {
+  "status": "mapped",
+  "confidence": "high",
+  "file": "GSE261613_1_genes_fpkm_expression.xlsx",
+  "map": {
+   "GSM8147459": "FPKM.P_Vector_1",
+   "GSM8147460": "FPKM.P_Vector_2",
+   "GSM8147461": "FPKM.P_Vector_3",
+   "GSM8147453": "FPKM.S_Vector_1",
+   "GSM8147454": "FPKM.S_Vector_2",
+   "GSM8147455": "FPKM.S_Vector_3"
+  },
+  "evidence": "SRA submitted file names (efetch db=sra on each GSM's SRX): GSM8147453 'Sham-Vector rep1' = S_Vector_1_Clean_Data1.fq.gz ... GSM8147459 'PT-Vector rep1' = P_Vector_1_...; GEO 'treatment' characteristic says PT for all 12 (submitter error; titles and fastq names are consistent). FPKM only."
+ },
+ "GSE265949_p1": {
+  "status": "mapped",
+  "confidence": "high",
+  "file": "GSE265949_raw_counts.tsv.gz",
+  "map": {
+   "GSM8232452": "WTMCAO1",
+   "GSM8232453": "WTMCAO2",
+   "GSM8232454": "WTMCAO3",
+   "GSM8232455": "WTMCAO4",
+   "GSM8232456": "WTSham1",
+   "GSM8232457": "WTSham2",
+   "GSM8232458": "WTSham3",
+   "GSM8232459": "WTSham4"
+  },
+  "evidence": "SRA submitted file names (efetch db=sra on each GSM's SRX): GSM8232452 'CTRL, MCAo, rep 1' = WTMCAO1_S9_L001_R1_001.fastq.gz ... GSM8232456 'CTRL, Sham, rep 1' = WTSham1_S13; YT-iKO GSMs = KOMCAO*/KOSham*. Series design: CTRL = Pdgfb-iCreERT2-negative floxed littermates."
+ },
+ "GSE287142_p1": {
+  "status": "mapped",
+  "confidence": "high",
+  "file": "GSE287142_rawcount.csv.gz",
+  "map": {
+   "GSM8739605": "StrAV1",
+   "GSM8739606": "StrAV2",
+   "GSM8739607": "StrAV3",
+   "GSM8739599": "AV1",
+   "GSM8739600": "AV2",
+   "GSM8739601": "AV3"
+  },
+  "evidence": "SRA submitted file names (efetch db=sra on each GSM's SRX): GSM8739605 = StrAV1_L001_R1_001.fastq.gz, GSM8739599 = AV1_..., GSM8739593 = YV1_...; GEO: StrAV = aged 18-20 mo, ischemic stroke, vehicle, Day3; AV = aged, disease state none, vehicle. rawcount.csv integers (checked)."
+ },
+ "GSE332910_p1": {
+  "status": "mapped",
+  "confidence": "high",
+  "file": "GSE332910_RAW.tar",
+  "map": {
+   "GSM9755186": "TAR:GSM9755186_snRNA-seq_0h_1.tar.gz",
+   "GSM9755188": "TAR:GSM9755188_snRNA-seq_0h_2.tar.gz",
+   "GSM9755190": "TAR:GSM9755190_snRNA-seq_0h_3.tar.gz",
+   "GSM9755192": "TAR:GSM9755192_snRNA-seq_24h_1.tar.gz",
+   "GSM9755194": "TAR:GSM9755194_snRNA-seq_24h_2.tar.gz",
+   "GSM9755196": "TAR:GSM9755196_snRNA-seq_24h_3.tar.gz",
+   "GSM9755210": "TAR:GSM9755210_snRNA-seq_sham_1.tar.gz",
+   "GSM9755212": "TAR:GSM9755212_snRNA-seq_sham_2.tar.gz",
+   "GSM9755214": "TAR:GSM9755214_snRNA-seq_sham_3.tar.gz"
+  },
+  "evidence": "GSE332910 filelist.txt: GSM id prefixes every tar member; GEO titles '..., RNA' vs '..., ATAC' (multiome: the ATAC GSM is the same nuclei, not another animal). Protocol phases: acute < 72 h, subacute 3-14 d, same-phase time points combined; sham shared across the two phase strata is allowed."
+ },
+ "GSE332910_p2": {
+  "status": "mapped",
+  "confidence": "high",
+  "file": "GSE332910_RAW.tar",
+  "map": {
+   "GSM9755198": "TAR:GSM9755198_snRNA-seq_7d_1.tar.gz",
+   "GSM9755200": "TAR:GSM9755200_snRNA-seq_7d_2.tar.gz",
+   "GSM9755202": "TAR:GSM9755202_snRNA-seq_7d_3.tar.gz",
+   "GSM9755204": "TAR:GSM9755204_snRNA-seq_14d_1.tar.gz",
+   "GSM9755206": "TAR:GSM9755206_snRNA-seq_14d_2.tar.gz",
+   "GSM9755208": "TAR:GSM9755208_snRNA-seq_14d_3.tar.gz",
+   "GSM9755210": "TAR:GSM9755210_snRNA-seq_sham_1.tar.gz",
+   "GSM9755212": "TAR:GSM9755212_snRNA-seq_sham_2.tar.gz",
+   "GSM9755214": "TAR:GSM9755214_snRNA-seq_sham_3.tar.gz"
+  },
+  "evidence": "GSE332910 filelist.txt: GSM id prefixes every tar member; GEO titles '..., RNA' vs '..., ATAC' (multiome: the ATAC GSM is the same nuclei, not another animal). Protocol phases: acute < 72 h, subacute 3-14 d, same-phase time points combined; sham shared across the two phase strata is allowed."
+ },
+ "GSE154098_p1": {
+  "status": "mapped",
+  "confidence": "high",
+  "file": "GSE154098_gene_all_fpkm.txt.gz",
+  "map": {
+   "GSM4663894": "FPKM.DSZ_3B",
+   "GSM4663895": "FPKM.DSZ_6B",
+   "GSM4663900": "FPKM.JHJY_4B",
+   "GSM4663901": "FPKM.JHJY_5B",
+   "GSM4663902": "FPKM.JJY_9A"
+  },
+  "evidence": "SRA submitted file names (efetch db=sra on each GSM's SRX): MCAO_3B/6B/7A, PN_3A/6A/7A, Sham_4B/5B/9A fastq names confirm the animal suffix per GSM; GEO treatment characteristic. Column suffixes 3B, 6B, 4B, 5B, 9A occur once each in the FPKM header; 7A occurs twice (DSZ_7A, NJY_7A), prefixes undefin"
+ },
+ "GSE175504_p1": {
+  "status": "mapped",
+  "confidence": "high",
+  "file": "GSE175504_Raw_Counts_All_samples.xlsx",
+  "map": {
+   "GSM5335571": "231_WT_IL",
+   "GSM5335573": "233_WT_IL",
+   "GSM5335577": "276_WT_IL",
+   "GSM5335570": "231_WT_CL",
+   "GSM5335572": "233_WT_CL",
+   "GSM5335576": "276_WT_CL"
+  },
+  "evidence": "SRA submitted file names (efetch db=sra on each GSM's SRX): GSM5335571 'WT_IL rep1' = 231_WT_IL_R1.fastq.gz, GSM5335570 'WT_CL rep1' = 231_WT_CL_R1; rep2 = 233, rep3 = 276."
+ },
+ "GSE263986_p1": {
+  "status": "mapped",
+  "confidence": "high",
+  "file": "GSE263986_ProcessedData.xlsx",
+  "map": {
+   "GSM8208327": "Mip_1",
+   "GSM8208329": "Mip_2",
+   "GSM8208331": "Mip_3",
+   "GSM8208317": "MSip_1",
+   "GSM8208319": "MSip_2",
+   "GSM8208321": "MSip_3",
+   "GSM8208323": "MSip_4",
+   "GSM8208325": "MSip_5"
+  },
+  "evidence": "SRA submitted file names (efetch db=sra on each GSM's SRX): L = white matter (e.g. GSM8208332 'White matter, stroke zone 1, IP, rep 1' = L1-1_S15...fastq.gz), M = cortex (GSM8208357 = M1-1_S5...), S = uninjured, b = input, ip = IP; xlsx header uses '_' for '-' (L1_1), 82 integer count columns (downl"
+ },
+ "GSE263986_p2": {
+  "status": "mapped",
+  "confidence": "high",
+  "file": "GSE263986_ProcessedData.xlsx",
+  "map": {
+   "GSM8208311": "Lip_1",
+   "GSM8208313": "Lip_2",
+   "GSM8208315": "Lip_3",
+   "GSM8208301": "LSip_1",
+   "GSM8208303": "LSip_2",
+   "GSM8208305": "LSip_3",
+   "GSM8208307": "LSip_4",
+   "GSM8208309": "LSip_5"
+  },
+  "evidence": "SRA submitted file names (efetch db=sra on each GSM's SRX): L = white matter (e.g. GSM8208332 'White matter, stroke zone 1, IP, rep 1' = L1-1_S15...fastq.gz), M = cortex (GSM8208357 = M1-1_S5...), S = uninjured, b = input, ip = IP; xlsx header uses '_' for '-' (L1_1), 82 integer count columns (downl"
+ },
+ "GSE263986_p3": {
+  "status": "mapped",
+  "confidence": "high",
+  "file": "GSE263986_ProcessedData.xlsx",
+  "map": {
+   "GSM8208326": "Mb_1",
+   "GSM8208328": "Mb_2",
+   "GSM8208330": "Mb_3",
+   "GSM8208316": "MSb_1",
+   "GSM8208318": "MSb_2",
+   "GSM8208320": "MSb_3",
+   "GSM8208322": "MSb_4",
+   "GSM8208324": "MSb_5"
+  },
+  "evidence": "SRA submitted file names (efetch db=sra on each GSM's SRX): L = white matter (e.g. GSM8208332 'White matter, stroke zone 1, IP, rep 1' = L1-1_S15...fastq.gz), M = cortex (GSM8208357 = M1-1_S5...), S = uninjured, b = input, ip = IP; xlsx header uses '_' for '-' (L1_1), 82 integer count columns (downl"
+ },
+ "GSE263986_p4": {
+  "status": "mapped",
+  "confidence": "high",
+  "file": "GSE263986_ProcessedData.xlsx",
+  "map": {
+   "GSM8208310": "Lb_1",
+   "GSM8208312": "Lb_2",
+   "GSM8208314": "Lb_3",
+   "GSM8208300": "LSb_1",
+   "GSM8208302": "LSb_2",
+   "GSM8208304": "LSb_3",
+   "GSM8208306": "LSb_4",
+   "GSM8208308": "LSb_5"
+  },
+  "evidence": "SRA submitted file names (efetch db=sra on each GSM's SRX): L = white matter (e.g. GSM8208332 'White matter, stroke zone 1, IP, rep 1' = L1-1_S15...fastq.gz), M = cortex (GSM8208357 = M1-1_S5...), S = uninjured, b = input, ip = IP; xlsx header uses '_' for '-' (L1_1), 82 integer count columns (downl"
+ },
+ "GSE268505_p1": {
+  "status": "mapped",
+  "confidence": "high",
+  "file": "GSE268505_All.fpkm.anno.xlsx",
+  "map": {
+   "GSM8292114": "tMCAO-1",
+   "GSM8292115": "tMCAO-2",
+   "GSM8292116": "tMCAO-3",
+   "GSM8292111": "S1",
+   "GSM8292112": "S2",
+   "GSM8292113": "S3"
+  },
+  "evidence": "SRA submitted file names (efetch db=sra on each GSM's SRX): GSM8292114 'S4' = tMCAO-1_L1_1.fq.gz, GSM8292115 = tMCAO-2, GSM8292116 = tMCAO-3; GSM8292111-13 = S1-S3. GEO treatment characteristic. Raw counts are mentioned in GEO but not deposited: FPKM only (the .xls.gz is the same 6 columns plus DE s"
+ },
+ "GSE294912_p1": {
+  "status": "mapped",
+  "confidence": "high",
+  "file": "GSE294912_Stroke_Milieu_counts_GEO.txt.gz",
+  "map": {
+   "GSM8929203": "S593_17_A2_I_S1_R1_001.fastq.gz",
+   "GSM8929204": "S593_18_A2_C_S2_R1_001.fastq.gz",
+   "GSM8929207": "S593_21_A4_I_S5_R1_001.fastq.gz",
+   "GSM8929208": "S593_22_A4_C_S6_R1_001.fastq.gz",
+   "GSM8929209": "S593_23_B1_I_S7_R1_001.fastq.gz",
+   "GSM8929210": "S593_24_B1_C_S8_R1_001.fastq.gz"
+  },
+  "evidence": "SRA submitted file names (efetch db=sra on each GSM's SRX) + GEO library names: GSM8929205 A3_ipsi = S593_19_A3_I_S3, but file column S593_19_A3_C_S3 (and 20 = I); other vehicle animals literal. GEO treatment: A2-B1 = vehicle, C2-D1 = BLZ945. Header has 16 names for 17 fields: first field is the gen"
+ }
+}

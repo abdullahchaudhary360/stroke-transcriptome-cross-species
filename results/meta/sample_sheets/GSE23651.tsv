@@ -1,0 +1,25 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM580311	Sham-8h-Rep 1	Rattus norvegicus	sham	Sham-8h-Rep 1	8	acute	acute	brain	cortex	male		none			
+GSM580312	Sham-8h-Rep 2	Rattus norvegicus	sham	Sham-8h-Rep 2	8	acute	acute	brain	cortex	male		none			
+GSM580313	Vehicle-8h-Rep 1	Rattus norvegicus	stroke	Vehicle-8h-Rep 1	8	acute	acute	brain	cortex	male		vehicle			stroke inferred: time-after label in a series with sham controls
+GSM580314	Vehicle-8h-Rep 2	Rattus norvegicus	stroke	Vehicle-8h-Rep 2	8	acute	acute	brain	cortex	male		vehicle			stroke inferred: time-after label in a series with sham controls
+GSM580315	Treatment-8h-Rep 1	Rattus norvegicus	stroke	Treatment-8h-Rep 1	8	acute	acute	brain	cortex	male		none			stroke inferred: time-after label in a series with sham controls
+GSM580316	Treatment-8h-Rep 2	Rattus norvegicus	stroke	Treatment-8h-Rep 2	8	acute	acute	brain	cortex	male		none			stroke inferred: time-after label in a series with sham controls
+GSM580317	Sham-8h-Rep 3	Rattus norvegicus	sham	Sham-8h-Rep 3	8	acute	acute	brain	cortex	male		none			
+GSM580318	Sham-8h-Rep 4	Rattus norvegicus	sham	Sham-8h-Rep 4	8	acute	acute	brain	cortex	male		none			
+GSM580319	Vehicle-8h-Rep 3	Rattus norvegicus	stroke	Vehicle-8h-Rep 3	8	acute	acute	brain	cortex	male		vehicle			stroke inferred: time-after label in a series with sham controls
+GSM580320	Vehicle-8h-Rep 4	Rattus norvegicus	stroke	Vehicle-8h-Rep 4	8	acute	acute	brain	cortex	male		vehicle			stroke inferred: time-after label in a series with sham controls
+GSM580321	Treatment-8h-Rep 3	Rattus norvegicus	stroke	Treatment-8h-Rep 3	8	acute	acute	brain	cortex	male		none			stroke inferred: time-after label in a series with sham controls
+GSM580322	Treatment-8h-Rep 4	Rattus norvegicus	stroke	Treatment-8h-Rep 4	8	acute	acute	brain	cortex	male		none			stroke inferred: time-after label in a series with sham controls
+GSM580323	Sham-24h-Rep 1	Rattus norvegicus	sham	Sham-24h-Rep 1	24	acute	acute	brain	cortex	male		none			
+GSM580324	Sham-24h-Rep 2	Rattus norvegicus	sham	Sham-24h-Rep 2	24	acute	acute	brain	cortex	male		none			
+GSM580325	Vehicle-24h-Rep 1	Rattus norvegicus	stroke	Vehicle-24h-Rep 1	24	acute	acute	brain	cortex	male		vehicle			stroke inferred: time-after label in a series with sham controls
+GSM580326	Vehicle-24h-Rep 2	Rattus norvegicus	stroke	Vehicle-24h-Rep 2	24	acute	acute	brain	cortex	male		vehicle			stroke inferred: time-after label in a series with sham controls
+GSM580327	Treatment-24h-Rep 1	Rattus norvegicus	stroke	Treatment-24h-Rep 1	24	acute	acute	brain	cortex	male		none			stroke inferred: time-after label in a series with sham controls
+GSM580328	Treatment-24h-Rep 2	Rattus norvegicus	stroke	Treatment-24h-Rep 2	24	acute	acute	brain	cortex	male		none			stroke inferred: time-after label in a series with sham controls
+GSM580329	Sham-24h-Rep 3	Rattus norvegicus	sham	Sham-24h-Rep 3	24	acute	acute	brain	cortex	male		none			
+GSM580330	Sham-24h-Rep 4	Rattus norvegicus	sham	Sham-24h-Rep 4	24	acute	acute	brain	cortex	male		none			
+GSM580331	Vehicle-24h-Rep 3	Rattus norvegicus	stroke	Vehicle-24h-Rep 3	24	acute	acute	brain	cortex	male		vehicle			stroke inferred: time-after label in a series with sham controls
+GSM580332	Vehicle-24h-Rep 4	Rattus norvegicus	stroke	Vehicle-24h-Rep 4	24	acute	acute	brain	cortex	male		vehicle			stroke inferred: time-after label in a series with sham controls
+GSM580333	Treatment-24h-Rep 3	Rattus norvegicus	stroke	Treatment-24h-Rep 3	24	acute	acute	brain	cortex	male		none			stroke inferred: time-after label in a series with sham controls
+GSM580334	Treatment-24h-Rep 4	Rattus norvegicus	stroke	Treatment-24h-Rep 4	24	acute	acute	brain	cortex	male		none			stroke inferred: time-after label in a series with sham controls

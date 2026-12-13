@@ -1,0 +1,5 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM8577697	Healthy	Mus musculus	naive_control					brain				none		single-cell (mixed)	
+GSM8577698	ShamOpe	Mus musculus	sham					brain				none		single-cell (mixed)	
+GSM8577699	CI_Day3	Mus musculus	stroke	CI_Day3	72	subacute	subacute	brain				none		single-cell (mixed)	
+GSM8577700	CI_Day14	Mus musculus	stroke	CI_Day14	336	chronic	subacute	brain				none		single-cell (mixed)	

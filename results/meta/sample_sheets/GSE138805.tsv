@@ -1,0 +1,10 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM4119767	sham blood 1	Mus musculus	sham					blood						monocyte	
+GSM4119768	sham blood 2	Mus musculus	sham					blood						monocyte	
+GSM4119769	sham blood 3	Mus musculus	sham					blood						monocyte	
+GSM4119770	stroke blood 1	Mus musculus	stroke					blood						monocyte	
+GSM4119771	stroke blood 2	Mus musculus	stroke					blood						monocyte	
+GSM4119772	stroke blood 3	Mus musculus	stroke					blood						monocyte	
+GSM4119773	stroke brain 1	Mus musculus	stroke					brain						macrophage	
+GSM4119774	stroke brain 2	Mus musculus	stroke					brain						macrophage	
+GSM4119775	stroke brain 3	Mus musculus	stroke					brain						macrophage	

@@ -1,0 +1,13 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM5065031	Young sham, biological rep 1	Rattus norvegicus	sham					brain	cortex	male	3-4 months, body weight 340-400 g	none			
+GSM5065032	Young sham, biological rep 2	Rattus norvegicus	sham					brain	cortex	male	3-4 months, body weight 340-400 g	none			
+GSM5065033	Young sham, biological rep 3	Rattus norvegicus	sham					brain	cortex	male	3-4 months, body weight 340-400 g	none			
+GSM5065034	Aged sham, biological rep 1	Rattus norvegicus	sham					brain	cortex	male	18-20 months, body weight 585-685 g	none			
+GSM5065035	Aged sham, biological rep 2	Rattus norvegicus	sham					brain	cortex	male	18-20 months, body weight 585-685 g	none			
+GSM5065036	Aged sham, biological rep 3	Rattus norvegicus	sham					brain	cortex	male	18-20 months, body weight 585-685 g	none			
+GSM5065037	Young MCAO, biological rep 1	Rattus norvegicus	stroke					brain	peri-infarct cortex	male	3-4 months, body weight 340-400 g	none			
+GSM5065038	Young MCAO, biological rep 2	Rattus norvegicus	stroke					brain	peri-infarct cortex	male	3-4 months, body weight 340-400 g	none			
+GSM5065039	Young MCAO, biological rep 3	Rattus norvegicus	stroke					brain	peri-infarct cortex	male	3-4 months, body weight 340-400 g	none			
+GSM5065040	Aged MCAO, biological rep 1	Rattus norvegicus	stroke					brain	peri-infarct cortex	male	18-20 months, body weight 585-685 g	none			
+GSM5065041	Aged MCAO, biological rep 2	Rattus norvegicus	stroke					brain	peri-infarct cortex	male	18-20 months, body weight 585-685 g	none			
+GSM5065042	Aged MCAO, biological rep 3	Rattus norvegicus	stroke					brain	peri-infarct cortex	male	18-20 months, body weight 585-685 g	none			

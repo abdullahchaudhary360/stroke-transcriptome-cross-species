@@ -1,0 +1,15 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM9102346	KO_Cort_CL_Rep1	Mus musculus	stroke					brain	contralateral			none	KO_Cort		
+GSM9102347	KO_Cort_CL_Rep2	Mus musculus	stroke					brain	contralateral			none	KO_Cort		
+GSM9102348	KO_Cort_CL_Rep3	Mus musculus	stroke					brain	contralateral			none	KO_Cort		
+GSM9102349	KO_Cort_MCAO_Rep1	Mus musculus	stroke					brain				none	KO_Cort		
+GSM9102350	KO_Cort_MCAO_Rep2	Mus musculus	stroke					brain				none	KO_Cort		
+GSM9102351	KO_Cort_MCAO_Rep3	Mus musculus	stroke					brain				none	KO_Cort		
+GSM9102352	KO_Cort_MCAO_Rep4	Mus musculus	stroke					brain				none	KO_Cort		
+GSM9102353	KO_Cort_MCAO_Rep5	Mus musculus	stroke					brain				none	KO_Cort		
+GSM9102354	WT_Cort_CL_Rep1	Mus musculus	stroke					brain	contralateral			none			
+GSM9102355	WT_Cort_CL_Rep2	Mus musculus	stroke					brain	contralateral			none			
+GSM9102356	WT_Cort_CL_Rep3	Mus musculus	stroke					brain	contralateral			none			
+GSM9102357	WT_Cort_MCAO_Rep2	Mus musculus	stroke					brain				none			
+GSM9102358	WT_Cort_MCAO_Rep3	Mus musculus	stroke					brain				none			
+GSM9102359	WT_Cort_MCAO_Rep4	Mus musculus	stroke					brain				none			

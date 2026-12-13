@@ -1,0 +1,5 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM7104632	tMCAO, day 1, scRNAseq	Mus musculus	stroke	tMCAO, day 1, scRNAseq	24	acute	acute	brain		male	8 weeks old	none		single-cell (mixed)	
+GSM7104633	tMCAO, day 3, scRNAseq	Mus musculus	stroke	tMCAO, day 3, scRNAseq	72	subacute	subacute	brain		male	8 weeks old	none		single-cell (mixed)	
+GSM7104634	tMCAO, day 7, scRNAseq	Mus musculus	stroke	tMCAO, day 7, scRNAseq	168	subacute	subacute	brain		male	8 weeks old	none		single-cell (mixed)	
+GSM7104635	sham,  scRNAseq	Mus musculus	sham					brain		male	8 weeks old	none		single-cell (mixed)	

@@ -1,0 +1,5 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM7696905	Brain_Ipsi_Stroke_3day_Cells	Mus musculus	stroke	Brain_Ipsi_Stroke_3day_Cells	72	subacute	subacute	brain	ipsilateral			none		Immune cells	
+GSM7696906	Brain_Contra_Stroke_3day_Cells	Mus musculus	stroke	Brain_Contra_Stroke_3day_Cells	72	subacute	subacute	brain	contralateral			none		Immune cells	contralateral tissue of stroke animal
+GSM7696907	Brain_Ipsi_Stroke_3day_HTO	Mus musculus	stroke	Brain_Ipsi_Stroke_3day_HTO	72	subacute	subacute	brain	ipsilateral			none		Immune cells	
+GSM7696908	Brain_Contra_Stroke_3day_HTO	Mus musculus	stroke	Brain_Contra_Stroke_3day_HTO	72	subacute	subacute	brain	contralateral			none		Immune cells	contralateral tissue of stroke animal

@@ -1,0 +1,80 @@
+{
+ "GSE197341_p1": {
+  "status": "mapped",
+  "confidence": "high",
+  "file": "GSE197341_pseudobulk_mapD.tsv.gz",
+  "map": {
+   "GSM5914839": "D28_1",
+   "GSM5914840": "D28_2",
+   "GSM5914841": "D28_3",
+   "GSM5914842": "D28_4",
+   "GSM5914826": "Sham_1",
+   "GSM5914827": "Sham_2",
+   "GSM5914828": "Sham_3"
+  },
+  "evidence": "Source: GSE197341_expression_matrix.mtx.gz (Cell Ranger aggr, 20785 genes x 107020 nuclei) + GSE197341_CellIDS.txt.gz + GSE197341_metadata.txt.gz (downloaded from GEO FTP 2026-11-16, kept in D:\\research-data\\tmp_map2). metadata column 'Samples' gives each nucleus its sample label ('D28 1', 'Sham 2', ...); metadata row order == CellIDS == matrix columns (checked), and each label has exactly one barcode suffix (-1..-18, -11 absent), so the label is unambiguous. Label = GEO title time + replicate, literal: GSM5914826-28 'Cerebral cortex, sham, rep1-3' = Sham 1-3; GSM5914829-31 'dMCAO, d3, rep1-3' = D3 1-3; GSM5914832-35 'd7 rep1-4' = D7 1-4; GSM5914836-38 'd14 rep1-3' = D14 1-3; GSM5914839-42 'd28 rep1-4' = D28 1-4. The deposited matrix holds Seurat LogNormalize values (all 151,523,745 entries non-integer); raw counts recovered exactly as round(expm1(x)*nCount_RNA/1e4) (max deviation from integer 1.8e-12; recovered per-nucleus sums equal metadata nCount_RNA for all 107,020 nuclei). Derived file (new, written 2026-11-16 by tmp_map2\\pb.py) = per-label sum over post-QC nuclei (pseudobulk counts, same rule as stage-2 sc_counts); sc QC metrics not carried."
+ },
+ "GSE197341_p2": {
+  "status": "mapped",
+  "confidence": "high",
+  "file": "GSE197341_pseudobulk_mapD.tsv.gz",
+  "map": {
+   "GSM5914829": "D3_1",
+   "GSM5914830": "D3_2",
+   "GSM5914831": "D3_3",
+   "GSM5914832": "D7_1",
+   "GSM5914833": "D7_2",
+   "GSM5914834": "D7_3",
+   "GSM5914835": "D7_4",
+   "GSM5914836": "D14_1",
+   "GSM5914837": "D14_2",
+   "GSM5914838": "D14_3",
+   "GSM5914826": "Sham_1",
+   "GSM5914827": "Sham_2",
+   "GSM5914828": "Sham_3"
+  },
+  "evidence": "Source: GSE197341_expression_matrix.mtx.gz (Cell Ranger aggr, 20785 genes x 107020 nuclei) + GSE197341_CellIDS.txt.gz + GSE197341_metadata.txt.gz (downloaded from GEO FTP 2026-11-16, kept in D:\\research-data\\tmp_map2). metadata column 'Samples' gives each nucleus its sample label ('D28 1', 'Sham 2', ...); metadata row order == CellIDS == matrix columns (checked), and each label has exactly one barcode suffix (-1..-18, -11 absent), so the label is unambiguous. Label = GEO title time + replicate, literal: GSM5914826-28 'Cerebral cortex, sham, rep1-3' = Sham 1-3; GSM5914829-31 'dMCAO, d3, rep1-3' = D3 1-3; GSM5914832-35 'd7 rep1-4' = D7 1-4; GSM5914836-38 'd14 rep1-3' = D14 1-3; GSM5914839-42 'd28 rep1-4' = D28 1-4. The deposited matrix holds Seurat LogNormalize values (all 151,523,745 entries non-integer); raw counts recovered exactly as round(expm1(x)*nCount_RNA/1e4) (max deviation from integer 1.8e-12; recovered per-nucleus sums equal metadata nCount_RNA for all 107,020 nuclei). Derived file (new, written 2026-11-16 by tmp_map2\\pb.py) = per-label sum over post-QC nuclei (pseudobulk counts, same rule as stage-2 sc_counts); sc QC metrics not carried."
+ },
+ "GSE234052_p1": {
+  "status": "mapped",
+  "confidence": "high",
+  "file": "GSE234052_pseudobulk_cells500_mapD.tsv.gz",
+  "map": {
+   "GSM7442823": "suffix_1",
+   "GSM7442825": "suffix_2",
+   "GSM7442826": "suffix_3",
+   "GSM7442827": "suffix_4",
+   "GSM7442828": "suffix_5",
+   "GSM7442829": "suffix_6"
+  },
+  "evidence": "GEO data_processing (all 6 GSMs) states the aggr order and cell suffixes: '1: Contra 1h, 2: IPSI 1h, 3: Contra 12h, 4: IPSI 12h, 5: Contra 24h, 6: IPSI 24h'; GSM titles equal these labels (GSM7442823 'Contra 1h', 25 'IPSI 1h', 26 'Contra 12h', 27 'IPSI 12h', 28 'Contra 24h', 29 'IPSI 24h'). Source: GSE234052_matrix.mtx.gz + barcodes.tsv.gz + features.tsv.gz (features downloaded from GEO FTP to tmp_map2). Barcode suffixes -1..-6 with 6,794,880 barcodes each = UNFILTERED aggr matrix. Derived file (new, 2026-11-16, tmp_map2\\pb234.py) = per-suffix sum over cell-containing barcodes only, rule: total UMI >=500 per barcode (lead's instruction; no cell calls deposited). Cells / % of UMIs retained: C1h 1781/68.8%, I1h 2070/77.5%, C12h 7263/86.1%, I12h 5124/86.0%, C24h 2877/83.9%, I24h 4032/87.0%; library sizes 8.6-35.1 M (within-pair ratio <=1.5). Quality: PCA of top-1000 log-CPM genes PC1 67.6% = time point/batch, ipsi above contra within every pair on PC1, PC2 separates ipsi (+0.29..0.36) from contra (-0.67..0.17); ipsi-contra log2FC correlate across mice (r 0.29-0.70); Cd14 +1.6/+2.2/+2.0, Lcn2 +2.3/+0.9/+0.8, Spp1 +0.1/+3.2/+5.2 at 1/12/24 h -> stroke signal present, kept. Design (paper PMC11226519, Methods): scRNA-seq n=3 Rgs5-GFP/+ mice, one per time point, ipsi and contra hemisphere of the same mouse -> paired by mouse (see overrides arms); time is confounded with 10x kit/sequencer, absorbed by the mouse block. Rgs5-GFP reporter knock-in counts as wild type (protocol 9.0). Cells are neuron-depleted sorted brain cells (GEO cell type list)."
+ },
+ "GSE349751_p1": {
+  "status": "mapped",
+  "confidence": "high",
+  "file": "GSE349751_pseudobulk_mapD.tsv.gz",
+  "map": {
+   "GSM10100848": "vehicle_1",
+   "GSM10100849": "vehicle_2",
+   "GSM10100850": "vehicle_3",
+   "GSM10100845": "sham_1",
+   "GSM10100846": "sham_2",
+   "GSM10100847": "sham_3"
+  },
+  "evidence": "GSE349751_aggregation.csv.gz (GEO FTP, downloaded to tmp_map2) lists sample_id rows in order sham_2, sham_3, vehicle_1, YZD_27_1, YZD_27_2, YZD_27_3, vehicle_2, vehicle_3, sham_1; the filtered aggr h5 has exactly 9 barcode suffixes -1..-9 (7,950-13,570 cells each). Cell Ranger aggr rule (10x docs): suffix -N = N-th row of the aggregation CSV. GEO 'Library name' of each GSM equals the sample_id (GSM10100845 sham_1 ... GSM10100850 vehicle_3); vehicle = dMCAO + saline, sham = sham-operated, each library pooled from 10 mice, day 3. Derived file (new, 2026-11-16, tmp_map2\\pb.py) = per-suffix sum over filtered cells (raw UMI counts), Ensembl ids."
+ },
+ "GSE240368_p1": {
+  "status": "mapped",
+  "confidence": "high",
+  "file": "GSE240368_pseudobulk_mapD.tsv.gz",
+  "map": {
+   "GSM7696905|Mouse-0301": "MCAO_Mouse-0301-ACCCACCAGTAAGAC",
+   "GSM7696905|Mouse-0302": "MCAO_Mouse-0302-GGTCGAGAGCATTCA",
+   "GSM7696905|Mouse-0303": "MCAO_Mouse-0303-CTTGCCGCATGTCAT",
+   "GSM7696906|Mouse-0301": "CTRL_Mouse-0301-ACCCACCAGTAAGAC",
+   "GSM7696906|Mouse-0302": "CTRL_Mouse-0302-GGTCGAGAGCATTCA",
+   "GSM7696906|Mouse-0303": "CTRL_Mouse-0303-CTTGCCGCATGTCAT"
+  },
+  "evidence": "Only data file GSE240368_Myeloid_app.rds.gz = Seurat v4 object (opened with R 4.6.2 + SeuratObject on the PC, tmp_map2\\r240_pb.R): 5,105 myeloid cells, assays RNA (14,598 genes, integer raw counts in @counts), HTO (6 hashtags 'Injured/Uninjured Mouse-0301/0302/0303'), integrated. meta.data has 'Treatment (MCAO or contralateral (CTRL) hemisphere)', 'Mouse donor' (3 mice) and 'Treatment x donor' (6 groups, 528-1,233 cells). MCAO = ipsilateral = GSM7696905 'Brain_Ipsi_Stroke_3day_Cells' (GEO treatment dMCAo_ipsi); CTRL = contralateral = GSM7696906 'Brain_Contra_Stroke_3day_Cells' (dMCAo_contra). The two GEO Cells GSMs each hold 3 hashtagged mice, so the analysis unit is hemisphere x mouse: map keys 'GSM|Mouse-id' are sub-samples of the GSM (see overrides arms; *_HTO GSMs 7696907/08 dropped, they are hashtag libraries). Derived file (new, 2026-11-16) = per 'Treatment x donor' sum of RNA counts. Quality: PC1 83.4% separates MCAO from CTRL; per-mouse MCAO-CTRL log2FC correlate r 0.75-0.90; Spp1 +6.7..+7.4, Lgals3 +4.4..+6.8, P2ry12 -0.8..-1.7 in all 3 mice. Cell population = myeloid subset of sorted immune cells."
+ }
+}

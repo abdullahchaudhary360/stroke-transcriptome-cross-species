@@ -1,0 +1,13 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM8706435	arterial, 1, PBMCSs GEX	Homo sapiens						PBMC						PBMCs	
+GSM8706436	arterial, 1, PBMCSs ADT	Homo sapiens						PBMC						PBMCs	
+GSM8706437	ischemic, 1, PBMCSs GEX	Homo sapiens	stroke					PBMC						PBMCs	
+GSM8706438	ischemic 1, PBMCSs ADT	Homo sapiens	stroke					PBMC						PBMCs	
+GSM8706439	arterial, 2, PBMCSs GEX	Homo sapiens						PBMC						PBMCs	
+GSM8706440	arterial, 2, PBMCSs ADT	Homo sapiens						PBMC						PBMCs	
+GSM8706441	ischemic, 2, PBMCSs GEX	Homo sapiens	stroke					PBMC						PBMCs	
+GSM8706442	ischemic 2, PBMCSs ADT	Homo sapiens	stroke					PBMC						PBMCs	
+GSM8706443	arterial, 3, PBMCSs GEX	Homo sapiens						PBMC						PBMCs	
+GSM8706444	arterial, 3, PBMCSs ADT	Homo sapiens						PBMC						PBMCs	
+GSM8706445	ischemic, 3, PBMCSs GEX	Homo sapiens	stroke					PBMC						PBMCs	
+GSM8706446	ischemic 3, PBMCSs ADT	Homo sapiens	stroke					PBMC						PBMCs	

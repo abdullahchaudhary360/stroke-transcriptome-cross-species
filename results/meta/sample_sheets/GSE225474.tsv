@@ -1,0 +1,13 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM7049120	Mertk-/- UNC2025_1	Mus musculus		20h	20	acute	acute	brain				300nM UNC2025	Mertk-/-	Primary brain endothelial cell	
+GSM7049121	Mertk-/- UNC2025_2	Mus musculus		20h	20	acute	acute	brain				300nM UNC2025	Mertk-/-	Primary brain endothelial cell	
+GSM7049122	Mertk-/- UNC2025_3	Mus musculus		20h	20	acute	acute	brain				300nM UNC2025	Mertk-/-	Primary brain endothelial cell	
+GSM7049123	Mertk-/- unstimulated_1	Mus musculus		20h	20	acute	acute	brain				unstimulated (PBS)	Mertk-/-	Primary brain endothelial cell	
+GSM7049124	Mertk-/- unstimulated_2	Mus musculus		20h	20	acute	acute	brain				unstimulated (PBS)	Mertk-/-	Primary brain endothelial cell	
+GSM7049125	Mertk-/- unstimulated_3	Mus musculus		20h	20	acute	acute	brain				unstimulated (PBS)	Mertk-/-	Primary brain endothelial cell	
+GSM7049126	WT UNC2025_1	Mus musculus		20h	20	acute	acute	brain				300nM UNC2025		Primary brain endothelial cell	
+GSM7049127	WT UNC2025_2	Mus musculus		20h	20	acute	acute	brain				300nM UNC2025		Primary brain endothelial cell	
+GSM7049128	WT UNC2025_3	Mus musculus		20h	20	acute	acute	brain				300nM UNC2025		Primary brain endothelial cell	
+GSM7049129	WT unstimulated_1	Mus musculus		20h	20	acute	acute	brain				unstimulated (PBS)		Primary brain endothelial cell	
+GSM7049130	WT unstimulated_2	Mus musculus		20h	20	acute	acute	brain				unstimulated (PBS)		Primary brain endothelial cell	
+GSM7049131	WT unstimulated_3	Mus musculus		20h	20	acute	acute	brain				unstimulated (PBS)		Primary brain endothelial cell	

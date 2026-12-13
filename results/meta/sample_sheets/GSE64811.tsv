@@ -1,0 +1,9 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM1580938	resident_microglia_GFP_06	Mus musculus	stroke	ischemic brain tissue, 30min MCAo, 7d reperfusion	168	subacute	subacute	brain						resident microglia	
+GSM1580939	resident_microglia_GFP_10	Mus musculus	stroke	ischemic brain tissue, 30min MCAo, 7d reperfusion	168	subacute	subacute	brain						resident microglia	
+GSM1580940	resident_microglia_GFP_16	Mus musculus	stroke	ischemic brain tissue, 30min MCAo, 7d reperfusion	168	subacute	subacute	brain						resident microglia	
+GSM1580941	resident_microglia_GFP_22	Mus musculus	stroke	ischemic brain tissue, 30min MCAo, 7d reperfusion	168	subacute	subacute	brain						resident microglia	
+GSM1580942	invading_macrophages_RFP_07	Mus musculus	stroke	ischemic brain tissue, 30min MCAo, 7d reperfusion	168	subacute	subacute	brain						invading macrophages	
+GSM1580943	invading_macrophages_RFP_11	Mus musculus	stroke	ischemic brain tissue, 30min MCAo, 7d reperfusion	168	subacute	subacute	brain						invading macrophages	
+GSM1580944	invading_macrophages_RFP_13	Mus musculus	stroke	ischemic brain tissue, 30min MCAo, 7d reperfusion	168	subacute	subacute	brain						invading macrophages	
+GSM1580945	invading_macrophages_RFP_17	Mus musculus	stroke	ischemic brain tissue, 30min MCAo, 7d reperfusion	168	subacute	subacute	brain						invading macrophages	

@@ -1,0 +1,7 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM5032611	Cerebral Ischemia 2 h_rep1	Mus musculus	stroke	Cerebral Ischemia 2 h_rep1	2	acute	acute	brain	hippocampus			none			
+GSM5032612	Cerebral Ischemia 2 h_rep2	Mus musculus	stroke	Cerebral Ischemia 2 h_rep2	2	acute	acute	brain	hippocampus			none			
+GSM5032613	Cerebral Ischemia 2 h_rep3	Mus musculus	stroke	Cerebral Ischemia 2 h_rep3	2	acute	acute	brain	hippocampus			none			
+GSM5032614	Sham 2 h_rep1	Mus musculus	sham	Sham 2 h_rep1	2	acute	acute	brain	hippocampus			none			
+GSM5032615	Sham 2 h_rep2	Mus musculus	sham	Sham 2 h_rep2	2	acute	acute	brain	hippocampus			none			
+GSM5032616	Sham 2 h_rep3	Mus musculus	sham	Sham 2 h_rep3	2	acute	acute	brain	hippocampus			none			

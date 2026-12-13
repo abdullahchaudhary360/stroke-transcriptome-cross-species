@@ -1,0 +1,53 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM8675042	1DY, brain, ipsi, infarct, CsA	Macaca fascicularis	stroke					brain	core			CsA			
+GSM8675043	1DY, brain, ispi, peri, CsA	Macaca fascicularis	stroke					brain	peri-infarct			CsA			
+GSM8675044	1DY, brain, contra, infarct, CsA	Macaca fascicularis	stroke					brain	contralateral			CsA			contralateral homotopic tissue of stroke animal
+GSM8675045	1DY, brain, contra, peri, CsA	Macaca fascicularis	stroke					brain	contralateral			CsA			contralateral homotopic tissue of stroke animal
+GSM8675046	1LT, brain, ispi, infarct, placebo	Macaca fascicularis	stroke					brain	core			vehicle			
+GSM8675047	1LT, brain, ispi, peri, placebo	Macaca fascicularis	stroke					brain	peri-infarct			vehicle			
+GSM8675048	1LT, brain, contra, infarct, placebo	Macaca fascicularis	stroke					brain	contralateral			vehicle			contralateral homotopic tissue of stroke animal
+GSM8675049	1LT, brain, contra, peri, placebo	Macaca fascicularis	stroke					brain	contralateral			vehicle			contralateral homotopic tissue of stroke animal
+GSM8675050	1NH, bain, ipsi, infarct, placebo	Macaca fascicularis	stroke					brain	core			vehicle			
+GSM8675051	1NH, brain, ispi, peri, placebo	Macaca fascicularis	stroke					brain	peri-infarct			vehicle			
+GSM8675052	1NH, brain, contra, infarct, placebo	Macaca fascicularis	stroke					brain	contralateral			vehicle			contralateral homotopic tissue of stroke animal
+GSM8675053	1NH, brain, contra, peri, placebo	Macaca fascicularis	stroke					brain	contralateral			vehicle			contralateral homotopic tissue of stroke animal
+GSM8675054	1NN, brain, ispi, infarct, CsA	Macaca fascicularis	stroke					brain	core			CsA			
+GSM8675055	1NN, brain, ispi, peri, CsA	Macaca fascicularis	stroke					brain	peri-infarct			CsA			
+GSM8675056	1NN, brain, contra, infarct, CsA	Macaca fascicularis	stroke					brain	contralateral			CsA			contralateral homotopic tissue of stroke animal
+GSM8675057	1NN, brain contra, peri, CsA	Macaca fascicularis	stroke					brain	contralateral			CsA			contralateral homotopic tissue of stroke animal
+GSM8675058	1PH, brain, ispi, infarct, placebo	Macaca fascicularis	stroke					brain	core			vehicle			
+GSM8675059	1PH, brain, ispi, peri, placebo	Macaca fascicularis	stroke					brain	peri-infarct			vehicle			
+GSM8675060	1PH, brain, contra, infarct, placebo	Macaca fascicularis	stroke					brain	contralateral			vehicle			contralateral homotopic tissue of stroke animal
+GSM8675061	1PH, brain, contra, peri, placebo	Macaca fascicularis	stroke					brain	contralateral			vehicle			contralateral homotopic tissue of stroke animal
+GSM8675062	376, brain, ispi, infarct, placebo	Macaca fascicularis	stroke					brain	core			vehicle			
+GSM8675063	376, brain, ispi, peri, placebo	Macaca fascicularis	stroke					brain	peri-infarct			vehicle			
+GSM8675064	376, brain, contra, infarct, placebo	Macaca fascicularis	stroke					brain	contralateral			vehicle			contralateral homotopic tissue of stroke animal
+GSM8675065	376, brain, contra, peri, placebo	Macaca fascicularis	stroke					brain	contralateral			vehicle			contralateral homotopic tissue of stroke animal
+GSM8675066	635, brain, ispi, infarct, CsA	Macaca fascicularis	stroke					brain	core			CsA			
+GSM8675067	635, brain, ispi, peri, CsA	Macaca fascicularis	stroke					brain	peri-infarct			CsA			
+GSM8675068	635, brain, contra, infarct, CsA	Macaca fascicularis	stroke					brain	contralateral			CsA			contralateral homotopic tissue of stroke animal
+GSM8675069	635, brain, contra, peri, CsA	Macaca fascicularis	stroke					brain	contralateral			CsA			contralateral homotopic tissue of stroke animal
+GSM8675070	638, brain, ispi, infarct, placebo	Macaca fascicularis	stroke					brain	core			vehicle			
+GSM8675071	638, brain, ispi, peri, placebo	Macaca fascicularis	stroke					brain	peri-infarct			vehicle			
+GSM8675072	638, brain, contra, infarct, placebo	Macaca fascicularis	stroke					brain	contralateral			vehicle			contralateral homotopic tissue of stroke animal
+GSM8675073	638, brain, contra, peri, placebo	Macaca fascicularis	stroke					brain	contralateral			vehicle			contralateral homotopic tissue of stroke animal
+GSM8675074	639, brain, ispi, infarct CsA	Macaca fascicularis	stroke					brain	core			CsA			
+GSM8675075	639, brain, ispi, peri, CsA	Macaca fascicularis	stroke					brain	peri-infarct			CsA			
+GSM8675076	639, brain, contra, infarct, CsA	Macaca fascicularis	stroke					brain	contralateral			CsA			contralateral homotopic tissue of stroke animal
+GSM8675077	639, brain, contra, peri, CsA	Macaca fascicularis	stroke					brain	contralateral			CsA			contralateral homotopic tissue of stroke animal
+GSM8675078	653, brain, ispi, infarct, placebo	Macaca fascicularis	stroke					brain	core			vehicle			
+GSM8675079	653, brain, ispi, peri, placebo	Macaca fascicularis	stroke					brain	peri-infarct			vehicle			
+GSM8675080	653, brain, contra, infarct, placebo	Macaca fascicularis	stroke					brain	contralateral			vehicle			contralateral homotopic tissue of stroke animal
+GSM8675081	653, brain, contra, peri, placebo	Macaca fascicularis	stroke					brain	contralateral			vehicle			contralateral homotopic tissue of stroke animal
+GSM8675082	658, brain, ispi, infarct, CsA	Macaca fascicularis	stroke					brain	core			CsA			
+GSM8675083	658, brain, ispi, peri, CsA	Macaca fascicularis	stroke					brain	peri-infarct			CsA			
+GSM8675084	658, brain, contra, infarct, CsA	Macaca fascicularis	stroke					brain	contralateral			CsA			contralateral homotopic tissue of stroke animal
+GSM8675085	658, brain, contra, iperi, CsA	Macaca fascicularis	stroke					brain	contralateral			CsA			contralateral homotopic tissue of stroke animal
+GSM8675086	892, brain, ispi, infarct, placebo	Macaca fascicularis	stroke					brain	core			vehicle			
+GSM8675087	892, brain, ispi, peri, placebo	Macaca fascicularis	stroke					brain	peri-infarct			vehicle			
+GSM8675088	892, brain, contra, infarct, placebo	Macaca fascicularis	stroke					brain	contralateral			vehicle			contralateral homotopic tissue of stroke animal
+GSM8675089	892, brain, contra, peri, placebo	Macaca fascicularis	stroke					brain	contralateral			vehicle			contralateral homotopic tissue of stroke animal
+GSM8675090	976, brain, ispi, infarct, CsA	Macaca fascicularis	stroke					brain	core			CsA			
+GSM8675091	976, brain, ispi, peri, CsA	Macaca fascicularis	stroke					brain	peri-infarct			CsA			
+GSM8675092	976, brain, contra, infarct, CsA	Macaca fascicularis	stroke					brain	contralateral			CsA			contralateral homotopic tissue of stroke animal
+GSM8675093	976, brain, contra, peri, CsA	Macaca fascicularis	stroke					brain	contralateral			CsA			contralateral homotopic tissue of stroke animal

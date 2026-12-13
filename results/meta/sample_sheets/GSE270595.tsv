@@ -1,0 +1,3 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM8348097	hilpdacko,scRNA	Mus musculus	stroke					brain					Hilpda cKO	single-cell (mixed)	
+GSM8348098	flox,scRNA	Mus musculus	stroke					brain						single-cell (mixed)	

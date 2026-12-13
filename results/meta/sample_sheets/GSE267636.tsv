@@ -1,0 +1,13 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM8271423	CD4 T cells, Re-MCAO Day3 (scRNA-seq)	Mus musculus	stroke	CD4 T cells, Re-MCAO Day3 (scRNA-seq)	72	subacute	subacute	brain		male		none		CD4 T cells	
+GSM8271424	CD4 T cells, Re-MCAO Day3 (scTCR-seq)	Mus musculus	stroke	CD4 T cells, Re-MCAO Day3 (scTCR-seq)	72	subacute	subacute	brain		male		none		CD4 T cells	
+GSM8271425	CD4 T cells, Re-MCAO Day3 (HTO)	Mus musculus	stroke	CD4 T cells, Re-MCAO Day3 (HTO)	72	subacute	subacute	brain		male		none		CD4 T cells	
+GSM8271426	CD4 T cells, Re-MCAO chronic (scRNA-seq)	Mus musculus	stroke	CD4 T cells, Re-MCAO chronic (scRNA-seq)		chronic	chronic	brain		male		none		CD4 T cells	
+GSM8271427	CD4 T cells, Re-MCAO chronic (scTCR-seq)	Mus musculus	stroke	CD4 T cells, Re-MCAO chronic (scTCR-seq)		chronic	chronic	brain		male		none		CD4 T cells	
+GSM8271428	CD4 T cells, Re-MCAO chronic (HTO)	Mus musculus	stroke	CD4 T cells, Re-MCAO chronic (HTO)		chronic	chronic	brain		male		none		CD4 T cells	
+GSM8271429	CD4 T cells, cLN (scRNA-seq)	Mus musculus						other organ	cervical lymph node (title)	male		cLN		CD4 T cells	
+GSM8271430	CD4 T cells, cLN (scTCR-seq)	Mus musculus						other organ	cervical lymph node (title)	male		cLN		CD4 T cells	
+GSM8271431	CD4 T cells, cLN (HTO)	Mus musculus						other organ	cervical lymph node (title)	male		cLN		CD4 T cells	
+GSM8271432	CD4 T cells, Control Day3 (scRNA-seq)	Mus musculus	naive_control	CD4 T cells, Control Day3 (scRNA-seq)	72	subacute	subacute	brain		male		Control Day3		CD4 T cells	
+GSM8271433	CD4 T cells, Control Day3 (scTCR-seq)	Mus musculus	naive_control	CD4 T cells, Control Day3 (scTCR-seq)	72	subacute	subacute	brain		male		Control Day3		CD4 T cells	
+GSM8271434	CD4 T cells, Control Day3 (HTO)	Mus musculus	naive_control	CD4 T cells, Control Day3 (HTO)	72	subacute	subacute	brain		male		Control Day3		CD4 T cells	

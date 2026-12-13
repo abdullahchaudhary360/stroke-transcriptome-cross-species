@@ -1,0 +1,5 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM9064600	Sham-isotype control	Mus musculus	sham					brain	core cortex			none		single-cell (mixed)	
+GSM9064601	Stroke-isotype control	Mus musculus	stroke	dMCAO stroke surgery; isotype control antibody for 10 weeks	1680	chronic	chronic	brain	core cortex			none		single-cell (mixed)	
+GSM9064602	Stroke-anti-VCAM1	Mus musculus	stroke	dMCAOstroke surgery; anti-VCAM1 antibody for 10 weeks	1680	chronic	chronic	brain	core cortex			none		single-cell (mixed)	
+GSM9064603	Stroke-anti-VLA4	Mus musculus	stroke	dMCAO stroke surgery; anti-VLA4 antibody for 10 weeks	1680	chronic	chronic	brain	core cortex			none		single-cell (mixed)	

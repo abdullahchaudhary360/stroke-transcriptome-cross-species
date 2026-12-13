@@ -1,0 +1,13 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM5172591	peri-infarct cortex - control 19	Mus musculus	naive_control					brain	peri-infarct cortex						
+GSM5172592	peri-infarct cortex - control 21	Mus musculus	naive_control					brain	peri-infarct cortex						
+GSM5172593	peri-infarct cortex - control 36	Mus musculus	naive_control					brain	peri-infarct cortex						
+GSM5172594	peri-infarct cortex - control 38	Mus musculus	naive_control					brain	peri-infarct cortex						
+GSM5172595	peri-infarct cortex - ISP 12	Mus musculus	stroke					brain	peri-infarct cortex						
+GSM5172596	peri-infarct cortex - ISP 14	Mus musculus	stroke					brain	peri-infarct cortex						
+GSM5172597	peri-infarct cortex - ISP 16	Mus musculus	stroke					brain	peri-infarct cortex						
+GSM5172598	peri-infarct cortex - ISP 18	Mus musculus	stroke					brain	peri-infarct cortex						
+GSM5172599	peri-infarct cortex - Veh 10	Mus musculus	stroke					brain	peri-infarct cortex						
+GSM5172600	peri-infarct cortex - Veh 2	Mus musculus	stroke					brain	peri-infarct cortex						
+GSM5172601	peri-infarct cortex - Veh 6	Mus musculus	stroke					brain	peri-infarct cortex						
+GSM5172602	peri-infarct cortex - Veh 8	Mus musculus	stroke					brain	peri-infarct cortex						

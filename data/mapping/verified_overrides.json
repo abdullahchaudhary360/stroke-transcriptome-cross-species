@@ -1,0 +1,876 @@
+{
+ "exclude": {
+  "GSE142152_p1": "Both supplementary files hold only pre-selected gene subsets (iM1 263 genes, cM1 417 genes, ~19 shared) of transformed values, so a genome-wide ipsi-vs-contra test is impossible whatever the 6/23 pairing.",
+  "GSE194326_p2": "all animals restraint-stressed = comorbidity → secondary analysis only (protocol §9.0)",
+  "GSE199066_p1": "comparator only inferred and group confounded with sequencing batch (Abdullah + Claude, 16 Nov)",
+  "GSE211253_p1": "GEO has 4 Control GSMs but the matrix has 3 Sham columns with no record of which control is missing, and Model1-4 -> MCAO1-4 is only by number.",
+  "GSE254162_p1": "Each arm (2 dpi vs rest) is a single pooled capture of two mice, so there is n = 1 biological sample per arm and no within-dataset test is possible.",
+  "GSE254162_p2": "Each arm (21 dpi vs rest) is a single pooled capture of two mice, so there is n = 1 biological sample per arm and no within-dataset test is possible.",
+  "GSE254162_p3": "Each arm (7 dpi vs rest) is a single pooled capture of two mice, so there is n = 1 biological sample per arm and no within-dataset test is possible.",
+  "GSE17929_p1": "Arms split across two Affymetrix rat arrays with no shared probes (GPL85 RG_U34A: sham rep1, MCAo rep1+3; GPL341 RAE230A: sham rep2, MCAo rep2+4). Platform is balanced, but each platform has only 1 sham, below the registered n>=2 per arm; cross-platform merging would need probe re-annotation not in the protocol.",
+  "GSE234865_p1": "This series holds only the 2 sham microglia samples; the stroke arm (GSM4217272-4) belongs to another series (GSE141972), so group is completely confounded with series/batch. Not analysable as a within-study contrast.",
+  "GSE86941_p2": "GEO sample metadata are internally inconsistent (Mg3 labelled CD45high, MO3 CD45low, all 7D MO labelled CD45low, 7D samples labelled '24h MCAO', sham = 'PBS injection'), and the planned stroke arm mixes microglia and monocyte fractions and two time points. Cell population per sample cannot be verified.",
+  "GSE106294_p1": "Only an author DE results table (logFC/PValue columns) deposited, no per-sample values; per-sample DE impossible (checked file header 2026-11-16).",
+  "GSE270958_p1": "Deposited tables contain only genes pre-selected as significant by the authors (4,598 genes); a genome-wide unbiased test is impossible (2026-11-16).",
+  "GSE56267_p1": "Supplementary files are gene-fusion reports (FusionReport.txt), not expression data (2026-11-16).",
+  "GSE301448_p1": "Normalised count table has genomic coordinates but no gene identifiers (NAME field truncated); not mappable without guessing genome build -> excluded, manual recovery possible later (2026-11-16).",
+  "GSE114652_p1": "Only a DESeq2 results table deposited (baseMean, log2FoldChange, lfcSE, stat, pvalue, padj; 51,912 genes); no per-sample values (header re-checked 2026-11-16).",
+  "GSE165384_p1": "Only group-level readcount_M2/readcount_S2 + log2FC/p/padj for 637 DE genes; no per-sample values (2026-11-16).",
+  "GSE221379_p1": "xlsx holds only per-gene log2FC, FC, p and Z-scores (3 sheets); no per-sample values (2026-11-16).",
+  "GSE311867_p1": "Both deposited files are significant-DE tables (group MeanTPM, log2FC, p, q; 4,071 and 1,021 genes); raw_counts_All_Samples.txt named in GEO is not on GEO FTP; no per-sample values (2026-11-16).",
+  "GSE335736_p1": "Only 50 pre-selected DE genes with per-sample FPKM; no genome-wide per-sample matrix (2026-11-16).",
+  "GSE275939_p1": "n=1 biological sample per arm: paper (PMC11502905) used one 384-well plate per condition ('Three 384-well plates, 1152 cells'), each split into two 192-cell libraries; Library 1/2 are halves of one pooled FACS sort (papain per 5 mice), i.e. technical, not biological, replicates.",
+  "GSE275939_p2": "Same as p1 (one plate per condition, Library 1/2 = technical halves); additionally GEO 'S7d, Library 2' cannot be named: both S7d cell groups carry prefix 'S7d_1' (S7d_1_2_1, S7d_1_2_2).",
+  "GSE32529_p2": "72 h arms contain only preconditioning stimuli (12-min brief ischaemia) or i.p. saline without the 45-min ischaemic challenge; no stroke arm at 72 h (GEO design, 2026-11-16).",
+  "GSE32529_p4": "72 h arms contain only preconditioning stimuli (12-min brief ischaemia) or i.p. saline without the 45-min ischaemic challenge; no stroke arm at 72 h (GEO design, 2026-11-16).",
+  "GSE168934_p1": "All animals had stroke (peri-infarct cortex; 'control' = untreated stroke, ISP = drug, Veh = vehicle); no non-stroke comparator (GEO design, 2026-11-16).",
+  "GSE23162_p1": "All animals Gpx1-/- (GEO: 'Gpx1 -/- transgenic mouse model'); no wild-type arm (2026-11-16).",
+  "GSE23162_p2": "All animals Gpx1-/- (GEO: 'Gpx1 -/- transgenic mouse model'); no wild-type arm (2026-11-16).",
+  "GSE331241_p1": "NanoString targeted panel, not genome-wide (protocol: targeted panels excluded from the primary analysis) (2026-11-16).",
+  "GSE339378_p1": "One biological sample per condition (Ctrl, MCAO); the three arms are technical splits of the same tissue (Miltenyi/Gentle/Aggressive) -> n=1 per arm, pseudoreplication (2026-11-16).",
+  "GSE5902_p1": "Two-colour cDNA arrays (2007) failed QC: 1 h arrays have no establishable ratio direction (raw-channel check r=0.30; within-condition sign inconsistency); of the 5 WT 24 h arrays GSM137254 is an outlier (r=-0.21 to the consensus of the others, median -2.4 log2 despite submitter median-centring) and the remaining 4 agree weakly (r 0.09-0.32). Excluded as unreliable (2026-11-16).",
+  "GSE9391_p1": "cDNA array (GPL127) with 1,185 genes normalised to two housekeeping genes; 29% zero values; median within-group sample correlation r = 0.31 -> unreliable (QC review 2026-11-17).",
+  "GSE28201_p1": "Direct two-colour design (stroke and sham hybridised on the same array, dye-swapped; 2 arrays at 6 h, 2 at 24 h): the group contrast does not apply, n = 4 arrays, and VALUE contains implausible outliers (min -165) (QC review 2026-11-17).",
+  "GSE53737_p1": "QC Gate 3 (pre-specified uniform rule 2026-11-17: median pairwise sample correlation on genes detected in all samples < 0.5): r = 0.308 (4,002 genes; sparse RPKM table)",
+  "GSE53737_p2": "QC Gate 3 (pre-specified uniform rule 2026-11-17: median pairwise sample correlation on genes detected in all samples < 0.5): r = 0.302 (3,463 genes; sparse RPKM table)",
+  "GSE270766_p4": "QC Gate 3 (pre-specified uniform rule 2026-11-17: median pairwise sample correlation on genes detected in all samples < 0.5): r = 0.296 (1,875 genes detected in all samples)",
+  "GSE199819_p1": "PI decision 2026-12-01: sensitivity analysis only - patients about 39 y vs controls about 75 y (age and disease differ between arms), no publication, patients labelled 'severe atherosclerosis', sampling time unknown"
+ },
+ "arms": {
+  "GSE171097_p1": {
+   "stroke": [
+    "GSM5218720",
+    "GSM5218721"
+   ],
+   "control": [
+    "GSM5218722",
+    "GSM5218723"
+   ],
+   "paired": false
+  },
+  "GSE226897_p1": {
+   "stroke": [
+    "GSM7086603",
+    "GSM7086604",
+    "GSM7086605"
+   ],
+   "control": [
+    "GSM7086600",
+    "GSM7086601",
+    "GSM7086602"
+   ],
+   "paired": false
+  },
+  "GSE261613_p1": {
+   "stroke": [
+    "GSM8147459",
+    "GSM8147460",
+    "GSM8147461"
+   ],
+   "control": [
+    "GSM8147453",
+    "GSM8147454",
+    "GSM8147455"
+   ],
+   "paired": false
+  },
+  "GSE265949_p1": {
+   "stroke": [
+    "GSM8232452",
+    "GSM8232453",
+    "GSM8232454",
+    "GSM8232455"
+   ],
+   "control": [
+    "GSM8232456",
+    "GSM8232457",
+    "GSM8232458",
+    "GSM8232459"
+   ],
+   "paired": false
+  },
+  "GSE287142_p1": {
+   "stroke": [
+    "GSM8739605",
+    "GSM8739606",
+    "GSM8739607"
+   ],
+   "control": [
+    "GSM8739599",
+    "GSM8739600",
+    "GSM8739601"
+   ],
+   "paired": false
+  },
+  "GSE332910_p1": {
+   "stroke": [
+    "GSM9755186",
+    "GSM9755188",
+    "GSM9755190",
+    "GSM9755192",
+    "GSM9755194",
+    "GSM9755196"
+   ],
+   "control": [
+    "GSM9755210",
+    "GSM9755212",
+    "GSM9755214"
+   ],
+   "paired": false
+  },
+  "GSE332910_p2": {
+   "stroke": [
+    "GSM9755198",
+    "GSM9755200",
+    "GSM9755202",
+    "GSM9755204",
+    "GSM9755206",
+    "GSM9755208"
+   ],
+   "control": [
+    "GSM9755210",
+    "GSM9755212",
+    "GSM9755214"
+   ],
+   "paired": false
+  },
+  "GSE154098_p1": {
+   "stroke": [
+    "GSM4663894",
+    "GSM4663895"
+   ],
+   "control": [
+    "GSM4663900",
+    "GSM4663901",
+    "GSM4663902"
+   ],
+   "paired": false
+  },
+  "GSE175504_p1": {
+   "stroke": [
+    "GSM5335571",
+    "GSM5335573",
+    "GSM5335577"
+   ],
+   "control": [
+    "GSM5335570",
+    "GSM5335572",
+    "GSM5335576"
+   ],
+   "paired": true
+  },
+  "GSE263986_p1": {
+   "stroke": [
+    "GSM8208327",
+    "GSM8208329",
+    "GSM8208331"
+   ],
+   "control": [
+    "GSM8208317",
+    "GSM8208319",
+    "GSM8208321",
+    "GSM8208323",
+    "GSM8208325"
+   ],
+   "paired": false
+  },
+  "GSE263986_p2": {
+   "stroke": [
+    "GSM8208311",
+    "GSM8208313",
+    "GSM8208315"
+   ],
+   "control": [
+    "GSM8208301",
+    "GSM8208303",
+    "GSM8208305",
+    "GSM8208307",
+    "GSM8208309"
+   ],
+   "paired": false
+  },
+  "GSE263986_p3": {
+   "stroke": [
+    "GSM8208326",
+    "GSM8208328",
+    "GSM8208330"
+   ],
+   "control": [
+    "GSM8208316",
+    "GSM8208318",
+    "GSM8208320",
+    "GSM8208322",
+    "GSM8208324"
+   ],
+   "paired": false
+  },
+  "GSE263986_p4": {
+   "stroke": [
+    "GSM8208310",
+    "GSM8208312",
+    "GSM8208314"
+   ],
+   "control": [
+    "GSM8208300",
+    "GSM8208302",
+    "GSM8208304",
+    "GSM8208306",
+    "GSM8208308"
+   ],
+   "paired": false
+  },
+  "GSE268505_p1": {
+   "stroke": [
+    "GSM8292114",
+    "GSM8292115",
+    "GSM8292116"
+   ],
+   "control": [
+    "GSM8292111",
+    "GSM8292112",
+    "GSM8292113"
+   ],
+   "paired": false
+  },
+  "GSE294912_p1": {
+   "stroke": [
+    "GSM8929203",
+    "GSM8929207",
+    "GSM8929209"
+   ],
+   "control": [
+    "GSM8929204",
+    "GSM8929208",
+    "GSM8929210"
+   ],
+   "paired": true
+  },
+  "GSE225110_p4": {
+   "stroke": [
+    "GSM7039581",
+    "GSM7039586",
+    "GSM7039587",
+    "GSM7039591",
+    "GSM7039595",
+    "GSM7039597",
+    "GSM7039603",
+    "GSM7039607",
+    "GSM7039611",
+    "GSM7039616",
+    "GSM7039618"
+   ],
+   "control": [
+    "GSM7039577",
+    "GSM7039579",
+    "GSM7039601",
+    "GSM7039602",
+    "GSM7039604",
+    "GSM7039608",
+    "GSM7039612",
+    "GSM7039614",
+    "GSM7039615",
+    "GSM7039617"
+   ],
+   "paired": false,
+   "note": "2026-11-16: GSM7039584 removed - its GEO file (GSM7039584_IP_110.genes.results.gz) holds only gene_id and transcript_id columns, no expression values."
+  },
+  "GSE311867_p1": {
+   "stroke": [
+    "GSM9333685",
+    "GSM9333686",
+    "GSM9333687"
+   ],
+   "control": [
+    "GSM9333682",
+    "GSM9333683",
+    "GSM9333684"
+   ],
+   "paired": false,
+   "note": "2026-11-16: GEO titles: GSM9333688-90 are 'mmpp1-3' (stroke + MMPP treatment, compared against stroke in the authors' own DE file), not untreated stroke; removed from the stroke arm."
+  },
+  "GSE234052_p1": {
+   "stroke": [
+    "GSM7442825",
+    "GSM7442827",
+    "GSM7442829"
+   ],
+   "control": [
+    "GSM7442823",
+    "GSM7442826",
+    "GSM7442828"
+   ],
+   "paired": true,
+   "note": "2026-11-16 mapping D: ipsi and contra of the same mouse at each time point (1h, 12h, 24h; n=3 mice, PMC11226519); pairs by list position. Time is also confounded with 10x kit/sequencer (1h/12h vs 24h), absorbed by the mouse block.",
+   "individual": {
+    "GSM7442825": "m1h",
+    "GSM7442827": "m12h",
+    "GSM7442829": "m24h",
+    "GSM7442823": "m1h",
+    "GSM7442826": "m12h",
+    "GSM7442828": "m24h"
+   }
+  },
+  "GSE240368_p1": {
+   "stroke": [
+    "GSM7696905|Mouse-0301",
+    "GSM7696905|Mouse-0302",
+    "GSM7696905|Mouse-0303"
+   ],
+   "control": [
+    "GSM7696906|Mouse-0301",
+    "GSM7696906|Mouse-0302",
+    "GSM7696906|Mouse-0303"
+   ],
+   "paired": true,
+   "note": "2026-11-16 mapping D: *_HTO GSMs (GSM7696907, GSM7696908) dropped (hashtag libraries, not expression). Each Cells GSM holds 3 hashtagged mice; units are hemisphere x mouse ('GSM|Mouse-id'), paired by mouse by list position. Sub-sample ids are not GSMs: the sample-sheet lookup (e.g. sex label) must strip the '|...' suffix.",
+   "individual": {
+    "GSM7696905|Mouse-0301": "Mouse-0301",
+    "GSM7696905|Mouse-0302": "Mouse-0302",
+    "GSM7696905|Mouse-0303": "Mouse-0303",
+    "GSM7696906|Mouse-0301": "Mouse-0301",
+    "GSM7696906|Mouse-0302": "Mouse-0302",
+    "GSM7696906|Mouse-0303": "Mouse-0303"
+   }
+  },
+  "GSE23651_p1": {
+   "stroke": [
+    "GSM580313",
+    "GSM580314",
+    "GSM580319",
+    "GSM580320",
+    "GSM580325",
+    "GSM580326",
+    "GSM580331",
+    "GSM580332"
+   ],
+   "control": [
+    "GSM580311",
+    "GSM580312",
+    "GSM580317",
+    "GSM580318",
+    "GSM580323",
+    "GSM580324",
+    "GSM580329",
+    "GSM580330"
+   ],
+   "paired": false
+  },
+  "GSE242163_p1": {
+   "stroke": [
+    "GSM7750211",
+    "GSM7750212",
+    "GSM7750213",
+    "GSM7750214"
+   ],
+   "control": [
+    "GSM7750206",
+    "GSM7750208",
+    "GSM7750209",
+    "GSM7750210"
+   ],
+   "paired": true,
+   "individual": {
+    "GSM7750211": "m1",
+    "GSM7750212": "m3",
+    "GSM7750213": "m4",
+    "GSM7750214": "m5",
+    "GSM7750206": "m1",
+    "GSM7750208": "m3",
+    "GSM7750209": "m4",
+    "GSM7750210": "m5"
+   }
+  },
+  "GSE245386_p1": {
+   "stroke": [
+    "GSM7841723",
+    "GSM7841724"
+   ],
+   "control": [
+    "GSM7841720",
+    "GSM7841721",
+    "GSM7841722"
+   ],
+   "paired": false
+  },
+  "GSE283970_p1": {
+   "stroke": [
+    "GSM8675046",
+    "GSM8675050",
+    "GSM8675058",
+    "GSM8675062",
+    "GSM8675070",
+    "GSM8675078",
+    "GSM8675086"
+   ],
+   "control": [
+    "GSM8675048",
+    "GSM8675052",
+    "GSM8675060",
+    "GSM8675064",
+    "GSM8675072",
+    "GSM8675080",
+    "GSM8675088"
+   ],
+   "paired": true,
+   "individual": {
+    "GSM8675046": "1LT",
+    "GSM8675050": "1NH",
+    "GSM8675058": "1PH",
+    "GSM8675062": "376",
+    "GSM8675070": "638",
+    "GSM8675078": "653",
+    "GSM8675086": "892",
+    "GSM8675048": "1LT",
+    "GSM8675052": "1NH",
+    "GSM8675060": "1PH",
+    "GSM8675064": "376",
+    "GSM8675072": "638",
+    "GSM8675080": "653",
+    "GSM8675088": "892"
+   }
+  },
+  "GSE283970_p2": {
+   "stroke": [
+    "GSM8675047",
+    "GSM8675051",
+    "GSM8675059",
+    "GSM8675063",
+    "GSM8675071",
+    "GSM8675079",
+    "GSM8675087"
+   ],
+   "control": [
+    "GSM8675049",
+    "GSM8675053",
+    "GSM8675061",
+    "GSM8675065",
+    "GSM8675073",
+    "GSM8675081",
+    "GSM8675089"
+   ],
+   "paired": true,
+   "individual": {
+    "GSM8675047": "1LT",
+    "GSM8675051": "1NH",
+    "GSM8675059": "1PH",
+    "GSM8675063": "376",
+    "GSM8675071": "638",
+    "GSM8675079": "653",
+    "GSM8675087": "892",
+    "GSM8675049": "1LT",
+    "GSM8675053": "1NH",
+    "GSM8675061": "1PH",
+    "GSM8675065": "376",
+    "GSM8675073": "638",
+    "GSM8675081": "653",
+    "GSM8675089": "892"
+   }
+  },
+  "GSE30655_p1": {
+   "stroke": [
+    "GSM760493",
+    "GSM760494",
+    "GSM760495",
+    "GSM760496",
+    "GSM760497",
+    "GSM760498",
+    "GSM760499"
+   ],
+   "control": [
+    "GSM760487",
+    "GSM760488",
+    "GSM760489"
+   ],
+   "paired": false
+  },
+  "GSE74052_p1": {
+   "stroke": [
+    "GSM1908791",
+    "GSM1908792",
+    "GSM1908793",
+    "GSM1908794"
+   ],
+   "control": [
+    "GSM1908787",
+    "GSM1908788",
+    "GSM1908789",
+    "GSM1908790"
+   ],
+   "paired": false
+  },
+  "GSE35338_p1": {
+   "stroke": [
+    "GSM866313",
+    "GSM866314",
+    "GSM866316",
+    "GSM866318",
+    "GSM866320"
+   ],
+   "control": [
+    "GSM866315",
+    "GSM866317",
+    "GSM866319",
+    "GSM866321"
+   ],
+   "paired": false
+  },
+  "GSE32529_p1": {
+   "stroke": [
+    "GSM805768",
+    "GSM805769",
+    "GSM805770",
+    "GSM805771",
+    "GSM805778",
+    "GSM805779",
+    "GSM805780",
+    "GSM805781",
+    "GSM805842",
+    "GSM805843",
+    "GSM805844",
+    "GSM805845",
+    "GSM805846",
+    "GSM805847",
+    "GSM805848",
+    "GSM805853",
+    "GSM805854",
+    "GSM805855",
+    "GSM805856",
+    "GSM805857",
+    "GSM805858",
+    "GSM805859"
+   ],
+   "control": [
+    "GSM805818",
+    "GSM805819",
+    "GSM805820",
+    "GSM805821",
+    "GSM805826",
+    "GSM805827",
+    "GSM805828",
+    "GSM805829"
+   ],
+   "paired": false
+  },
+  "GSE32529_p3": {
+   "stroke": [
+    "GSM805656",
+    "GSM805657",
+    "GSM805658",
+    "GSM805659",
+    "GSM805666",
+    "GSM805667",
+    "GSM805668",
+    "GSM805669",
+    "GSM805730",
+    "GSM805731",
+    "GSM805732",
+    "GSM805733",
+    "GSM805734",
+    "GSM805735",
+    "GSM805736",
+    "GSM805741",
+    "GSM805742",
+    "GSM805743",
+    "GSM805744",
+    "GSM805745",
+    "GSM805746",
+    "GSM805747"
+   ],
+   "control": [
+    "GSM805706",
+    "GSM805707",
+    "GSM805708",
+    "GSM805709",
+    "GSM805714",
+    "GSM805715",
+    "GSM805716",
+    "GSM805717"
+   ],
+   "paired": false
+  },
+  "GSE53737_p1": {
+   "stroke": [
+    "GSM1299612",
+    "GSM1299613",
+    "GSM1299614",
+    "GSM1299615",
+    "GSM1299616",
+    "GSM1299617",
+    "GSM1299618",
+    "GSM1299619"
+   ],
+   "control": [
+    "GSM1299620",
+    "GSM1299621",
+    "GSM1299622",
+    "GSM1299623",
+    "GSM1299624",
+    "GSM1299625",
+    "GSM1299626",
+    "GSM1299627",
+    "GSM1299628",
+    "GSM1299629"
+   ],
+   "paired": false
+  },
+  "GSE303321_p1": {
+   "stroke": [
+    "GSM9123404",
+    "GSM9123405",
+    "GSM9123406",
+    "GSM9123407"
+   ],
+   "control": [
+    "GSM9123401",
+    "GSM9123402",
+    "GSM9123403"
+   ],
+   "paired": false
+  },
+  "GSE53737_p2": {
+   "stroke": [
+    "GSM1299605",
+    "GSM1299606",
+    "GSM1299607",
+    "GSM1299608",
+    "GSM1299609",
+    "GSM1299610",
+    "GSM1299611"
+   ],
+   "control": [
+    "GSM1299620",
+    "GSM1299621",
+    "GSM1299622",
+    "GSM1299623",
+    "GSM1299624",
+    "GSM1299625",
+    "GSM1299626",
+    "GSM1299627",
+    "GSM1299628",
+    "GSM1299629"
+   ],
+   "paired": false
+  },
+  "GSE212732_p1": {
+   "stroke": [
+    "GSM6544192",
+    "GSM6544193",
+    "GSM6544194",
+    "GSM6544195",
+    "GSM6544196",
+    "GSM6544197",
+    "GSM6544198",
+    "GSM6544199",
+    "GSM6544200",
+    "GSM6544201",
+    "GSM6544202"
+   ],
+   "control": [
+    "GSM6544188",
+    "GSM6544189",
+    "GSM6544190",
+    "GSM6544191"
+   ],
+   "paired": false,
+   "note": "2026-12-01: GSM6544203-07 left out - GEO title 'MCAO + Vehicle treated' but GEO source 'MCAO_12 hours + NRG treated', so they cannot be classified from the record. Arm = untreated MCAO 3 h (3), 6 h (4), 12 h (4) vs 4 shams (DEVIATIONS 2026-11-25, 2026-11-30)."
+  }
+ },
+ "covariates": {
+  "GSE142361_p1": {
+   "GSM4226322": "young",
+   "GSM4226323": "young",
+   "GSM4226324": "young",
+   "GSM4226325": "young",
+   "GSM4226326": "aged",
+   "GSM4226327": "aged",
+   "GSM4226328": "aged",
+   "GSM4226329": "aged"
+  },
+  "GSE145265_p1": {
+   "GSM4310359": "young",
+   "GSM4310360": "young",
+   "GSM4310361": "young",
+   "GSM4310362": "young",
+   "GSM4310363": "aged",
+   "GSM4310364": "aged",
+   "GSM4310365": "aged",
+   "GSM4310366": "aged"
+  },
+  "GSE225948_p3": {
+   "GSM7060815": "young",
+   "GSM7060816": "young",
+   "GSM7060817": "young",
+   "GSM7060818": "young",
+   "GSM7060819": "young",
+   "GSM7060820": "young",
+   "GSM7060821": "young",
+   "GSM7060822": "young",
+   "GSM7060823": "young",
+   "GSM7060824": "young",
+   "GSM7060825": "young",
+   "GSM7060826": "young",
+   "GSM7060827": "aged",
+   "GSM7060828": "aged",
+   "GSM7060829": "aged",
+   "GSM7060830": "aged",
+   "GSM7060831": "aged",
+   "GSM7060832": "aged",
+   "GSM7060833": "young",
+   "GSM7060834": "young",
+   "GSM7060835": "young",
+   "GSM7060836": "young",
+   "GSM7060837": "young",
+   "GSM7060838": "young",
+   "GSM7060839": "young",
+   "GSM7060840": "young",
+   "GSM7060841": "young",
+   "GSM7060842": "young",
+   "GSM7060843": "young"
+  },
+  "GSE225948_p4": {
+   "GSM7060815": "young",
+   "GSM7060816": "young",
+   "GSM7060817": "young",
+   "GSM7060818": "young",
+   "GSM7060819": "young",
+   "GSM7060820": "young",
+   "GSM7060821": "young",
+   "GSM7060822": "young",
+   "GSM7060823": "young",
+   "GSM7060824": "young",
+   "GSM7060825": "young",
+   "GSM7060826": "young",
+   "GSM7060827": "aged",
+   "GSM7060828": "aged",
+   "GSM7060829": "aged",
+   "GSM7060830": "aged",
+   "GSM7060831": "aged",
+   "GSM7060832": "aged",
+   "GSM7060833": "young",
+   "GSM7060834": "young",
+   "GSM7060835": "young",
+   "GSM7060836": "young",
+   "GSM7060837": "young",
+   "GSM7060838": "young",
+   "GSM7060839": "young",
+   "GSM7060840": "young",
+   "GSM7060841": "young",
+   "GSM7060842": "young",
+   "GSM7060843": "young"
+  },
+  "GSE261494_p1": {
+   "GSM8145349": "young",
+   "GSM8145350": "young",
+   "GSM8145351": "aged",
+   "GSM8145352": "aged",
+   "GSM8145353": "young",
+   "GSM8145354": "young",
+   "GSM8145355": "aged",
+   "GSM8145356": "aged",
+   "GSM8145357": "young",
+   "GSM8145358": "young",
+   "GSM8145359": "aged",
+   "GSM8145360": "aged"
+  },
+  "GSE166162_p1": {
+   "GSM5065031": "young",
+   "GSM5065032": "young",
+   "GSM5065033": "young",
+   "GSM5065034": "aged",
+   "GSM5065035": "aged",
+   "GSM5065036": "aged",
+   "GSM5065037": "young",
+   "GSM5065038": "young",
+   "GSM5065039": "young",
+   "GSM5065040": "aged",
+   "GSM5065041": "aged",
+   "GSM5065042": "aged"
+  },
+  "GSE55260_p1": {
+   "GSM1332752": "young",
+   "GSM1332753": "aged",
+   "GSM1332754": "young",
+   "GSM1332755": "aged",
+   "GSM1332756": "young",
+   "GSM1332757": "aged"
+  },
+  "GSE196266_p1": {
+   "GSM5866684": "male",
+   "GSM5866685": "male",
+   "GSM5866686": "male",
+   "GSM5866687": "male",
+   "GSM5866688": "male",
+   "GSM5866689": "male",
+   "GSM5866690": "male",
+   "GSM5866691": "male",
+   "GSM5866692": "male",
+   "GSM5866693": "male",
+   "GSM5866694": "male",
+   "GSM5866695": "male",
+   "GSM5866696": "male",
+   "GSM5866697": "male",
+   "GSM5866698": "male",
+   "GSM5866699": "male",
+   "GSM5866700": "male",
+   "GSM5866701": "male",
+   "GSM5866702": "male",
+   "GSM5866703": "male",
+   "GSM5866704": "male",
+   "GSM5866705": "male",
+   "GSM5866706": "male",
+   "GSM5866707": "male",
+   "GSM5866708": "female",
+   "GSM5866709": "female",
+   "GSM5866710": "female",
+   "GSM5866711": "female",
+   "GSM5866712": "female",
+   "GSM5866713": "female",
+   "GSM5866714": "female",
+   "GSM5866715": "female",
+   "GSM5866716": "female",
+   "GSM5866717": "female",
+   "GSM5866718": "female",
+   "GSM5866719": "female",
+   "GSM5866720": "female",
+   "GSM5866721": "female",
+   "GSM5866722": "female",
+   "GSM5866723": "female",
+   "GSM5866724": "female",
+   "GSM5866725": "female",
+   "GSM5866726": "female",
+   "GSM5866727": "female",
+   "GSM5866728": "female",
+   "GSM5866729": "female",
+   "GSM5866730": "female",
+   "GSM5866731": "female",
+   "GSM5866756": "old",
+   "GSM5866757": "old",
+   "GSM5866758": "old",
+   "GSM5866759": "old",
+   "GSM5866760": "old",
+   "GSM5866761": "old",
+   "GSM5866762": "old",
+   "GSM5866763": "old",
+   "GSM5866764": "old",
+   "GSM5866765": "old",
+   "GSM5866766": "old",
+   "GSM5866767": "old",
+   "GSM5866768": "old",
+   "GSM5866769": "old",
+   "GSM5866770": "old",
+   "GSM5866771": "old",
+   "GSM5866772": "old",
+   "GSM5866773": "old",
+   "GSM5866774": "old",
+   "GSM5866775": "old",
+   "GSM5866776": "old",
+   "GSM5866777": "old",
+   "GSM5866778": "old",
+   "GSM5866779": "old"
+  }
+ },
+ "transform": {
+  "GSE35589_p1": "log10_ratio",
+  "GSE38037_p1": "log10_ratio"
+ }
+}

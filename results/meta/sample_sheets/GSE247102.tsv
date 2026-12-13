@@ -1,0 +1,9 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM7883314	KO CL, replicate 1, scRNAseq	Mus musculus	stroke					brain	contralateral white matter				Cx3cr1-CreER+/-;Nhe1f/f	single-cell (mixed)	contralateral tissue of stroke animal; title/source hints at an intervention: check
+GSM7883315	KO CL, replicate 2, scRNAseq	Mus musculus	stroke					brain	contralateral white matter				Cx3cr1-CreER+/-;Nhe1f/f	single-cell (mixed)	contralateral tissue of stroke animal; title/source hints at an intervention: check
+GSM7883316	KO IL, replicate 1, scRNAseq	Mus musculus	stroke					brain	ipsilateral white matter				Cx3cr1-CreER+/-;Nhe1f/f	single-cell (mixed)	title/source hints at an intervention: check
+GSM7883317	KO IL, replicate 2, scRNAseq	Mus musculus	stroke					brain	ipsilateral white matter				Cx3cr1-CreER+/-;Nhe1f/f	single-cell (mixed)	title/source hints at an intervention: check
+GSM7883318	WT CL, replicate 1, scRNAseq	Mus musculus	stroke					brain	contralateral white matter					single-cell (mixed)	contralateral tissue of stroke animal
+GSM7883319	WT CL, replicate 2, scRNAseq	Mus musculus	stroke					brain	contralateral white matter					single-cell (mixed)	contralateral tissue of stroke animal
+GSM7883320	WT IL, replicate 1, scRNAseq	Mus musculus	stroke					brain	ipsilateral white matter					single-cell (mixed)	
+GSM7883321	WT IL, replicate 2, scRNAseq	Mus musculus	stroke					brain	ipsilateral white matter					single-cell (mixed)	

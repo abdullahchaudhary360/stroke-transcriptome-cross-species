@@ -1,0 +1,9 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM2935997	Brain_nonTreg_ischemia	Mus musculus	stroke	non Tregs from ischemic brain at day14 after stroke onset	336	chronic	subacute	brain						non Treg	
+GSM2935998	Brain_Treg_ischemia	Mus musculus	stroke	Tregs from ischemic brain at day14 after stroke onset	336	chronic	subacute	brain						Treg	
+GSM2935999	Spleen_nonTreg_inatct	Mus musculus	naive_control					spleen						non Treg	
+GSM2936000	Spleen_Treg_intact	Mus musculus	naive_control					spleen						Treg	
+GSM2936001	Brain_WT_sham_Day14	Mus musculus	sham	Brain_WT_sham_Day14	336	chronic	subacute	brain							
+GSM2936002	Brain_DEREG_sham_Day14	Mus musculus	sham	Brain_DEREG_sham_Day14	336	chronic	subacute	brain					DEREG		
+GSM2936003	Brain_WT_ischemia_Day14	Mus musculus	stroke	Brain_WT_ischemia_Day14	336	chronic	subacute	brain							
+GSM2936004	Brain_DEREG_ischemia_Day14	Mus musculus	stroke	Brain_DEREG_ischemia_Day14	336	chronic	subacute	brain					DEREG		

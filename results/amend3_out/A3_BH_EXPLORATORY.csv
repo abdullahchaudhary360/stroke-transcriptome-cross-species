@@ -1,0 +1,116 @@
+test,p,p_bh
+A1 core gene set: more same-sign than chance (permutation),9.999000099990002e-05,0.00035933906609339066
+A1 core gene set: same-sign share vs 0.5 (binomial),0.0,0.0
+A1 core marker enrichment: up astrocyte,0.9999999998855521,1.0
+A1 core marker enrichment: up endothelial,3.544208482067421e-26,4.075839754377534e-25
+A1 core marker enrichment: up myeloid,6.392157030737264e-126,2.450326861782618e-124
+A1 core marker enrichment: up neuronal,1.0,1.0
+A1 core marker enrichment: up oligodendrocyte,0.9999999908204584,1.0
+A1 core marker enrichment: up opc,2.742429701026024e-06,1.188524772513063e-05
+A1 core marker enrichment: down astrocyte,0.6003130604267573,1.0
+A1 core marker enrichment: down endothelial,1.0,1.0
+A1 core marker enrichment: down myeloid,1.0,1.0
+A1 core marker enrichment: down neuronal,2.0553590467371904e-164,1.1818314518738846e-162
+A1 core marker enrichment: down oligodendrocyte,0.18691522194455484,0.39806019488192235
+A1 core marker enrichment: down opc,0.04733028300464255,0.10885965091067787
+A1 core pathway enrichment: down UV Response Dn,1.4336482440946426e-05,5.88029067032239e-05
+A1 core pathway enrichment: down Pancreas Beta Cells,0.002759655584079133,0.008545543598235056
+A1 core pathway enrichment: down Hedgehog Signaling,0.0058079563521438605,0.01629060928040351
+A1 core pathway enrichment: down heme Metabolism,0.15145661602963859,0.3349521316040084
+A1 core pathway enrichment: down Spermatogenesis,0.19783054085044144,0.4136456763236503
+A1 core pathway enrichment: down Apical Junction,0.28268606557958814,0.5703315358184673
+A1 core pathway enrichment: down KRAS Signaling Up,0.3218334549791492,0.6381180572862442
+A1 core pathway enrichment: down PI3K/AKT/mTOR  Signaling,0.3282356138689296,0.6397812812699475
+A1 core pathway enrichment: down Bile Acid Metabolism,0.34184739133551,0.6552075000597275
+A1 core pathway enrichment: down KRAS Signaling Dn,0.5352685206805123,1.0
+A1 core pathway enrichment: down Mitotic Spindle,0.5612173942451586,1.0
+A1 core pathway enrichment: down Apical Surface,0.6054432913054464,1.0
+A1 core pathway enrichment: down Pperoxisome,0.670887570697491,1.0
+A1 core pathway enrichment: down Wnt-beta Catenin Signaling,0.6913156320722937,1.0
+A1 core pathway enrichment: down Protein Secretion,0.7249588943612129,1.0
+A1 core pathway enrichment: down TGF-beta Signaling,0.8768595675514125,1.0
+A1 core pathway enrichment: down Notch Signaling,0.8842897358570118,1.0
+A1 core pathway enrichment: down UV Response Up,0.8858314615245878,1.0
+A1 core pathway enrichment: down Cholesterol Homeostasis,0.902620173140608,1.0
+A1 core pathway enrichment: down Androgen Response,0.9456162507120635,1.0
+A1 core pathway enrichment: down Estrogen Response Early,0.9572060183573082,1.0
+A1 core pathway enrichment: down Apoptosis,0.9693748231380614,1.0
+A1 core pathway enrichment: down Fatty Acid Metabolism,0.972601705149349,1.0
+A1 core pathway enrichment: down Estrogen Response Late,0.9876205220049499,1.0
+A1 core pathway enrichment: down Myogenesis,0.9891097697910924,1.0
+A1 core pathway enrichment: down Hypoxia,0.9965241134969038,1.0
+A1 core pathway enrichment: down Glycolysis,0.99821850286611,1.0
+A1 core pathway enrichment: down Oxidative Phosphorylation,0.9986776020643359,1.0
+A1 core pathway enrichment: down Epithelial Mesenchymal Transition,0.9992531762653419,1.0
+A1 core pathway enrichment: down Complement,0.9993832420508991,1.0
+A1 core pathway enrichment: down Adipogenesis,0.9995278502963766,1.0
+A1 core pathway enrichment: down Xenobiotic Metabolism,0.9995996981173947,1.0
+A1 core pathway enrichment: down Allograft Rejection,0.9996331052239883,1.0
+A1 core pathway enrichment: down IL-2/STAT5 Signaling,0.9996632335332806,1.0
+A1 core pathway enrichment: down p53 Pathway,0.9998187268315881,1.0
+A1 core pathway enrichment: down DNA Repair,0.9998911022245247,1.0
+A1 core pathway enrichment: down Inflammatory Response,0.9998941085805929,1.0
+A1 core pathway enrichment: down IL-6/JAK/STAT3 Signaling,0.9999300210931245,1.0
+A1 core pathway enrichment: down Unfolded Protein Response,0.9999656257660376,1.0
+A1 core pathway enrichment: down G2-M Checkpoint,0.9999977512554185,1.0
+A1 core pathway enrichment: down E2F Targets,0.9999979764685958,1.0
+A1 core pathway enrichment: down mTORC1 Signaling,0.9999990315851706,1.0
+A1 core pathway enrichment: down Coagulation,0.9999996071473944,1.0
+A1 core pathway enrichment: down Interferon Gamma Response,0.9999996159168244,1.0
+A1 core pathway enrichment: down TNF-alpha Signaling via NF-kB,0.9999999999201661,1.0
+A1 core pathway enrichment: down Interferon Alpha Response,1.0,1.0
+A1 core pathway enrichment: down Myc Targets V1,1.0,1.0
+A1 core pathway enrichment: down Myc Targets V2,1.0,1.0
+A1 core pathway enrichment: down Reactive Oxygen Species Pathway,1.0,1.0
+A1 core pathway enrichment: down Angiogenesis,1.0,1.0
+A1 core pathway enrichment: up Interferon Gamma Response,4.447237154679963e-46,1.1190356994118105e-44
+A1 core pathway enrichment: up TNF-alpha Signaling via NF-kB,4.865372606138307e-46,1.1190356994118105e-44
+A1 core pathway enrichment: up E2F Targets,3.4441722961630472e-40,6.601330234312507e-39
+A1 core pathway enrichment: up Inflammatory Response,3.505273023644345e-32,5.758662824558567e-31
+A1 core pathway enrichment: up G2-M Checkpoint,2.3761651055440624e-28,3.4157373392195894e-27
+A1 core pathway enrichment: up Myc Targets V1,4.111401323771692e-28,5.2534572470416056e-27
+A1 core pathway enrichment: up IL-6/JAK/STAT3 Signaling,3.5732100795480786e-25,3.735628719527537e-24
+A1 core pathway enrichment: up Epithelial Mesenchymal Transition,8.092484894110942e-24,7.755298023522987e-23
+A1 core pathway enrichment: up Interferon Alpha Response,1.2802023098958423e-21,1.1324866587540143e-20
+A1 core pathway enrichment: up Apoptosis,1.9679436659888535e-18,1.6165251542051296e-17
+A1 core pathway enrichment: up Allograft Rejection,6.6307394546533e-17,5.083566915234196e-16
+A1 core pathway enrichment: up KRAS Signaling Up,2.7420518807003268e-15,1.97084978925336e-14
+A1 core pathway enrichment: up p53 Pathway,3.3794050741054896e-15,2.286068138365478e-14
+A1 core pathway enrichment: up Myc Targets V2,4.6382100540527264e-15,2.962775390884112e-14
+A1 core pathway enrichment: up IL-2/STAT5 Signaling,4.8950202110259234e-15,2.962775390884112e-14
+A1 core pathway enrichment: up mTORC1 Signaling,2.0489741704445946e-14,1.178160148005642e-13
+A1 core pathway enrichment: up Complement,5.59607373688194e-14,3.0645165701972525e-13
+A1 core pathway enrichment: up Unfolded Protein Response,7.972324464901276e-12,4.167351424834758e-11
+A1 core pathway enrichment: up Coagulation,6.730462372759188e-10,3.365231186379594e-09
+A1 core pathway enrichment: up Hypoxia,1.2513970462860167e-09,5.996277513453829e-09
+A1 core pathway enrichment: up Mitotic Spindle,2.2018850123882425e-08,1.0128671056985916e-07
+A1 core pathway enrichment: up PI3K/AKT/mTOR  Signaling,2.790449465900235e-06,1.188524772513063e-05
+A1 core pathway enrichment: up Glycolysis,1.4828559081682548e-05,5.88029067032239e-05
+A1 core pathway enrichment: up Xenobiotic Metabolism,2.9936220398150657e-05,0.00011475551152624418
+A1 core pathway enrichment: up Apical Junction,0.00012465494943971798,0.0004344036116838657
+A1 core pathway enrichment: up Estrogen Response Late,0.0014967684767081143,0.005062599259453916
+A1 core pathway enrichment: up Angiogenesis,0.0016813329658975588,0.005524379745091979
+A1 core pathway enrichment: up Reactive Oxygen Species Pathway,0.0026100213597427878,0.008337568232511684
+A1 core pathway enrichment: up Estrogen Response Early,0.002823744841155932,0.008545543598235056
+A1 core pathway enrichment: up Apical Surface,0.003983429962287088,0.011522724925682706
+A1 core pathway enrichment: up UV Response Up,0.0040079043219765935,0.011522724925682706
+A1 core pathway enrichment: up TGF-beta Signaling,0.0062433592491031075,0.01671809455190932
+A1 core pathway enrichment: up Protein Secretion,0.006251113615061746,0.01671809455190932
+A1 core pathway enrichment: up DNA Repair,0.006759338304620634,0.017666452387076658
+A1 core pathway enrichment: up Adipogenesis,0.007120409051705971,0.018196600909915258
+A1 core pathway enrichment: up Myogenesis,0.01803132616724429,0.045078315418110734
+A1 core pathway enrichment: up Notch Signaling,0.01998488146485809,0.04889917805231234
+A1 core pathway enrichment: up Androgen Response,0.03875960793388372,0.09286156067492975
+A1 core pathway enrichment: up Cholesterol Homeostasis,0.04270823733392812,0.10023361823268845
+A1 core pathway enrichment: up heme Metabolism,0.07000016817067484,0.1578435164632864
+A1 core pathway enrichment: up Wnt-beta Catenin Signaling,0.1698557468424009,0.36855492239388876
+A1 core pathway enrichment: up UV Response Dn,0.2501526533323769,0.5137063416647025
+A1 core pathway enrichment: up Fatty Acid Metabolism,0.5524500391110687,1.0
+A1 core pathway enrichment: up Pperoxisome,0.670887570697491,1.0
+A1 core pathway enrichment: up Pancreas Beta Cells,0.8287201535397375,1.0
+A1 core pathway enrichment: up Hedgehog Signaling,0.93006942385184,1.0
+A1 core pathway enrichment: up Spermatogenesis,0.9617840965253249,1.0
+A1 core pathway enrichment: up Bile Acid Metabolism,0.9957862829091219,1.0
+A1 core pathway enrichment: up Oxidative Phosphorylation,0.9986776020643359,1.0
+A1 core pathway enrichment: up KRAS Signaling Dn,0.9998018769683221,1.0
+A3 primate bridge (permutation),9.999000099990002e-05,0.00035933906609339066

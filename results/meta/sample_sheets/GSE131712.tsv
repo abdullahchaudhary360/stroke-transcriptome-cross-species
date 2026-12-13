@@ -1,0 +1,19 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM3814504	Sham_C1	Mus musculus	sham					brain	ipsilateral cortex			none			
+GSM3814505	Sham_C2	Mus musculus	sham					brain	ipsilateral cortex			none			
+GSM3814506	Sham_C3	Mus musculus	sham					brain	ipsilateral cortex			none			
+GSM3814507	Sham_T1	Mus musculus	sham					brain	ipsilateral cortex			none			
+GSM3814508	Sham_T2	Mus musculus	sham					brain	ipsilateral cortex			none			
+GSM3814509	Sham_T3	Mus musculus	sham					brain	ipsilateral cortex			none			
+GSM3814510	R24h_C1	Mus musculus	stroke	R24h_C1	24	acute	acute	brain	ipsilateral cortex			none			
+GSM3814511	R24h_C2	Mus musculus	stroke	R24h_C2	24	acute	acute	brain	ipsilateral cortex			none			
+GSM3814512	R24h_C3	Mus musculus	stroke	R24h_C3	24	acute	acute	brain	ipsilateral cortex			none			
+GSM3814513	R24h_T1	Mus musculus	stroke	R24h_T1	24	acute	acute	brain	ipsilateral cortex			none			
+GSM3814514	R24h_T2	Mus musculus	stroke	R24h_T2	24	acute	acute	brain	ipsilateral cortex			none			
+GSM3814515	R24h_T3	Mus musculus	stroke	R24h_T3	24	acute	acute	brain	ipsilateral cortex			none			
+GSM3814516	R28d_C1	Mus musculus	stroke	R28d_C1	672	chronic	chronic	brain	ipsilateral cortex			none			
+GSM3814517	R28d_C2	Mus musculus	stroke	R28d_C2	672	chronic	chronic	brain	ipsilateral cortex			none			
+GSM3814518	R28d_C3	Mus musculus	stroke	R28d_C3	672	chronic	chronic	brain	ipsilateral cortex			none			
+GSM3814519	R28d_T1	Mus musculus	stroke	R28d_T1	672	chronic	chronic	brain	ipsilateral cortex			none			
+GSM3814520	R28d_T2	Mus musculus	stroke	R28d_T2	672	chronic	chronic	brain	ipsilateral cortex			none			
+GSM3814521	R28d_T3	Mus musculus	stroke	R28d_T3	672	chronic	chronic	brain	ipsilateral cortex			none			

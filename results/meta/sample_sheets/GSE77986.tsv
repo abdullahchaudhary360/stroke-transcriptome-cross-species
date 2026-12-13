@@ -1,0 +1,17 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM2064205	WT_sham_rep1	Mus musculus	sham					brain	hemisphere						
+GSM2064206	WT_sham_rep2	Mus musculus	sham					brain	hemisphere						
+GSM2064207	WT_sham_rep3	Mus musculus	sham					brain	hemisphere						
+GSM2064208	Clec4e-/-_sham_rep1	Mus musculus	sham					brain	hemisphere				Clec4e-/-		
+GSM2064209	Clec4e-/-_sham_rep2	Mus musculus	sham					brain	hemisphere				Clec4e-/-		
+GSM2064210	Clec4e-/-_sham_rep3	Mus musculus	sham					brain	hemisphere				Clec4e-/-		
+GSM2064211	WT_IR_rep1	Mus musculus	stroke					brain	hemisphere						
+GSM2064212	WT_IR_rep2	Mus musculus	stroke					brain	hemisphere						
+GSM2064213	WT_IR_rep3	Mus musculus	stroke					brain	hemisphere						
+GSM2064214	WT_IR_rep4	Mus musculus	stroke					brain	hemisphere						
+GSM2064215	WT_IR_rep5	Mus musculus	stroke					brain	hemisphere						
+GSM2064216	Clec4e-/-_IR_rep1	Mus musculus	stroke					brain	hemisphere				Clec4e-/-		
+GSM2064217	Clec4e-/-_IR_rep2	Mus musculus	stroke					brain	hemisphere				Clec4e-/-		
+GSM2064218	Clec4e-/-_IR_rep3	Mus musculus	stroke					brain	hemisphere				Clec4e-/-		
+GSM2064219	Clec4e-/-_IR_rep4	Mus musculus	stroke					brain	hemisphere				Clec4e-/-		
+GSM2064220	Clec4e-/-_IR_rep5	Mus musculus	stroke					brain	hemisphere				Clec4e-/-		

@@ -1,0 +1,28 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM6431566	vehicle 2 at 6H,blood	Rattus	stroke	vehicle 2 at 6H,blood	6	acute	acute	blood							stroke inferred: time-after label in a series with sham controls
+GSM6431567	vehicle 2 at 6H,brain	Rattus	stroke	vehicle 2 at 6H,brain	6	acute	acute	brain							stroke inferred: time-after label in a series with sham controls
+GSM6431568	vehicle 2 at 6H,spleen	Rattus	stroke	vehicle 2 at 6H,spleen	6	acute	acute	spleen							stroke inferred: time-after label in a series with sham controls
+GSM6431569	vehicle 4 at 6H,blood	Rattus	stroke	vehicle 4 at 6H,blood	6	acute	acute	blood							stroke inferred: time-after label in a series with sham controls
+GSM6431570	vehicle 4 at 6H,brain	Rattus	stroke	vehicle 4 at 6H,brain	6	acute	acute	brain							stroke inferred: time-after label in a series with sham controls
+GSM6431571	vehicle 4 at 6H,spleen	Rattus	stroke	vehicle 4 at 6H,spleen	6	acute	acute	spleen							stroke inferred: time-after label in a series with sham controls
+GSM6431572	vehicle 5 at 6H,blood	Rattus	stroke	vehicle 5 at 6H,blood	6	acute	acute	blood							stroke inferred: time-after label in a series with sham controls
+GSM6431573	vehicle 5 at 6H,brain	Rattus	stroke	vehicle 5 at 6H,brain	6	acute	acute	brain							stroke inferred: time-after label in a series with sham controls
+GSM6431574	vehicle 5 at 6H,spleen	Rattus	stroke	vehicle 5 at 6H,spleen	6	acute	acute	spleen							stroke inferred: time-after label in a series with sham controls
+GSM6431575	model 1 at 6H,blood	Rattus	stroke	model 1 at 6H,blood	6	acute	acute	blood							stroke inferred: time-after label in a series with sham controls
+GSM6431576	model 1 at 6H,brain	Rattus	stroke	model 1 at 6H,brain	6	acute	acute	brain							stroke inferred: time-after label in a series with sham controls
+GSM6431577	model 1 at 6H,spleen	Rattus	stroke	model 1 at 6H,spleen	6	acute	acute	spleen							stroke inferred: time-after label in a series with sham controls
+GSM6431578	model 2 at 6H,blood	Rattus	stroke	model 2 at 6H,blood	6	acute	acute	blood							stroke inferred: time-after label in a series with sham controls
+GSM6431579	model 2 at 6H,brain	Rattus	stroke	model 2 at 6H,brain	6	acute	acute	brain							stroke inferred: time-after label in a series with sham controls
+GSM6431580	model 2 at 6H,spleen	Rattus	stroke	model 2 at 6H,spleen	6	acute	acute	spleen							stroke inferred: time-after label in a series with sham controls
+GSM6431581	model 3 at 6H,blood	Rattus	stroke	model 3 at 6H,blood	6	acute	acute	blood							stroke inferred: time-after label in a series with sham controls
+GSM6431582	model 3 at 6H,brain	Rattus	stroke	model 3 at 6H,brain	6	acute	acute	brain							stroke inferred: time-after label in a series with sham controls
+GSM6431583	model 3 at 6H,spleen	Rattus	stroke	model 3 at 6H,spleen	6	acute	acute	spleen							stroke inferred: time-after label in a series with sham controls
+GSM6431584	sham 3 at 6H,blood	Rattus	sham	sham 3 at 6H,blood	6	acute	acute	blood							
+GSM6431585	sham 3 at 6H,brain	Rattus	sham	sham 3 at 6H,brain	6	acute	acute	brain							
+GSM6431586	sham 3 at 6H,spleen	Rattus	sham	sham 3 at 6H,spleen	6	acute	acute	spleen							
+GSM6431587	sham 4 at 6H,blood	Rattus	sham	sham 4 at 6H,blood	6	acute	acute	blood							
+GSM6431588	sham 4 at 6H,brain	Rattus	sham	sham 4 at 6H,brain	6	acute	acute	brain							
+GSM6431589	sham 4 at 6H,spleen	Rattus	sham	sham 4 at 6H,spleen	6	acute	acute	spleen							
+GSM6431590	sham 5 at 6H,blood	Rattus	sham	sham 5 at 6H,blood	6	acute	acute	blood							
+GSM6431591	sham 5 at 6H,brain	Rattus	sham	sham 5 at 6H,brain	6	acute	acute	brain							
+GSM6431592	sham 5 at 6H,spleen	Rattus	sham	sham 5 at 6H,spleen	6	acute	acute	spleen							

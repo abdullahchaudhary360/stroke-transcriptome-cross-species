@@ -1,0 +1,4 @@
+model,n,n_primate,term,beta_z,se,ci_lo,ci_hi,p_one_sided_positive,verdict
+brain,148,3,primate: 1 vs 0,-0.08306283944780357,0.0897546321891466,-0.2606710589537564,0.0945453800581493,0.8217547725805043,H2 not supported (CI includes 0)
+blood,13,1,,,,,,,not testable (needs >= 2 datasets on both sides)
+all,157,3,primate: 1 vs 0,-0.11925404680259866,0.09661951111683648,-0.31032500223755444,0.07181690863235715,0.8903835959183785,H2 not supported (CI includes 0)

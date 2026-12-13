@@ -1,0 +1,9 @@
+check,by,scope,result
+"Screening, 10% sample",Z.J.,"181 of 1,813 records, without seeing the first decisions","155 of 166 records decided by both agreed (93.4%, kappa 0.74); 3 datasets added"
+Full second screening,L.Y.,"1,813 records in random order, without seeing the first decisions","agreement 97.6%, kappa 0.86; 173 disagreements and unsure cases read again from the archive record with AI assistance; 21 datasets added in all by the two screenings and the re-reading"
+Removed comparisons,H.T.,35 comparisons against the archive,"9 questioned; 5 restored (GSE56267, GSE106294, GSE301448, GSE199066, GSE211253)"
+Data extraction,Z.J.,"random 10% sample: 21 comparisons, 147 fields, without seeing our values",76.2% of fields agreed before consensus; errors on our side corrected
+Trial outcomes,Z.J.,51 of 67 agents from the primary sources,"agreement 82.4%, kappa 0.69; the other 16 read a second time with AI assistance only"
+References,Y.E.N. and H.T.,every cited reference,corrections made
+Recalculation,L.Y.,"primary estimates of 10 December 2026, in R (metafor)",same values except three core genes whose human effect is close to zero
+Sample groups,"AI-assisted, not a person",every analysed comparison against the archive sample records,"groups of 15 comparisons corrected, duplicate and modified-animal comparisons removed (Table S16b)"

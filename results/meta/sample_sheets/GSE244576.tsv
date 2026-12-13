@@ -1,0 +1,6 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM7820719	sham, replicate1, snRNA-seq	Mus musculus	sham					brain		male	6-8wk	none			
+GSM7820720	MCAO-βCD-1, replicate1, snRNA-seq	Mus musculus	stroke					brain		male	6-8wk	vehicle			
+GSM7820721	MCAO-βCD-2, replicate2, snRNA-seq	Mus musculus	stroke					brain		male	6-8wk	vehicle			
+GSM7820722	MCAO-QO-83-1, replicate1, snRNA-seq	Mus musculus	stroke					brain		male	6-8wk	ischemic model with QO-83			
+GSM7820723	MCAO-QO-83-2, replicate2, snRNA-seq	Mus musculus	stroke					brain		male	6-8wk	ischemic model with QO-83			

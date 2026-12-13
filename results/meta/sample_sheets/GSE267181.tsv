@@ -1,0 +1,3 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM8261909	PBS_stroke	Mus musculus	stroke	day 3 after MCAO with PBS intranasally	72	subacute	subacute	brain		male		vehicle		Immune cells	
+GSM8261910	OXT_stroke	Mus musculus	stroke	day 3 after MCAO with OXT intranasally	72	subacute	subacute	brain		male		day 3 after MCAO with OXT intranasally		Immune cells	

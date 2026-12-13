@@ -1,0 +1,7 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM8035274	7dpi_Ctrl	Mus musculus	stroke	7dpi	168	subacute	subacute	brain				none		single-cell (mixed)	
+GSM8035275	7dpi_ADWA11	Mus musculus	stroke	7dpi	168	subacute	subacute	brain				ADWA11		single-cell (mixed)	
+GSM8035276	7dpi_cKO	Mus musculus	stroke	7dpi	168	subacute	subacute	brain				none	Col1a2(creER); Tgfbr2(flox)	single-cell (mixed)	
+GSM8035277	21dpi_Ctrl	Mus musculus	stroke	21dpi	504	chronic	chronic	brain				none		single-cell (mixed)	
+GSM8035278	21dpi_ADWA11	Mus musculus	stroke	21dpi	504	chronic	chronic	brain				ADWA11		single-cell (mixed)	
+GSM8035279	21dpi_cKO	Mus musculus	stroke	21dpi	504	chronic	chronic	brain				none	Col1a2(creER); Tgfbr2(flox)	single-cell (mixed)	

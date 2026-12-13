@@ -1,0 +1,10 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM2845382	brain-sham-14d-rep1	Rattus norvegicus	naive_control	brain-sham-14d-rep1	336	chronic	subacute	brain				none			
+GSM2845383	brain-sham-14d-rep2	Rattus norvegicus	naive_control	brain-sham-14d-rep2	336	chronic	subacute	brain				none			
+GSM2845384	brain-sham-14d-rep3	Rattus norvegicus	naive_control	brain-sham-14d-rep3	336	chronic	subacute	brain				none			
+GSM2845385	brain-model-14d-rep1	Rattus norvegicus	stroke	brain-model-14d-rep1	336	chronic	subacute	brain				none			
+GSM2845386	brain-model-14d-rep2	Rattus norvegicus	stroke	brain-model-14d-rep2	336	chronic	subacute	brain				none			
+GSM2845387	brain-model-14d-rep3	Rattus norvegicus	stroke	brain-model-14d-rep3	336	chronic	subacute	brain				none			
+GSM2845388	brain-DH-14d-rep1	Rattus norvegicus	stroke	brain-DH-14d-rep1	336	chronic	subacute	brain				ischemia/reperfusion + Danhong injection			
+GSM2845389	brain-DH-14d-rep2	Rattus norvegicus	stroke	brain-DH-14d-rep2	336	chronic	subacute	brain				ischemia/reperfusion + Danhong injection			
+GSM2845390	brain-DH-14d-rep3	Rattus norvegicus	stroke	brain-DH-14d-rep3	336	chronic	subacute	brain				ischemia/reperfusion + Danhong injection			

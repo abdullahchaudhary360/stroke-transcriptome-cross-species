@@ -1,0 +1,7 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM8488402	S1d, Library 1	Mus musculus	stroke	S1d, Library 1	24	acute	acute	brain	svz			none		FACS-sorted	
+GSM8488403	S1d, Library 2	Mus musculus	stroke	S1d, Library 2	24	acute	acute	brain	svz			none		FACS-sorted	
+GSM8488404	S7d, Library 1	Mus musculus	stroke	S7d, Library 1	168	subacute	subacute	brain	svz			none		FACS-sorted	
+GSM8488405	S7d, Library 2	Mus musculus	stroke	S7d, Library 2	168	subacute	subacute	brain	svz			none		FACS-sorted	
+GSM8488406	SCtrl, Library 1	Mus musculus	naive_control					brain	svz			none		FACS-sorted	
+GSM8488407	SCtrl, Library 2	Mus musculus	naive_control					brain	svz			none		FACS-sorted	

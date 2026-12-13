@@ -1,0 +1,7 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM2857757	PV of ischemic brain [64_IPV]	Rattus norvegicus	stroke					brain		male	adult			CD163+ perivascular and meningeal macrophages (PV)	
+GSM2857758	PV of ischemic brain [65_IPV]	Rattus norvegicus	stroke					brain		male	adult			CD163+ perivascular and meningeal macrophages (PV)	
+GSM2857759	PV of ischemic brain [66_IPV]	Rattus norvegicus	stroke					brain		male	adult			CD163+ perivascular and meningeal macrophages (PV)	
+GSM2857760	PV of control brain [63_CPV]	Rattus norvegicus	naive_control					brain		male	adult			CD163+ perivascular and meningeal macrophages (PV)	
+GSM2857761	PV of control brain [68_CPV]	Rattus norvegicus	naive_control					brain		male	adult			CD163+ perivascular and meningeal macrophages (PV)	
+GSM2857762	PV of control brain [69_CPV]	Rattus norvegicus	naive_control					brain		male	adult			CD163+ perivascular and meningeal macrophages (PV)	

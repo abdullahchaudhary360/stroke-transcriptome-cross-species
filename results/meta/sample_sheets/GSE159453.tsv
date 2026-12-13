@@ -1,0 +1,10 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM4830019	C1	Rattus norvegicus						brain			E19	none		cortical neurons	
+GSM4830020	C2	Rattus norvegicus						brain			E19	none		cortical neurons	
+GSM4830021	C3	Rattus norvegicus						brain			E19	none		cortical neurons	
+GSM4830022	V1	Rattus norvegicus	other					brain			E19	OGD and normoxia		cortical neurons	
+GSM4830023	V2	Rattus norvegicus	other					brain			E19	OGD and normoxia		cortical neurons	
+GSM4830024	V3	Rattus norvegicus	other					brain			E19	OGD and normoxia		cortical neurons	
+GSM4830025	RW1	Rattus norvegicus	other					brain			E19	Under OGD and normoxia condition, cells were treated with Wnt3a plus Rspondin 1		cortical neurons	
+GSM4830026	RW2	Rattus norvegicus	other					brain			E19	Under OGD and normoxia condition, cells were treated with Wnt3a plus Rspondin 1		cortical neurons	
+GSM4830027	RW3	Rattus norvegicus	other					brain			E19	Under OGD and normoxia condition, cells were treated with Wnt3a plus Rspondin 1		cortical neurons	

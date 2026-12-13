@@ -1,0 +1,9 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM9294007	PBMC Ctrl Sham	Mus musculus	sham					PBMC				none		single-cell (mixed)	
+GSM9294008	PBMC HFD Sham	Mus musculus	sham					PBMC				Sham Surgery; High fat diet for 6 weeks		single-cell (mixed)	
+GSM9294009	PBMC Ctrl Stroke	Mus musculus	stroke	dMCAO Surgery; control diet for 6 weeks	1008	chronic	chronic	PBMC				none		single-cell (mixed)	
+GSM9294010	PBMC HFD Stroke	Mus musculus	stroke	dMCAO Surgery; High fat diet for 6 weeks	1008	chronic	chronic	PBMC				dMCAO Surgery; High fat diet for 6 weeks		single-cell (mixed)	
+GSM9294011	Cortex Ctrl Sham	Mus musculus	sham					brain	core cortex			none		single-cell (mixed)	
+GSM9294012	Cortex HFD Sham	Mus musculus	sham					brain	core cortex			Sham Surgery; High fat diet for 6 weeks		single-cell (mixed)	
+GSM9294013	Cortex Ctrl Stroke	Mus musculus	stroke	dMCAO Surgery; control diet for 6 weeks	1008	chronic	chronic	brain	core cortex			none		single-cell (mixed)	
+GSM9294014	Cortex HFD Stroke	Mus musculus	stroke	dMCAO Surgery; High fat diet for 6 weeks	1008	chronic	chronic	brain	core cortex			dMCAO Surgery; High fat diet for 6 weeks		single-cell (mixed)	

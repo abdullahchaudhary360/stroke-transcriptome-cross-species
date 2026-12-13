@@ -1,0 +1,13 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM4705008	30-days-post-stroke-mouse-brain-1	Mus musculus	stroke	30-days-post-stroke-mouse-brain-1	720	chronic	chronic	brain						CD8 T cells	
+GSM4705009	30-days-post-stroke-mouse-brain-2	Mus musculus	stroke	30-days-post-stroke-mouse-brain-2	720	chronic	chronic	brain						CD8 T cells	
+GSM4705010	30-days-post-stroke-mouse-brain-3	Mus musculus	stroke	30-days-post-stroke-mouse-brain-3	720	chronic	chronic	brain						CD8 T cells	
+GSM4705011	3-days-post-stroke-mouse-brain-1	Mus musculus	stroke	3-days-post-stroke-mouse-brain-1	72	subacute	subacute	brain						CD8 T cells	
+GSM4705012	3-days-post-stroke-mouse-brain-2	Mus musculus	stroke	3-days-post-stroke-mouse-brain-2	72	subacute	subacute	brain						CD8 T cells	
+GSM4705013	3-days-post-stroke-mouse-brain-3	Mus musculus	stroke	3-days-post-stroke-mouse-brain-3	72	subacute	subacute	brain						CD8 T cells	
+GSM4705014	Naive-mouse-blood-1	Mus musculus	naive_control					blood						CD8 T cells	
+GSM4705015	Naive-mouse-blood-2	Mus musculus	naive_control					blood						CD8 T cells	
+GSM4705016	Naive-mouse-blood-3	Mus musculus	naive_control					blood						CD8 T cells	
+GSM4705017	Naive-mouse-brain-1	Mus musculus	naive_control					brain						CD8 T cells	
+GSM4705018	Naive-mouse-brain-2	Mus musculus	naive_control					brain						CD8 T cells	
+GSM4705019	Naive-mouse-brain-3	Mus musculus	naive_control					brain						CD8 T cells	

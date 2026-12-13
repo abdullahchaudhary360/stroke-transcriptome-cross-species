@@ -1,0 +1,14 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM7092891	sham_MG_CON_1 [C141]	Mus musculus	sham					brain				vehicle			
+GSM7092892	sham_MG_CON_2 [C150]	Mus musculus	sham					brain				vehicle			
+GSM7092893	sham_MG_CON_3 [C166]	Mus musculus	sham					brain				vehicle			
+GSM7092894	sham_MG_DE_1 [C145]	Mus musculus	sham					brain				diphtheria toxin (microglia depletion)			
+GSM7092895	sham_MG_DE_2 [C146]	Mus musculus	sham					brain				diphtheria toxin (microglia depletion)			
+GSM7092896	sham_MG_DE_3 [C162]	Mus musculus	sham					brain				diphtheria toxin (microglia depletion)			
+GSM7092897	sham_MG_DE_4 [C168]	Mus musculus	sham					brain				diphtheria toxin (microglia depletion)			
+GSM7092898	tMCAO_MG_CON_1 [C155]	Mus musculus	stroke					brain				vehicle			
+GSM7092899	tMCAO_MG_CON_2 [C165]	Mus musculus	stroke					brain				vehicle			
+GSM7092900	tMCAO_MG_CON_3 [C169]	Mus musculus	stroke					brain				vehicle			
+GSM7092901	tMCAO_MG_CON_4 [C98]	Mus musculus	stroke					brain				vehicle			
+GSM7092902	tMCAO_MG_DE_1 [C142]	Mus musculus	stroke					brain				diphtheria toxin (microglia depletion)			
+GSM7092903	tMCAO_MG_DE_2 [C148]	Mus musculus	stroke					brain				diphtheria toxin (microglia depletion)			

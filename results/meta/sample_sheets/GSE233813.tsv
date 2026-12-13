@@ -1,0 +1,5 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM7437217	sham [snRNA-Seq]	Mus musculus	sham					brain		male	3 month			single-cell (mixed)	
+GSM7437218	day 1 [snRNA-Seq]	Mus musculus	stroke	day 1 [snRNA-Seq]	24	acute	acute	brain		male	3 month			single-cell (mixed)	stroke inferred: time-after label in a series with sham controls
+GSM7437219	day 3 [snRNA-Seq]	Mus musculus	stroke	day 3 [snRNA-Seq]	72	subacute	subacute	brain		male	3 month			single-cell (mixed)	stroke inferred: time-after label in a series with sham controls
+GSM7437220	day 7 [snRNA-Seq]	Mus musculus	stroke	day 7 [snRNA-Seq]	168	subacute	subacute	brain		male	3 month			single-cell (mixed)	stroke inferred: time-after label in a series with sham controls

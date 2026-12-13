@@ -1,0 +1,10 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM2675543	Control (Sham) group, biological rep1	Rattus norvegicus	sham	Blood was drawn from the abdominal aorta after 24 h reperfusion	24	acute	acute	blood		male					
+GSM2675544	Control (Sham) group, biological rep2	Rattus norvegicus	sham	Blood was drawn from the abdominal aorta after 24 h reperfusion	24	acute	acute	blood		male					
+GSM2675545	Control (Sham) group, biological rep3	Rattus norvegicus	sham	Blood was drawn from the abdominal aorta after 24 h reperfusion	24	acute	acute	blood		male					
+GSM2675546	QDBS/MCAO group, biological rep1	Rattus norvegicus	stroke	Blood was drawn from the abdominal aorta after 24 h reperfusion	24	acute	acute	blood		male					
+GSM2675547	QDBS/MCAO group, biological rep2	Rattus norvegicus	stroke	Blood was drawn from the abdominal aorta after 24 h reperfusion	24	acute	acute	blood		male					
+GSM2675548	QDBS/MCAO group, biological rep3	Rattus norvegicus	stroke	Blood was drawn from the abdominal aorta after 24 h reperfusion	24	acute	acute	blood		male					
+GSM2675549	YDBS/MCAO group, biological rep1	Rattus norvegicus	stroke	Blood was drawn from the abdominal aorta after 24 h reperfusion	24	acute	acute	blood		male					
+GSM2675550	YDBS/MCAO group, biological rep2	Rattus norvegicus	stroke	Blood was drawn from the abdominal aorta after 24 h reperfusion	24	acute	acute	blood		male					
+GSM2675551	YDBS/MCAO group, biological rep3	Rattus norvegicus	stroke	Blood was drawn from the abdominal aorta after 24 h reperfusion	24	acute	acute	blood		male					

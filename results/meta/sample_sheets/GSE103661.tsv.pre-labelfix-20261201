@@ -1,0 +1,11 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM2778490	MCAO + NRG treated , biological rep1	Rattus norvegicus	stroke	MCAO_3 hours + NRG treated	3	acute	acute	brain	cortex	male	adult				title/source hints at an intervention: check
+GSM2778491	MCAO + NRG treated , biological rep2	Rattus norvegicus	stroke	MCAO_3 hours + NRG treated	3	acute	acute	brain	cortex	male	adult				title/source hints at an intervention: check
+GSM2778492	MCAO + NRG treated , biological rep3	Rattus norvegicus	stroke	MCAO_3 hours + NRG treated	3	acute	acute	brain	cortex	male	adult				title/source hints at an intervention: check
+GSM2778493	sham control, biological rep 1	Rattus norvegicus	sham	MCAO_Sham_3hours	3	acute	acute	brain	cortex	male	adult				
+GSM2778494	sham control, biological repl 2	Rattus norvegicus	sham	MCAO_Sham_3hours	3	acute	acute	brain	cortex	male	adult				
+GSM2778495	sham control, biological repl 3	Rattus norvegicus	sham	MCAO_Sham_3hours	3	acute	acute	brain	cortex	male	adult				
+GSM2778496	sham control, biological repl 4	Rattus norvegicus	sham	MCAO_Sham_3hours	3	acute	acute	brain	cortex	male	adult				
+GSM2778497	MCAO + Vehicle treated, biological rep 1	Rattus norvegicus	stroke	MCAO_3 hours + Vehicle treated	3	acute	acute	brain	cortex	male	adult				
+GSM2778498	MCAO + Vehicle treated, biological rep 2	Rattus norvegicus	stroke	MCAO_3 hours + Vehicle treated	3	acute	acute	brain	cortex	male	adult				
+GSM2778499	MCAO + Vehicle treated, biological rep 3	Rattus norvegicus	stroke	MCAO_3 hours + Vehicle treated	3	acute	acute	brain	cortex	male	adult				

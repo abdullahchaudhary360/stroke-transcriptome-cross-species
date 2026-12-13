@@ -1,0 +1,30 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM7750186	KO_PBS_Contra_1	Mus musculus	stroke	Contralateral meningeal layer 24hrs stroke KO	24	acute	acute	brain	contralateral			none	EphA4 EC-KO	brain meningeal tissue	contralateral tissue of stroke animal
+GSM7750187	KO_PBS_Contra_2	Mus musculus	stroke	Contralateral meningeal layer 24hrs stroke KO	24	acute	acute	brain	contralateral			none	EphA4 EC-KO	brain meningeal tissue	contralateral tissue of stroke animal
+GSM7750188	KO_PBS_Contra_3	Mus musculus	stroke	Contralateral meningeal layer 24hrs stroke KO	24	acute	acute	brain	contralateral			none	EphA4 EC-KO	brain meningeal tissue	contralateral tissue of stroke animal
+GSM7750189	KO_PBS_Contra_4	Mus musculus	stroke	Contralateral meningeal layer 24hrs stroke KO	24	acute	acute	brain	contralateral			none	EphA4 EC-KO	brain meningeal tissue	contralateral tissue of stroke animal
+GSM7750190	KO_PBS_Contra_5	Mus musculus	stroke	Contralateral meningeal layer 24hrs stroke KO	24	acute	acute	brain	contralateral			none	EphA4 EC-KO	brain meningeal tissue	contralateral tissue of stroke animal
+GSM7750191	KO_PBS_Ipsi_1	Mus musculus	stroke	Ipsilateral meningeal layer 24hrs stroke KO	24	acute	acute	brain	ipsilateral			none	EphA4 EC-KO	brain meningeal tissue	
+GSM7750192	KO_PBS_Ipsi_2	Mus musculus	stroke	Ipsilateral meningeal layer 24hrs stroke KO	24	acute	acute	brain	ipsilateral			none	EphA4 EC-KO	brain meningeal tissue	
+GSM7750193	KO_PBS_Ipsi_3	Mus musculus	stroke	Ipsilateral meningeal layer 24hrs stroke KO	24	acute	acute	brain	ipsilateral			none	EphA4 EC-KO	brain meningeal tissue	
+GSM7750194	KO_PBS_Ipsi_4	Mus musculus	stroke	Ipsilateral meningeal layer 24hrs stroke KO	24	acute	acute	brain	ipsilateral			none	EphA4 EC-KO	brain meningeal tissue	
+GSM7750195	KO_PBS_Ipsi_5	Mus musculus	stroke	Ipsilateral meningeal layer 24hrs stroke KO	24	acute	acute	brain	ipsilateral			none	EphA4 EC-KO	brain meningeal tissue	
+GSM7750196	WT_10nM_Contra_1	Mus musculus	stroke	Contralateral meningeal layer 24hrs stroke WT with 10nM vasculotide	24	acute	acute	brain	contralateral			none		brain meningeal tissue	contralateral tissue of stroke animal
+GSM7750197	WT_10nM_Contra_2	Mus musculus	stroke	Contralateral meningeal layer 24hrs stroke WT with 10nM vasculotide	24	acute	acute	brain	contralateral			none		brain meningeal tissue	contralateral tissue of stroke animal
+GSM7750198	WT_10nM_Contra_3	Mus musculus	stroke	Contralateral meningeal layer 24hrs stroke WT with 10nM vasculotide	24	acute	acute	brain	contralateral			none		brain meningeal tissue	contralateral tissue of stroke animal
+GSM7750199	WT_10nM_Contra_4	Mus musculus	stroke	Contralateral meningeal layer 24hrs stroke WT with 10nM vasculotide	24	acute	acute	brain	contralateral			none		brain meningeal tissue	contralateral tissue of stroke animal
+GSM7750200	WT_10nM_Contra_5	Mus musculus	stroke	Contralateral meningeal layer 24hrs stroke WT with 10nM vasculotide	24	acute	acute	brain	contralateral			none		brain meningeal tissue	contralateral tissue of stroke animal
+GSM7750201	WT_10nM_Ipsi_1	Mus musculus	stroke	ipsilateral meningeal layer 24hrs stroke WT with 10nM vasculotide	24	acute	acute	brain	ipsilateral			none		brain meningeal tissue	
+GSM7750202	WT_10nM_Ipsi_2	Mus musculus	stroke	ipsilateral meningeal layer 24hrs stroke WT with 10nM vasculotide	24	acute	acute	brain	ipsilateral			none		brain meningeal tissue	
+GSM7750203	WT_10nM_Ipsi_3	Mus musculus	stroke	ipsilateral meningeal layer 24hrs stroke WT with 10nM vasculotide	24	acute	acute	brain	ipsilateral			none		brain meningeal tissue	
+GSM7750204	WT_10nM_Ipsi_4	Mus musculus	stroke	ipsilateral meningeal layer 24hrs stroke WT with 10nM vasculotide	24	acute	acute	brain	ipsilateral			none		brain meningeal tissue	
+GSM7750205	WT_10nM_Ipsi_5	Mus musculus	stroke	ipsilateral meningeal layer 24hrs stroke WT with 10nM vasculotide	24	acute	acute	brain	ipsilateral			none		brain meningeal tissue	
+GSM7750206	WT_PBS_Contra_1	Mus musculus	stroke	Contralateral meningeal layer 24hrs stroke WT with PBS	24	acute	acute	brain	contralateral			none		brain meningeal tissue	contralateral tissue of stroke animal
+GSM7750207	WT_PBS_Contra_2	Mus musculus	stroke	Contralateral meningeal layer 24hrs stroke WT with PBS	24	acute	acute	brain	contralateral			none		brain meningeal tissue	contralateral tissue of stroke animal
+GSM7750208	WT_PBS_Contra_3	Mus musculus	stroke	Contralateral meningeal layer 24hrs stroke WT with PBS	24	acute	acute	brain	contralateral			none		brain meningeal tissue	contralateral tissue of stroke animal
+GSM7750209	WT_PBS_Contra_4	Mus musculus	stroke	Contralateral meningeal layer 24hrs stroke WT with PBS	24	acute	acute	brain	contralateral			none		brain meningeal tissue	contralateral tissue of stroke animal
+GSM7750210	WT_PBS_Contra_5	Mus musculus	stroke	Contralateral meningeal layer 24hrs stroke WT with PBS	24	acute	acute	brain	contralateral			none		brain meningeal tissue	contralateral tissue of stroke animal
+GSM7750211	WT_PBS_Ipsi_1	Mus musculus	stroke	Ipsilateral meningeal layer 24hrs stroke WT with PBS	24	acute	acute	brain	ipsilateral			none		brain meningeal tissue	
+GSM7750212	WT_PBS_Ipsi_3	Mus musculus	stroke	Ipsilateral meningeal layer 24hrs stroke WT with PBS	24	acute	acute	brain	ipsilateral			none		brain meningeal tissue	
+GSM7750213	WT_PBS_Ipsi_4	Mus musculus	stroke	Ipsilateral meningeal layer 24hrs stroke WT with PBS	24	acute	acute	brain	ipsilateral			none		brain meningeal tissue	
+GSM7750214	WT_PBS_Ipsi_5	Mus musculus	stroke	Ipsilateral meningeal layer 24hrs stroke WT with PBS	24	acute	acute	brain	ipsilateral			none		brain meningeal tissue	

@@ -1,0 +1,5 @@
+benchmark,drawn_species,reference,k_drawn,datasets_available,draws,median,p2_5,p97_5,observed_human_vs_reference,observed_percentile_in_draws,observed_over_median
+within-species ceiling: 4 Mus_musculus datasets vs the pooled rest of Mus_musculus,Mus_musculus,Mus_musculus,4,105,1000,0.631251993286612,0.3430955758964029,0.7887235081308435,0.4417023109325874,9.3,0.6997242236541154
+between rodents: 4 Mus_musculus datasets vs pooled Rattus_norvegicus,Mus_musculus,Rattus_norvegicus,4,105,1000,0.5218749233196117,0.23724657601713725,0.6860916482083863,0.4388770919984208,24.6,0.8409622160167283
+within-species ceiling: 4 Rattus_norvegicus datasets vs the pooled rest of Rattus_norvegicus,Rattus_norvegicus,Rattus_norvegicus,4,41,1000,0.6391219388060676,0.31087305121147113,0.8045467115427417,0.4388770919984208,11.200000000000001,0.6866875714175598
+between rodents: 4 Rattus_norvegicus datasets vs pooled Mus_musculus,Rattus_norvegicus,Mus_musculus,4,41,1000,0.5574862266903979,0.3065463584376565,0.6878517513065706,0.4417023109325874,16.8,0.7923107151091796

@@ -1,0 +1,52 @@
+{
+ "records_databases": 987,
+ "records_mining": 857,
+ "duplicates": 4,
+ "unique": 1840,
+ "excluded": 1518,
+ "other_layers": 76,
+ "not_analysed": 35,
+ "sensitivity_only": 1,
+ "unresolved": 9,
+ "with_comparison": 201,
+ "removed_datasets": 27,
+ "analysed_datasets": 174,
+ "removed_comparisons": 36,
+ "analysed_comparisons": 229,
+ "added_by_checks": 21,
+ "added_from_other_layer": 11,
+ "second_screened": 1813,
+ "open_cases": 173,
+ "not_analysed_data": {
+  "raw reads": 26,
+  "raw array files": 5,
+  "processed table": 2,
+  "processed counts": 1,
+  "processed single-nucleus matrices": 1
+ },
+ "source": {
+  "GEO": 923,
+  "GEO (found via literature)": 615,
+  "NCBI/ENA BioProject": 125,
+  "ArrayExpress": 83,
+  "China GSA (CRA)": 29,
+  "NCBI SRA": 25,
+  "Synapse": 15,
+  "China GSA-Human (controlled)": 14,
+  "China OMIX": 8,
+  "China GSA (PRJCA)": 3
+ },
+ "reasons": {
+  "another disease or no stroke model": 751,
+  "no usable comparator or fewer than two samples per group": 163,
+  "in vitro only": 162,
+  "tissue other than brain or blood": 139,
+  "data that were not mRNA transcriptomes (small RNA, circRNA, lncRNA, exosome RNA) or not expression data": 87,
+  "haemorrhagic stroke, subarachnoid haemorrhage or venous thrombosis": 58,
+  "global or neonatal ischaemia, chronic hypoperfusion or heat stroke": 48,
+  "another organism": 38,
+  "SuperSeries that duplicated its SubSeries, or copy of another record": 33,
+  "other (see reason)": 31,
+  "data not publicly released": 8
+ }
+}

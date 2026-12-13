@@ -1,0 +1,6 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM7437221	C1-control	Mus musculus	naive_control					brain		male	3 month				
+GSM7437222	B1-D1	Mus musculus	stroke	B1-D1	24	acute	acute	brain		male	3 month				
+GSM7437223	D1-D3	Mus musculus	stroke	D1-D3	24	acute	acute	brain		male	3 month				
+GSM7437224	C1-D7	Mus musculus	stroke	C1-D7	168	subacute	subacute	brain		male	3 month				
+GSM7437225	D1-D7	Mus musculus	stroke	D1-D7	24	acute	acute	brain		male	3 month				

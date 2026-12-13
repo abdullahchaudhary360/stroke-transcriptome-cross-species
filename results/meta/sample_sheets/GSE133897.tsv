@@ -1,0 +1,19 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM3929411	ctr.1L	Mus musculus	sham	n/a				brain	contralateral	male					
+GSM3929412	ctr.3L	Mus musculus	sham	n/a				brain	contralateral	male					
+GSM3929413	ctr.5L	Mus musculus	sham	n/a				brain	contralateral	male					
+GSM3929414	ctr.1R	Mus musculus	sham	n/a				brain		male					
+GSM3929415	ctr.2R	Mus musculus	sham	n/a				brain		male					
+GSM3929416	ctr.3R	Mus musculus	sham	n/a				brain		male					
+GSM3929417	hour4.2R	Mus musculus	stroke	4 hours after stroke	4	acute	acute	brain		male					
+GSM3929418	hour4.3R	Mus musculus	stroke	4 hours after stroke	4	acute	acute	brain		male					
+GSM3929419	hour4.6R	Mus musculus	stroke	4 hours after stroke	4	acute	acute	brain		male					
+GSM3929420	day1.1R	Mus musculus	stroke	1 day after stroke	24	acute	acute	brain		male					
+GSM3929421	day1.3R	Mus musculus	stroke	1 day after stroke	24	acute	acute	brain		male					
+GSM3929422	day1.4R	Mus musculus	stroke	1 day after stroke	24	acute	acute	brain		male					
+GSM3929423	day3.1R	Mus musculus	stroke	3 day after stroke	72	subacute	subacute	brain		male					
+GSM3929424	day3.2R	Mus musculus	stroke	3 day after stroke	72	subacute	subacute	brain		male					
+GSM3929425	day3.8R	Mus musculus	stroke	3 day after stroke	72	subacute	subacute	brain		male					
+GSM3929426	day10.1R	Mus musculus	stroke	10 day after stroke	240	chronic	subacute	brain		male					
+GSM3929427	day10.2R	Mus musculus	stroke	10 day after stroke	240	chronic	subacute	brain		male					
+GSM3929428	day10.5R	Mus musculus	stroke	10 day after stroke	240	chronic	subacute	brain		male					

@@ -1,0 +1,10 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM7867514	control-1	Rattus norvegicus	naive_control					brain	hippocampus	male		none			
+GSM7867515	control-2	Rattus norvegicus	naive_control					brain	hippocampus	male		none			
+GSM7867516	control-3	Rattus norvegicus	naive_control					brain	hippocampus	male		none			
+GSM7867517	PSCI-1	Rattus norvegicus	stroke	Cognitive impairment after MCAO, with regular feeding for 2 weeks	336	chronic	subacute	brain	hippocampus	male		none			
+GSM7867518	PSCI-2	Rattus norvegicus	stroke	Cognitive impairment after MCAO, with regular feeding for 2 weeks	336	chronic	subacute	brain	hippocampus	male		none			
+GSM7867519	PSCI-3	Rattus norvegicus	stroke	Cognitive impairment after MCAO, with regular feeding for 2 weeks	336	chronic	subacute	brain	hippocampus	male		none			
+GSM7867520	taVNS-1	Rattus norvegicus	stroke	Cognitive impairment after MACO, with taVNS intervention for 2 weeks	336	chronic	subacute	brain	hippocampus	male		taVNS			
+GSM7867521	taVNS-2	Rattus norvegicus	stroke	Cognitive impairment after MACO, with taVNS intervention for 2 weeks	336	chronic	subacute	brain	hippocampus	male		taVNS			
+GSM7867522	taVNS-3	Rattus norvegicus	stroke	Cognitive impairment after MACO, with taVNS intervention for 2 weeks	336	chronic	subacute	brain	hippocampus	male		taVNS			

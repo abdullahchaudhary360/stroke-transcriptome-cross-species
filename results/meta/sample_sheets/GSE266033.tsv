@@ -1,0 +1,11 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM8239678	25.4 WT Sham	Mus musculus	sham					brain	contralateral hippocampus	female	12 months old	none		single-cell (mixed)	
+GSM8239679	25.4 WT MCAO	Mus musculus	stroke					brain	ipsilateral hippocampus	female	12 months old	none		single-cell (mixed)	
+GSM8239680	28.8 WT Sham	Mus musculus	sham					brain	contralateral hippocampus	male	12 months old	none		single-cell (mixed)	
+GSM8239681	28.8 WT MCAO	Mus musculus	stroke					brain	ipsilateral hippocampus	male	12 months old	none		single-cell (mixed)	
+GSM8239682	28.2 WT Sham	Mus musculus	sham					brain	ipsilateral hippocampus	female	12 months old	none		single-cell (mixed)	
+GSM8239683	28.2 WT MCAO	Mus musculus	stroke					brain	contralateral hippocampus	female	12 months old	none		single-cell (mixed)	contralateral tissue of stroke animal
+GSM8239684	28.5 5xFAD Sham	Mus musculus	sham					brain	contralateral hippocampus	male	12 months old	none	5xFAD	single-cell (mixed)	
+GSM8239685	28.5 5xFAD MCAO	Mus musculus	stroke					brain	ipsilateral hippocampus	male	12 months old	none	5xFAD	single-cell (mixed)	
+GSM8239686	29.4 5xFAD Sham	Mus musculus	sham					brain	contralateral hippocampus	female	12 months old	none	5xFAD	single-cell (mixed)	
+GSM8239687	29.4 5xFAD MCAO	Mus musculus	stroke					brain	ipsilateral hippocampus	female	12 months old	none	5xFAD	single-cell (mixed)	

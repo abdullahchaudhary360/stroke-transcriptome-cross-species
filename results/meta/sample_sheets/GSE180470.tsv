@@ -1,0 +1,7 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM5463135	IS1	Homo sapiens	stroke					blood							
+GSM5463136	IS2	Homo sapiens	stroke					blood							
+GSM5463137	IS3	Homo sapiens	stroke					blood							
+GSM5463138	C1	Homo sapiens	healthy_control					blood							
+GSM5463139	C2	Homo sapiens	healthy_control					blood							
+GSM5463140	C3	Homo sapiens	healthy_control					blood							

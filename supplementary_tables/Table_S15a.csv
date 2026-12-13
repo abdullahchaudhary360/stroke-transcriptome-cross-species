@@ -1,0 +1,19 @@
+note,sheet,source_file
+"Exploratory, added after internal review on 6 Dec 2026; not registered. Scripts explore6_a/b/c/c2_p1.py.",1_within_species_pairs,A_PAIRWISE_SUMMARY.csv
+"Exploratory, added after internal review on 6 Dec 2026; not registered. Scripts explore6_a/b/c/c2_p1.py.",1_three_dataset_subsets,A_SUBSET_SUMMARY.csv
+"Exploratory, added after internal review on 6 Dec 2026; not registered. Scripts explore6_a/b/c/c2_p1.py.",2_model_dataset_level,B_MODEL_DATASET_LEVEL.csv
+"Exploratory, added after internal review on 6 Dec 2026; not registered. Scripts explore6_a/b/c/c2_p1.py.",2_model_pooled,B_MODEL_POOLED_PROFILES.csv
+"Exploratory, added after internal review on 6 Dec 2026; not registered. Scripts explore6_a/b/c/c2_p1.py.",3_recovery_phase_classes,C2_PHASE_CLASS_ENRICHMENT.csv
+"Exploratory, added after internal review on 6 Dec 2026; not registered. Scripts explore6_a/b/c/c2_p1.py.",3_recovery_phase_genes,C2_PHASE_GENE_CLASSES.csv
+"Exploratory, added after internal review on 6 Dec 2026; not registered. Scripts explore6_a/b/c/c2_p1.py.",3_marker_and_set_trajectories,C_TRAJECTORIES.csv
+"Exploratory, added after internal review on 6 Dec 2026; not registered. Scripts explore6_a/b/c/c2_p1.py.",4_pathways_PROGENy,B_PROGENY_POOLED.csv
+"Exploratory, added after internal review on 6 Dec 2026; not registered. Scripts explore6_a/b/c/c2_p1.py.",4_pathways_per_dataset,B_PROGENY_BY_STRATUM.csv
+"Exploratory, added after internal review on 6 Dec 2026; not registered. Scripts explore6_a/b/c/c2_p1.py.",4_regulators_shared_rodent,B_TF_SHARED_RODENT.csv
+"Exploratory, added after internal review on 6 Dec 2026; not registered. Scripts explore6_a/b/c/c2_p1.py.",4_network_hubs_STRING,B_STRING_HUBS.csv
+"Exploratory, added after internal review on 6 Dec 2026; not registered. Scripts explore6_a/b/c/c2_p1.py.",5_singlecell_composition,C_SC_COMPOSITION_SUMMARY.csv
+"Exploratory, added after internal review on 6 Dec 2026; not registered. Scripts explore6_a/b/c/c2_p1.py.",5_singlecell_decomposition,C_SC_DECOMPOSITION_SUMMARY.csv
+"Exploratory, added after internal review on 6 Dec 2026; not registered. Scripts explore6_a/b/c/c2_p1.py.",5_singlecell_top_cell_type,C_SC_TOP_CELL_TYPE.csv
+"Exploratory, added after internal review on 6 Dec 2026; not registered. Scripts explore6_a/b/c/c2_p1.py.",5_singlecell_eight_genes,C_SC_EIGHT_GENES.csv
+"Exploratory, added after internal review on 6 Dec 2026; not registered. Scripts explore6_a/b/c/c2_p1.py.",6_reactive_astrocytes,D_REACTIVE_ASTROCYTES.csv
+"Exploratory, added after internal review on 6 Dec 2026; not registered. Scripts explore6_a/b/c/c2_p1.py.",7_drug_target_summary,E_DRUG_TARGET_SUMMARY.csv
+"Exploratory, added after internal review on 6 Dec 2026; not registered. Scripts explore6_a/b/c/c2_p1.py.",7_targets_opposite_in_human,E_TARGETS_RODENT_ROBUST_HUMAN_OPPOSITE.csv

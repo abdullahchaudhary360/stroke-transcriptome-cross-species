@@ -1,0 +1,13 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM6783848	WT_Sham_rep1 [RNA-seq]	Mus musculus	sham					brain				none		microglia	
+GSM6783849	WT_Sham_rep2 [RNA-seq]	Mus musculus	sham					brain				none		microglia	
+GSM6783850	WT_Sham_rep3 [RNA-seq]	Mus musculus	sham					brain				none		microglia	
+GSM6783851	HDAC3miKO_Sham_rep1 [RNA-seq]	Mus musculus	sham					brain				none	HDAC3 knockout	microglia	
+GSM6783852	HDAC3miKO_Sham_rep2 [RNA-seq]	Mus musculus	sham					brain				none	HDAC3 knockout	microglia	
+GSM6783853	HDAC3miKO_Sham_rep3 [RNA-seq]	Mus musculus	sham					brain				none	HDAC3 knockout	microglia	
+GSM6783854	WT_tFCI_rep1 [RNA-seq]	Mus musculus	stroke					brain				none		microglia	
+GSM6783855	WT_tFCI_rep2 [RNA-seq]	Mus musculus	stroke					brain				none		microglia	
+GSM6783856	WT_tFCI_rep3 [RNA-seq]	Mus musculus	stroke					brain				none		microglia	
+GSM6783857	HDAC3miKO_tFCI_rep1 [RNA-seq]	Mus musculus	stroke					brain				none	HDAC3 knockout	microglia	
+GSM6783858	HDAC3miKO_tFCI_rep2 [RNA-seq]	Mus musculus	stroke					brain				none	HDAC3 knockout	microglia	
+GSM6783859	HDAC3miKO_tFCI_rep3 [RNA-seq]	Mus musculus	stroke					brain				none	HDAC3 knockout	microglia	

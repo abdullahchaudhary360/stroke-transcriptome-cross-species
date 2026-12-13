@@ -1,0 +1,17 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM4221551	iM1 non-recoverd (ID in manuscript: 17)	Mus musculus	stroke					brain	ipsilateral cortex						
+GSM4221552	iM1 non-recoverd (ID in manuscript: 19)	Mus musculus	stroke					brain	ipsilateral cortex						
+GSM4221553	iM1 recoverd (ID in manuscript: 23)	Mus musculus	stroke					brain	ipsilateral cortex						
+GSM4221554	iM1 non-recoverd (ID in manuscript: 20)	Mus musculus	stroke					brain	ipsilateral cortex						
+GSM4221555	iM1 recoverd (ID in manuscript: 28)	Mus musculus	stroke					brain	ipsilateral cortex						
+GSM4221556	iM1 non-recoverd (ID in manuscript: 21)	Mus musculus	stroke					brain	ipsilateral cortex						
+GSM4221557	iM1 recoverd (ID in manuscript: 6)	Mus musculus	stroke					brain	ipsilateral cortex						
+GSM4221558	iM1 non-recoverd (ID in manuscript: 29)	Mus musculus	stroke					brain	ipsilateral cortex						
+GSM4221559	cM1 non-recoverd (ID in manuscript: 17)	Mus musculus	stroke					brain	contralateral cortex						contralateral tissue of stroke animal
+GSM4221560	cM1 non-recoverd (ID in manuscript: 19)	Mus musculus	stroke					brain	contralateral cortex						contralateral tissue of stroke animal
+GSM4221561	cM1 recoverd (ID in manuscript: 6)	Mus musculus	stroke					brain	contralateral cortex						contralateral tissue of stroke animal
+GSM4221562	cM1 non-recoverd (ID in manuscript: 20)	Mus musculus	stroke					brain	contralateral cortex						contralateral tissue of stroke animal
+GSM4221563	cM1 recoverd (ID in manuscript: 28)	Mus musculus	stroke					brain	contralateral cortex						contralateral tissue of stroke animal
+GSM4221564	cM1 non-recoverd (ID in manuscript: 21)	Mus musculus	stroke					brain	contralateral cortex						contralateral tissue of stroke animal
+GSM4221565	cM1 recoverd (ID in manuscript: 23)	Mus musculus	stroke					brain	contralateral cortex						contralateral tissue of stroke animal
+GSM4221566	cM1 non-recoverd (ID in manuscript: 29)	Mus musculus	stroke					brain	contralateral cortex						contralateral tissue of stroke animal

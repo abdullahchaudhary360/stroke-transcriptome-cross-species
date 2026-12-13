@@ -1,0 +1,49 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM4985094	contralateral astrocyte replicate1	Mus musculus	stroke					brain	contralateral					astrocyte	contralateral tissue of stroke animal (inferred)
+GSM4985095	contralateral astrocyte replicate2	Mus musculus	stroke					brain	contralateral					astrocyte	contralateral tissue of stroke animal (inferred)
+GSM4985096	contralateral astrocyte replicate3	Mus musculus	stroke					brain	contralateral					astrocyte	contralateral tissue of stroke animal (inferred)
+GSM4985097	contralateral astrocyte replicate4	Mus musculus	stroke					brain	contralateral					astrocyte	contralateral tissue of stroke animal (inferred)
+GSM4985098	contralateral astrocyte replicate5	Mus musculus	stroke					brain	contralateral					astrocyte	contralateral tissue of stroke animal (inferred)
+GSM4985099	contralateral astrocyte replicate6	Mus musculus	stroke					brain	contralateral					astrocyte	contralateral tissue of stroke animal (inferred)
+GSM4985100	contralateral endothelial cell replicate1	Mus musculus	stroke					brain	contralateral					endothelial	contralateral tissue of stroke animal (inferred)
+GSM4985101	contralateral endothelial cell replicate2	Mus musculus	stroke					brain	contralateral					endothelial	contralateral tissue of stroke animal (inferred)
+GSM4985102	contralateral endothelial cell replicate3	Mus musculus	stroke					brain	contralateral					endothelial	contralateral tissue of stroke animal (inferred)
+GSM4985103	contralateral endothelial cell replicate4	Mus musculus	stroke					brain	contralateral					endothelial	contralateral tissue of stroke animal (inferred)
+GSM4985104	contralateral endothelial cell replicate5	Mus musculus	stroke					brain	contralateral					endothelial	contralateral tissue of stroke animal (inferred)
+GSM4985105	contralateral endothelial cell replicate6	Mus musculus	stroke					brain	contralateral					endothelial	contralateral tissue of stroke animal (inferred)
+GSM4985106	contralateral microglia replicate1	Mus musculus	stroke					brain	contralateral					microglia	contralateral tissue of stroke animal (inferred)
+GSM4985107	contralateral microglia replicate2	Mus musculus	stroke					brain	contralateral					microglia	contralateral tissue of stroke animal (inferred)
+GSM4985108	contralateral microglia replicate3	Mus musculus	stroke					brain	contralateral					microglia	contralateral tissue of stroke animal (inferred)
+GSM4985109	contralateral microglia replicate4	Mus musculus	stroke					brain	contralateral					microglia	contralateral tissue of stroke animal (inferred)
+GSM4985110	contralateral microglia replicate5	Mus musculus	stroke					brain	contralateral					microglia	contralateral tissue of stroke animal (inferred)
+GSM4985111	contralateral microglia replicate6	Mus musculus	stroke					brain	contralateral					microglia	contralateral tissue of stroke animal (inferred)
+GSM4985112	contralateral pericyte replicate1	Mus musculus	stroke					brain	contralateral					pericyte	contralateral tissue of stroke animal (inferred)
+GSM4985113	contralateral pericyte replicate2	Mus musculus	stroke					brain	contralateral					pericyte	contralateral tissue of stroke animal (inferred)
+GSM4985114	contralateral pericyte replicate3	Mus musculus	stroke					brain	contralateral					pericyte	contralateral tissue of stroke animal (inferred)
+GSM4985115	contralateral pericyte replicate4	Mus musculus	stroke					brain	contralateral					pericyte	contralateral tissue of stroke animal (inferred)
+GSM4985116	contralateral pericyte replicate5	Mus musculus	stroke					brain	contralateral					pericyte	contralateral tissue of stroke animal (inferred)
+GSM4985117	contralateral pericyte replicate6	Mus musculus	stroke					brain	contralateral					pericyte	contralateral tissue of stroke animal (inferred)
+GSM4985118	ipsilateral astrocyte replicate1	Mus musculus	stroke					brain	ipsilateral					astrocyte	
+GSM4985119	ipsilateral astrocyte replicate2	Mus musculus	stroke					brain	ipsilateral					astrocyte	
+GSM4985120	ipsilateral astrocyte replicate3	Mus musculus	stroke					brain	ipsilateral					astrocyte	
+GSM4985121	ipsilateral astrocyte replicate4	Mus musculus	stroke					brain	ipsilateral					astrocyte	
+GSM4985122	ipsilateral astrocyte replicate5	Mus musculus	stroke					brain	ipsilateral					astrocyte	
+GSM4985123	ipsilateral astrocyte replicate6	Mus musculus	stroke					brain	ipsilateral					astrocyte	
+GSM4985124	ipsilateral endothelial cell replicate1	Mus musculus	stroke					brain	ipsilateral					endothelial	
+GSM4985125	ipsilateral endothelial cell replicate2	Mus musculus	stroke					brain	ipsilateral					endothelial	
+GSM4985126	ipsilateral endothelial cell replicate3	Mus musculus	stroke					brain	ipsilateral					endothelial	
+GSM4985127	ipsilateral endothelial cell replicate4	Mus musculus	stroke					brain	ipsilateral					endothelial	
+GSM4985128	ipsilateral endothelial cell replicate5	Mus musculus	stroke					brain	ipsilateral					endothelial	
+GSM4985129	ipsilateral endothelial cell replicate6	Mus musculus	stroke					brain	ipsilateral					endothelial	
+GSM4985130	ipsilateral pericyte replicate1	Mus musculus	stroke					brain	ipsilateral					pericyte	
+GSM4985131	ipsilateral pericyte replicate2	Mus musculus	stroke					brain	ipsilateral					pericyte	
+GSM4985132	ipsilateral pericyte replicate3	Mus musculus	stroke					brain	ipsilateral					pericyte	
+GSM4985133	ipsilateral pericyte replicate4	Mus musculus	stroke					brain	ipsilateral					pericyte	
+GSM4985134	ipsilateral pericyte replicate5	Mus musculus	stroke					brain	ipsilateral					pericyte	
+GSM4985135	ipsilateral pericyte replicate6	Mus musculus	stroke					brain	ipsilateral					pericyte	
+GSM4985136	ipsilateral microglia replicate1	Mus musculus	stroke					brain	ipsilateral					microglia	
+GSM4985137	ipsilateral microglia replicate2	Mus musculus	stroke					brain	ipsilateral					microglia	
+GSM4985138	ipsilateral microglia replicate3	Mus musculus	stroke					brain	ipsilateral					microglia	
+GSM4985139	ipsilateral microglia replicate4	Mus musculus	stroke					brain	ipsilateral					microglia	
+GSM4985140	ipsilateral microglia replicate5	Mus musculus	stroke					brain	ipsilateral					microglia	
+GSM4985141	ipsilateral microglia replicate6	Mus musculus	stroke					brain	ipsilateral					microglia	

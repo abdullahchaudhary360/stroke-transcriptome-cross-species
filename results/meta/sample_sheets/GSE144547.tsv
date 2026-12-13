@@ -1,0 +1,4 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM4290695	contralateral_cerebellar_cortex	Rattus norvegicus	stroke	Left cerebellar cortex, 2days after MCAO	48	subacute	acute	brain	contralateral cortex	male	9w				contralateral tissue of stroke animal
+GSM4290696	ipsilateral_cerebellar_cortex	Rattus norvegicus	stroke	Right cerebellar cortex, 2days after MCAO	48	subacute	acute	brain	ipsilateral cortex	male	9w				
+GSM4290697	control	Rattus norvegicus	sham	Left cerebellar cortex, 2days after sham operation	48	subacute	acute	brain	cortex	male	9w				

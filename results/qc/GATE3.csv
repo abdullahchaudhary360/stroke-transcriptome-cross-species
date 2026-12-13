@@ -1,0 +1,230 @@
+contrast,species,method,genes_all_detected,median_pairwise_r,gate3
+GSE103782_p1,Mus musculus,limma (normalised table),12968,0.932,pass
+GSE104036_p1,Mus musculus,DESeq2 (counts),17434,0.989,pass
+GSE104882_p1,Mus musculus,DESeq2 (counts),17290,0.99,pass
+GSE116878_p3,Mus musculus,DESeq2 (counts),17542,0.984,pass
+GSE131193_p1,Mus musculus,DESeq2 (counts),16497,0.979,pass
+GSE131193_p2,Mus musculus,DESeq2 (counts),16405,0.977,pass
+GSE133897_p1,Mus musculus,limma (normalised table),19213,0.983,pass
+GSE133897_p2,Mus musculus,limma (normalised table),18477,0.975,pass
+GSE135981_p1,Mus musculus,DESeq2 (counts),15845,0.933,pass
+GSE136405_p1,Mus musculus,limma (normalised table),19961,0.893,pass
+GSE136852_p3,Mus musculus,DESeq2 (counts),16039,0.975,pass
+GSE138805_p1,Mus musculus,DESeq2 (counts),14074,0.977,pass
+GSE142361_p1,Mus musculus,limma (normalised table) + age covariate,8081,0.778,pass
+GSE142445_p1,Mus musculus,DESeq2 (pseudobulk all cells),15765,0.955,pass
+GSE142445_p2,Mus musculus,DESeq2 (pseudobulk all cells),14715,0.955,pass
+GSE145265_p1,Mus musculus,DESeq2 (counts) + age covariate,9819,0.896,pass
+GSE154098_p1,Rattus norvegicus,limma (normalised table),16226,0.954,pass
+GSE155480_p1,Mus musculus,limma (normalised table),13359,0.704,pass
+GSE155480_p2,Mus musculus,limma (normalised table),14121,0.737,pass
+GSE160290_p1,Rattus norvegicus,limma (normalised table),14430,0.987,pass
+GSE160500_p1,Rattus norvegicus,DESeq2 (counts),16445,0.956,pass
+GSE163614_p1,Rattus norvegicus,limma (normalised table),13849,0.953,pass
+GSE163752_p1,Mus musculus,DESeq2 (counts) + individual block,13690,0.912,pass
+GSE163752_p2,Mus musculus,DESeq2 (counts) + individual block,10504,0.893,pass
+GSE163752_p3,Mus musculus,DESeq2 (counts) + individual block,10061,0.738,pass
+GSE163752_p4,Mus musculus,DESeq2 (counts) + individual block,9549,0.701,pass
+GSE171097_p1,Mus musculus,DESeq2 (counts),15818,0.904,pass
+GSE172456_p1,Mus musculus,DESeq2 (counts),11667,0.863,pass
+GSE172456_p2,Mus musculus,DESeq2 (counts),11230,0.846,pass
+GSE172456_p3,Mus musculus,DESeq2 (counts),11584,0.82,pass
+GSE174438_p1,Mus musculus,DESeq2 (counts),9950,0.939,pass
+GSE174574_p1,Mus musculus,DESeq2 (pseudobulk all cells),17210,0.976,pass
+GSE183439_p1,Mus musculus,DESeq2 (counts),20585,0.973,pass
+GSE184917_p1,Mus musculus,limma (normalised table),13632,0.949,pass
+GSE190171_p1,Mus musculus,DESeq2 (counts),17615,0.942,pass
+GSE191183_p1,Mus musculus,DESeq2 (counts),19369,0.972,pass
+GSE191183_p2,Mus musculus,DESeq2 (counts),18861,0.982,pass
+GSE197341_p1,Mus musculus,DESeq2 (counts),20414,0.993,pass
+GSE197341_p2,Mus musculus,DESeq2 (counts),19800,0.988,pass
+GSE199067_p1,Rattus norvegicus,DESeq2 (pseudobulk all cells),15166,0.823,pass
+GSE201054_p1,Mus musculus,DESeq2 (counts),11098,0.951,pass
+GSE202391_p1,Mus musculus,DESeq2 (counts),19896,0.975,pass
+GSE202518_p1,Homo sapiens,limma (normalised table),14245,0.976,pass
+GSE207034_p1,Mus musculus,DESeq2 (counts),22046,0.976,pass
+GSE208605_p1,Mus musculus,DESeq2 (counts),16940,0.987,pass
+GSE220042_p1,Mus musculus,DESeq2 (counts),16645,0.931,pass
+GSE225110_p1,Mus musculus,DESeq2 (counts),14804,0.978,pass
+GSE225110_p2,Mus musculus,DESeq2 (counts),14464,0.965,pass
+GSE225110_p3,Mus musculus,DESeq2 (counts),13859,0.957,pass
+GSE225110_p4,Mus musculus,DESeq2 (counts),12755,0.954,pass
+GSE225110_p5,Mus musculus,DESeq2 (counts),15835,0.93,pass
+GSE225110_p6,Mus musculus,DESeq2 (counts),15644,0.928,pass
+GSE226897_p1,Mus musculus,DESeq2 (counts),15621,0.978,pass
+GSE227186_p1,Mus musculus,DESeq2 (counts),17310,0.988,pass
+GSE234052_p1,Mus musculus,DESeq2 (counts) + individual block,16517,0.958,pass
+GSE236006_p1,Mus musculus,DESeq2 (counts),20237,0.993,pass
+GSE238125_p1,Mus musculus,DESeq2 (counts),14056,0.806,pass
+GSE238125_p2,Mus musculus,DESeq2 (counts),13877,0.719,pass
+GSE238125_p3,Mus musculus,DESeq2 (counts),13803,0.732,pass
+GSE240368_p1,Mus musculus,DESeq2 (counts) + individual block,11430,0.948,pass
+GSE242163_p1,Mus musculus,limma (normalised table) + individual bl,19308,0.977,pass
+GSE245386_p1,Mus musculus,DESeq2 (pseudobulk all cells),23440,0.982,pass
+GSE247102_p1,Mus musculus,DESeq2 (pseudobulk all cells) + individu,18421,0.982,pass
+GSE248793_p1,Mus musculus,limma (normalised table),9460,0.76,pass
+GSE253799_p1,Mus musculus,limma (normalised table),22140,0.983,pass
+GSE260488_p1,Mus musculus,DESeq2 (counts),15160,0.957,pass
+GSE261494_p1,Mus musculus,DESeq2 (pseudobulk all cells) + age cova,15082,0.958,pass
+GSE261613_p1,Mus musculus,limma (normalised table),19357,0.926,pass
+GSE262257_p1,Rattus norvegicus,DESeq2 (counts),13382,0.933,pass
+GSE263986_p1,Mus musculus,DESeq2 (counts),13989,0.956,pass
+GSE263986_p2,Mus musculus,DESeq2 (counts),7893,0.724,pass
+GSE263986_p3,Mus musculus,DESeq2 (counts),12175,0.837,pass
+GSE263986_p4,Mus musculus,DESeq2 (counts),11397,0.793,pass
+GSE265949_p1,Mus musculus,DESeq2 (counts),32735,0.986,pass
+GSE267240_p1,Mus musculus,DESeq2 (pseudobulk all cells),18549,0.944,pass
+GSE268505_p1,Mus musculus,limma (normalised table),24569,0.983,pass
+GSE269173_p1,Mus musculus,DESeq2 (counts),21500,0.909,pass
+GSE270766_p1,Mus musculus,DESeq2 (counts),18269,0.882,pass
+GSE270766_p2,Mus musculus,DESeq2 (counts),16467,0.804,pass
+GSE272485_p1,Rattus norvegicus,DESeq2 (counts),15557,0.959,pass
+GSE279377_p1,Rattus norvegicus,limma (normalised table),10890,0.979,pass
+GSE283465_p1,Rattus norvegicus,limma (normalised table),12716,0.965,pass
+GSE283465_p2,Rattus norvegicus,limma (normalised table),12654,0.951,pass
+GSE287142_p1,Mus musculus,DESeq2 (counts),15944,0.927,pass
+GSE297583_p1,Rattus norvegicus,limma (normalised table),18233,0.984,pass
+GSE297583_p2,Rattus norvegicus,limma (normalised table),18490,0.96,pass
+GSE298799_p1,Mus musculus,DESeq2 (counts),19040,0.978,pass
+GSE298799_p2,Mus musculus,DESeq2 (counts),19518,0.984,pass
+GSE298799_p4,Mus musculus,DESeq2 (counts),18716,0.982,pass
+GSE298799_p5,Mus musculus,DESeq2 (counts),18642,0.943,pass
+GSE303321_p1,Mus musculus,DESeq2 (counts),18845,0.974,pass
+GSE313863_p1,Mus musculus,limma (normalised table),13614,0.951,pass
+GSE319066_p1,Mus musculus,DESeq2 (pseudobulk all cells),22181,0.981,pass
+GSE319066_p2,Mus musculus,DESeq2 (pseudobulk all cells),21212,0.939,pass
+GSE324069_p1,Rattus norvegicus,limma (normalised table),15395,0.924,pass
+GSE328360_p1,Mus musculus,DESeq2 (counts),19123,0.978,pass
+GSE331114_p1,Homo sapiens,DESeq2 (pseudobulk all cells),23028,0.949,pass
+GSE332910_p1,Mus musculus,DESeq2 (pseudobulk all cells),28156,0.985,pass
+GSE332910_p2,Mus musculus,DESeq2 (pseudobulk all cells),27897,0.983,pass
+GSE343620_p1,Mus musculus,DESeq2 (counts),14155,0.951,pass
+GSE345807_p1,Rattus norvegicus,DESeq2 (pseudobulk all cells),19974,0.987,pass
+GSE349751_p1,Mus musculus,DESeq2 (counts),19532,0.955,pass
+GSE351752_p1,Mus musculus,limma (normalised table),21829,0.968,pass
+GSE95401_p1,Mus musculus,limma (normalised table),16379,0.987,pass
+GSE95401_p2,Mus musculus,limma (normalised table),16245,0.988,pass
+GSE95401_p3,Mus musculus,limma (normalised table),16576,0.985,pass
+GSE137482_p1,Mus musculus,DESeq2 (counts),14634,0.959,pass
+GSE225948_p1,Mus musculus,DESeq2 (pseudobulk all cells),10192,0.923,pass
+GSE225948_p2,Mus musculus,DESeq2 (pseudobulk all cells),11284,0.936,pass
+GSE225948_p3,Mus musculus,DESeq2 (pseudobulk all cells) + age cova,11170,0.853,pass
+GSE225948_p4,Mus musculus,DESeq2 (pseudobulk all cells) + age cova,11304,0.863,pass
+GSE99206_p1,Rattus norvegicus,DESeq2 (counts),12342,0.951,pass
+GSE106680_p1,Rattus norvegicus,"limma (array, series matrix, quantile-no",30386,0.971,pass
+GSE106931_p1,Rattus norvegicus,"limma (array, series matrix, quantile-no",31042,0.966,pass
+GSE110141_p1,Mus musculus,"limma (array, series matrix, quantile-no",7186,0.642,pass
+GSE115527_p1,Mus musculus,"limma (array, series matrix, quantile-no",25697,0.769,pass
+GSE148350_p1,Rattus norvegicus,"limma (array, series matrix, quantile-no",29214,0.98,pass
+GSE163654_p1,Mus musculus,"limma (array, series matrix, quantile-no",41345,0.983,pass
+GSE163654_p2,Rattus norvegicus,"limma (array, series matrix, quantile-no",36685,0.981,pass
+GSE16561_p1,Homo sapiens,"limma (array, series matrix, quantile-no",24531,0.959,pass
+GSE166162_p1,Rattus norvegicus,"limma (array, series matrix, quantile-no",31042,0.994,pass
+GSE186798_p1,Homo sapiens,"limma (array, series matrix, quantile-no",21511,0.845,pass
+GSE186798_p2,Homo sapiens,"limma (array, series matrix, quantile-no",21511,0.826,pass
+GSE186798_p3,Homo sapiens,"limma (array, series matrix, quantile-no",21511,0.93,pass
+GSE21136_p1,Rattus norvegicus,"limma (array, series matrix, quantile-no",31042,0.984,pass
+GSE22255_p1,Homo sapiens,"limma (array, series matrix, quantile-no",54613,0.979,pass
+GSE23160_p1,Mus musculus,"limma (array, series matrix, quantile-no",0,,n/a (ratio data)
+GSE23160_p2,Mus musculus,"limma (array, series matrix, quantile-no",0,,n/a (ratio data)
+GSE232244_p1,Mus musculus,"limma (array, series matrix, quantile-no",41345,0.981,pass
+GSE233811_p1,Mus musculus,DESeq2 (counts),12800,0.947,pass
+GSE233811_p2,Mus musculus,DESeq2 (counts),13044,0.938,pass
+GSE23651_p1,Rattus norvegicus,"limma (array, series matrix, quantile-no",22523,0.995,pass
+GSE278554_p1,Mus musculus,"limma (array, series matrix, quantile-no",23765,0.941,pass
+GSE28731_p1,Mus musculus,"limma (array, series matrix, quantile-no",45037,0.991,pass
+GSE30655_p1,Mus musculus,"limma (array, series matrix, quantile-no",45037,0.984,pass
+GSE32529_p1,Mus musculus,"limma (array, series matrix, quantile-no",45037,0.978,pass
+GSE32529_p3,Mus musculus,"limma (array, series matrix, quantile-no",45037,0.991,pass
+GSE325853_p1,Mus musculus,"limma (array, series matrix, quantile-no",28944,0.992,pass
+GSE33725_p1,Rattus norvegicus,"limma (array, series matrix, quantile-no",41012,0.974,pass
+GSE35338_p1,Mus musculus,"limma (array, series matrix, quantile-no",45037,0.978,pass
+GSE35338_p2,Mus musculus,"limma (array, series matrix, quantile-no",45037,0.98,pass
+GSE35589_p1,Macaca fascicularis,"limma (array, series matrix, quantile-no",7889,0.604,n/a (ratio data)
+GSE36010_p1,Rattus norvegicus,"limma (array, series matrix, quantile-no",20391,0.947,pass
+GSE36010_p2,Rattus norvegicus,"limma (array, series matrix, quantile-no",20391,0.91,pass
+GSE36010_p3,Rattus norvegicus,"limma (array, series matrix, quantile-no",20391,0.954,pass
+GSE36010_p4,Rattus norvegicus,"limma (array, series matrix, quantile-no",20391,0.943,pass
+GSE38037_p1,Rattus norvegicus,"limma (array, series matrix, quantile-no",684,0.367,n/a (ratio data)
+GSE52001_p1,Rattus norvegicus,"limma (array, series matrix, quantile-no",19477,0.976,pass
+GSE55260_p1,Rattus norvegicus,"limma (array, series matrix, quantile-no",28826,0.982,pass
+GSE58720_p1,Mus musculus,"limma (array, series matrix, quantile-no",55700,0.976,pass
+GSE60820_p1,Mus musculus,"limma (array, series matrix, quantile-no",235743,0.986,pass
+GSE61616_p1,Rattus norvegicus,"limma (array, series matrix, quantile-no",30978,0.924,pass
+GSE63_p1,Mus musculus,"limma (array, series matrix, quantile-no",5224,0.928,pass
+GSE77986_p1,Mus musculus,"limma (array, series matrix, quantile-no",41345,0.984,pass
+GSE78731_p1,Rattus norvegicus,"limma (array, series matrix, quantile-no",30367,0.989,pass
+GSE81302_p1,Rattus norvegicus,"limma (array, series matrix, quantile-no",36685,0.978,pass
+GSE93376_p1,Mus musculus,"limma (array, series matrix, quantile-no",45037,0.986,pass
+GSE97533_p1,Rattus norvegicus,"limma (array, series matrix, quantile-no",31042,1.0,pass
+GSE97537_p1,Rattus norvegicus,"limma (array, series matrix, quantile-no",31042,0.98,pass
+GSE122345_p1,Mus musculus,"DESeq2 (counts) (paired design, individu",23036,0.986,pass
+GSE145839_p1,Mus musculus,DESeq2 (counts) + individual block,16431,0.962,pass
+GSE173544_p1,Mus musculus,DESeq2 (counts) + individual block,16597,0.846,pass
+GSE173714_p1,Mus musculus,DESeq2 (counts) + individual block,17527,0.984,pass
+GSE175504_p1,Mus musculus,DESeq2 (counts) + individual block,14617,0.826,pass
+GSE197731_p1,Mus musculus,DESeq2 (pseudobulk all cells) + individu,16043,0.969,pass
+GSE213177_p1,Mus musculus,limma (normalised table) + individual bl,13962,0.988,pass
+GSE286075_p1,Mus musculus,DESeq2 (counts) + individual block,12188,0.873,pass
+GSE294912_p2,Mus musculus,DESeq2 (counts) + individual block,5858,0.862,pass
+GSE302342_p1,Mus musculus,"limma (normalised table) (paired design,",27344,0.993,pass
+GSE223744_p1,Mus musculus,DESeq2 (counts),17026,0.963,pass
+GSE246344_p1,Rattus norvegicus,DESeq2 (counts),15642,0.972,pass
+GSE280846_p1,Mus musculus,DESeq2 (counts) + individual block,15132,0.945,pass
+GSE280846_p2,Mus musculus,DESeq2 (counts) + individual block,15703,0.984,pass
+GSE283970_p1,Macaca fascicularis,DESeq2 (counts) + individual block,15651,0.946,pass
+GSE283970_p2,Macaca fascicularis,DESeq2 (counts) + individual block,15506,0.95,pass
+GSE196266_p1,Mus musculus,"limma (array, series matrix, quantile-no",23839,0.979,pass
+GSE102541_p1,Homo sapiens,"limma (array, series matrix, quantile-no",125631,0.96,pass
+GSE122709_p1,Homo sapiens,DESeq2 (counts),17636,0.956,pass
+GSE122709_p2,Homo sapiens,DESeq2 (counts),17567,0.916,pass
+GSE140275_p1,Homo sapiens,limma (normalised table),12138,0.811,pass
+GSE162955_p1,Homo sapiens,"limma (array, series matrix, quantile-no",68452,0.955,pass
+GSE180470_p1,Homo sapiens,limma (normalised table),14602,0.96,pass
+GSE197829_p1,Homo sapiens,DESeq2 (counts),11686,0.933,pass
+GSE58294_p1,Homo sapiens,"limma (array, series matrix, quantile-no",9917,0.911,pass
+GSE162955_p2,Homo sapiens,"limma (array, series matrix, quantile-no",68452,0.957,pass
+GSE212732_p1,Rattus norvegicus,"limma (array, series matrix, quantile-no",36685,0.962,pass
+GSE56267_p1,Homo sapiens,DESeq2 (counts),18034,0.829,pass
+GSE106294_p1,Mus musculus,DESeq2 (counts),13499,0.909,pass
+GSE301448_p1,Mus musculus,DESeq2 (counts),13655,0.962,pass
+GSE199066_p1,Rattus norvegicus,DESeq2 (counts),16831,0.961,pass
+GSE211253_p1,Rattus norvegicus,DESeq2 (counts),15748,0.941,pass
+GSE294912_p1,Mus musculus,DESeq2 (counts) + individual block,16079,0.987,pass
+GSE112348_p1,Mus musculus,limma (normalised table),13463,0.968,pass
+GSE178439_p1,Rattus norvegicus,"limma (array, series matrix, quantile-no",33255,0.989,pass
+GSE223714_p1,Mus musculus,DESeq2 (counts),14457,0.923,pass
+GSE266033_p1,Mus musculus,DESeq2 (pseudobulk all cells) + individu,17454,0.948,pass
+GSE162072_p1,Rattus norvegicus,"limma (array, series matrix, quantile-no",13810,0.95,pass
+GSE250245_p1,Rattus norvegicus,DESeq2 (pseudobulk all cells) + individu,19756,0.987,pass
+GSE107983_p1,Mus musculus,"limma (array, series matrix, quantile-no",35556,0.973,pass
+GSE131712_p1,Mus musculus,limma (normalised table),21450,0.973,pass
+GSE131712_p2,Mus musculus,limma (normalised table),21492,0.987,pass
+GSE107452_p2,Macaca mulatta,"limma (array, series matrix, quantile-no",16476,0.992,pass
+GSE107452_p1,Macaca mulatta,"limma (array, series matrix, quantile-no",16476,0.977,pass
+GSE119121_p1,Rattus norvegicus,"limma (array, series matrix, quantile-no",27596,0.988,pass
+GSE116878_p2,Mus musculus,DESeq2 (counts),16823,0.979,pass
+GSE244016_p1,Mus musculus,DESeq2 (counts),21700,0.992,pass
+GSE244016_p2,Mus musculus,DESeq2 (counts),20153,0.982,pass
+GSE4206_p1,Rattus norvegicus,"limma (array, series matrix, quantile-no",15859,0.958,pass
+GSE298799_p3,Mus musculus,DESeq2 (counts),7291,0.576,pass
+GSE210512_p1,Rattus norvegicus,"limma (array, series matrix, quantile-no",27596,0.992,pass
+GSE210512_p2,Rattus norvegicus,"limma (array, series matrix, quantile-no",27596,0.985,pass
+GSE227317_p1,Rattus norvegicus,limma (normalised table),9843,0.926,pass
+GSE268634_p1,Rattus norvegicus,DESeq2 (counts),19480,0.948,pass
+GSE345907_p1,Rattus norvegicus,DESeq2 (counts),14868,0.957,pass
+GSE232014_p1,Mus musculus,DESeq2 (counts),44196,0.991,pass
+GSE98319_p1,Mus musculus,"limma (array, series matrix, quantile-no",19776,0.993,pass
+GSE202659_p1,Mus musculus,DESeq2 (counts),20930,0.98,pass
+GSE252622_p1,Mus musculus,limma (normalised table),17864,0.978,pass
+GSE309181_p1,Mus musculus,DESeq2 (counts) + individual block,15951,0.991,pass
+GSE312001_p1,Mus musculus,DESeq2 (counts),17945,0.984,pass
+GSE120565_p1,Mus musculus,"limma (array, series matrix, quantile-no",23746,0.982,pass
+GSE160030_p1,Mus musculus,"limma (array, series matrix, quantile-no",25696,0.989,pass
+GSE146882_p1,Homo sapiens,"limma (array, series matrix, quantile-no",18497,0.97,pass
+GSE236381_p1,Homo sapiens,"limma (array, series matrix, quantile-no",7441,0.945,pass
+GSE158312_p1,Homo sapiens,DESeq2 (counts),16544,0.98,pass
+GSE201258_p1,Rattus norvegicus,"limma (array, series matrix, quantile-no",14724,0.982,pass
+GSE198710_p1,Homo sapiens,"limma (array, series matrix, quantile-no",18889,0.953,pass
+GSE146930_p1,Mus musculus,DESeq2 (counts),13029,0.861,pass
+GSE304010_p1,Mus musculus,DESeq2 (counts),23993,0.967,pass

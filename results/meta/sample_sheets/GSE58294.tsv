@@ -1,0 +1,93 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM1406033	BLOOD_Control_Rep1	Homo sapiens	healthy_control	Control				blood							
+GSM1406034	BLOOD_Control_Rep2	Homo sapiens	healthy_control	Control				blood							
+GSM1406035	BLOOD_Control_Rep3	Homo sapiens	healthy_control	Control				blood							
+GSM1406036	BLOOD_Control_Rep4	Homo sapiens	healthy_control	Control				blood							
+GSM1406037	BLOOD_Control_Rep5	Homo sapiens	healthy_control	Control				blood							
+GSM1406038	BLOOD_Control_Rep6	Homo sapiens	healthy_control	Control				blood							
+GSM1406039	BLOOD_Control_Rep7	Homo sapiens	healthy_control	Control				blood							
+GSM1406040	BLOOD_Control_Rep8	Homo sapiens	healthy_control	Control				blood							
+GSM1406041	BLOOD_Control_Rep9	Homo sapiens	healthy_control	Control				blood							
+GSM1406042	BLOOD_Control_Rep10	Homo sapiens	healthy_control	Control				blood							
+GSM1406043	BLOOD_Control_Rep11	Homo sapiens	healthy_control	Control				blood							
+GSM1406044	BLOOD_Control_Rep12	Homo sapiens	healthy_control	Control				blood							
+GSM1406045	BLOOD_Control_Rep13	Homo sapiens	healthy_control	Control				blood							
+GSM1406046	BLOOD_Control_Rep14	Homo sapiens	healthy_control	Control				blood							
+GSM1406047	BLOOD_Control_Rep15	Homo sapiens	healthy_control	Control				blood							
+GSM1406048	BLOOD_Control_Rep16	Homo sapiens	healthy_control	Control				blood							
+GSM1406049	BLOOD_Control_Rep17	Homo sapiens	healthy_control	Control				blood							
+GSM1406050	BLOOD_Control_Rep18	Homo sapiens	healthy_control	Control				blood							
+GSM1406051	BLOOD_Control_Rep19	Homo sapiens	healthy_control	Control				blood							
+GSM1406052	BLOOD_Control_Rep20	Homo sapiens	healthy_control	Control				blood							
+GSM1406053	BLOOD_Control_Rep21	Homo sapiens	healthy_control	Control				blood							
+GSM1406054	BLOOD_Control_Rep22	Homo sapiens	healthy_control	Control				blood							
+GSM1406055	BLOOD_Control_Rep23	Homo sapiens	healthy_control	Control				blood							
+GSM1406056	BLOOD_Cardioembolic_STROKE_Rep1	Homo sapiens	stroke	3	3	acute	acute	blood							
+GSM1406057	BLOOD_Cardioembolic_STROKE_Rep2	Homo sapiens	stroke	3	3	acute	acute	blood							
+GSM1406058	BLOOD_Cardioembolic_STROKE_Rep3	Homo sapiens	stroke	3	3	acute	acute	blood							
+GSM1406059	BLOOD_Cardioembolic_STROKE_Rep4	Homo sapiens	stroke	3	3	acute	acute	blood							
+GSM1406060	BLOOD_Cardioembolic_STROKE_Rep5	Homo sapiens	stroke	3	3	acute	acute	blood							
+GSM1406061	BLOOD_Cardioembolic_STROKE_Rep6	Homo sapiens	stroke	3	3	acute	acute	blood							
+GSM1406062	BLOOD_Cardioembolic_STROKE_Rep7	Homo sapiens	stroke	3	3	acute	acute	blood							
+GSM1406063	BLOOD_Cardioembolic_STROKE_Rep8	Homo sapiens	stroke	3	3	acute	acute	blood							
+GSM1406064	BLOOD_Cardioembolic_STROKE_Rep9	Homo sapiens	stroke	3	3	acute	acute	blood							
+GSM1406065	BLOOD_Cardioembolic_STROKE_Rep10	Homo sapiens	stroke	3	3	acute	acute	blood							
+GSM1406066	BLOOD_Cardioembolic_STROKE_Rep11	Homo sapiens	stroke	3	3	acute	acute	blood							
+GSM1406067	BLOOD_Cardioembolic_STROKE_Rep12	Homo sapiens	stroke	3	3	acute	acute	blood							
+GSM1406068	BLOOD_Cardioembolic_STROKE_Rep13	Homo sapiens	stroke	3	3	acute	acute	blood							
+GSM1406069	BLOOD_Cardioembolic_STROKE_Rep14	Homo sapiens	stroke	3	3	acute	acute	blood							
+GSM1406070	BLOOD_Cardioembolic_STROKE_Rep15	Homo sapiens	stroke	3	3	acute	acute	blood							
+GSM1406071	BLOOD_Cardioembolic_STROKE_Rep16	Homo sapiens	stroke	3	3	acute	acute	blood							
+GSM1406072	BLOOD_Cardioembolic_STROKE_Rep17	Homo sapiens	stroke	3	3	acute	acute	blood							
+GSM1406073	BLOOD_Cardioembolic_STROKE_Rep18	Homo sapiens	stroke	3	3	acute	acute	blood							
+GSM1406074	BLOOD_Cardioembolic_STROKE_Rep19	Homo sapiens	stroke	3	3	acute	acute	blood							
+GSM1406075	BLOOD_Cardioembolic_STROKE_Rep20	Homo sapiens	stroke	3	3	acute	acute	blood							
+GSM1406076	BLOOD_Cardioembolic_STROKE_Rep21	Homo sapiens	stroke	3	3	acute	acute	blood							
+GSM1406077	BLOOD_Cardioembolic_STROKE_Rep22	Homo sapiens	stroke	3	3	acute	acute	blood							
+GSM1406078	BLOOD_Cardioembolic_STROKE_Rep23	Homo sapiens	stroke	3	3	acute	acute	blood							
+GSM1406079	BLOOD_Cardioembolic_STROKE_Rep24	Homo sapiens	stroke	5	5	acute	acute	blood							
+GSM1406080	BLOOD_Cardioembolic_STROKE_Rep25	Homo sapiens	stroke	5	5	acute	acute	blood							
+GSM1406081	BLOOD_Cardioembolic_STROKE_Rep26	Homo sapiens	stroke	5	5	acute	acute	blood							
+GSM1406082	BLOOD_Cardioembolic_STROKE_Rep27	Homo sapiens	stroke	5	5	acute	acute	blood							
+GSM1406083	BLOOD_Cardioembolic_STROKE_Rep28	Homo sapiens	stroke	5	5	acute	acute	blood							
+GSM1406084	BLOOD_Cardioembolic_STROKE_Rep29	Homo sapiens	stroke	5	5	acute	acute	blood							
+GSM1406085	BLOOD_Cardioembolic_STROKE_Rep30	Homo sapiens	stroke	5	5	acute	acute	blood							
+GSM1406086	BLOOD_Cardioembolic_STROKE_Rep31	Homo sapiens	stroke	5	5	acute	acute	blood							
+GSM1406087	BLOOD_Cardioembolic_STROKE_Rep32	Homo sapiens	stroke	5	5	acute	acute	blood							
+GSM1406088	BLOOD_Cardioembolic_STROKE_Rep33	Homo sapiens	stroke	5	5	acute	acute	blood							
+GSM1406089	BLOOD_Cardioembolic_STROKE_Rep34	Homo sapiens	stroke	5	5	acute	acute	blood							
+GSM1406090	BLOOD_Cardioembolic_STROKE_Rep35	Homo sapiens	stroke	5	5	acute	acute	blood							
+GSM1406091	BLOOD_Cardioembolic_STROKE_Rep36	Homo sapiens	stroke	5	5	acute	acute	blood							
+GSM1406092	BLOOD_Cardioembolic_STROKE_Rep37	Homo sapiens	stroke	5	5	acute	acute	blood							
+GSM1406093	BLOOD_Cardioembolic_STROKE_Rep38	Homo sapiens	stroke	5	5	acute	acute	blood							
+GSM1406094	BLOOD_Cardioembolic_STROKE_Rep39	Homo sapiens	stroke	5	5	acute	acute	blood							
+GSM1406095	BLOOD_Cardioembolic_STROKE_Rep40	Homo sapiens	stroke	5	5	acute	acute	blood							
+GSM1406096	BLOOD_Cardioembolic_STROKE_Rep41	Homo sapiens	stroke	5	5	acute	acute	blood							
+GSM1406097	BLOOD_Cardioembolic_STROKE_Rep42	Homo sapiens	stroke	5	5	acute	acute	blood							
+GSM1406098	BLOOD_Cardioembolic_STROKE_Rep43	Homo sapiens	stroke	5	5	acute	acute	blood							
+GSM1406099	BLOOD_Cardioembolic_STROKE_Rep44	Homo sapiens	stroke	5	5	acute	acute	blood							
+GSM1406100	BLOOD_Cardioembolic_STROKE_Rep45	Homo sapiens	stroke	5	5	acute	acute	blood							
+GSM1406101	BLOOD_Cardioembolic_STROKE_Rep46	Homo sapiens	stroke	5	5	acute	acute	blood							
+GSM1406102	BLOOD_Cardioembolic_STROKE_Rep47	Homo sapiens	stroke	24	24	acute	acute	blood							
+GSM1406103	BLOOD_Cardioembolic_STROKE_Rep48	Homo sapiens	stroke	24	24	acute	acute	blood							
+GSM1406104	BLOOD_Cardioembolic_STROKE_Rep49	Homo sapiens	stroke	24	24	acute	acute	blood							
+GSM1406105	BLOOD_Cardioembolic_STROKE_Rep50	Homo sapiens	stroke	24	24	acute	acute	blood							
+GSM1406106	BLOOD_Cardioembolic_STROKE_Rep51	Homo sapiens	stroke	24	24	acute	acute	blood							
+GSM1406107	BLOOD_Cardioembolic_STROKE_Rep52	Homo sapiens	stroke	24	24	acute	acute	blood							
+GSM1406108	BLOOD_Cardioembolic_STROKE_Rep53	Homo sapiens	stroke	24	24	acute	acute	blood							
+GSM1406109	BLOOD_Cardioembolic_STROKE_Rep54	Homo sapiens	stroke	24	24	acute	acute	blood							
+GSM1406110	BLOOD_Cardioembolic_STROKE_Rep55	Homo sapiens	stroke	24	24	acute	acute	blood							
+GSM1406111	BLOOD_Cardioembolic_STROKE_Rep56	Homo sapiens	stroke	24	24	acute	acute	blood							
+GSM1406112	BLOOD_Cardioembolic_STROKE_Rep57	Homo sapiens	stroke	24	24	acute	acute	blood							
+GSM1406113	BLOOD_Cardioembolic_STROKE_Rep58	Homo sapiens	stroke	24	24	acute	acute	blood							
+GSM1406114	BLOOD_Cardioembolic_STROKE_Rep59	Homo sapiens	stroke	24	24	acute	acute	blood							
+GSM1406115	BLOOD_Cardioembolic_STROKE_Rep60	Homo sapiens	stroke	24	24	acute	acute	blood							
+GSM1406116	BLOOD_Cardioembolic_STROKE_Rep61	Homo sapiens	stroke	24	24	acute	acute	blood							
+GSM1406117	BLOOD_Cardioembolic_STROKE_Rep62	Homo sapiens	stroke	24	24	acute	acute	blood							
+GSM1406118	BLOOD_Cardioembolic_STROKE_Rep63	Homo sapiens	stroke	24	24	acute	acute	blood							
+GSM1406119	BLOOD_Cardioembolic_STROKE_Rep64	Homo sapiens	stroke	24	24	acute	acute	blood							
+GSM1406120	BLOOD_Cardioembolic_STROKE_Rep65	Homo sapiens	stroke	24	24	acute	acute	blood							
+GSM1406121	BLOOD_Cardioembolic_STROKE_Rep66	Homo sapiens	stroke	24	24	acute	acute	blood							
+GSM1406122	BLOOD_Cardioembolic_STROKE_Rep67	Homo sapiens	stroke	24	24	acute	acute	blood							
+GSM1406123	BLOOD_Cardioembolic_STROKE_Rep68	Homo sapiens	stroke	24	24	acute	acute	blood							
+GSM1406124	BLOOD_Cardioembolic_STROKE_Rep69	Homo sapiens	stroke	24	24	acute	acute	blood							

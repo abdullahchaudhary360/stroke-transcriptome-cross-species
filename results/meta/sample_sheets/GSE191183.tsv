@@ -1,0 +1,19 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM5741234	S2-1	Mus musculus	stroke	2 day of ischemic injury in skull	48	subacute	acute	other organ				none			
+GSM5741235	S2-2	Mus musculus	stroke	2 day of ischemic injury in skull	48	subacute	acute	other organ				none			
+GSM5741236	S2-3	Mus musculus	stroke	2 day of ischemic injury in skull	48	subacute	acute	other organ				none			
+GSM5741237	S4-1	Mus musculus	stroke	4 day of ischemic injury in skull	96	subacute	subacute	other organ				none			
+GSM5741238	S4-2	Mus musculus	stroke	4 day of ischemic injury in skull	96	subacute	subacute	other organ				none			
+GSM5741239	S4-3	Mus musculus	stroke	4 day of ischemic injury in skull	96	subacute	subacute	other organ				none			
+GSM5741240	SC-1	Mus musculus	naive_control					other organ				control for skull			
+GSM5741241	SC-2	Mus musculus	naive_control					other organ				control for skull			
+GSM5741242	SC-3	Mus musculus	naive_control					other organ				control for skull			
+GSM5741243	BD6-1	Mus musculus	stroke	6 day of ischemic injury in brain	144	subacute	subacute	brain	cortex			none			
+GSM5741244	BD6-2	Mus musculus	stroke	6 day of ischemic injury in brain	144	subacute	subacute	brain	cortex			none			
+GSM5741245	BD6-3	Mus musculus	stroke	6 day of ischemic injury in brain	144	subacute	subacute	brain	cortex			none			
+GSM5741246	BD2-1	Mus musculus	stroke	2 day of ischemic injury in brain	48	subacute	acute	brain	cortex			none			
+GSM5741247	BD2-2	Mus musculus	stroke	2 day of ischemic injury in brain	48	subacute	acute	brain	cortex			none			
+GSM5741248	BD2-3	Mus musculus	stroke	2 day of ischemic injury in brain	48	subacute	acute	brain	cortex			none			
+GSM5741249	BC-1	Mus musculus	naive_control					brain	cortex			none			
+GSM5741250	BC-2	Mus musculus	naive_control					brain	cortex			none			
+GSM5741251	BC-3	Mus musculus	naive_control					brain	cortex			none			

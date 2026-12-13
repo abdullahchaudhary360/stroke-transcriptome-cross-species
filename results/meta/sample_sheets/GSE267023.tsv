@@ -1,0 +1,17 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM8258623	PBMCs_scRNAseq_GEX_2	Homo sapiens	stroke					PBMC						PBMCs	
+GSM8258624	PBMCs_scRNAseq_GEX_3	Homo sapiens	stroke					PBMC						PBMCs	
+GSM8258625	PBMCs_scRNAseq_GEX_4	Homo sapiens	stroke					PBMC						PBMCs	
+GSM8258626	PBMCs_scRNAseq_GEX_5	Homo sapiens	stroke					PBMC						PBMCs	
+GSM8258627	PBMCs_scRNAseq_GEX_7	Homo sapiens	stroke					PBMC						PBMCs	
+GSM8258628	PBMCs_scRNAseq_GEX_8	Homo sapiens	stroke					PBMC						PBMCs	
+GSM8258629	PBMCs_scRNAseq_GEX_9	Homo sapiens	stroke					PBMC						PBMCs	
+GSM8258630	PBMCs_scRNAseq_GEX_10	Homo sapiens	stroke					PBMC						PBMCs	
+GSM8258631	PBMCs_scRNAseq_Tag_2	Homo sapiens	stroke					PBMC						PBMCs	
+GSM8258632	PBMCs_scRNAseq_Tag_3	Homo sapiens	stroke					PBMC						PBMCs	
+GSM8258633	PBMCs_scRNAseq_Tag_4	Homo sapiens	stroke					PBMC						PBMCs	
+GSM8258634	PBMCs_scRNAseq_Tag_5	Homo sapiens	stroke					PBMC						PBMCs	
+GSM8258635	PBMCs_scRNAseq_Tag_7	Homo sapiens	stroke					PBMC						PBMCs	
+GSM8258636	PBMCs_scRNAseq_Tag_8	Homo sapiens	stroke					PBMC						PBMCs	
+GSM8258637	PBMCs_scRNAseq_Tag_9	Homo sapiens	stroke					PBMC						PBMCs	
+GSM8258638	PBMCs_scRNAseq_Tag_10	Homo sapiens	stroke					PBMC						PBMCs	

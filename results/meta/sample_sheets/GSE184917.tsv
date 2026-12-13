@@ -1,0 +1,29 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM5600337	5A	Mus musculus	stroke	7d	168	subacute	subacute	brain	ipsilateral cortex			none			
+GSM5600338	6A	Mus musculus	stroke	7d	168	subacute	subacute	brain	ipsilateral cortex			none			
+GSM5600339	7A	Mus musculus	stroke	7d	168	subacute	subacute	brain	ipsilateral cortex			none			
+GSM5600340	8A	Mus musculus	stroke	7d	168	subacute	subacute	brain	ipsilateral cortex			none			
+GSM5600341	19A	Mus musculus	stroke	14d	336	chronic	subacute	brain	ipsilateral cortex			vehicle			
+GSM5600342	20A	Mus musculus	stroke	14d	336	chronic	subacute	brain	ipsilateral cortex			C3a			
+GSM5600343	25A	Mus musculus	stroke	14d	336	chronic	subacute	brain	ipsilateral cortex			C3a			
+GSM5600344	32A	Mus musculus	stroke	14d	336	chronic	subacute	brain	ipsilateral cortex			vehicle			
+GSM5600345	33A	Mus musculus	stroke	14d	336	chronic	subacute	brain	ipsilateral cortex			vehicle			
+GSM5600346	34A	Mus musculus	stroke	14d	336	chronic	subacute	brain	ipsilateral cortex			vehicle			
+GSM5600347	35A	Mus musculus	stroke	14d	336	chronic	subacute	brain	ipsilateral cortex			C3a			
+GSM5600348	36A	Mus musculus	stroke	14d	336	chronic	subacute	brain	ipsilateral cortex			C3a			
+GSM5600349	1B	Mus musculus	naive_control					brain	cortex			none			
+GSM5600350	2B	Mus musculus	naive_control					brain	cortex			none			
+GSM5600351	3B	Mus musculus	naive_control					brain	cortex			none			
+GSM5600352	4B	Mus musculus	naive_control					brain	cortex			none			
+GSM5600353	5B	Mus musculus	stroke	7d	168	subacute	subacute	brain	contralateral cortex			none			contralateral tissue of stroke animal
+GSM5600354	6B	Mus musculus	stroke	7d	168	subacute	subacute	brain	contralateral cortex			none			contralateral tissue of stroke animal
+GSM5600355	7B	Mus musculus	stroke	7d	168	subacute	subacute	brain	contralateral cortex			none			contralateral tissue of stroke animal
+GSM5600356	8B	Mus musculus	stroke	7d	168	subacute	subacute	brain	contralateral cortex			none			contralateral tissue of stroke animal
+GSM5600357	19B	Mus musculus	stroke	14d	336	chronic	subacute	brain	contralateral cortex			vehicle			contralateral tissue of stroke animal
+GSM5600358	20B	Mus musculus	stroke	14d	336	chronic	subacute	brain	contralateral cortex			C3a			contralateral tissue of stroke animal
+GSM5600359	25B	Mus musculus	stroke	14d	336	chronic	subacute	brain	contralateral cortex			C3a			contralateral tissue of stroke animal
+GSM5600360	32B	Mus musculus	stroke	14d	336	chronic	subacute	brain	contralateral cortex			vehicle			contralateral tissue of stroke animal
+GSM5600361	33B	Mus musculus	stroke	14d	336	chronic	subacute	brain	contralateral cortex			vehicle			contralateral tissue of stroke animal
+GSM5600362	34B	Mus musculus	stroke	14d	336	chronic	subacute	brain	contralateral cortex			vehicle			contralateral tissue of stroke animal
+GSM5600363	35B	Mus musculus	stroke	14d	336	chronic	subacute	brain	contralateral cortex			C3a			contralateral tissue of stroke animal
+GSM5600364	36B	Mus musculus	stroke	14d	336	chronic	subacute	brain	contralateral cortex			C3a			contralateral tissue of stroke animal

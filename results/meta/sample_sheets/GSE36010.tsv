@@ -1,0 +1,45 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM879274	Core area at 24h of pMCAo  ARR1	Rattus norvegicus	stroke	24h	24	acute	acute	brain	core cortex			none			
+GSM879275	Core area at 24h of pMCAo  ARR10	Rattus norvegicus	stroke	24h	24	acute	acute	brain	core cortex			none			
+GSM879276	Contralateral cortex at 24h of pMCAo  ARR12	Rattus norvegicus	stroke	24h	24	acute	acute	brain	contralateral cortex			none			contralateral tissue of stroke animal
+GSM879277	Ipsilateral area of sham-operated at 24h ARR13	Rattus norvegicus	sham	24h	24	acute	acute	brain	ipsilateral cortex			none			
+GSM879278	Contralateral cortex of sham-operated at 24h ARR14	Rattus norvegicus	sham	24h	24	acute	acute	brain	contralateral cortex			none			
+GSM879279	Ipsilateral area of sham-operated at 24h ARR15	Rattus norvegicus	sham	24h	24	acute	acute	brain	ipsilateral cortex			none			
+GSM879280	Contralateral cortex of sham-operated at 24h ARR16	Rattus norvegicus	sham	24h	24	acute	acute	brain	contralateral cortex			none			
+GSM879281	Ipsilateral area of sham-operated at 24h ARR17	Rattus norvegicus	sham	24h	24	acute	acute	brain	ipsilateral cortex			none			
+GSM879282	Contralateral cortex of sham-operated at 24h ARR18	Rattus norvegicus	sham	24h	24	acute	acute	brain	contralateral cortex			none			
+GSM879283	Ipsilateral area of sham-operated at 24h ARR19	Rattus norvegicus	sham	24h	24	acute	acute	brain	ipsilateral cortex			none			
+GSM879284	Periinfarct area at 24h of pMCAo ARR2	Rattus norvegicus	stroke	24h	24	acute	acute	brain	peri-infarct cortex			none			
+GSM879285	Contralateral cortex of sham-operated at 24h ARR20	Rattus norvegicus	sham	24h	24	acute	acute	brain	contralateral cortex			none			
+GSM879286	Periinfarct area at 3d of pMCAo ARR22	Rattus norvegicus	stroke	3d	72	subacute	subacute	brain	peri-infarct cortex			none			
+GSM879287	Contralateral cortex at 3d of pMCAo ARR23	Rattus norvegicus	stroke	3d	72	subacute	subacute	brain	contralateral cortex			none			contralateral tissue of stroke animal
+GSM879288	Periinfarct area at 3d of pMCAo ARR25	Rattus norvegicus	stroke	3d	72	subacute	subacute	brain	peri-infarct cortex			none			
+GSM879289	Contralateral cortex at 3d of pMCAo ARR26	Rattus norvegicus	stroke	3d	72	subacute	subacute	brain	contralateral cortex			none			contralateral tissue of stroke animal
+GSM879290	Core area at 3d of pMCAo ARR27	Rattus norvegicus	stroke	3d	72	subacute	subacute	brain	core cortex			none			
+GSM879291	Periinfarct area at 3d of pMCAo ARR28	Rattus norvegicus	stroke	3d	72	subacute	subacute	brain	peri-infarct cortex			none			
+GSM879292	Contralateral area at 3d of pMCAo ARR29	Rattus norvegicus	stroke	3d	72	subacute	subacute	brain	contralateral cortex			none			contralateral tissue of stroke animal
+GSM879293	Contralateral cortex at 24h of pMCAo  ARR3	Rattus norvegicus	stroke	24h	24	acute	acute	brain	contralateral cortex			none			contralateral tissue of stroke animal
+GSM879294	Periinfarct area at 3d of pMCAo ARR31	Rattus norvegicus	stroke	3d	72	subacute	subacute	brain	peri-infarct cortex			none			
+GSM879295	Contralateral cortex at 3d of pMCAo ARR32	Rattus norvegicus	stroke	3d	72	subacute	subacute	brain	contralateral cortex			none			contralateral tissue of stroke animal
+GSM879296	Ipsilateral area of sham-operated at 3d ARR33	Rattus norvegicus	sham	3d	72	subacute	subacute	brain	ipsilateral cortex			none			
+GSM879297	Contralateral cortex of sham-operated at 3d ARR34	Rattus norvegicus	sham	3d	72	subacute	subacute	brain	contralateral cortex			none			
+GSM879298	Ipsilateral area of sham-operated at 3d ARR35	Rattus norvegicus	sham	3d	72	subacute	subacute	brain	ipsilateral cortex			none			
+GSM879299	Contralateral cortex of sham-operated at 3d ARR36	Rattus norvegicus	sham	3d	72	subacute	subacute	brain	contralateral cortex			none			
+GSM879300	Ipsilateral area of sham-operated at 3d ARR37	Rattus norvegicus	sham	3d	72	subacute	subacute	brain	ipsilateral cortex			none			
+GSM879301	Contralateral cortex of sham-operated at 3d ARR38	Rattus norvegicus	sham	3d	72	subacute	subacute	brain	contralateral cortex			none			
+GSM879302	Ipsilateral area of sham-operated at 3d ARR39	Rattus norvegicus	sham	3d	72	subacute	subacute	brain	ipsilateral cortex			none			
+GSM879303	Core area at 24h of pMCAo  ARR4	Rattus norvegicus	stroke	24h	24	acute	acute	brain	core cortex			none			
+GSM879304	Contralateral cortex of sham-operated at 3d ARR40	Rattus norvegicus	sham	3d	72	subacute	subacute	brain	contralateral cortex			none			
+GSM879305	Ipsilateral area of Healthy at baseline ARR41	Rattus norvegicus	naive_control	0h	0	acute	acute	brain	ipsilateral cortex			none			
+GSM879306	Ipsilateral area of Healthy at baseline ARR42	Rattus norvegicus	naive_control	0h	0	acute	acute	brain	ipsilateral cortex			none			
+GSM879307	Ipsilateral area of Healthy at baseline ARR43	Rattus norvegicus	naive_control	0h	0	acute	acute	brain	ipsilateral cortex			none			
+GSM879308	Ipsilateral area of Healthy at baseline ARR44	Rattus norvegicus	naive_control	0h	0	acute	acute	brain	ipsilateral cortex			none			
+GSM879309	Periinfarct area at 24h of pMCAo ARR5	Rattus norvegicus	stroke	24h	24	acute	acute	brain	peri-infarct cortex			none			
+GSM879310	Contralateral cortex at 24h of pMCAo  ARR6	Rattus norvegicus	stroke	24h	24	acute	acute	brain	contralateral cortex			none			contralateral tissue of stroke animal
+GSM879311	Core area at 24h of pMCAo  ARR7	Rattus norvegicus	stroke	24h	24	acute	acute	brain	core cortex			none			
+GSM879312	Periinfarct area at 24h of pMCAo ARR8	Rattus norvegicus	stroke	24h	24	acute	acute	brain	peri-infarct cortex			none			
+GSM879313	Contralateral cortex at 24h of pMCAo  ARR9	Rattus norvegicus	stroke	24h	24	acute	acute	brain	contralateral cortex			none			contralateral tissue of stroke animal
+GSM879314	Periinfarct area at 24h of pMCAo ARR11	Rattus norvegicus	stroke	24h	24	acute	acute	brain	peri-infarct cortex			none			
+GSM879315	Core area at 3d of pMCAo ARR21	Rattus norvegicus	stroke	3d	72	subacute	subacute	brain	core cortex			none			
+GSM879316	Core area at 3d of pMCAo ARR24	Rattus norvegicus	stroke	3d	72	subacute	subacute	brain	core cortex			none			
+GSM879317	Core area at 3d of pMCAo ARR30	Rattus norvegicus	stroke	3d	72	subacute	subacute	brain	core cortex			none			

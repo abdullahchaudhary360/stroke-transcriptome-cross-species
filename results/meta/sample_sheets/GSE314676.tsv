@@ -1,0 +1,7 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM9409119	Saline1	Mus musculus	stroke					brain				vehicle			
+GSM9409120	Saline2	Mus musculus	stroke					brain				vehicle			
+GSM9409121	Saline3	Mus musculus	stroke					brain				vehicle			
+GSM9409122	PLEA1	Mus musculus	stroke					brain				PLEA			
+GSM9409123	PLEA2	Mus musculus	stroke					brain				PLEA			
+GSM9409124	PLEA3	Mus musculus	stroke					brain				PLEA			

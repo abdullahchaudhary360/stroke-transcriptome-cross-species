@@ -1,0 +1,43 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM528789	Anaes-1	Rattus norvegicus	sham	Blood-24h	24	acute	acute	blood		male		none			anaesthesia-only control
+GSM528790	Anaes-2	Rattus norvegicus	sham	Blood-24h	24	acute	acute	blood		male		none			anaesthesia-only control
+GSM528791	Anaes-3	Rattus norvegicus	sham	Blood-24h	24	acute	acute	blood		male		none			anaesthesia-only control
+GSM528792	Anaes-4	Rattus norvegicus	sham	Blood-24h	24	acute	acute	blood		male		none			anaesthesia-only control
+GSM528793	Anaes-5	Rattus norvegicus	sham	Blood-24h	24	acute	acute	blood		male		none			anaesthesia-only control
+GSM528794	Anaes-6	Rattus norvegicus	sham	Blood-24h	24	acute	acute	blood		male		none			anaesthesia-only control
+GSM528795	MCAO2-1	Rattus norvegicus	stroke	Blood-24h	24	acute	acute	blood		male		none			transient MCAO 2 h
+GSM528796	MCAO2-2	Rattus norvegicus	stroke	Blood-24h	24	acute	acute	blood		male		none			transient MCAO 2 h
+GSM528797	MCAO2-3	Rattus norvegicus	stroke	Blood-24h	24	acute	acute	blood		male		none			transient MCAO 2 h
+GSM528798	MCAO2-4	Rattus norvegicus	stroke	Blood-24h	24	acute	acute	blood		male		none			transient MCAO 2 h
+GSM528799	MCAO2-5	Rattus norvegicus	stroke	Blood-24h	24	acute	acute	blood		male		none			transient MCAO 2 h
+GSM528800	MCAO2-6	Rattus norvegicus	stroke	Blood-24h	24	acute	acute	blood		male		none			transient MCAO 2 h
+GSM528801	MCAO2T-1	Rattus norvegicus	stroke	Blood-24h	24	acute	acute	blood		male		tissue plasminogen activator (tPA)			transient MCAO 2 h
+GSM528802	MCAO2T-2	Rattus norvegicus	stroke	Blood-24h	24	acute	acute	blood		male		tissue plasminogen activator (tPA)			transient MCAO 2 h
+GSM528803	MCAO2T-3	Rattus norvegicus	stroke	Blood-24h	24	acute	acute	blood		male		tissue plasminogen activator (tPA)			transient MCAO 2 h
+GSM528804	MCAO2T-4	Rattus norvegicus	stroke	Blood-24h	24	acute	acute	blood		male		tissue plasminogen activator (tPA)			transient MCAO 2 h
+GSM528805	MCAO2T-5	Rattus norvegicus	stroke	Blood-24h	24	acute	acute	blood		male		tissue plasminogen activator (tPA)			transient MCAO 2 h
+GSM528806	MCAO2T-6	Rattus norvegicus	stroke	Blood-24h	24	acute	acute	blood		male		tissue plasminogen activator (tPA)			transient MCAO 2 h
+GSM528807	MCAO24-1	Rattus norvegicus	stroke	Blood-24h	24	acute	acute	blood		male		none			permanent MCAO
+GSM528808	MCAO24-2	Rattus norvegicus	stroke	Blood-24h	24	acute	acute	blood		male		none			permanent MCAO
+GSM528809	MCAO24-3	Rattus norvegicus	stroke	Blood-24h	24	acute	acute	blood		male		none			permanent MCAO
+GSM528810	MCAO24-4	Rattus norvegicus	stroke	Blood-24h	24	acute	acute	blood		male		none			permanent MCAO
+GSM528811	MCAO24-5	Rattus norvegicus	stroke	Blood-24h	24	acute	acute	blood		male		none			permanent MCAO
+GSM528812	MCAO24-6	Rattus norvegicus	stroke	Blood-24h	24	acute	acute	blood		male		none			permanent MCAO
+GSM528813	MCAO24T-1	Rattus norvegicus	stroke	Blood-24h	24	acute	acute	blood		male		tissue plasminogen activator (tPA)			permanent MCAO
+GSM528814	MCAO24T-2	Rattus norvegicus	stroke	Blood-24h	24	acute	acute	blood		male		tissue plasminogen activator (tPA)			permanent MCAO
+GSM528815	MCAO24T-3	Rattus norvegicus	stroke	Blood-24h	24	acute	acute	blood		male		tissue plasminogen activator (tPA)			permanent MCAO
+GSM528816	MCAO24T-4	Rattus norvegicus	stroke	Blood-24h	24	acute	acute	blood		male		tissue plasminogen activator (tPA)			permanent MCAO
+GSM528817	MCAO24T-5	Rattus norvegicus	stroke	Blood-24h	24	acute	acute	blood		male		tissue plasminogen activator (tPA)			permanent MCAO
+GSM528818	MCAO24T-6	Rattus norvegicus	stroke	Blood-24h	24	acute	acute	blood		male		tissue plasminogen activator (tPA)			permanent MCAO
+GSM528819	Normal-1	Rattus norvegicus	naive_control	Blood-24h	24	acute	acute	blood		male		none			
+GSM528820	Normal-2	Rattus norvegicus	naive_control	Blood-24h	24	acute	acute	blood		male		none			
+GSM528821	Normal-3	Rattus norvegicus	naive_control	Blood-24h	24	acute	acute	blood		male		none			
+GSM528822	Normal-4	Rattus norvegicus	naive_control	Blood-24h	24	acute	acute	blood		male		none			
+GSM528823	Normal-5	Rattus norvegicus	naive_control	Blood-24h	24	acute	acute	blood		male		none			
+GSM528824	Normal-6	Rattus norvegicus	naive_control	Blood-24h	24	acute	acute	blood		male		none			
+GSM528825	tPA-1	Rattus norvegicus	naive_control	Blood-24h	24	acute	acute	blood		male		tissue plasminogen activator (tPA)			
+GSM528826	tPA-2	Rattus norvegicus	naive_control	Blood-24h	24	acute	acute	blood		male		tissue plasminogen activator (tPA)			
+GSM528827	tPA-3	Rattus norvegicus	naive_control	Blood-24h	24	acute	acute	blood		male		tissue plasminogen activator (tPA)			
+GSM528828	tPA-4	Rattus norvegicus	naive_control	Blood-24h	24	acute	acute	blood		male		tissue plasminogen activator (tPA)			
+GSM528829	tPA-5	Rattus norvegicus	naive_control	Blood-24h	24	acute	acute	blood		male		tissue plasminogen activator (tPA)			
+GSM528830	tPA-6	Rattus norvegicus	naive_control	Blood-24h	24	acute	acute	blood		male		tissue plasminogen activator (tPA)			

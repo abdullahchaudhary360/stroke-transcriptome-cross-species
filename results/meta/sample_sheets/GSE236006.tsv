@@ -1,0 +1,13 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM7516702	3d-SN011-1	Mus musculus	stroke	3d-SN011-1	72	subacute	subacute	brain	striatum			tMCAO+SN-011			
+GSM7516703	3d-SN011-2	Mus musculus	stroke	3d-SN011-2	72	subacute	subacute	brain	striatum			tMCAO+SN-011			
+GSM7516704	3d-SN011-3	Mus musculus	stroke	3d-SN011-3	72	subacute	subacute	brain	striatum			tMCAO+SN-011			
+GSM7516705	sham1	Mus musculus	sham					brain	striatum			vehicle			
+GSM7516706	sham2	Mus musculus	sham					brain	striatum			vehicle			
+GSM7516707	sham3	Mus musculus	sham					brain	striatum			vehicle			
+GSM7516708	SN011-1	Mus musculus	stroke					brain	striatum			tMCAO+SN-011			
+GSM7516709	SN011-2	Mus musculus	stroke					brain	striatum			tMCAO+SN-011			
+GSM7516710	SN011-3	Mus musculus	stroke					brain	striatum			tMCAO+SN-011			
+GSM7516711	vehicle1	Mus musculus	stroke					brain	striatum			vehicle			
+GSM7516712	vehicle2	Mus musculus	stroke					brain	striatum			vehicle			
+GSM7516713	vehicle3	Mus musculus	stroke					brain	striatum			vehicle			

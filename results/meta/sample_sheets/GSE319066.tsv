@@ -1,0 +1,7 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM9509105	Sham-1	Mus musculus	sham					brain				none		brain cells	
+GSM9509106	Sham-2	Mus musculus	sham					brain				none		brain cells	
+GSM9509107	tMCAO-1d-1	Mus musculus	stroke	tMCAO-1d-1	24	acute	acute	brain				none		brain cells	
+GSM9509108	tMCAO-1d-2	Mus musculus	stroke	tMCAO-1d-2	24	acute	acute	brain				none		brain cells	
+GSM9509109	tMCAO-3d-1	Mus musculus	stroke	tMCAO-3d-1	72	subacute	subacute	brain				none		brain cells	
+GSM9509110	tMCAO-3d-2	Mus musculus	stroke	tMCAO-3d-2	72	subacute	subacute	brain				none		brain cells	

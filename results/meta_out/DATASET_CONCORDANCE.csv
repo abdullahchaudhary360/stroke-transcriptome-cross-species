@@ -1,0 +1,209 @@
+contrast,accession,species,primate,tissue,phase,platform,n,region,sex,age,hours,stroke_model,occl_min,rho,n_genes,z,v
+GSE103782_p1,GSE103782,Mus musculus,0,brain,subacute,bulk RNA-seq,6,mixed,unknown,unknown,,transient (MCAO / ischaemia-reperfusion),60.0,0.27284684822122257,11395,0.27993708275901735,8.778089887640449e-05
+GSE104036_p1,GSE104036,Mus musculus,0,brain,acute,bulk RNA-seq,15,mixed,unknown,young,9.0,transient (MCAO / ischaemia-reperfusion),35.0,0.2495581987538584,13687,0.25494161269927,7.307804735457468e-05
+GSE104882_p1,GSE104882,Mus musculus,0,brain,unknown,bulk RNA-seq,11,unknown,unknown,unknown,,not stated,,0.31329887171464627,12859,0.3241991573944428,7.778469197261979e-05
+GSE106294_p1,GSE106294,Mus musculus,0,brain,unknown,bulk RNA-seq,6,cortex,unknown,adult,,not stated,,0.088412367585062,13816,0.08864381977601855,7.239556939115326e-05
+GSE106680_p1,GSE106680,Rattus norvegicus,0,brain,subacute,microarray,6,unknown,unknown,unknown,336.0,transient (MCAO / ischaemia-reperfusion),120.0,0.4131456329837074,13463,0.4393983759581847,7.429420505200594e-05
+GSE106931_p1,GSE106931,Rattus norvegicus,0,brain,acute,microarray,6,unknown,male,adult,,transient (MCAO / ischaemia-reperfusion),60.0,0.09759113559732001,12688,0.09790273846678524,7.883326763894364e-05
+GSE107452_p1,GSE107452,Macaca mulatta,1,blood,acute,microarray,4,mixed,male,unknown,3.5,"MCAO, type not stated",,0.02502650492698172,6684,0.025031731807842718,0.000149678191887442
+GSE107452_p2,GSE107452,Macaca mulatta,1,brain,acute,microarray,4,mixed,male,unknown,3.5,"MCAO, type not stated",,0.12722852714396318,6661,0.12792175943920997,0.00015019525382997898
+GSE107983_p1,GSE107983,Mus musculus,0,brain,subacute,microarray,8,ipsilateral cortex,male,adult,156.0,transient (MCAO / ischaemia-reperfusion),15.0,0.14249636030984894,15581,0.143472756735579,6.419309282321222e-05
+GSE110141_p1,GSE110141,Mus musculus,0,brain,unknown,microarray,4,unknown,male,young,,transient (MCAO / ischaemia-reperfusion),,0.15795386293792063,12809,0.1592875039825013,7.808839606434484e-05
+GSE112348_p1,GSE112348,Mus musculus,0,brain,acute,bulk RNA-seq,12,cortex,male,young,12.0,transient (MCAO / ischaemia-reperfusion),60.0,0.3177492105574388,15008,0.3291415499736986,6.664445184938353e-05
+GSE115527_p1,GSE115527,Mus musculus,0,brain,chronic,microarray,8,cortex,unknown,adult,672.0,photothrombotic,,0.16009825170904715,13789,0.16148753079339806,7.253735673872045e-05
+GSE116878_p2,GSE116878,Mus musculus,0,brain,acute,bulk RNA-seq,15,unknown,unknown,adult,18.0,transient (MCAO / ischaemia-reperfusion),60.0,0.15601070683447657,13300,0.15729525123215973,7.52049334436339e-05
+GSE116878_p3,GSE116878,Mus musculus,0,brain,subacute,bulk RNA-seq,6,unknown,unknown,adult,18.0,transient (MCAO / ischaemia-reperfusion),60.0,0.28086093543925417,13360,0.28861649187752975,7.48671108781912e-05
+GSE119121_p1,GSE119121,Rattus norvegicus,0,blood,acute,microarray,16,unknown,male,adult,3.0,"MCAO, type not stated",,0.28233433004642755,14215,0.29021678573918597,7.036307345904869e-05
+GSE120565_p1,GSE120565,Mus musculus,0,brain,acute,microarray,6,hemisphere,unknown,unknown,,transient (MCAO / ischaemia-reperfusion),60.0,0.36455482998643696,14893,0.382128857070314,6.71591672263264e-05
+GSE122345_p1,GSE122345,Mus musculus,0,brain,subacute,bulk RNA-seq,8,mixed,unknown,adult,72.0,transient (MCAO / ischaemia-reperfusion),30.0,0.13615762712334573,12690,0.13700851628299096,7.882084023015685e-05
+GSE131193_p1,GSE131193,Mus musculus,0,brain,acute,bulk RNA-seq,6,mixed,male,young,96.0,transient (MCAO / ischaemia-reperfusion),60.0,0.3276279186294033,12597,0.340168614607697,7.940289026520565e-05
+GSE131193_p2,GSE131193,Mus musculus,0,brain,subacute,bulk RNA-seq,6,mixed,male,young,96.0,transient (MCAO / ischaemia-reperfusion),60.0,0.25928524971175904,12488,0.26534198902630307,8.009611533840609e-05
+GSE131712_p1,GSE131712,Mus musculus,0,brain,acute,bulk RNA-seq,6,ipsilateral cortex,male,young,348.0,transient (MCAO / ischaemia-reperfusion),,0.3272289816288026,15466,0.3397217718599299,6.467050378322448e-05
+GSE131712_p2,GSE131712,Mus musculus,0,brain,chronic,bulk RNA-seq,6,ipsilateral cortex,male,young,348.0,transient (MCAO / ischaemia-reperfusion),,0.1475758275858013,15308,0.14866138127468007,6.533812479581836e-05
+GSE133897_p1,GSE133897,Mus musculus,0,brain,acute,bulk RNA-seq,9,contralateral,male,young,48.0,photothrombotic,,-0.05214831979527183,14598,-0.05219566861196524,6.851661527920521e-05
+GSE133897_p2,GSE133897,Mus musculus,0,brain,subacute,bulk RNA-seq,9,contralateral,male,young,48.0,photothrombotic,,0.2597025821934496,14615,0.2657894523988326,6.84369011771147e-05
+GSE135981_p1,GSE135981,Mus musculus,0,brain,chronic,bulk RNA-seq,5,unknown,unknown,unknown,,not stated,,0.4772413586853368,12949,0.519405905974656,7.724393635099645e-05
+GSE136405_p1,GSE136405,Mus musculus,0,brain,acute,bulk RNA-seq,6,cortex,male,young,,transient (MCAO / ischaemia-reperfusion),60.0,0.22964618556269484,15142,0.23381592219627312,6.605456106744171e-05
+GSE136852_p3,GSE136852,Mus musculus,0,brain,subacute,bulk RNA-seq,8,ipsilateral hemisphere,male,adult,96.0,not stated,,0.21971889893748905,11486,0.22336072986695701,8.708525646608029e-05
+GSE137482_p1,GSE137482,Mus musculus,0,brain,subacute,bulk RNA-seq,24,unknown,female,mixed,,permanent MCAO,,0.4990604550143633,11773,0.548054201203308,8.496176720475786e-05
+GSE138805_p1,GSE138805,Mus musculus,0,blood,subacute,bulk RNA-seq,6,unknown,male,young,,permanent MCAO,,0.08622832389079069,9892,0.08644299423125865,0.00010112245929821013
+GSE142361_p1,GSE142361,Mus musculus,0,brain,subacute,bulk RNA-seq,8,unknown,male,mixed,336.0,"distal MCAO, permanence not stated",,-0.043648520112252814,13669,-0.04367627146498889,7.317430118542368e-05
+GSE142445_p1,GSE142445,Mus musculus,0,brain,acute,single-cell,5,mixed,mixed,young,48.0,transient (MCAO / ischaemia-reperfusion),60.0,0.020889322121256854,12039,0.020892361364871048,8.308408109006314e-05
+GSE142445_p2,GSE142445,Mus musculus,0,brain,subacute,single-cell,5,mixed,mixed,young,48.0,transient (MCAO / ischaemia-reperfusion),60.0,0.15675169521349103,11502,0.15805481483818928,8.696408383337682e-05
+GSE145265_p1,GSE145265,Mus musculus,0,brain,subacute,bulk RNA-seq,8,unknown,male,mixed,120.0,permanent MCAO,,0.028985132486036333,9964,0.028993253749715016,0.00010039152695512498
+GSE145839_p1,GSE145839,Mus musculus,0,brain,acute,bulk RNA-seq,6,mixed,unknown,adult,,transient (MCAO / ischaemia-reperfusion),,0.14072029779560527,12966,0.14166034965376997,7.714263673532361e-05
+GSE146930_p1,GSE146930,Mus musculus,0,brain,subacute,single-cell,4,hemisphere,mixed,unknown,,photothrombotic,,0.1531871862475491,10754,0.1544025915557202,9.301460329271696e-05
+GSE148350_p1,GSE148350,Rattus norvegicus,0,brain,subacute,microarray,18,mixed,male,mixed,204.0,transient (MCAO / ischaemia-reperfusion),75.0,0.16043716978312764,14150,0.16183538373096149,7.06863646002686e-05
+GSE154098_p1,GSE154098,Rattus norvegicus,0,brain,unknown,bulk RNA-seq,5,unknown,unknown,unknown,,transient (MCAO / ischaemia-reperfusion),,0.22504777183705404,14288,0.22896686663153165,7.000350017500875e-05
+GSE155480_p1,GSE155480,Mus musculus,0,brain,chronic,bulk RNA-seq,6,unknown,unknown,unknown,396.0,not stated,,-0.0735914118862568,15843,-0.07372469481624148,6.313131313131313e-05
+GSE155480_p2,GSE155480,Mus musculus,0,brain,subacute,bulk RNA-seq,6,unknown,unknown,unknown,396.0,not stated,,-0.03136141029432194,15855,-0.03137169807956277,6.308352258390108e-05
+GSE160030_p1,GSE160030,Mus musculus,0,brain,acute,microarray,8,peri-infarct,male,unknown,,permanent MCAO,,0.20220793058811062,14642,0.2050335442312685,6.831067695880866e-05
+GSE160290_p1,GSE160290,Rattus norvegicus,0,brain,unknown,bulk RNA-seq,6,unknown,unknown,unknown,,transient (MCAO / ischaemia-reperfusion),90.0,0.41238422502887045,12762,0.4384806023477709,7.837604827964574e-05
+GSE160500_p1,GSE160500,Rattus norvegicus,0,brain,unknown,bulk RNA-seq,6,unknown,male,adult,,transient (MCAO / ischaemia-reperfusion),,0.2951403226073695,12965,0.30418779082361447,7.714858818083629e-05
+GSE162072_p1,GSE162072,Rattus norvegicus,0,brain,acute,microarray,11,unknown,female,unknown,3.0,transient (MCAO / ischaemia-reperfusion),,0.1439821244199421,9641,0.14498964384996735,0.00010375596596804317
+GSE163614_p1,GSE163614,Rattus norvegicus,0,brain,acute,bulk RNA-seq,6,unknown,unknown,unknown,24.0,transient (MCAO / ischaemia-reperfusion),,0.3405876057985272,12913,0.35475709098757197,7.745933384972889e-05
+GSE163654_p1,GSE163654,Mus musculus,0,brain,acute,microarray,12,peri-infarct,male,young,2.0,permanent MCAO,,0.20319029437934816,15713,0.20605799985575068,6.365372374283896e-05
+GSE163654_p2,GSE163654,Rattus norvegicus,0,brain,acute,microarray,12,peri-infarct,male,young,2.0,permanent MCAO,,0.1632187198728222,12035,0.1646917388999955,8.311170212765957e-05
+GSE163752_p1,GSE163752,Mus musculus,0,brain,acute,bulk RNA-seq,12,mixed,male,adult,,transient (MCAO / ischaemia-reperfusion),60.0,0.12942511163710327,12493,0.13015512342061078,8.00640512409928e-05
+GSE163752_p2,GSE163752,Mus musculus,0,brain,acute,bulk RNA-seq,12,mixed,male,adult,,transient (MCAO / ischaemia-reperfusion),60.0,0.10932938961804921,11132,0.10976814221609667,8.985533291400844e-05
+GSE163752_p3,GSE163752,Mus musculus,0,brain,acute,bulk RNA-seq,12,mixed,male,adult,,transient (MCAO / ischaemia-reperfusion),60.0,0.0313188257180339,11687,0.03132907163544711,8.558712769599452e-05
+GSE163752_p4,GSE163752,Mus musculus,0,brain,acute,bulk RNA-seq,12,mixed,male,adult,,transient (MCAO / ischaemia-reperfusion),60.0,0.08531412870276771,11631,0.08552202367006186,8.599931200550395e-05
+GSE166162_p1,GSE166162,Rattus norvegicus,0,brain,subacute,microarray,12,mixed,male,mixed,,transient (MCAO / ischaemia-reperfusion),60.0,0.09850842936504209,12688,0.09882893654789338,7.883326763894364e-05
+GSE171097_p1,GSE171097,Mus musculus,0,blood,subacute,bulk RNA-seq,4,unknown,male,young,,transient (MCAO / ischaemia-reperfusion),60.0,0.059352561875788606,10611,0.059422403838668564,9.42684766214178e-05
+GSE172456_p1,GSE172456,Mus musculus,0,brain,acute,bulk RNA-seq,4,cortex,unknown,young,336.0,permanent MCAO,,0.027861061865954325,11058,0.02786827417078358,9.045680687471733e-05
+GSE172456_p2,GSE172456,Mus musculus,0,brain,chronic,bulk RNA-seq,8,cortex,unknown,young,336.0,permanent MCAO,,-0.024792248872475886,11734,-0.02479733031151158,8.524422470377632e-05
+GSE172456_p3,GSE172456,Mus musculus,0,brain,subacute,bulk RNA-seq,6,cortex,unknown,young,336.0,permanent MCAO,,-0.01031463902149887,11270,-0.010315004842446828,8.875477056891808e-05
+GSE173544_p1,GSE173544,Mus musculus,0,brain,chronic,bulk RNA-seq,6,contralateral cortex,unknown,adult,1176.0,"distal MCAO, permanence not stated",,0.4938408626415906,13036,0.541127360912854,7.672830507174097e-05
+GSE173714_p1,GSE173714,Mus musculus,0,brain,chronic,bulk RNA-seq,10,mixed,unknown,aged,1176.0,"distal MCAO, permanence not stated",,0.20259873032831233,13092,0.2054410378111108,7.640003056001223e-05
+GSE174438_p1,GSE174438,Mus musculus,0,blood,acute,bulk RNA-seq,16,unknown,unknown,mixed,24.0,transient (MCAO / ischaemia-reperfusion),,-0.0565332949164675,9103,-0.05659363772934242,0.00010989010989010989
+GSE174574_p1,GSE174574,Mus musculus,0,brain,acute,single-cell,6,unknown,unknown,young,,"MCAO, type not stated",,0.12886086288232354,12880,0.12958130454941927,7.765783955890347e-05
+GSE175504_p1,GSE175504,Mus musculus,0,brain,subacute,bulk RNA-seq,6,mixed,unknown,unknown,,"MCAO, type not stated",,0.06384258563079034,15209,0.06392953651930953,6.576351440220966e-05
+GSE178439_p1,GSE178439,Rattus norvegicus,0,brain,subacute,microarray,8,unknown,male,unknown,,"MCAO, type not stated",,0.10032227065992252,12674,0.10066088425874607,7.892036934732854e-05
+GSE183439_p1,GSE183439,Mus musculus,0,brain,acute,bulk RNA-seq,8,unknown,unknown,young,6.0,not stated,,0.10079362962472663,11382,0.10113705825721847,8.788118463836892e-05
+GSE184917_p1,GSE184917,Mus musculus,0,brain,subacute,bulk RNA-seq,12,mixed,unknown,unknown,336.0,photothrombotic,,0.3916435569975173,14534,0.41373988880225643,6.881838827334664e-05
+GSE190171_p1,GSE190171,Mus musculus,0,brain,subacute,bulk RNA-seq,9,unknown,unknown,young,,"MCAO, type not stated",,0.18965249040460416,12018,0.19197666936708138,8.322929671244278e-05
+GSE191183_p1,GSE191183,Mus musculus,0,brain,acute,bulk RNA-seq,6,cortex,unknown,unknown,72.0,not stated,,0.4242666330532561,13423,0.4528838339204079,7.451564828614009e-05
+GSE191183_p2,GSE191183,Mus musculus,0,brain,subacute,bulk RNA-seq,6,cortex,unknown,unknown,72.0,not stated,,0.3534548971578222,13325,0.36938641247873216,7.506380423359856e-05
+GSE196266_p1,GSE196266,Mus musculus,0,brain,acute,microarray,36,mixed,mixed,mixed,,transient (MCAO / ischaemia-reperfusion),90.0,-0.024464806325532672,15496,-0.0244696890261034,6.454527851287678e-05
+GSE197341_p1,GSE197341,Mus musculus,0,brain,chronic,bulk RNA-seq,7,cortex,unknown,unknown,252.0,"distal MCAO, permanence not stated",,0.20019101016117338,13331,0.2029315308926382,7.503001200480192e-05
+GSE197341_p2,GSE197341,Mus musculus,0,brain,subacute,bulk RNA-seq,13,cortex,unknown,unknown,252.0,"distal MCAO, permanence not stated",,0.1654425028810251,13396,0.16697724193523245,7.466587023071754e-05
+GSE197731_p1,GSE197731,Mus musculus,0,brain,acute,single-cell,4,mixed,male,young,36.0,transient (MCAO / ischaemia-reperfusion),60.0,0.17118831354989536,12004,0.17289059656002226,8.332638946754438e-05
+GSE199066_p1,GSE199066,Rattus norvegicus,0,brain,unknown,bulk RNA-seq,6,unknown,unknown,young,,"MCAO, type not stated",,0.3292214177092496,12167,0.34195477437538546,8.220979940808945e-05
+GSE199067_p1,GSE199067,Rattus norvegicus,0,brain,unknown,single-cell,6,unknown,unknown,young,,not stated,,0.17810422100038792,12164,0.1800241178270814,8.223007976317738e-05
+GSE201054_p1,GSE201054,Mus musculus,0,blood,subacute,bulk RNA-seq,4,unknown,male,young,,transient (MCAO / ischaemia-reperfusion),60.0,0.01975387166656794,9791,0.019756441690258888,0.0001021659174499387
+GSE201258_p1,GSE201258,Rattus norvegicus,0,brain,subacute,microarray,6,cortex,male,unknown,,transient (MCAO / ischaemia-reperfusion),,0.2085129860425887,12967,0.2116162366816034,7.71366862079605e-05
+GSE202391_p1,GSE202391,Mus musculus,0,brain,acute,bulk RNA-seq,6,hippocampus,unknown,young,1.5,transient (MCAO / ischaemia-reperfusion),90.0,0.4096931178673157,12825,0.43524238594944065,7.799095304944626e-05
+GSE202659_p1,GSE202659,Mus musculus,0,brain,unknown,bulk RNA-seq,6,hemisphere,male,young,,transient (MCAO / ischaemia-reperfusion),90.0,0.2917065410173285,14247,0.30043051260146586,7.020499859590003e-05
+GSE207034_p1,GSE207034,Mus musculus,0,brain,chronic,bulk RNA-seq,6,unknown,unknown,unknown,672.0,photothrombotic,,0.45120360856144087,14311,0.4862105324699812,6.98909700866648e-05
+GSE208605_p1,GSE208605,Mus musculus,0,brain,chronic,bulk RNA-seq,8,unknown,unknown,unknown,,photothrombotic,,0.35179363276429426,13666,0.3674892464280334,7.319036814755179e-05
+GSE210512_p1,GSE210512,Rattus norvegicus,0,blood,acute,microarray,6,unknown,unknown,unknown,6.0,"MCAO, type not stated",,-0.09153043427487197,14215,-0.0917873353926031,7.036307345904869e-05
+GSE210512_p2,GSE210512,Rattus norvegicus,0,brain,acute,microarray,6,unknown,unknown,unknown,6.0,"MCAO, type not stated",,0.09147558137681583,14150,0.09173201934429898,7.06863646002686e-05
+GSE211253_p1,GSE211253,Rattus norvegicus,0,brain,unknown,bulk RNA-seq,7,unknown,unknown,unknown,,transient (MCAO / ischaemia-reperfusion),,0.0935285970911524,12275,0.09380275433772099,8.148631029986962e-05
+GSE21136_p1,GSE21136,Rattus norvegicus,0,blood,acute,microarray,18,unknown,male,unknown,24.0,"MCAO, type not stated",,0.04217945644805864,12727,0.04220449709918503,7.859163784973278e-05
+GSE212732_p1,GSE212732,Rattus norvegicus,0,brain,acute,microarray,20,cortex,male,adult,6.0,permanent MCAO,,0.08214397520846131,12035,0.0823294859681227,8.311170212765957e-05
+GSE213177_p1,GSE213177,Mus musculus,0,brain,acute,bulk RNA-seq,12,mixed,male,adult,24.0,transient (MCAO / ischaemia-reperfusion),60.0,0.26827129750470285,11826,0.2750001244389018,8.45809016324114e-05
+GSE220042_p1,GSE220042,Mus musculus,0,brain,subacute,bulk RNA-seq,6,unknown,unknown,unknown,,transient (MCAO / ischaemia-reperfusion),60.0,0.22660038270784982,11002,0.23060291043199704,9.091735612328394e-05
+GSE223714_p1,GSE223714,Mus musculus,0,brain,acute,bulk RNA-seq,8,cortex,male,young,,not stated,,0.2563933042609922,12335,0.26224408902402513,8.10898475510866e-05
+GSE223744_p1,GSE223744,Mus musculus,0,brain,acute,bulk RNA-seq,8,ipsilateral hemisphere,male,adult,24.0,transient (MCAO / ischaemia-reperfusion),,0.16126627390119386,11762,0.16268650931034717,8.504124500382685e-05
+GSE225110_p1,GSE225110,Mus musculus,0,brain,acute,bulk RNA-seq,32,unknown,mixed,adult,72.0,"distal MCAO, permanence not stated",,0.12750131327810818,12282,0.12819904363022758,8.143985666585227e-05
+GSE225110_p2,GSE225110,Mus musculus,0,brain,subacute,bulk RNA-seq,32,unknown,mixed,adult,72.0,"distal MCAO, permanence not stated",,0.38715826218725535,12453,0.4084528958234659,8.032128514056225e-05
+GSE225110_p3,GSE225110,Mus musculus,0,brain,acute,bulk RNA-seq,20,unknown,mixed,adult,72.0,"distal MCAO, permanence not stated",,0.09756003539335517,12270,0.09787133931162209,8.151952392598027e-05
+GSE225110_p4,GSE225110,Mus musculus,0,brain,subacute,bulk RNA-seq,21,unknown,mixed,adult,72.0,"distal MCAO, permanence not stated",,0.2857135493922727,11937,0.29389253067838456,8.379420144126027e-05
+GSE225110_p5,GSE225110,Mus musculus,0,brain,acute,bulk RNA-seq,13,unknown,mixed,adult,72.0,"distal MCAO, permanence not stated",,0.15683472978318036,13057,0.15813994218819546,7.660487206986364e-05
+GSE225110_p6,GSE225110,Mus musculus,0,brain,subacute,bulk RNA-seq,13,unknown,mixed,adult,72.0,"distal MCAO, permanence not stated",,0.2849987589757919,13268,0.2931143765802827,7.538635506973238e-05
+GSE225948_p1,GSE225948,Mus musculus,0,blood,acute,single-cell,8,unknown,mixed,mixed,48.0,transient (MCAO / ischaemia-reperfusion),,0.055243888239241604,8312,0.055300190744166554,0.00012035142616440005
+GSE225948_p2,GSE225948,Mus musculus,0,blood,subacute,single-cell,7,unknown,mixed,mixed,48.0,transient (MCAO / ischaemia-reperfusion),,-0.03713184399258009,8637,-0.037148923595842306,0.00011582117211026175
+GSE225948_p3,GSE225948,Mus musculus,0,brain,acute,single-cell,13,unknown,mixed,mixed,48.0,transient (MCAO / ischaemia-reperfusion),,0.2768796951875655,9279,0.2842995188218111,0.00010780508840017249
+GSE225948_p4,GSE225948,Mus musculus,0,brain,subacute,single-cell,11,unknown,mixed,mixed,48.0,transient (MCAO / ischaemia-reperfusion),,0.22010164296412388,9265,0.22376292423101024,0.00010796804145972792
+GSE226897_p1,GSE226897,Mus musculus,0,brain,unknown,bulk RNA-seq,6,unknown,unknown,unknown,,transient (MCAO / ischaemia-reperfusion),,0.39478590755962895,13415,0.4174569719794373,7.456009543692216e-05
+GSE227186_p1,GSE227186,Mus musculus,0,brain,unknown,bulk RNA-seq,7,unknown,male,young,,transient (MCAO / ischaemia-reperfusion),60.0,0.2931843609261672,12947,0.302046542836621,7.725587144622991e-05
+GSE227317_p1,GSE227317,Rattus norvegicus,0,brain,acute,bulk RNA-seq,10,cortex,male,unknown,,transient (MCAO / ischaemia-reperfusion),120.0,0.19294576966500826,12729,0.19539504901040772,7.857928650007858e-05
+GSE23160_p1,GSE23160,Mus musculus,0,brain,acute,microarray,16,mixed,male,young,8.0,transient (MCAO / ischaemia-reperfusion),120.0,0.1884181955536588,13789,0.1906966330498168,7.253735673872045e-05
+GSE23160_p2,GSE23160,Mus musculus,0,brain,acute,microarray,16,mixed,male,young,8.0,transient (MCAO / ischaemia-reperfusion),120.0,0.1677601045463323,13789,0.16936100860367082,7.253735673872045e-05
+GSE232014_p1,GSE232014,Mus musculus,0,brain,acute,bulk RNA-seq,6,unknown,male,adult,,transient (MCAO / ischaemia-reperfusion),60.0,0.1025774381369628,13909,0.10293950446709714,7.191140514885661e-05
+GSE232244_p1,GSE232244,Mus musculus,0,brain,acute,microarray,6,unknown,male,young,24.0,transient (MCAO / ischaemia-reperfusion),,0.2418928046189677,15713,0.24678357786803035,6.365372374283896e-05
+GSE233811_p1,GSE233811,Mus musculus,0,brain,acute,bulk RNA-seq,26,unknown,male,unknown,24.0,permanent MCAO,,0.23710652993904244,10244,0.24170604329210107,9.764671418806757e-05
+GSE233811_p2,GSE233811,Mus musculus,0,brain,subacute,bulk RNA-seq,18,unknown,male,unknown,24.0,permanent MCAO,,0.43239746299385295,10566,0.4628417259907053,9.467007478935909e-05
+GSE234052_p1,GSE234052,Mus musculus,0,brain,acute,single-cell,6,mixed,male,young,12.0,permanent MCAO,,0.2065767919765884,12329,0.20959288629254996,8.112932013629726e-05
+GSE236006_p1,GSE236006,Mus musculus,0,brain,unknown,bulk RNA-seq,6,striatum,unknown,unknown,72.0,transient (MCAO / ischaemia-reperfusion),,0.09338042577504312,13173,0.09365327752889116,7.593014426727411e-05
+GSE23651_p1,GSE23651,Rattus norvegicus,0,brain,acute,microarray,16,cortex,male,unknown,16.0,permanent MCAO,,-0.0007258234633323378,11126,-0.0007258235907917444,8.990380293086398e-05
+GSE238125_p1,GSE238125,Mus musculus,0,brain,acute,bulk RNA-seq,4,cortex,unknown,unknown,168.0,permanent MCAO,,0.3205004124418304,13444,0.3322047087310788,7.439922624804702e-05
+GSE238125_p2,GSE238125,Mus musculus,0,brain,chronic,bulk RNA-seq,6,cortex,unknown,unknown,168.0,permanent MCAO,,0.29288535342914,13624,0.30171944787953076,7.341604874825637e-05
+GSE238125_p3,GSE238125,Mus musculus,0,brain,subacute,bulk RNA-seq,6,cortex,unknown,unknown,168.0,permanent MCAO,,0.34117130656573735,13558,0.355417534533283,7.377351530800442e-05
+GSE240368_p1,GSE240368,Mus musculus,0,brain,subacute,single-cell,6,mixed,unknown,unknown,72.0,permanent MCAO,,0.22678798478347703,9661,0.2308006757163146,0.00010354110581901015
+GSE242163_p1,GSE242163,Mus musculus,0,brain,acute,bulk RNA-seq,8,mixed,male,young,24.0,permanent MCAO,,0.3179486110969419,15427,0.32936335946839584,6.483402489626556e-05
+GSE244016_p1,GSE244016,Mus musculus,0,brain,acute,bulk RNA-seq,6,cortex,male,adult,72.0,photothrombotic,,0.20002805170795776,13372,0.20276177475398205,7.479991024010771e-05
+GSE244016_p2,GSE244016,Mus musculus,0,brain,subacute,bulk RNA-seq,9,cortex,male,adult,72.0,photothrombotic,,0.4014732352179634,13524,0.4254040147073745,7.395902669920864e-05
+GSE245386_p1,GSE245386,Mus musculus,0,brain,unknown,single-cell,5,unknown,unknown,unknown,,transient (MCAO / ischaemia-reperfusion),,0.020248969827552667,14508,0.0202517380080529,6.894174422612891e-05
+GSE246344_p1,GSE246344,Rattus norvegicus,0,brain,subacute,bulk RNA-seq,6,hippocampus,male,unknown,336.0,"MCAO, type not stated",,0.3395318027735207,12474,0.3535632288576787,8.018603159329644e-05
+GSE247102_p1,GSE247102,Mus musculus,0,brain,subacute,single-cell,4,mixed,mixed,young,,transient (MCAO / ischaemia-reperfusion),,0.164823103885943,13272,0.16634047913277816,7.536362951239732e-05
+GSE248793_p1,GSE248793,Mus musculus,0,brain,unknown,bulk RNA-seq,8,unknown,unknown,unknown,,"MCAO, type not stated",,0.13962989890231123,11551,0.1405480959027541,8.659508139937652e-05
+GSE250245_p1,GSE250245,Rattus norvegicus,0,brain,acute,single-cell,4,mixed,male,young,,permanent MCAO,,0.3539580491542222,12708,0.3699615145144839,7.870916961826053e-05
+GSE252622_p1,GSE252622,Mus musculus,0,brain,subacute,bulk RNA-seq,6,hemisphere,unknown,unknown,,transient (MCAO / ischaemia-reperfusion),,0.26654961479844624,14855,0.2731458446408921,6.733099919202801e-05
+GSE253799_p1,GSE253799,Mus musculus,0,brain,acute,bulk RNA-seq,6,mixed,unknown,unknown,24.0,transient (MCAO / ischaemia-reperfusion),60.0,0.08471022508425667,15419,0.0849137238066978,6.486766995329527e-05
+GSE260488_p1,GSE260488,Mus musculus,0,brain,unknown,bulk RNA-seq,6,unknown,unknown,unknown,,transient (MCAO / ischaemia-reperfusion),,0.2618971953789179,13336,0.2681442307823067,7.500187504687617e-05
+GSE261494_p1,GSE261494,Mus musculus,0,brain,subacute,single-cell,12,unknown,mixed,unknown,,permanent MCAO,,0.2343429525710047,12258,0.23877986727740724,8.159934720522235e-05
+GSE261613_p1,GSE261613,Mus musculus,0,brain,subacute,bulk RNA-seq,6,unknown,unknown,unknown,,photothrombotic,,0.29363001429805113,4936,0.30253417542555233,0.00020271639975674033
+GSE262257_p1,GSE262257,Rattus norvegicus,0,brain,unknown,bulk RNA-seq,6,cortex,male,unknown,,thrombotic / thromboembolic,,0.20388573819547018,11668,0.2067834995054723,8.572653236176597e-05
+GSE263986_p1,GSE263986,Mus musculus,0,brain,unknown,bulk RNA-seq,8,mixed,unknown,unknown,,not stated,,0.09849143297078282,9445,0.09881177363499473,0.00010590976488032197
+GSE263986_p2,GSE263986,Mus musculus,0,brain,unknown,bulk RNA-seq,8,mixed,unknown,unknown,,not stated,,-0.0026049618501202926,9956,-0.002604967742417109,0.00010047221943132724
+GSE263986_p3,GSE263986,Mus musculus,0,brain,unknown,bulk RNA-seq,8,mixed,unknown,unknown,,not stated,,-0.0701133737473681,10171,-0.07022860357769849,9.83477576711251e-05
+GSE263986_p4,GSE263986,Mus musculus,0,brain,unknown,bulk RNA-seq,8,mixed,unknown,unknown,,not stated,,0.016125962950912294,11071,0.01612736100343574,9.035056017347308e-05
+GSE265949_p1,GSE265949,Mus musculus,0,brain,subacute,bulk RNA-seq,8,unknown,unknown,unknown,,transient (MCAO / ischaemia-reperfusion),30.0,0.14855489462140473,14995,0.14966239394980588,6.670224119530417e-05
+GSE266033_p1,GSE266033,Mus musculus,0,brain,subacute,single-cell,6,mixed,mixed,middle-aged,,transient (MCAO / ischaemia-reperfusion),,0.2747115575875149,13440,0.2819528876597723,7.442137381856069e-05
+GSE267240_p1,GSE267240,Mus musculus,0,brain,subacute,bulk RNA-seq,4,unknown,mixed,unknown,72.0,permanent MCAO,,0.3027032149539803,13065,0.31249282848751786,7.65579543714592e-05
+GSE268505_p1,GSE268505,Mus musculus,0,brain,unknown,bulk RNA-seq,6,unknown,male,unknown,,transient (MCAO / ischaemia-reperfusion),50.0,0.16921871683901382,15739,0.17086223914946738,6.354855109303508e-05
+GSE268634_p1,GSE268634,Rattus norvegicus,0,brain,unknown,bulk RNA-seq,6,cortex,unknown,unknown,,transient (MCAO / ischaemia-reperfusion),,0.4697923826664393,13454,0.509803886429472,7.43439149505613e-05
+GSE269173_p1,GSE269173,Mus musculus,0,brain,unknown,bulk RNA-seq,6,unknown,unknown,unknown,,transient (MCAO / ischaemia-reperfusion),,0.09417962367921139,7606,0.09445956654186734,0.00013152702880441932
+GSE270766_p1,GSE270766,Mus musculus,0,brain,subacute,bulk RNA-seq,9,cortex,unknown,unknown,5.5,not stated,,0.08913719263645116,15700,0.08937440255522629,6.37064407211569e-05
+GSE270766_p2,GSE270766,Mus musculus,0,brain,chronic,bulk RNA-seq,9,cortex,unknown,unknown,5.5,not stated,,-0.2490513242970565,15665,-0.25440114671920944,6.384880602732728e-05
+GSE272485_p1,GSE272485,Rattus norvegicus,0,brain,subacute,bulk RNA-seq,19,unknown,male,adult,,"MCAO, type not stated",,0.33241829904793513,12518,0.3455445294552545,7.990411506192568e-05
+GSE278554_p1,GSE278554,Mus musculus,0,blood,acute,microarray,33,unknown,mixed,mixed,,transient (MCAO / ischaemia-reperfusion),60.0,-0.22099220422643992,15575,-0.2246990180566076,6.421782686873876e-05
+GSE279377_p1,GSE279377,Rattus norvegicus,0,brain,unknown,bulk RNA-seq,6,unknown,unknown,unknown,,transient (MCAO / ischaemia-reperfusion),,0.11491432482896094,10221,0.11542419689917818,9.786651008025054e-05
+GSE280846_p1,GSE280846,Mus musculus,0,brain,subacute,bulk RNA-seq,6,mixed,male,young,,photothrombotic,,0.4482806859183392,13264,0.4825464850281956,7.540909433677702e-05
+GSE280846_p2,GSE280846,Mus musculus,0,brain,subacute,bulk RNA-seq,6,mixed,male,young,,photothrombotic,,0.4057307587563935,13204,0.43049003739763125,7.575183698204681e-05
+GSE283465_p1,GSE283465,Rattus norvegicus,0,brain,acute,bulk RNA-seq,6,mixed,male,adult,4.0,"MCAO, type not stated",,0.19807706126074803,12699,0.20073029232112252,7.876496534341525e-05
+GSE283465_p2,GSE283465,Rattus norvegicus,0,brain,acute,bulk RNA-seq,6,mixed,male,adult,4.0,"MCAO, type not stated",,0.2792061709133903,12699,0.2868209202461684,7.876496534341525e-05
+GSE283970_p1,GSE283970,Macaca fascicularis,1,brain,chronic,bulk RNA-seq,14,mixed,unknown,unknown,,transient (MCAO / ischaemia-reperfusion),,0.349308076323588,12442,0.3646554546535879,8.03923144947343e-05
+GSE283970_p2,GSE283970,Macaca fascicularis,1,brain,chronic,bulk RNA-seq,14,mixed,unknown,unknown,,transient (MCAO / ischaemia-reperfusion),,0.04130521420214214,12304,0.041328728838727034,8.129420372327454e-05
+GSE286075_p1,GSE286075,Mus musculus,0,brain,acute,bulk RNA-seq,6,mixed,male,young,6.0,transient (MCAO / ischaemia-reperfusion),120.0,-0.014583075249882407,9768,-0.014584109156979242,0.00010240655401945725
+GSE287142_p1,GSE287142,Mus musculus,0,brain,subacute,bulk RNA-seq,6,unknown,male,mixed,72.0,"MCAO, type not stated",,0.24023675468752897,10757,0.24502535307560241,9.298865538404315e-05
+GSE28731_p1,GSE28731,Mus musculus,0,brain,acute,microarray,5,mixed,male,unknown,24.0,"MCAO, type not stated",,0.28098177558178833,14995,0.28874768539381107,6.670224119530417e-05
+GSE294912_p1,GSE294912,Mus musculus,0,brain,acute,single-cell,6,mixed,unknown,unknown,24.0,thrombotic / thromboembolic,,0.2285678760551885,12880,0.2326778764995128,7.765783955890347e-05
+GSE294912_p2,GSE294912,Mus musculus,0,brain,acute,single-cell,8,mixed,unknown,unknown,24.0,thrombotic / thromboembolic,,-0.055332215830245134,12511,-0.05538878916009287,7.99488327470419e-05
+GSE297583_p1,GSE297583,Rattus norvegicus,0,brain,acute,bulk RNA-seq,12,unknown,male,young,18.0,transient (MCAO / ischaemia-reperfusion),120.0,0.10407372568445282,14702,0.10445193932954146,6.803183890060549e-05
+GSE297583_p2,GSE297583,Rattus norvegicus,0,brain,subacute,bulk RNA-seq,9,unknown,male,young,18.0,transient (MCAO / ischaemia-reperfusion),120.0,0.3481793654396762,14671,0.36337045966184334,6.817562039814562e-05
+GSE298799_p1,GSE298799,Mus musculus,0,brain,unknown,single-cell,12,white matter,unknown,unknown,,not stated,,0.38788366488989995,13663,0.4093064840682884,7.320644216691069e-05
+GSE298799_p2,GSE298799,Mus musculus,0,brain,unknown,single-cell,12,white matter,unknown,unknown,,not stated,,0.37959623393707004,14286,0.3995878247869821,7.001330252748022e-05
+GSE298799_p3,GSE298799,Mus musculus,0,brain,unknown,single-cell,17,white matter,unknown,unknown,,not stated,,0.11757305777119825,9537,0.11811935003084138,0.00010488777008600797
+GSE298799_p4,GSE298799,Mus musculus,0,brain,unknown,single-cell,12,white matter,unknown,unknown,,not stated,,0.19210492884489844,13424,0.19452184182455376,7.4510096118024e-05
+GSE298799_p5,GSE298799,Mus musculus,0,brain,unknown,single-cell,15,white matter,unknown,unknown,,not stated,,0.3571902210907878,14164,0.3736614904694922,7.06164818868724e-05
+GSE301448_p1,GSE301448,Mus musculus,0,brain,subacute,bulk RNA-seq,6,mixed,unknown,adult,,"MCAO, type not stated",,0.17817974373235218,12078,0.18010211579059948,8.281573498964803e-05
+GSE302342_p1,GSE302342,Mus musculus,0,brain,acute,bulk RNA-seq,6,contralateral,unknown,mixed,,"MCAO, type not stated",,0.3532284901388582,15504,0.3691277058434284,6.451196696987291e-05
+GSE303321_p1,GSE303321,Mus musculus,0,brain,acute,bulk RNA-seq,7,mixed,unknown,unknown,,transient (MCAO / ischaemia-reperfusion),,0.4655582573012123,13890,0.5043843906799423,7.200979333189313e-05
+GSE304010_p1,GSE304010,Mus musculus,0,brain,subacute,single-cell,4,cortex,unknown,unknown,,"MCAO, type not stated",,0.1580201254436012,12873,0.15935546273112203,7.77000777000777e-05
+GSE30655_p1,GSE30655,Mus musculus,0,brain,acute,microarray,10,mixed,male,unknown,24.0,"MCAO, type not stated",,0.36441722964938433,14995,0.38197017593334964,6.670224119530417e-05
+GSE309181_p1,GSE309181,Mus musculus,0,brain,acute,bulk RNA-seq,6,hemisphere,male,adult,,transient (MCAO / ischaemia-reperfusion),60.0,0.35141304761289044,13812,0.3670549744325844,7.241653993772178e-05
+GSE312001_p1,GSE312001,Mus musculus,0,brain,subacute,bulk RNA-seq,6,white matter,unknown,unknown,,"other (vasoconstrictor, L-NIO)",,0.3478422898514955,13344,0.3629869347804945,7.495689978262499e-05
+GSE313863_p1,GSE313863,Mus musculus,0,brain,acute,bulk RNA-seq,12,unknown,male,unknown,,transient (MCAO / ischaemia-reperfusion),60.0,-0.18812859252233324,13152,-0.1903963872416844,7.605141075366947e-05
+GSE319066_p1,GSE319066,Mus musculus,0,brain,acute,single-cell,4,unknown,unknown,unknown,48.0,transient (MCAO / ischaemia-reperfusion),,0.15987070134733652,14229,0.16125400328638864,7.029382820188388e-05
+GSE319066_p2,GSE319066,Mus musculus,0,brain,subacute,single-cell,4,unknown,unknown,unknown,48.0,transient (MCAO / ischaemia-reperfusion),,0.2206410935155425,14156,0.2243299096163943,7.065639793683318e-05
+GSE324069_p1,GSE324069,Rattus norvegicus,0,brain,acute,bulk RNA-seq,6,unknown,male,unknown,,"MCAO, type not stated",,0.34179864799246973,14266,0.3561276884577323,7.011147724882563e-05
+GSE32529_p1,GSE32529,Mus musculus,0,blood,acute,microarray,30,ipsilateral cortex,unknown,unknown,24.0,transient (MCAO / ischaemia-reperfusion),45.0,-0.19007367303763462,15074,-0.19241360257122367,6.635259770420012e-05
+GSE32529_p3,GSE32529,Mus musculus,0,brain,acute,microarray,30,ipsilateral cortex,unknown,unknown,24.0,transient (MCAO / ischaemia-reperfusion),45.0,0.27240800461967274,14995,0.27946300281743675,6.670224119530417e-05
+GSE325853_p1,GSE325853,Mus musculus,0,brain,acute,microarray,8,unknown,male,young,24.0,permanent MCAO,,0.09716766952140417,15581,0.09747521831838554,6.419309282321222e-05
+GSE328360_p1,GSE328360,Mus musculus,0,brain,unknown,bulk RNA-seq,8,unknown,unknown,unknown,,transient (MCAO / ischaemia-reperfusion),,0.46019693630786773,13570,0.49756110865705394,7.370826269624825e-05
+GSE332910_p1,GSE332910,Mus musculus,0,brain,acute,spatial,9,striatum,unknown,unknown,96.0,transient (MCAO / ischaemia-reperfusion),60.0,-0.1179309375869929,15298,-0.1184822618160457,6.538084341288002e-05
+GSE332910_p2,GSE332910,Mus musculus,0,brain,subacute,spatial,9,striatum,unknown,unknown,96.0,transient (MCAO / ischaemia-reperfusion),60.0,0.1287155436386513,15251,0.12943353432929847,6.558237145855194e-05
+GSE33725_p1,GSE33725,Rattus norvegicus,0,brain,acute,microarray,12,cortex,male,unknown,4.0,"MCAO, type not stated",,0.133500301006904,9099,0.1343019868648428,0.00010993843447669306
+GSE343620_p1,GSE343620,Mus musculus,0,blood,acute,bulk RNA-seq,4,unknown,male,adult,24.0,transient (MCAO / ischaemia-reperfusion),,-0.19768973620645788,11087,-0.20032718234523697,9.022013713460844e-05
+GSE345807_p1,GSE345807,Rattus norvegicus,0,brain,chronic,bulk RNA-seq,6,unknown,unknown,adult,504.0,"MCAO, type not stated",,0.31052313449265156,13344,0.32112426584053,7.495689978262499e-05
+GSE345907_p1,GSE345907,Rattus norvegicus,0,brain,subacute,bulk RNA-seq,6,cortex,male,unknown,,transient (MCAO / ischaemia-reperfusion),,0.4480810952732001,12569,0.48229672632133425,7.95798185580137e-05
+GSE349751_p1,GSE349751,Mus musculus,0,brain,subacute,single-cell,6,peri-infarct,unknown,unknown,,"distal MCAO, permanence not stated",,0.2684616646295183,13715,0.27520526597447437,7.292882147024503e-05
+GSE351752_p1,GSE351752,Mus musculus,0,brain,acute,bulk RNA-seq,6,unknown,unknown,adult,,transient (MCAO / ischaemia-reperfusion),,0.2287058105095613,15645,0.2328234191689946,6.393044367727913e-05
+GSE35338_p1,GSE35338,Mus musculus,0,brain,acute,microarray,9,unknown,male,young,24.0,transient (MCAO / ischaemia-reperfusion),60.0,0.20684238002180566,14995,0.20987032915495735,6.670224119530417e-05
+GSE35338_p2,GSE35338,Mus musculus,0,brain,subacute,microarray,12,unknown,male,young,24.0,transient (MCAO / ischaemia-reperfusion),60.0,0.17924085514852922,14995,0.1811982344723342,6.670224119530417e-05
+GSE35589_p1,GSE35589,Macaca fascicularis,1,brain,acute,microarray,12,mixed,unknown,unknown,3.5,"MCAO, type not stated",,-0.10293290830301893,7475,-0.10329876796588161,0.00013383297644539615
+GSE36010_p1,GSE36010,Rattus norvegicus,0,brain,acute,microarray,8,mixed,unknown,adult,24.0,permanent MCAO,,0.3440452765350135,5647,0.3586737204799187,0.00017717930545712261
+GSE36010_p2,GSE36010,Rattus norvegicus,0,brain,subacute,microarray,8,mixed,unknown,adult,24.0,permanent MCAO,,0.4892266499962623,5647,0.5350431438037613,0.00017717930545712261
+GSE36010_p3,GSE36010,Rattus norvegicus,0,brain,acute,microarray,8,mixed,unknown,adult,24.0,permanent MCAO,,0.4345639578846961,5647,0.46550951523239315,0.00017717930545712261
+GSE36010_p4,GSE36010,Rattus norvegicus,0,brain,subacute,microarray,8,mixed,unknown,adult,24.0,permanent MCAO,,0.4377498062565602,5647,0.469443800206974,0.00017717930545712261
+GSE38037_p1,GSE38037,Rattus norvegicus,0,brain,acute,microarray,8,cortex,unknown,unknown,,transient (MCAO / ischaemia-reperfusion),,0.31973204131145083,3434,0.3313486092609014,0.0002914602156805596
+GSE4206_p1,GSE4206,Rattus norvegicus,0,brain,acute,microarray,4,unknown,male,young,,transient (MCAO / ischaemia-reperfusion),90.0,0.028486202720534936,9437,0.02849391164777642,0.00010599957600169599
+GSE52001_p1,GSE52001,Rattus norvegicus,0,brain,subacute,microarray,6,unknown,male,unknown,,transient (MCAO / ischaemia-reperfusion),,0.18432531469075475,10010,0.18645646561200308,9.9930048965724e-05
+GSE55260_p1,GSE55260,Rattus norvegicus,0,brain,subacute,microarray,6,peri-infarct,male,mixed,72.0,transient (MCAO / ischaemia-reperfusion),,0.3487860950216994,14150,0.3640610553664104,7.06863646002686e-05
+GSE58720_p1,GSE58720,Mus musculus,0,brain,acute,microarray,6,unknown,male,young,,transient (MCAO / ischaemia-reperfusion),90.0,0.37131340538296054,15646,0.38994568842771854,6.392635683692386e-05
+GSE60820_p1,GSE60820,Mus musculus,0,brain,acute,microarray,10,mixed,male,unknown,6.0,thrombotic / thromboembolic,,0.11590340057183846,15891,0.11642662426435438,6.294058408862034e-05
+GSE61616_p1,GSE61616,Rattus norvegicus,0,brain,unknown,microarray,10,hemisphere,male,unknown,,transient (MCAO / ischaemia-reperfusion),120.0,0.39299952818718165,12688,0.4153425333657632,7.883326763894364e-05
+GSE63_p1,GSE63,Mus musculus,0,brain,acute,microarray,6,unknown,unknown,unknown,,transient (MCAO / ischaemia-reperfusion),,0.2021312343551695,4129,0.20495357964241903,0.0002423654871546292
+GSE77986_p1,GSE77986,Mus musculus,0,brain,acute,microarray,8,hemisphere,unknown,unknown,,transient (MCAO / ischaemia-reperfusion),60.0,0.12732411805089577,15713,0.12801892434603282,6.365372374283896e-05
+GSE78731_p1,GSE78731,Rattus norvegicus,0,brain,subacute,microarray,10,unknown,unknown,young,72.0,"MCAO, type not stated",,0.33736818346877095,13463,0.3511197065398292,7.429420505200594e-05
+GSE81302_p1,GSE81302,Rattus norvegicus,0,brain,acute,microarray,4,mixed,male,adult,24.0,photothrombotic,,0.2347335218783006,12035,0.23919317171820562,8.311170212765957e-05
+GSE93376_p1,GSE93376,Mus musculus,0,brain,acute,microarray,6,svz,male,adult,,permanent MCAO,,0.34576248882634614,14995,0.3606227925678399,6.670224119530417e-05
+GSE95401_p1,GSE95401,Mus musculus,0,brain,acute,bulk RNA-seq,6,spinal cord,male,adult,,"MCAO, type not stated",,0.10219806803580364,14403,0.10255611519479621,6.944444444444444e-05
+GSE95401_p2,GSE95401,Mus musculus,0,brain,chronic,bulk RNA-seq,6,spinal cord,male,adult,,"MCAO, type not stated",,0.08974192009674983,14344,0.08998400652154451,6.973014434139879e-05
+GSE95401_p3,GSE95401,Mus musculus,0,brain,subacute,bulk RNA-seq,6,spinal cord,male,adult,,"MCAO, type not stated",,0.15956000224332023,14525,0.1609351710911104,6.886103842445945e-05
+GSE97533_p1,GSE97533,Rattus norvegicus,0,blood,acute,microarray,6,unknown,male,young,,transient (MCAO / ischaemia-reperfusion),,0.09905031108796188,12727,0.09937615772089506,7.859163784973278e-05
+GSE97537_p1,GSE97537,Rattus norvegicus,0,brain,acute,microarray,12,unknown,male,young,,transient (MCAO / ischaemia-reperfusion),,0.3654205521699442,12688,0.3831276321963618,7.883326763894364e-05
+GSE98319_p1,GSE98319,Mus musculus,0,brain,acute,microarray,6,cortex,male,young,,transient (MCAO / ischaemia-reperfusion),,0.037346681358915786,12754,0.03736405930518391,7.842522155125088e-05
+GSE99206_p1,GSE99206,Rattus norvegicus,0,brain,unknown,bulk RNA-seq,6,unknown,unknown,adult,,transient (MCAO / ischaemia-reperfusion),90.0,0.06586132614778074,9943,0.06595680396956877,0.00010060362173038229

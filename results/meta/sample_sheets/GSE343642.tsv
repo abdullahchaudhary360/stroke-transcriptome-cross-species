@@ -1,0 +1,9 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM9959047	Peripheral blood immune cells, Control, Replicate 1	Mus musculus	naive_control					blood				none		immune cells	
+GSM9959048	Peripheral blood immune cells, Control, Replicate 2	Mus musculus	naive_control					blood				none		immune cells	
+GSM9959049	Peripheral blood immune cells, CD122 antibody-treated, Replicate 1	Mus musculus	other					blood				CD122 antibody treatment		immune cells	CD122 antibody-treated; stroke status not in label
+GSM9959050	Peripheral blood immune cells, CD122 antibody-treated, Replicate 2	Mus musculus	other					blood				CD122 antibody treatment		immune cells	CD122 antibody-treated; stroke status not in label
+GSM9959051	Peripheral blood immune cells, MCAO-NHT	Mus musculus	stroke					blood				none		immune cells	MCAO without haemorrhagic transformation
+GSM9959052	Peripheral blood immune cells, MCAO-HT	Mus musculus	stroke					blood				none		immune cells	MCAO with haemorrhagic transformation
+GSM9959053	Brain immune cells, MCAO-NHT	Mus musculus	stroke					brain				none		immune cells	MCAO without haemorrhagic transformation
+GSM9959054	Brain immune cells, MCAO-HT	Mus musculus	stroke					brain				none		immune cells	MCAO with haemorrhagic transformation

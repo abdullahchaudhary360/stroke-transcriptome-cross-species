@@ -1,0 +1,57 @@
+{
+ "arms": {
+  "GSE234052_p1": {
+   "stroke": [
+    "GSM7442825",
+    "GSM7442827",
+    "GSM7442829"
+   ],
+   "control": [
+    "GSM7442823",
+    "GSM7442826",
+    "GSM7442828"
+   ],
+   "paired": true,
+   "note": "2026-11-16 mapping D: ipsi and contra of the same mouse at each time point (1h, 12h, 24h; n=3 mice, PMC11226519); pairs by list position. Time is also confounded with 10x kit/sequencer (1h/12h vs 24h), absorbed by the mouse block.",
+   "individual": {
+    "GSM7442825": "m1h",
+    "GSM7442827": "m12h",
+    "GSM7442829": "m24h",
+    "GSM7442823": "m1h",
+    "GSM7442826": "m12h",
+    "GSM7442828": "m24h"
+   }
+  },
+  "GSE240368_p1": {
+   "stroke": [
+    "GSM7696905|Mouse-0301",
+    "GSM7696905|Mouse-0302",
+    "GSM7696905|Mouse-0303"
+   ],
+   "control": [
+    "GSM7696906|Mouse-0301",
+    "GSM7696906|Mouse-0302",
+    "GSM7696906|Mouse-0303"
+   ],
+   "paired": true,
+   "note": "2026-11-16 mapping D: *_HTO GSMs (GSM7696907, GSM7696908) dropped (hashtag libraries, not expression). Each Cells GSM holds 3 hashtagged mice; units are hemisphere x mouse ('GSM|Mouse-id'), paired by mouse by list position. Sub-sample ids are not GSMs: the sample-sheet lookup (e.g. sex label) must strip the '|...' suffix.",
+   "individual": {
+    "GSM7696905|Mouse-0301": "Mouse-0301",
+    "GSM7696905|Mouse-0302": "Mouse-0302",
+    "GSM7696905|Mouse-0303": "Mouse-0303",
+    "GSM7696906|Mouse-0301": "Mouse-0301",
+    "GSM7696906|Mouse-0302": "Mouse-0302",
+    "GSM7696906|Mouse-0303": "Mouse-0303"
+   }
+  }
+ },
+ "exclude": {
+  "GSE114652_p1": "Only a DESeq2 results table deposited (baseMean, log2FoldChange, lfcSE, stat, pvalue, padj; 51,912 genes); no per-sample values (header re-checked 2026-11-16).",
+  "GSE165384_p1": "Only group-level readcount_M2/readcount_S2 + log2FC/p/padj for 637 DE genes; no per-sample values (2026-11-16).",
+  "GSE221379_p1": "xlsx holds only per-gene log2FC, FC, p and Z-scores (3 sheets); no per-sample values (2026-11-16).",
+  "GSE311867_p1": "Both deposited files are significant-DE tables (group MeanTPM, log2FC, p, q; 4,071 and 1,021 genes); raw_counts_All_Samples.txt named in GEO is not on GEO FTP; no per-sample values (2026-11-16).",
+  "GSE335736_p1": "Only 50 pre-selected DE genes with per-sample FPKM; no genome-wide per-sample matrix (2026-11-16).",
+  "GSE275939_p1": "n=1 biological sample per arm: paper (PMC11502905) used one 384-well plate per condition ('Three 384-well plates, 1152 cells'), each split into two 192-cell libraries; Library 1/2 are halves of one pooled FACS sort (papain per 5 mice), i.e. technical, not biological, replicates.",
+  "GSE275939_p2": "Same as p1 (one plate per condition, Library 1/2 = technical halves); additionally GEO 'S7d, Library 2' cannot be named: both S7d cell groups carry prefix 'S7d_1' (S7d_1_2_1, S7d_1_2_2)."
+ }
+}

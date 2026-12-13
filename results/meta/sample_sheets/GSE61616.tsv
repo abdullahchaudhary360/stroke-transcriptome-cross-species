@@ -1,0 +1,16 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM1509422	Sham_1	Rattus norvegicus	sham					brain	hemisphere	male					
+GSM1509423	Sham_2	Rattus norvegicus	sham					brain	hemisphere	male					
+GSM1509424	Sham_3	Rattus norvegicus	sham					brain	hemisphere	male					
+GSM1509425	Sham_4	Rattus norvegicus	sham					brain	hemisphere	male					
+GSM1509426	Sham_5	Rattus norvegicus	sham					brain	hemisphere	male					
+GSM1509427	Model_1	Rattus norvegicus	stroke					brain	hemisphere	male					
+GSM1509428	Model_2	Rattus norvegicus	stroke					brain	hemisphere	male					
+GSM1509429	Model_3	Rattus norvegicus	stroke					brain	hemisphere	male					
+GSM1509430	Model_4	Rattus norvegicus	stroke					brain	hemisphere	male					
+GSM1509431	Model_5	Rattus norvegicus	stroke					brain	hemisphere	male					
+GSM1509432	XST_1	Rattus norvegicus	stroke					brain	hemisphere	male		Xuesaitong			
+GSM1509433	XST_2	Rattus norvegicus	stroke					brain	hemisphere	male		Xuesaitong			
+GSM1509434	XST_3	Rattus norvegicus	stroke					brain	hemisphere	male		Xuesaitong			
+GSM1509435	XST_4	Rattus norvegicus	stroke					brain	hemisphere	male		Xuesaitong			
+GSM1509436	XST_5	Rattus norvegicus	stroke					brain	hemisphere	male		Xuesaitong			

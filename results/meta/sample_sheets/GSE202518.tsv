@@ -1,0 +1,17 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM6123581	healthy control, 69f (mRNA)	Homo sapiens	healthy_control					blood							
+GSM6123582	healthy control, 70m (mRNA)	Homo sapiens	healthy_control					blood							
+GSM6123583	healthy control, 76m (mRNA)	Homo sapiens	healthy_control					blood							
+GSM6123584	healthy control, 83m (mRNA)	Homo sapiens	healthy_control					blood							
+GSM6123585	severe stroke, S107 (mRNA)	Homo sapiens	stroke					blood							
+GSM6123586	severe stroke, S127 (mRNA)	Homo sapiens	stroke					blood							
+GSM6123587	severe stroke, S170 (mRNA)	Homo sapiens	stroke					blood							
+GSM6123588	severe stroke, S210 (mRNA)	Homo sapiens	stroke					blood							
+GSM6123589	severe stroke, S235 (mRNA)	Homo sapiens	stroke					blood							
+GSM6123590	severe stroke, S386 (mRNA)	Homo sapiens	stroke					blood							
+GSM6123591	moderate stroke, M104 (mRNA)	Homo sapiens	stroke					blood							
+GSM6123592	moderate stroke, M120 (mRNA)	Homo sapiens	stroke					blood							
+GSM6123593	moderate stroke, M226 (mRNA)	Homo sapiens	stroke					blood							
+GSM6123594	moderate stroke, M232 (mRNA)	Homo sapiens	stroke					blood							
+GSM6123595	moderate stroke, M275 (mRNA)	Homo sapiens	stroke					blood							
+GSM6123596	moderate stroke, M358 (mRNA)	Homo sapiens	stroke					blood							

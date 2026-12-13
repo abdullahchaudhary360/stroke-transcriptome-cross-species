@@ -1,0 +1,2006 @@
+dataset,contrast,gate,check,result,detail
+GSE100235,GSE100235_p1,gate1,gsm_in_geo,pass,
+GSE100235,GSE100235_p1,gate1,title_match,pass,
+GSE100235,GSE100235_p1,gate1,sex_label,pass,
+GSE100235,GSE100235_p1,gate1,n_per_arm,pass,6 vs 3
+GSE100235,GSE100235_p1,gate2,scale_consistency,pass,medians within 0.3 log2
+GSE100235,GSE100235_p1,gate2,intensity_outlier,pass,
+GSE100235,GSE100235_p1,gate2,pca_outlier_3sd,pass,
+GSE100235,GSE100235_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE103661,GSE103661_p1,gate1,gsm_in_geo,pass,
+GSE103661,GSE103661_p1,gate1,title_match,pass,
+GSE103661,GSE103661_p1,gate1,sex_label,pass,
+GSE103661,GSE103661_p1,gate1,n_per_arm,pass,3 vs 4
+GSE103661,GSE103661_p1,gate2,scale_consistency,pass,medians within 0.4 log2
+GSE103661,GSE103661_p1,gate2,intensity_outlier,pass,
+GSE103661,GSE103661_p1,gate2,pca_outlier_3sd,pass,
+GSE103661,GSE103661_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE103782,GSE103782_p1,gate1,gsm_in_geo,pass,
+GSE103782,GSE103782_p1,gate1,title_match,pass,
+GSE103782,GSE103782_p1,gate1,sex_label,pass,
+GSE103782,GSE103782_p1,gate1,n_per_arm,pass,3 vs 3
+GSE104036,GSE104036_p1,gate1,gsm_in_geo,pass,
+GSE104036,GSE104036_p1,gate1,title_match,pass,
+GSE104036,GSE104036_p1,gate1,sex_label,pass,
+GSE104036,GSE104036_p1,gate1,n_per_arm,pass,12 vs 3
+GSE104882,GSE104882_p1,gate1,gsm_in_geo,pass,
+GSE104882,GSE104882_p1,gate1,title_match,pass,
+GSE104882,GSE104882_p1,gate1,sex_label,pass,
+GSE104882,GSE104882_p1,gate1,n_per_arm,pass,8 vs 3
+GSE106294,GSE106294_p1,gate1,gsm_in_geo,pass,
+GSE106294,GSE106294_p1,gate1,title_match,pass,
+GSE106294,GSE106294_p1,gate1,sex_label,pass,
+GSE106294,GSE106294_p1,gate1,n_per_arm,pass,3 vs 3
+GSE106680,GSE106680_p1,gate1,gsm_in_geo,pass,
+GSE106680,GSE106680_p1,gate1,title_match,pass,
+GSE106680,GSE106680_p1,gate1,sex_label,pass,
+GSE106680,GSE106680_p1,gate1,n_per_arm,pass,3 vs 3
+GSE106680,GSE106680_p1,gate2,scale_consistency,pass,medians within 0.0 log2
+GSE106680,GSE106680_p1,gate2,intensity_outlier,pass,
+GSE106680,GSE106680_p1,gate2,pca_outlier_3sd,pass,
+GSE106680,GSE106680_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE106931,GSE106931_p1,gate1,gsm_in_geo,pass,
+GSE106931,GSE106931_p1,gate1,title_match,pass,
+GSE106931,GSE106931_p1,gate1,sex_label,pass,
+GSE106931,GSE106931_p1,gate1,n_per_arm,pass,3 vs 3
+GSE106931,GSE106931_p1,gate2,scale_consistency,pass,medians within 0.1 log2
+GSE106931,GSE106931_p1,gate2,intensity_outlier,pass,
+GSE106931,GSE106931_p1,gate2,pca_outlier_3sd,pass,
+GSE106931,GSE106931_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE107452,GSE107452_p1,gate1,gsm_in_geo,pass,
+GSE107452,GSE107452_p1,gate1,title_match,pass,
+GSE107452,GSE107452_p1,gate1,sex_label,pass,
+GSE107452,GSE107452_p1,gate1,n_per_arm,pass,6 vs 2
+GSE107452,GSE107452_p1,gate2,scale_consistency,pass,medians within 0.0 log2
+GSE107452,GSE107452_p1,gate2,intensity_outlier,pass,
+GSE107452,GSE107452_p1,gate2,pca_outlier_3sd,pass,
+GSE107452,GSE107452_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE107452,GSE107452_p2,gate1,gsm_in_geo,pass,
+GSE107452,GSE107452_p2,gate1,title_match,pass,
+GSE107452,GSE107452_p2,gate1,sex_label,pass,
+GSE107452,GSE107452_p2,gate1,n_per_arm,pass,12 vs 12
+GSE107452,GSE107452_p2,gate2,scale_consistency,pass,medians within 0.0 log2
+GSE107452,GSE107452_p2,gate2,intensity_outlier,pass,
+GSE107452,GSE107452_p2,gate2,pca_outlier_3sd,pass,
+GSE107452,GSE107452_p2,gate2,sex_genes,pending,needs GPL probe annotation
+GSE107983,GSE107983_p1,gate1,gsm_in_geo,pass,
+GSE107983,GSE107983_p1,gate1,title_match,pass,
+GSE107983,GSE107983_p1,gate1,sex_label,pass,
+GSE107983,GSE107983_p1,gate1,n_per_arm,pass,3 vs 4
+GSE107983,GSE107983_p1,gate2,scale_consistency,pass,medians within 0.2 log2
+GSE107983,GSE107983_p1,gate2,intensity_outlier,pass,
+GSE107983,GSE107983_p1,gate2,pca_outlier_3sd,pass,
+GSE107983,GSE107983_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE110141,GSE110141_p1,gate1,gsm_in_geo,pass,
+GSE110141,GSE110141_p1,gate1,title_match,pass,
+GSE110141,GSE110141_p1,gate1,sex_label,pass,
+GSE110141,GSE110141_p1,gate1,n_per_arm,pass,2 vs 2
+GSE110141,GSE110141_p1,gate2,scale_consistency,pass,medians within 0.7 log2
+GSE110141,GSE110141_p1,gate2,intensity_outlier,pass,
+GSE110141,GSE110141_p1,gate2,pca_outlier_3sd,pass,
+GSE110141,GSE110141_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE112348,GSE112348_p1,gate1,gsm_in_geo,pass,
+GSE112348,GSE112348_p1,gate1,title_match,pass,
+GSE112348,GSE112348_p1,gate1,sex_label,pass,
+GSE112348,GSE112348_p1,gate1,n_per_arm,pass,9 vs 3
+GSE114652,GSE114652_p1,gate1,gsm_in_geo,pass,
+GSE114652,GSE114652_p1,gate1,title_match,pass,
+GSE114652,GSE114652_p1,gate1,sex_label,pass,
+GSE114652,GSE114652_p1,gate1,n_per_arm,pass,3 vs 2
+GSE115527,GSE115527_p1,gate1,gsm_in_geo,pass,
+GSE115527,GSE115527_p1,gate1,title_match,pass,
+GSE115527,GSE115527_p1,gate1,sex_label,pass,
+GSE115527,GSE115527_p1,gate1,n_per_arm,pass,6 vs 2
+GSE115527,GSE115527_p1,gate2,scale_consistency,pass,medians within 0.0 log2
+GSE115527,GSE115527_p1,gate2,intensity_outlier,pass,
+GSE115527,GSE115527_p1,gate2,pca_outlier_3sd,pass,
+GSE115527,GSE115527_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE116878,GSE116878_p1,gate1,gsm_in_geo,pass,
+GSE116878,GSE116878_p1,gate1,title_match,pass,
+GSE116878,GSE116878_p1,gate1,sex_label,pass,
+GSE116878,GSE116878_p1,gate1,n_per_arm,pass,3 vs 3
+GSE116878,GSE116878_p2,gate1,gsm_in_geo,pass,
+GSE116878,GSE116878_p2,gate1,title_match,pass,
+GSE116878,GSE116878_p2,gate1,sex_label,pass,
+GSE116878,GSE116878_p2,gate1,n_per_arm,pass,9 vs 3
+GSE116878,GSE116878_p3,gate1,gsm_in_geo,pass,
+GSE116878,GSE116878_p3,gate1,title_match,pass,
+GSE116878,GSE116878_p3,gate1,sex_label,pass,
+GSE116878,GSE116878_p3,gate1,n_per_arm,pass,3 vs 3
+GSE119121,GSE119121_p1,gate1,gsm_in_geo,pass,
+GSE119121,GSE119121_p1,gate1,title_match,pass,
+GSE119121,GSE119121_p1,gate1,sex_label,pass,
+GSE119121,GSE119121_p1,gate1,n_per_arm,pass,39 vs 8
+GSE119121,GSE119121_p1,gate2,scale_consistency,pass,medians within 0.2 log2
+GSE119121,GSE119121_p1,gate2,intensity_outlier,pass,
+GSE119121,GSE119121_p1,gate2,pca_outlier_3sd,pass,
+GSE119121,GSE119121_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE122345,GSE122345_p1,gate1,gsm_in_geo,pass,
+GSE122345,GSE122345_p1,gate1,title_match,pass,
+GSE122345,GSE122345_p1,gate1,sex_label,pass,
+GSE122345,GSE122345_p1,gate1,n_per_arm,pass,4 vs 4
+GSE131193,GSE131193_p1,gate1,gsm_in_geo,pass,
+GSE131193,GSE131193_p1,gate1,title_match,pass,
+GSE131193,GSE131193_p1,gate1,sex_label,pass,
+GSE131193,GSE131193_p1,gate1,n_per_arm,pass,3 vs 3
+GSE131193,GSE131193_p2,gate1,gsm_in_geo,pass,
+GSE131193,GSE131193_p2,gate1,title_match,pass,
+GSE131193,GSE131193_p2,gate1,sex_label,pass,
+GSE131193,GSE131193_p2,gate1,n_per_arm,pass,3 vs 3
+GSE131712,GSE131712_p1,gate1,gsm_in_geo,pass,
+GSE131712,GSE131712_p1,gate1,title_match,pass,
+GSE131712,GSE131712_p1,gate1,sex_label,pass,
+GSE131712,GSE131712_p1,gate1,n_per_arm,pass,6 vs 6
+GSE131712,GSE131712_p2,gate1,gsm_in_geo,pass,
+GSE131712,GSE131712_p2,gate1,title_match,pass,
+GSE131712,GSE131712_p2,gate1,sex_label,pass,
+GSE131712,GSE131712_p2,gate1,n_per_arm,pass,6 vs 6
+GSE133897,GSE133897_p1,gate1,gsm_in_geo,pass,
+GSE133897,GSE133897_p1,gate1,title_match,pass,
+GSE133897,GSE133897_p1,gate1,sex_label,pass,
+GSE133897,GSE133897_p1,gate1,n_per_arm,pass,6 vs 3
+GSE133897,GSE133897_p2,gate1,gsm_in_geo,pass,
+GSE133897,GSE133897_p2,gate1,title_match,pass,
+GSE133897,GSE133897_p2,gate1,sex_label,pass,
+GSE133897,GSE133897_p2,gate1,n_per_arm,pass,6 vs 3
+GSE135981,GSE135981_p1,gate1,gsm_in_geo,pass,
+GSE135981,GSE135981_p1,gate1,title_match,pass,
+GSE135981,GSE135981_p1,gate1,sex_label,pass,
+GSE135981,GSE135981_p1,gate1,n_per_arm,pass,2 vs 3
+GSE136405,GSE136405_p1,gate1,gsm_in_geo,pass,
+GSE136405,GSE136405_p1,gate1,title_match,pass,
+GSE136405,GSE136405_p1,gate1,sex_label,pass,
+GSE136405,GSE136405_p1,gate1,n_per_arm,pass,3 vs 3
+GSE136852,GSE136852_p3,gate1,gsm_in_geo,pass,
+GSE136852,GSE136852_p3,gate1,title_match,pass,
+GSE136852,GSE136852_p3,gate1,sex_label,pass,
+GSE136852,GSE136852_p3,gate1,n_per_arm,pass,4 vs 4
+GSE137482,GSE137482_p1,gate1,gsm_in_geo,pass,
+GSE137482,GSE137482_p1,gate1,title_match,pass,
+GSE137482,GSE137482_p1,gate1,sex_label,pass,
+GSE137482,GSE137482_p1,gate1,n_per_arm,pass,12 vs 12
+GSE137595,GSE137595_p1,gate1,gsm_in_geo,pass,
+GSE137595,GSE137595_p1,gate1,title_match,pass,
+GSE137595,GSE137595_p1,gate1,sex_label,pass,
+GSE137595,GSE137595_p1,gate1,n_per_arm,pass,8 vs 4
+GSE137595,GSE137595_p1,gate2,scale_consistency,pass,medians within 0.4 log2
+GSE137595,GSE137595_p1,gate2,intensity_outlier,flag,GSM4082389;GSM4082401
+GSE137595,GSE137595_p1,gate2,pca_outlier_3sd,pass,
+GSE137595,GSE137595_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE138805,GSE138805_p1,gate1,gsm_in_geo,pass,
+GSE138805,GSE138805_p1,gate1,title_match,pass,
+GSE138805,GSE138805_p1,gate1,sex_label,pass,
+GSE138805,GSE138805_p1,gate1,n_per_arm,pass,3 vs 3
+GSE142152,GSE142152_p1,gate1,gsm_in_geo,pass,
+GSE142152,GSE142152_p1,gate1,title_match,pass,
+GSE142152,GSE142152_p1,gate1,sex_label,pass,
+GSE142152,GSE142152_p1,gate1,n_per_arm,pass,8 vs 8
+GSE142361,GSE142361_p1,gate1,gsm_in_geo,pass,
+GSE142361,GSE142361_p1,gate1,title_match,pass,
+GSE142361,GSE142361_p1,gate1,sex_label,pass,
+GSE142361,GSE142361_p1,gate1,n_per_arm,pass,4 vs 4
+GSE142445,GSE142445_p1,gate1,gsm_in_geo,pass,
+GSE142445,GSE142445_p1,gate1,title_match,pass,
+GSE142445,GSE142445_p1,gate1,sex_label,pass,
+GSE142445,GSE142445_p1,gate1,n_per_arm,pass,2 vs 3
+GSE142445,GSE142445_p2,gate1,gsm_in_geo,pass,
+GSE142445,GSE142445_p2,gate1,title_match,pass,
+GSE142445,GSE142445_p2,gate1,sex_label,pass,
+GSE142445,GSE142445_p2,gate1,n_per_arm,pass,2 vs 3
+GSE145265,GSE145265_p1,gate1,gsm_in_geo,pass,
+GSE145265,GSE145265_p1,gate1,title_match,pass,
+GSE145265,GSE145265_p1,gate1,sex_label,pass,
+GSE145265,GSE145265_p1,gate1,n_per_arm,pass,4 vs 4
+GSE145839,GSE145839_p1,gate1,gsm_in_geo,pass,
+GSE145839,GSE145839_p1,gate1,title_match,pass,
+GSE145839,GSE145839_p1,gate1,sex_label,pass,
+GSE145839,GSE145839_p1,gate1,n_per_arm,pass,3 vs 3
+GSE148350,GSE148350_p1,gate1,gsm_in_geo,pass,
+GSE148350,GSE148350_p1,gate1,title_match,pass,
+GSE148350,GSE148350_p1,gate1,sex_label,pass,
+GSE148350,GSE148350_p1,gate1,n_per_arm,pass,12 vs 6
+GSE148350,GSE148350_p1,gate2,scale_consistency,pass,medians within 0.2 log2
+GSE148350,GSE148350_p1,gate2,intensity_outlier,pass,
+GSE148350,GSE148350_p1,gate2,pca_outlier_3sd,pass,
+GSE148350,GSE148350_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE154098,GSE154098_p1,gate1,gsm_in_geo,pass,
+GSE154098,GSE154098_p1,gate1,title_match,pass,
+GSE154098,GSE154098_p1,gate1,sex_label,pass,
+GSE154098,GSE154098_p1,gate1,n_per_arm,pass,2 vs 3
+GSE155480,GSE155480_p1,gate1,gsm_in_geo,pass,
+GSE155480,GSE155480_p1,gate1,title_match,pass,
+GSE155480,GSE155480_p1,gate1,sex_label,pass,
+GSE155480,GSE155480_p1,gate1,n_per_arm,pass,3 vs 3
+GSE155480,GSE155480_p2,gate1,gsm_in_geo,pass,
+GSE155480,GSE155480_p2,gate1,title_match,pass,
+GSE155480,GSE155480_p2,gate1,sex_label,pass,
+GSE155480,GSE155480_p2,gate1,n_per_arm,pass,3 vs 3
+GSE160290,GSE160290_p1,gate1,gsm_in_geo,pass,
+GSE160290,GSE160290_p1,gate1,title_match,pass,
+GSE160290,GSE160290_p1,gate1,sex_label,pass,
+GSE160290,GSE160290_p1,gate1,n_per_arm,pass,3 vs 3
+GSE160500,GSE160500_p1,gate1,gsm_in_geo,pass,
+GSE160500,GSE160500_p1,gate1,title_match,pass,
+GSE160500,GSE160500_p1,gate1,sex_label,pass,
+GSE160500,GSE160500_p1,gate1,n_per_arm,pass,3 vs 3
+GSE162072,GSE162072_p1,gate1,gsm_in_geo,pass,
+GSE162072,GSE162072_p1,gate1,title_match,pass,
+GSE162072,GSE162072_p1,gate1,sex_label,pass,
+GSE162072,GSE162072_p1,gate1,n_per_arm,pass,11 vs 6
+GSE162072,GSE162072_p1,gate2,scale_consistency,pass,medians within 0.1 log2
+GSE162072,GSE162072_p1,gate2,intensity_outlier,flag,GSM4932658
+GSE162072,GSE162072_p1,gate2,pca_outlier_3sd,pass,
+GSE162072,GSE162072_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE163614,GSE163614_p1,gate1,gsm_in_geo,pass,
+GSE163614,GSE163614_p1,gate1,title_match,pass,
+GSE163614,GSE163614_p1,gate1,sex_label,pass,
+GSE163614,GSE163614_p1,gate1,n_per_arm,pass,3 vs 3
+GSE163654,GSE163654_p1,gate1,gsm_in_geo,pass,
+GSE163654,GSE163654_p1,gate1,title_match,pass,
+GSE163654,GSE163654_p1,gate1,sex_label,pass,
+GSE163654,GSE163654_p1,gate1,n_per_arm,pass,6 vs 6
+GSE163654,GSE163654_p1,gate2,scale_consistency,pass,medians within 0.1 log2
+GSE163654,GSE163654_p1,gate2,intensity_outlier,pass,
+GSE163654,GSE163654_p1,gate2,pca_outlier_3sd,pass,
+GSE163654,GSE163654_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE163654,GSE163654_p2,gate1,gsm_in_geo,pass,
+GSE163654,GSE163654_p2,gate1,title_match,pass,
+GSE163654,GSE163654_p2,gate1,sex_label,pass,
+GSE163654,GSE163654_p2,gate1,n_per_arm,pass,6 vs 6
+GSE163654,GSE163654_p2,gate2,scale_consistency,pass,medians within 0.9 log2
+GSE163654,GSE163654_p2,gate2,intensity_outlier,pass,
+GSE163654,GSE163654_p2,gate2,pca_outlier_3sd,pass,
+GSE163654,GSE163654_p2,gate2,sex_genes,pending,needs GPL probe annotation
+GSE163752,GSE163752_p1,gate1,gsm_in_geo,pass,
+GSE163752,GSE163752_p1,gate1,title_match,pass,
+GSE163752,GSE163752_p1,gate1,sex_label,pass,
+GSE163752,GSE163752_p1,gate1,n_per_arm,pass,6 vs 6
+GSE163752,GSE163752_p2,gate1,gsm_in_geo,pass,
+GSE163752,GSE163752_p2,gate1,title_match,pass,
+GSE163752,GSE163752_p2,gate1,sex_label,pass,
+GSE163752,GSE163752_p2,gate1,n_per_arm,pass,6 vs 6
+GSE163752,GSE163752_p3,gate1,gsm_in_geo,pass,
+GSE163752,GSE163752_p3,gate1,title_match,pass,
+GSE163752,GSE163752_p3,gate1,sex_label,pass,
+GSE163752,GSE163752_p3,gate1,n_per_arm,pass,6 vs 6
+GSE163752,GSE163752_p4,gate1,gsm_in_geo,pass,
+GSE163752,GSE163752_p4,gate1,title_match,pass,
+GSE163752,GSE163752_p4,gate1,sex_label,pass,
+GSE163752,GSE163752_p4,gate1,n_per_arm,pass,6 vs 6
+GSE165384,GSE165384_p1,gate1,gsm_in_geo,pass,
+GSE165384,GSE165384_p1,gate1,title_match,pass,
+GSE165384,GSE165384_p1,gate1,sex_label,pass,
+GSE165384,GSE165384_p1,gate1,n_per_arm,pass,3 vs 3
+GSE16561,GSE16561_p1,gate1,gsm_in_geo,pass,
+GSE16561,GSE16561_p1,gate1,title_match,pass,
+GSE16561,GSE16561_p1,gate1,sex_label,pass,
+GSE16561,GSE16561_p1,gate1,n_per_arm,pass,39 vs 24
+GSE16561,GSE16561_p1,gate2,scale_consistency,pass,medians within 0.7 log2
+GSE16561,GSE16561_p1,gate2,intensity_outlier,pass,
+GSE16561,GSE16561_p1,gate2,pca_outlier_3sd,pass,
+GSE16561,GSE16561_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE166162,GSE166162_p1,gate1,gsm_in_geo,pass,
+GSE166162,GSE166162_p1,gate1,title_match,pass,
+GSE166162,GSE166162_p1,gate1,sex_label,pass,
+GSE166162,GSE166162_p1,gate1,n_per_arm,pass,6 vs 6
+GSE166162,GSE166162_p1,gate2,scale_consistency,pass,medians within 0.1 log2
+GSE166162,GSE166162_p1,gate2,intensity_outlier,pass,
+GSE166162,GSE166162_p1,gate2,pca_outlier_3sd,pass,
+GSE166162,GSE166162_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE168934,GSE168934_p1,gate1,gsm_in_geo,pass,
+GSE168934,GSE168934_p1,gate1,title_match,pass,
+GSE168934,GSE168934_p1,gate1,sex_label,pass,
+GSE168934,GSE168934_p1,gate1,n_per_arm,pass,8 vs 4
+GSE171097,GSE171097_p1,gate1,gsm_in_geo,pass,
+GSE171097,GSE171097_p1,gate1,title_match,pass,
+GSE171097,GSE171097_p1,gate1,sex_label,pass,
+GSE171097,GSE171097_p1,gate1,n_per_arm,pass,2 vs 2
+GSE172456,GSE172456_p1,gate1,gsm_in_geo,pass,
+GSE172456,GSE172456_p1,gate1,title_match,pass,
+GSE172456,GSE172456_p1,gate1,sex_label,pass,
+GSE172456,GSE172456_p1,gate1,n_per_arm,pass,2 vs 2
+GSE172456,GSE172456_p2,gate1,gsm_in_geo,pass,
+GSE172456,GSE172456_p2,gate1,title_match,pass,
+GSE172456,GSE172456_p2,gate1,sex_label,pass,
+GSE172456,GSE172456_p2,gate1,n_per_arm,pass,6 vs 2
+GSE172456,GSE172456_p3,gate1,gsm_in_geo,pass,
+GSE172456,GSE172456_p3,gate1,title_match,pass,
+GSE172456,GSE172456_p3,gate1,sex_label,pass,
+GSE172456,GSE172456_p3,gate1,n_per_arm,pass,4 vs 2
+GSE173544,GSE173544_p1,gate1,gsm_in_geo,pass,
+GSE173544,GSE173544_p1,gate1,title_match,pass,
+GSE173544,GSE173544_p1,gate1,sex_label,pass,
+GSE173544,GSE173544_p1,gate1,n_per_arm,pass,3 vs 3
+GSE173714,GSE173714_p1,gate1,gsm_in_geo,pass,
+GSE173714,GSE173714_p1,gate1,title_match,pass,
+GSE173714,GSE173714_p1,gate1,sex_label,pass,
+GSE173714,GSE173714_p1,gate1,n_per_arm,pass,5 vs 5
+GSE174438,GSE174438_p1,gate1,gsm_in_geo,pass,
+GSE174438,GSE174438_p1,gate1,title_match,pass,
+GSE174438,GSE174438_p1,gate1,sex_label,pass,
+GSE174438,GSE174438_p1,gate1,n_per_arm,pass,8 vs 8
+GSE174574,GSE174574_p1,gate1,gsm_in_geo,pass,
+GSE174574,GSE174574_p1,gate1,title_match,pass,
+GSE174574,GSE174574_p1,gate1,sex_label,pass,
+GSE174574,GSE174574_p1,gate1,n_per_arm,pass,3 vs 3
+GSE175504,GSE175504_p1,gate1,gsm_in_geo,pass,
+GSE175504,GSE175504_p1,gate1,title_match,pass,
+GSE175504,GSE175504_p1,gate1,sex_label,pass,
+GSE175504,GSE175504_p1,gate1,n_per_arm,pass,3 vs 3
+GSE17929,GSE17929_p1,gate1,gsm_in_geo,pass,
+GSE17929,GSE17929_p1,gate1,title_match,pass,
+GSE17929,GSE17929_p1,gate1,sex_label,pass,
+GSE17929,GSE17929_p1,gate1,n_per_arm,pass,4 vs 2
+GSE17929,GSE17929_p1,gate2,expr_columns,FAIL,arm samples span platforms with 0 shared probes
+GSE183439,GSE183439_p1,gate1,gsm_in_geo,pass,
+GSE183439,GSE183439_p1,gate1,title_match,pass,
+GSE183439,GSE183439_p1,gate1,sex_label,pass,
+GSE183439,GSE183439_p1,gate1,n_per_arm,pass,4 vs 4
+GSE184917,GSE184917_p1,gate1,gsm_in_geo,pass,
+GSE184917,GSE184917_p1,gate1,title_match,pass,
+GSE184917,GSE184917_p1,gate1,sex_label,pass,
+GSE184917,GSE184917_p1,gate1,n_per_arm,pass,8 vs 4
+GSE186798,GSE186798_p1,gate1,gsm_in_geo,pass,
+GSE186798,GSE186798_p1,gate1,title_match,pass,
+GSE186798,GSE186798_p1,gate1,sex_label,pass,
+GSE186798,GSE186798_p1,gate1,n_per_arm,pass,20 vs 10
+GSE186798,GSE186798_p1,gate2,scale_consistency,pass,medians within 0.3 log2
+GSE186798,GSE186798_p1,gate2,intensity_outlier,pass,
+GSE186798,GSE186798_p1,gate2,pca_outlier_3sd,REMOVE,GSM5661240
+GSE186798,GSE186798_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE186798,GSE186798_p2,gate1,gsm_in_geo,pass,
+GSE186798,GSE186798_p2,gate1,title_match,pass,
+GSE186798,GSE186798_p2,gate1,sex_label,pass,
+GSE186798,GSE186798_p2,gate1,n_per_arm,pass,20 vs 10
+GSE186798,GSE186798_p2,gate2,scale_consistency,pass,medians within 0.3 log2
+GSE186798,GSE186798_p2,gate2,intensity_outlier,pass,
+GSE186798,GSE186798_p2,gate2,pca_outlier_3sd,pass,
+GSE186798,GSE186798_p2,gate2,sex_genes,pending,needs GPL probe annotation
+GSE186798,GSE186798_p3,gate1,gsm_in_geo,pass,
+GSE186798,GSE186798_p3,gate1,title_match,pass,
+GSE186798,GSE186798_p3,gate1,sex_label,pass,
+GSE186798,GSE186798_p3,gate1,n_per_arm,pass,20 vs 10
+GSE186798,GSE186798_p3,gate2,scale_consistency,pass,medians within 0.4 log2
+GSE186798,GSE186798_p3,gate2,intensity_outlier,pass,
+GSE186798,GSE186798_p3,gate2,pca_outlier_3sd,REMOVE,GSM5661270
+GSE186798,GSE186798_p3,gate2,sex_genes,pending,needs GPL probe annotation
+GSE190171,GSE190171_p1,gate1,gsm_in_geo,pass,
+GSE190171,GSE190171_p1,gate1,title_match,pass,
+GSE190171,GSE190171_p1,gate1,sex_label,pass,
+GSE190171,GSE190171_p1,gate1,n_per_arm,pass,4 vs 5
+GSE191183,GSE191183_p1,gate1,gsm_in_geo,pass,
+GSE191183,GSE191183_p1,gate1,title_match,pass,
+GSE191183,GSE191183_p1,gate1,sex_label,pass,
+GSE191183,GSE191183_p1,gate1,n_per_arm,pass,3 vs 3
+GSE191183,GSE191183_p2,gate1,gsm_in_geo,pass,
+GSE191183,GSE191183_p2,gate1,title_match,pass,
+GSE191183,GSE191183_p2,gate1,sex_label,pass,
+GSE191183,GSE191183_p2,gate1,n_per_arm,pass,3 vs 3
+GSE194326,GSE194326_p2,gate1,gsm_in_geo,pass,
+GSE194326,GSE194326_p2,gate1,title_match,pass,
+GSE194326,GSE194326_p2,gate1,sex_label,pass,
+GSE194326,GSE194326_p2,gate1,n_per_arm,pass,3 vs 2
+GSE196266,GSE196266_p1,gate1,gsm_in_geo,pass,
+GSE196266,GSE196266_p1,gate1,title_match,pass,
+GSE196266,GSE196266_p1,gate1,sex_label,pass,
+GSE196266,GSE196266_p1,gate1,n_per_arm,pass,24 vs 12
+GSE196266,GSE196266_p1,gate2,scale_consistency,pass,raw sample medians differed by 2.2 log2; QC and DE on jointly quantile-normalised values
+GSE196266,GSE196266_p1,gate2,intensity_outlier,pass,
+GSE196266,GSE196266_p1,gate2,pca_outlier_3sd,REMOVE,GSM5866688;GSM5866700
+GSE196266,GSE196266_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE197341,GSE197341_p1,gate1,gsm_in_geo,pass,
+GSE197341,GSE197341_p1,gate1,title_match,pass,
+GSE197341,GSE197341_p1,gate1,sex_label,pass,
+GSE197341,GSE197341_p1,gate1,n_per_arm,pass,4 vs 3
+GSE197341,GSE197341_p2,gate1,gsm_in_geo,pass,
+GSE197341,GSE197341_p2,gate1,title_match,pass,
+GSE197341,GSE197341_p2,gate1,sex_label,pass,
+GSE197341,GSE197341_p2,gate1,n_per_arm,pass,10 vs 3
+GSE197731,GSE197731_p1,gate1,gsm_in_geo,pass,
+GSE197731,GSE197731_p1,gate1,title_match,pass,
+GSE197731,GSE197731_p1,gate1,sex_label,pass,
+GSE197731,GSE197731_p1,gate1,n_per_arm,pass,2 vs 2
+GSE199066,GSE199066_p1,gate1,gsm_in_geo,pass,
+GSE199066,GSE199066_p1,gate1,title_match,pass,
+GSE199066,GSE199066_p1,gate1,sex_label,pass,
+GSE199066,GSE199066_p1,gate1,n_per_arm,pass,6 vs 6
+GSE199067,GSE199067_p1,gate1,gsm_in_geo,pass,
+GSE199067,GSE199067_p1,gate1,title_match,pass,
+GSE199067,GSE199067_p1,gate1,sex_label,pass,
+GSE199067,GSE199067_p1,gate1,n_per_arm,pass,3 vs 3
+GSE199819,GSE199819_p1,gate1,gsm_in_geo,pass,
+GSE199819,GSE199819_p1,gate1,title_match,pass,
+GSE199819,GSE199819_p1,gate1,sex_label,pass,
+GSE199819,GSE199819_p1,gate1,n_per_arm,pass,4 vs 3
+GSE201054,GSE201054_p1,gate1,gsm_in_geo,pass,
+GSE201054,GSE201054_p1,gate1,title_match,pass,
+GSE201054,GSE201054_p1,gate1,sex_label,pass,
+GSE201054,GSE201054_p1,gate1,n_per_arm,pass,2 vs 2
+GSE202391,GSE202391_p1,gate1,gsm_in_geo,pass,
+GSE202391,GSE202391_p1,gate1,title_match,pass,
+GSE202391,GSE202391_p1,gate1,sex_label,pass,
+GSE202391,GSE202391_p1,gate1,n_per_arm,pass,3 vs 3
+GSE202518,GSE202518_p1,gate1,gsm_in_geo,pass,
+GSE202518,GSE202518_p1,gate1,title_match,pass,
+GSE202518,GSE202518_p1,gate1,sex_label,pass,
+GSE202518,GSE202518_p1,gate1,n_per_arm,pass,12 vs 4
+GSE207034,GSE207034_p1,gate1,gsm_in_geo,pass,
+GSE207034,GSE207034_p1,gate1,title_match,pass,
+GSE207034,GSE207034_p1,gate1,sex_label,pass,
+GSE207034,GSE207034_p1,gate1,n_per_arm,pass,3 vs 3
+GSE208605,GSE208605_p1,gate1,gsm_in_geo,pass,
+GSE208605,GSE208605_p1,gate1,title_match,pass,
+GSE208605,GSE208605_p1,gate1,sex_label,pass,
+GSE208605,GSE208605_p1,gate1,n_per_arm,pass,4 vs 4
+GSE210512,GSE210512_p1,gate1,gsm_in_geo,pass,
+GSE210512,GSE210512_p1,gate1,title_match,pass,
+GSE210512,GSE210512_p1,gate1,sex_label,pass,
+GSE210512,GSE210512_p1,gate1,n_per_arm,pass,6 vs 3
+GSE210512,GSE210512_p1,gate2,scale_consistency,pass,medians within 0.3 log2
+GSE210512,GSE210512_p1,gate2,intensity_outlier,flag,GSM6431572;GSM6431584
+GSE210512,GSE210512_p1,gate2,pca_outlier_3sd,pass,
+GSE210512,GSE210512_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE210512,GSE210512_p2,gate1,gsm_in_geo,pass,
+GSE210512,GSE210512_p2,gate1,title_match,pass,
+GSE210512,GSE210512_p2,gate1,sex_label,pass,
+GSE210512,GSE210512_p2,gate1,n_per_arm,pass,6 vs 3
+GSE210512,GSE210512_p2,gate2,scale_consistency,pass,medians within 0.2 log2
+GSE210512,GSE210512_p2,gate2,intensity_outlier,flag,GSM6431579
+GSE210512,GSE210512_p2,gate2,pca_outlier_3sd,pass,
+GSE210512,GSE210512_p2,gate2,sex_genes,pending,needs GPL probe annotation
+GSE211253,GSE211253_p1,gate1,gsm_in_geo,pass,
+GSE211253,GSE211253_p1,gate1,title_match,pass,
+GSE211253,GSE211253_p1,gate1,sex_label,pass,
+GSE211253,GSE211253_p1,gate1,n_per_arm,pass,4 vs 4
+GSE21136,GSE21136_p1,gate1,gsm_in_geo,pass,
+GSE21136,GSE21136_p1,gate1,title_match,pass,
+GSE21136,GSE21136_p1,gate1,sex_label,pass,
+GSE21136,GSE21136_p1,gate1,n_per_arm,pass,12 vs 6
+GSE21136,GSE21136_p1,gate2,scale_consistency,pass,medians within 0.1 log2
+GSE21136,GSE21136_p1,gate2,intensity_outlier,flag,GSM528808
+GSE21136,GSE21136_p1,gate2,pca_outlier_3sd,pass,
+GSE21136,GSE21136_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE212732,GSE212732_p1,gate1,gsm_in_geo,pass,
+GSE212732,GSE212732_p1,gate1,title_match,pass,
+GSE212732,GSE212732_p1,gate1,sex_label,pass,
+GSE212732,GSE212732_p1,gate1,n_per_arm,pass,16 vs 4
+GSE212732,GSE212732_p1,gate2,scale_consistency,pass,medians within 0.3 log2
+GSE212732,GSE212732_p1,gate2,intensity_outlier,pass,
+GSE212732,GSE212732_p1,gate2,pca_outlier_3sd,pass,
+GSE212732,GSE212732_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE213177,GSE213177_p1,gate1,gsm_in_geo,pass,
+GSE213177,GSE213177_p1,gate1,title_match,pass,
+GSE213177,GSE213177_p1,gate1,sex_label,pass,
+GSE213177,GSE213177_p1,gate1,n_per_arm,pass,6 vs 6
+GSE220042,GSE220042_p1,gate1,gsm_in_geo,pass,
+GSE220042,GSE220042_p1,gate1,title_match,pass,
+GSE220042,GSE220042_p1,gate1,sex_label,pass,
+GSE220042,GSE220042_p1,gate1,n_per_arm,pass,3 vs 3
+GSE221379,GSE221379_p1,gate1,gsm_in_geo,pass,
+GSE221379,GSE221379_p1,gate1,title_match,pass,
+GSE221379,GSE221379_p1,gate1,sex_label,pass,
+GSE221379,GSE221379_p1,gate1,n_per_arm,pass,4 vs 4
+GSE22255,GSE22255_p1,gate1,gsm_in_geo,pass,
+GSE22255,GSE22255_p1,gate1,title_match,pass,
+GSE22255,GSE22255_p1,gate1,sex_label,pass,
+GSE22255,GSE22255_p1,gate1,n_per_arm,pass,20 vs 20
+GSE22255,GSE22255_p1,gate2,scale_consistency,pass,medians within 0.1 log2
+GSE22255,GSE22255_p1,gate2,intensity_outlier,pass,
+GSE22255,GSE22255_p1,gate2,pca_outlier_3sd,pass,
+GSE22255,GSE22255_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE223744,GSE223744_p1,gate1,gsm_in_geo,pass,
+GSE223744,GSE223744_p1,gate1,title_match,pass,
+GSE223744,GSE223744_p1,gate1,sex_label,pass,
+GSE223744,GSE223744_p1,gate1,n_per_arm,pass,4 vs 4
+GSE225110,GSE225110_p1,gate1,gsm_in_geo,pass,
+GSE225110,GSE225110_p1,gate1,title_match,pass,
+GSE225110,GSE225110_p1,gate1,sex_label,pass,
+GSE225110,GSE225110_p1,gate1,n_per_arm,pass,20 vs 12
+GSE225110,GSE225110_p2,gate1,gsm_in_geo,pass,
+GSE225110,GSE225110_p2,gate1,title_match,pass,
+GSE225110,GSE225110_p2,gate1,sex_label,pass,
+GSE225110,GSE225110_p2,gate1,n_per_arm,pass,16 vs 16
+GSE225110,GSE225110_p3,gate1,gsm_in_geo,pass,
+GSE225110,GSE225110_p3,gate1,title_match,pass,
+GSE225110,GSE225110_p3,gate1,sex_label,pass,
+GSE225110,GSE225110_p3,gate1,n_per_arm,pass,11 vs 9
+GSE225110,GSE225110_p4,gate1,gsm_in_geo,pass,
+GSE225110,GSE225110_p4,gate1,title_match,pass,
+GSE225110,GSE225110_p4,gate1,sex_label,pass,
+GSE225110,GSE225110_p4,gate1,n_per_arm,pass,11 vs 10
+GSE225110,GSE225110_p5,gate1,gsm_in_geo,pass,
+GSE225110,GSE225110_p5,gate1,title_match,pass,
+GSE225110,GSE225110_p5,gate1,sex_label,pass,
+GSE225110,GSE225110_p5,gate1,n_per_arm,pass,7 vs 6
+GSE225110,GSE225110_p6,gate1,gsm_in_geo,pass,
+GSE225110,GSE225110_p6,gate1,title_match,pass,
+GSE225110,GSE225110_p6,gate1,sex_label,pass,
+GSE225110,GSE225110_p6,gate1,n_per_arm,pass,6 vs 7
+GSE225948,GSE225948_p1,gate1,gsm_in_geo,pass,
+GSE225948,GSE225948_p1,gate1,title_match,pass,
+GSE225948,GSE225948_p1,gate1,sex_label,pass,
+GSE225948,GSE225948_p1,gate1,n_per_arm,pass,4 vs 4
+GSE225948,GSE225948_p2,gate1,gsm_in_geo,pass,
+GSE225948,GSE225948_p2,gate1,title_match,pass,
+GSE225948,GSE225948_p2,gate1,sex_label,pass,
+GSE225948,GSE225948_p2,gate1,n_per_arm,pass,3 vs 4
+GSE225948,GSE225948_p3,gate1,gsm_in_geo,pass,
+GSE225948,GSE225948_p3,gate1,title_match,pass,
+GSE225948,GSE225948_p3,gate1,sex_label,pass,
+GSE225948,GSE225948_p3,gate1,n_per_arm,pass,7 vs 6
+GSE225948,GSE225948_p4,gate1,gsm_in_geo,pass,
+GSE225948,GSE225948_p4,gate1,title_match,pass,
+GSE225948,GSE225948_p4,gate1,sex_label,pass,
+GSE225948,GSE225948_p4,gate1,n_per_arm,pass,5 vs 6
+GSE226897,GSE226897_p1,gate1,gsm_in_geo,pass,
+GSE226897,GSE226897_p1,gate1,title_match,pass,
+GSE226897,GSE226897_p1,gate1,sex_label,pass,
+GSE226897,GSE226897_p1,gate1,n_per_arm,pass,3 vs 3
+GSE227186,GSE227186_p1,gate1,gsm_in_geo,pass,
+GSE227186,GSE227186_p1,gate1,title_match,pass,
+GSE227186,GSE227186_p1,gate1,sex_label,pass,
+GSE227186,GSE227186_p1,gate1,n_per_arm,pass,4 vs 3
+GSE23162,GSE23162_p1,gate1,gsm_in_geo,pass,
+GSE23162,GSE23162_p1,gate1,title_match,pass,
+GSE23162,GSE23162_p1,gate1,sex_label,pass,
+GSE23162,GSE23162_p1,gate1,n_per_arm,pass,12 vs 4
+GSE23162,GSE23162_p1,gate2,scale_consistency,pass,medians within 0.1 log2
+GSE23162,GSE23162_p1,gate2,intensity_outlier,flag,GSM570228
+GSE23162,GSE23162_p1,gate2,pca_outlier_3sd,pass,
+GSE23162,GSE23162_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE23162,GSE23162_p2,gate1,gsm_in_geo,pass,
+GSE23162,GSE23162_p2,gate1,title_match,pass,
+GSE23162,GSE23162_p2,gate1,sex_label,pass,
+GSE23162,GSE23162_p2,gate1,n_per_arm,pass,12 vs 4
+GSE23162,GSE23162_p2,gate2,scale_consistency,pass,medians within 0.0 log2
+GSE23162,GSE23162_p2,gate2,intensity_outlier,pass,
+GSE23162,GSE23162_p2,gate2,pca_outlier_3sd,pass,
+GSE23162,GSE23162_p2,gate2,sex_genes,pending,needs GPL probe annotation
+GSE232244,GSE232244_p1,gate1,gsm_in_geo,pass,
+GSE232244,GSE232244_p1,gate1,title_match,pass,
+GSE232244,GSE232244_p1,gate1,sex_label,pass,
+GSE232244,GSE232244_p1,gate1,n_per_arm,pass,3 vs 3
+GSE232244,GSE232244_p1,gate2,scale_consistency,pass,medians within 0.1 log2
+GSE232244,GSE232244_p1,gate2,intensity_outlier,pass,
+GSE232244,GSE232244_p1,gate2,pca_outlier_3sd,pass,
+GSE232244,GSE232244_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE233811,GSE233811_p1,gate1,gsm_in_geo,pass,
+GSE233811,GSE233811_p1,gate1,title_match,pass,
+GSE233811,GSE233811_p1,gate1,sex_label,pass,
+GSE233811,GSE233811_p1,gate1,n_per_arm,pass,14 vs 12
+GSE233811,GSE233811_p2,gate1,gsm_in_geo,pass,
+GSE233811,GSE233811_p2,gate1,title_match,pass,
+GSE233811,GSE233811_p2,gate1,sex_label,pass,
+GSE233811,GSE233811_p2,gate1,n_per_arm,pass,10 vs 8
+GSE234052,GSE234052_p1,gate1,gsm_in_geo,pass,
+GSE234052,GSE234052_p1,gate1,title_match,pass,
+GSE234052,GSE234052_p1,gate1,sex_label,pass,
+GSE234052,GSE234052_p1,gate1,n_per_arm,pass,3 vs 3
+GSE234865,GSE234865_p1,gate1,arm_gsms,MANUAL,hand-defined contrast: GSM lists to be set by hand
+GSE236006,GSE236006_p1,gate1,gsm_in_geo,pass,
+GSE236006,GSE236006_p1,gate1,title_match,pass,
+GSE236006,GSE236006_p1,gate1,sex_label,pass,
+GSE236006,GSE236006_p1,gate1,n_per_arm,pass,3 vs 3
+GSE23651,GSE23651_p1,gate1,gsm_in_geo,pass,
+GSE23651,GSE23651_p1,gate1,title_match,pass,
+GSE23651,GSE23651_p1,gate1,sex_label,pass,
+GSE23651,GSE23651_p1,gate1,n_per_arm,pass,8 vs 8
+GSE23651,GSE23651_p1,gate2,scale_consistency,pass,medians within 0.6 log2
+GSE23651,GSE23651_p1,gate2,intensity_outlier,flag,GSM580325;GSM580326
+GSE23651,GSE23651_p1,gate2,pca_outlier_3sd,pass,
+GSE23651,GSE23651_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE237227,GSE237227_p1,gate1,gsm_in_geo,pass,
+GSE237227,GSE237227_p1,gate1,title_match,pass,
+GSE237227,GSE237227_p1,gate1,sex_label,pass,
+GSE237227,GSE237227_p1,gate1,n_per_arm,pass,3 vs 3
+GSE238125,GSE238125_p1,gate1,gsm_in_geo,pass,
+GSE238125,GSE238125_p1,gate1,title_match,pass,
+GSE238125,GSE238125_p1,gate1,sex_label,pass,
+GSE238125,GSE238125_p1,gate1,n_per_arm,pass,2 vs 2
+GSE238125,GSE238125_p2,gate1,gsm_in_geo,pass,
+GSE238125,GSE238125_p2,gate1,title_match,pass,
+GSE238125,GSE238125_p2,gate1,sex_label,pass,
+GSE238125,GSE238125_p2,gate1,n_per_arm,pass,4 vs 2
+GSE238125,GSE238125_p3,gate1,gsm_in_geo,pass,
+GSE238125,GSE238125_p3,gate1,title_match,pass,
+GSE238125,GSE238125_p3,gate1,sex_label,pass,
+GSE238125,GSE238125_p3,gate1,n_per_arm,pass,4 vs 2
+GSE240368,GSE240368_p1,gate1,gsm_in_geo,pass,
+GSE240368,GSE240368_p1,gate1,title_match,pass,
+GSE240368,GSE240368_p1,gate1,sex_label,pass,
+GSE240368,GSE240368_p1,gate1,n_per_arm,pass,3 vs 3
+GSE242163,GSE242163_p1,gate1,gsm_in_geo,pass,
+GSE242163,GSE242163_p1,gate1,title_match,pass,
+GSE242163,GSE242163_p1,gate1,sex_label,pass,
+GSE242163,GSE242163_p1,gate1,n_per_arm,pass,4 vs 4
+GSE244016,GSE244016_p1,gate1,gsm_in_geo,pass,
+GSE244016,GSE244016_p1,gate1,title_match,pass,
+GSE244016,GSE244016_p1,gate1,sex_label,pass,
+GSE244016,GSE244016_p1,gate1,n_per_arm,pass,3 vs 3
+GSE244016,GSE244016_p2,gate1,gsm_in_geo,pass,
+GSE244016,GSE244016_p2,gate1,title_match,pass,
+GSE244016,GSE244016_p2,gate1,sex_label,pass,
+GSE244016,GSE244016_p2,gate1,n_per_arm,pass,6 vs 6
+GSE245386,GSE245386_p1,gate1,gsm_in_geo,pass,
+GSE245386,GSE245386_p1,gate1,title_match,pass,
+GSE245386,GSE245386_p1,gate1,sex_label,pass,
+GSE245386,GSE245386_p1,gate1,n_per_arm,pass,2 vs 3
+GSE246344,GSE246344_p1,gate1,gsm_in_geo,pass,
+GSE246344,GSE246344_p1,gate1,title_match,pass,
+GSE246344,GSE246344_p1,gate1,sex_label,pass,
+GSE246344,GSE246344_p1,gate1,n_per_arm,pass,3 vs 3
+GSE247102,GSE247102_p1,gate1,gsm_in_geo,pass,
+GSE247102,GSE247102_p1,gate1,title_match,pass,
+GSE247102,GSE247102_p1,gate1,sex_label,pass,
+GSE247102,GSE247102_p1,gate1,n_per_arm,pass,2 vs 2
+GSE248793,GSE248793_p1,gate1,gsm_in_geo,pass,
+GSE248793,GSE248793_p1,gate1,title_match,pass,
+GSE248793,GSE248793_p1,gate1,sex_label,pass,
+GSE248793,GSE248793_p1,gate1,n_per_arm,pass,4 vs 4
+GSE250245,GSE250245_p1,gate1,gsm_in_geo,pass,
+GSE250245,GSE250245_p1,gate1,title_match,pass,
+GSE250245,GSE250245_p1,gate1,sex_label,pass,
+GSE250245,GSE250245_p1,gate1,n_per_arm,pass,2 vs 2
+GSE253799,GSE253799_p1,gate1,gsm_in_geo,pass,
+GSE253799,GSE253799_p1,gate1,title_match,pass,
+GSE253799,GSE253799_p1,gate1,sex_label,pass,
+GSE253799,GSE253799_p1,gate1,n_per_arm,pass,3 vs 3
+GSE254162,GSE254162_p1,gate1,gsm_in_geo,pass,
+GSE254162,GSE254162_p1,gate1,title_match,pass,
+GSE254162,GSE254162_p1,gate1,sex_label,pass,
+GSE254162,GSE254162_p1,gate1,n_per_arm,pass,2 vs 2
+GSE254162,GSE254162_p2,gate1,gsm_in_geo,pass,
+GSE254162,GSE254162_p2,gate1,title_match,pass,
+GSE254162,GSE254162_p2,gate1,sex_label,pass,
+GSE254162,GSE254162_p2,gate1,n_per_arm,pass,2 vs 2
+GSE254162,GSE254162_p3,gate1,gsm_in_geo,pass,
+GSE254162,GSE254162_p3,gate1,title_match,pass,
+GSE254162,GSE254162_p3,gate1,sex_label,pass,
+GSE254162,GSE254162_p3,gate1,n_per_arm,pass,2 vs 2
+GSE260488,GSE260488_p1,gate1,gsm_in_geo,pass,
+GSE260488,GSE260488_p1,gate1,title_match,pass,
+GSE260488,GSE260488_p1,gate1,sex_label,pass,
+GSE260488,GSE260488_p1,gate1,n_per_arm,pass,3 vs 3
+GSE261494,GSE261494_p1,gate1,gsm_in_geo,pass,
+GSE261494,GSE261494_p1,gate1,title_match,pass,
+GSE261494,GSE261494_p1,gate1,sex_label,pass,
+GSE261494,GSE261494_p1,gate1,n_per_arm,pass,8 vs 4
+GSE261613,GSE261613_p1,gate1,gsm_in_geo,pass,
+GSE261613,GSE261613_p1,gate1,title_match,pass,
+GSE261613,GSE261613_p1,gate1,sex_label,pass,
+GSE261613,GSE261613_p1,gate1,n_per_arm,pass,3 vs 3
+GSE262257,GSE262257_p1,gate1,gsm_in_geo,pass,
+GSE262257,GSE262257_p1,gate1,title_match,pass,
+GSE262257,GSE262257_p1,gate1,sex_label,pass,
+GSE262257,GSE262257_p1,gate1,n_per_arm,pass,3 vs 3
+GSE263986,GSE263986_p1,gate1,gsm_in_geo,pass,
+GSE263986,GSE263986_p1,gate1,title_match,pass,
+GSE263986,GSE263986_p1,gate1,sex_label,pass,
+GSE263986,GSE263986_p1,gate1,n_per_arm,pass,3 vs 5
+GSE263986,GSE263986_p2,gate1,gsm_in_geo,pass,
+GSE263986,GSE263986_p2,gate1,title_match,pass,
+GSE263986,GSE263986_p2,gate1,sex_label,pass,
+GSE263986,GSE263986_p2,gate1,n_per_arm,pass,3 vs 5
+GSE263986,GSE263986_p3,gate1,gsm_in_geo,pass,
+GSE263986,GSE263986_p3,gate1,title_match,pass,
+GSE263986,GSE263986_p3,gate1,sex_label,pass,
+GSE263986,GSE263986_p3,gate1,n_per_arm,pass,3 vs 5
+GSE263986,GSE263986_p4,gate1,gsm_in_geo,pass,
+GSE263986,GSE263986_p4,gate1,title_match,pass,
+GSE263986,GSE263986_p4,gate1,sex_label,pass,
+GSE263986,GSE263986_p4,gate1,n_per_arm,pass,3 vs 5
+GSE265949,GSE265949_p1,gate1,gsm_in_geo,pass,
+GSE265949,GSE265949_p1,gate1,title_match,pass,
+GSE265949,GSE265949_p1,gate1,sex_label,pass,
+GSE265949,GSE265949_p1,gate1,n_per_arm,pass,4 vs 4
+GSE267240,GSE267240_p1,gate1,gsm_in_geo,pass,
+GSE267240,GSE267240_p1,gate1,title_match,pass,
+GSE267240,GSE267240_p1,gate1,sex_label,pass,
+GSE267240,GSE267240_p1,gate1,n_per_arm,pass,2 vs 2
+GSE268505,GSE268505_p1,gate1,gsm_in_geo,pass,
+GSE268505,GSE268505_p1,gate1,title_match,pass,
+GSE268505,GSE268505_p1,gate1,sex_label,pass,
+GSE268505,GSE268505_p1,gate1,n_per_arm,pass,3 vs 3
+GSE269173,GSE269173_p1,gate1,gsm_in_geo,pass,
+GSE269173,GSE269173_p1,gate1,title_match,pass,
+GSE269173,GSE269173_p1,gate1,sex_label,pass,
+GSE269173,GSE269173_p1,gate1,n_per_arm,pass,3 vs 3
+GSE270766,GSE270766_p1,gate1,gsm_in_geo,pass,
+GSE270766,GSE270766_p1,gate1,title_match,pass,
+GSE270766,GSE270766_p1,gate1,sex_label,pass,
+GSE270766,GSE270766_p1,gate1,n_per_arm,pass,5 vs 4
+GSE270766,GSE270766_p2,gate1,gsm_in_geo,pass,
+GSE270766,GSE270766_p2,gate1,title_match,pass,
+GSE270766,GSE270766_p2,gate1,sex_label,pass,
+GSE270766,GSE270766_p2,gate1,n_per_arm,pass,5 vs 4
+GSE270766,GSE270766_p4,gate1,gsm_in_geo,pass,
+GSE270766,GSE270766_p4,gate1,title_match,pass,
+GSE270766,GSE270766_p4,gate1,sex_label,pass,
+GSE270766,GSE270766_p4,gate1,n_per_arm,pass,3 vs 5
+GSE270958,GSE270958_p1,gate1,gsm_in_geo,pass,
+GSE270958,GSE270958_p1,gate1,title_match,pass,
+GSE270958,GSE270958_p1,gate1,sex_label,pass,
+GSE270958,GSE270958_p1,gate1,n_per_arm,pass,3 vs 3
+GSE272485,GSE272485_p1,gate1,gsm_in_geo,pass,
+GSE272485,GSE272485_p1,gate1,title_match,pass,
+GSE272485,GSE272485_p1,gate1,sex_label,pass,
+GSE272485,GSE272485_p1,gate1,n_per_arm,pass,11 vs 8
+GSE275939,GSE275939_p1,gate1,gsm_in_geo,pass,
+GSE275939,GSE275939_p1,gate1,title_match,pass,
+GSE275939,GSE275939_p1,gate1,sex_label,pass,
+GSE275939,GSE275939_p1,gate1,n_per_arm,pass,2 vs 2
+GSE275939,GSE275939_p2,gate1,gsm_in_geo,pass,
+GSE275939,GSE275939_p2,gate1,title_match,pass,
+GSE275939,GSE275939_p2,gate1,sex_label,pass,
+GSE275939,GSE275939_p2,gate1,n_per_arm,pass,2 vs 2
+GSE278554,GSE278554_p1,gate1,gsm_in_geo,pass,
+GSE278554,GSE278554_p1,gate1,title_match,pass,
+GSE278554,GSE278554_p1,gate1,sex_label,pass,
+GSE278554,GSE278554_p1,gate1,n_per_arm,pass,17 vs 16
+GSE278554,GSE278554_p1,gate2,scale_consistency,pass,medians within 0.2 log2
+GSE278554,GSE278554_p1,gate2,intensity_outlier,pass,
+GSE278554,GSE278554_p1,gate2,pca_outlier_3sd,REMOVE,GSM8548778
+GSE278554,GSE278554_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE279377,GSE279377_p1,gate1,gsm_in_geo,pass,
+GSE279377,GSE279377_p1,gate1,title_match,pass,
+GSE279377,GSE279377_p1,gate1,sex_label,pass,
+GSE279377,GSE279377_p1,gate1,n_per_arm,pass,3 vs 3
+GSE280846,GSE280846_p1,gate1,gsm_in_geo,pass,
+GSE280846,GSE280846_p1,gate1,title_match,pass,
+GSE280846,GSE280846_p1,gate1,sex_label,pass,
+GSE280846,GSE280846_p1,gate1,n_per_arm,pass,3 vs 3
+GSE280846,GSE280846_p2,gate1,gsm_in_geo,pass,
+GSE280846,GSE280846_p2,gate1,title_match,pass,
+GSE280846,GSE280846_p2,gate1,sex_label,pass,
+GSE280846,GSE280846_p2,gate1,n_per_arm,pass,3 vs 3
+GSE28201,GSE28201_p1,gate1,gsm_in_geo,pass,
+GSE28201,GSE28201_p1,gate1,title_match,pass,
+GSE28201,GSE28201_p1,gate1,sex_label,pass,
+GSE28201,GSE28201_p1,gate1,n_per_arm,pass,2 vs 2
+GSE28201,GSE28201_p1,gate2,scale_consistency,pass,raw sample medians differed by 1.9 log2; QC and DE on jointly quantile-normalised values
+GSE28201,GSE28201_p1,gate2,intensity_outlier,pass,
+GSE28201,GSE28201_p1,gate2,pca_outlier_3sd,pass,
+GSE28201,GSE28201_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE283465,GSE283465_p1,gate1,gsm_in_geo,pass,
+GSE283465,GSE283465_p1,gate1,title_match,pass,
+GSE283465,GSE283465_p1,gate1,sex_label,pass,
+GSE283465,GSE283465_p1,gate1,n_per_arm,pass,3 vs 3
+GSE283465,GSE283465_p2,gate1,gsm_in_geo,pass,
+GSE283465,GSE283465_p2,gate1,title_match,pass,
+GSE283465,GSE283465_p2,gate1,sex_label,pass,
+GSE283465,GSE283465_p2,gate1,n_per_arm,pass,3 vs 3
+GSE283970,GSE283970_p1,gate1,gsm_in_geo,pass,
+GSE283970,GSE283970_p1,gate1,title_match,pass,
+GSE283970,GSE283970_p1,gate1,sex_label,pass,
+GSE283970,GSE283970_p1,gate1,n_per_arm,pass,7 vs 7
+GSE283970,GSE283970_p2,gate1,gsm_in_geo,pass,
+GSE283970,GSE283970_p2,gate1,title_match,pass,
+GSE283970,GSE283970_p2,gate1,sex_label,pass,
+GSE283970,GSE283970_p2,gate1,n_per_arm,pass,7 vs 7
+GSE286075,GSE286075_p1,gate1,gsm_in_geo,pass,
+GSE286075,GSE286075_p1,gate1,title_match,pass,
+GSE286075,GSE286075_p1,gate1,sex_label,pass,
+GSE286075,GSE286075_p1,gate1,n_per_arm,pass,3 vs 3
+GSE287142,GSE287142_p1,gate1,gsm_in_geo,pass,
+GSE287142,GSE287142_p1,gate1,title_match,pass,
+GSE287142,GSE287142_p1,gate1,sex_label,pass,
+GSE287142,GSE287142_p1,gate1,n_per_arm,pass,3 vs 3
+GSE28731,GSE28731_p1,gate1,gsm_in_geo,pass,
+GSE28731,GSE28731_p1,gate1,title_match,pass,
+GSE28731,GSE28731_p1,gate1,sex_label,pass,
+GSE28731,GSE28731_p1,gate1,n_per_arm,pass,3 vs 2
+GSE28731,GSE28731_p1,gate2,scale_consistency,pass,medians within 0.1 log2
+GSE28731,GSE28731_p1,gate2,intensity_outlier,pass,
+GSE28731,GSE28731_p1,gate2,pca_outlier_3sd,pass,
+GSE28731,GSE28731_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE294912,GSE294912_p1,gate1,gsm_in_geo,pass,
+GSE294912,GSE294912_p1,gate1,title_match,pass,
+GSE294912,GSE294912_p1,gate1,sex_label,pass,
+GSE294912,GSE294912_p1,gate1,n_per_arm,pass,3 vs 3
+GSE294912,GSE294912_p2,gate1,gsm_in_geo,pass,
+GSE294912,GSE294912_p2,gate1,title_match,pass,
+GSE294912,GSE294912_p2,gate1,sex_label,pass,
+GSE294912,GSE294912_p2,gate1,n_per_arm,pass,4 vs 4
+GSE297583,GSE297583_p1,gate1,gsm_in_geo,pass,
+GSE297583,GSE297583_p1,gate1,title_match,pass,
+GSE297583,GSE297583_p1,gate1,sex_label,pass,
+GSE297583,GSE297583_p1,gate1,n_per_arm,pass,9 vs 3
+GSE297583,GSE297583_p2,gate1,gsm_in_geo,pass,
+GSE297583,GSE297583_p2,gate1,title_match,pass,
+GSE297583,GSE297583_p2,gate1,sex_label,pass,
+GSE297583,GSE297583_p2,gate1,n_per_arm,pass,6 vs 3
+GSE298799,GSE298799_p1,gate1,gsm_in_geo,pass,
+GSE298799,GSE298799_p1,gate1,title_match,pass,
+GSE298799,GSE298799_p1,gate1,sex_label,pass,
+GSE298799,GSE298799_p1,gate1,n_per_arm,pass,6 vs 6
+GSE298799,GSE298799_p2,gate1,gsm_in_geo,pass,
+GSE298799,GSE298799_p2,gate1,title_match,pass,
+GSE298799,GSE298799_p2,gate1,sex_label,pass,
+GSE298799,GSE298799_p2,gate1,n_per_arm,pass,7 vs 5
+GSE298799,GSE298799_p3,gate1,gsm_in_geo,pass,
+GSE298799,GSE298799_p3,gate1,title_match,pass,
+GSE298799,GSE298799_p3,gate1,sex_label,pass,
+GSE298799,GSE298799_p3,gate1,n_per_arm,pass,18 vs 8
+GSE298799,GSE298799_p4,gate1,gsm_in_geo,pass,
+GSE298799,GSE298799_p4,gate1,title_match,pass,
+GSE298799,GSE298799_p4,gate1,sex_label,pass,
+GSE298799,GSE298799_p4,gate1,n_per_arm,pass,6 vs 6
+GSE298799,GSE298799_p5,gate1,gsm_in_geo,pass,
+GSE298799,GSE298799_p5,gate1,title_match,pass,
+GSE298799,GSE298799_p5,gate1,sex_label,pass,
+GSE298799,GSE298799_p5,gate1,n_per_arm,pass,8 vs 7
+GSE301448,GSE301448_p1,gate1,gsm_in_geo,pass,
+GSE301448,GSE301448_p1,gate1,title_match,pass,
+GSE301448,GSE301448_p1,gate1,sex_label,pass,
+GSE301448,GSE301448_p1,gate1,n_per_arm,pass,3 vs 3
+GSE302342,GSE302342_p1,gate1,gsm_in_geo,pass,
+GSE302342,GSE302342_p1,gate1,title_match,pass,
+GSE302342,GSE302342_p1,gate1,sex_label,pass,
+GSE302342,GSE302342_p1,gate1,n_per_arm,pass,3 vs 3
+GSE303321,GSE303321_p1,gate1,gsm_in_geo,pass,
+GSE303321,GSE303321_p1,gate1,title_match,pass,
+GSE303321,GSE303321_p1,gate1,sex_label,pass,
+GSE303321,GSE303321_p1,gate1,n_per_arm,pass,4 vs 3
+GSE30655,GSE30655_p1,gate1,gsm_in_geo,pass,
+GSE30655,GSE30655_p1,gate1,title_match,pass,
+GSE30655,GSE30655_p1,gate1,sex_label,pass,
+GSE30655,GSE30655_p1,gate1,n_per_arm,pass,7 vs 3
+GSE30655,GSE30655_p1,gate2,scale_consistency,pass,medians within 0.1 log2
+GSE30655,GSE30655_p1,gate2,intensity_outlier,pass,
+GSE30655,GSE30655_p1,gate2,pca_outlier_3sd,pass,
+GSE30655,GSE30655_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE311867,GSE311867_p1,gate1,gsm_in_geo,pass,
+GSE311867,GSE311867_p1,gate1,title_match,pass,
+GSE311867,GSE311867_p1,gate1,sex_label,pass,
+GSE311867,GSE311867_p1,gate1,n_per_arm,pass,3 vs 3
+GSE313863,GSE313863_p1,gate1,gsm_in_geo,pass,
+GSE313863,GSE313863_p1,gate1,title_match,pass,
+GSE313863,GSE313863_p1,gate1,sex_label,pass,
+GSE313863,GSE313863_p1,gate1,n_per_arm,pass,6 vs 6
+GSE319066,GSE319066_p1,gate1,gsm_in_geo,pass,
+GSE319066,GSE319066_p1,gate1,title_match,pass,
+GSE319066,GSE319066_p1,gate1,sex_label,pass,
+GSE319066,GSE319066_p1,gate1,n_per_arm,pass,2 vs 2
+GSE319066,GSE319066_p2,gate1,gsm_in_geo,pass,
+GSE319066,GSE319066_p2,gate1,title_match,pass,
+GSE319066,GSE319066_p2,gate1,sex_label,pass,
+GSE319066,GSE319066_p2,gate1,n_per_arm,pass,2 vs 2
+GSE324069,GSE324069_p1,gate1,gsm_in_geo,pass,
+GSE324069,GSE324069_p1,gate1,title_match,pass,
+GSE324069,GSE324069_p1,gate1,sex_label,pass,
+GSE324069,GSE324069_p1,gate1,n_per_arm,pass,3 vs 3
+GSE32529,GSE32529_p1,gate1,gsm_in_geo,pass,
+GSE32529,GSE32529_p1,gate1,title_match,pass,
+GSE32529,GSE32529_p1,gate1,sex_label,pass,
+GSE32529,GSE32529_p1,gate1,n_per_arm,pass,22 vs 8
+GSE32529,GSE32529_p1,gate2,scale_consistency,pass,medians within 0.2 log2
+GSE32529,GSE32529_p1,gate2,intensity_outlier,pass,
+GSE32529,GSE32529_p1,gate2,pca_outlier_3sd,pass,
+GSE32529,GSE32529_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE32529,GSE32529_p2,gate1,gsm_in_geo,pass,
+GSE32529,GSE32529_p2,gate1,title_match,pass,
+GSE32529,GSE32529_p2,gate1,sex_label,pass,
+GSE32529,GSE32529_p2,gate1,n_per_arm,pass,8 vs 4
+GSE32529,GSE32529_p2,gate2,scale_consistency,pass,medians within 0.2 log2
+GSE32529,GSE32529_p2,gate2,intensity_outlier,pass,
+GSE32529,GSE32529_p2,gate2,pca_outlier_3sd,REMOVE,GSM805831
+GSE32529,GSE32529_p2,gate2,sex_genes,pending,needs GPL probe annotation
+GSE32529,GSE32529_p3,gate1,gsm_in_geo,pass,
+GSE32529,GSE32529_p3,gate1,title_match,pass,
+GSE32529,GSE32529_p3,gate1,sex_label,pass,
+GSE32529,GSE32529_p3,gate1,n_per_arm,pass,22 vs 8
+GSE32529,GSE32529_p3,gate2,scale_consistency,pass,medians within 0.1 log2
+GSE32529,GSE32529_p3,gate2,intensity_outlier,pass,
+GSE32529,GSE32529_p3,gate2,pca_outlier_3sd,pass,
+GSE32529,GSE32529_p3,gate2,sex_genes,pending,needs GPL probe annotation
+GSE32529,GSE32529_p4,gate1,gsm_in_geo,pass,
+GSE32529,GSE32529_p4,gate1,title_match,pass,
+GSE32529,GSE32529_p4,gate1,sex_label,pass,
+GSE32529,GSE32529_p4,gate1,n_per_arm,pass,8 vs 4
+GSE32529,GSE32529_p4,gate2,scale_consistency,pass,medians within 0.1 log2
+GSE32529,GSE32529_p4,gate2,intensity_outlier,flag,GSM805648;GSM805719
+GSE32529,GSE32529_p4,gate2,pca_outlier_3sd,REMOVE,GSM805719
+GSE32529,GSE32529_p4,gate2,sex_genes,pending,needs GPL probe annotation
+GSE325853,GSE325853_p1,gate1,gsm_in_geo,pass,
+GSE325853,GSE325853_p1,gate1,title_match,pass,
+GSE325853,GSE325853_p1,gate1,sex_label,pass,
+GSE325853,GSE325853_p1,gate1,n_per_arm,pass,4 vs 4
+GSE325853,GSE325853_p1,gate2,scale_consistency,pass,medians within 0.0 log2
+GSE325853,GSE325853_p1,gate2,intensity_outlier,pass,
+GSE325853,GSE325853_p1,gate2,pca_outlier_3sd,pass,
+GSE325853,GSE325853_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE328360,GSE328360_p1,gate1,gsm_in_geo,pass,
+GSE328360,GSE328360_p1,gate1,title_match,pass,
+GSE328360,GSE328360_p1,gate1,sex_label,pass,
+GSE328360,GSE328360_p1,gate1,n_per_arm,pass,4 vs 4
+GSE331114,GSE331114_p1,gate1,gsm_in_geo,pass,
+GSE331114,GSE331114_p1,gate1,title_match,pass,
+GSE331114,GSE331114_p1,gate1,sex_label,pass,
+GSE331114,GSE331114_p1,gate1,n_per_arm,pass,4 vs 4
+GSE331241,GSE331241_p1,gate1,gsm_in_geo,pass,
+GSE331241,GSE331241_p1,gate1,title_match,pass,
+GSE331241,GSE331241_p1,gate1,sex_label,pass,
+GSE331241,GSE331241_p1,gate1,n_per_arm,pass,4 vs 4
+GSE331241,GSE331241_p1,gate2,expr_columns,FAIL,arm samples span platforms with 770 shared probes
+GSE332910,GSE332910_p1,gate1,gsm_in_geo,pass,
+GSE332910,GSE332910_p1,gate1,title_match,pass,
+GSE332910,GSE332910_p1,gate1,sex_label,pass,
+GSE332910,GSE332910_p1,gate1,n_per_arm,pass,6 vs 3
+GSE332910,GSE332910_p2,gate1,gsm_in_geo,pass,
+GSE332910,GSE332910_p2,gate1,title_match,pass,
+GSE332910,GSE332910_p2,gate1,sex_label,pass,
+GSE332910,GSE332910_p2,gate1,n_per_arm,pass,6 vs 3
+GSE335736,GSE335736_p1,gate1,gsm_in_geo,pass,
+GSE335736,GSE335736_p1,gate1,title_match,pass,
+GSE335736,GSE335736_p1,gate1,sex_label,pass,
+GSE335736,GSE335736_p1,gate1,n_per_arm,pass,2 vs 2
+GSE33725,GSE33725_p1,gate1,gsm_in_geo,pass,
+GSE33725,GSE33725_p1,gate1,title_match,pass,
+GSE33725,GSE33725_p1,gate1,sex_label,pass,
+GSE33725,GSE33725_p1,gate1,n_per_arm,pass,6 vs 6
+GSE33725,GSE33725_p1,gate2,scale_consistency,pass,raw sample medians differed by 1.0 log2; QC and DE on jointly quantile-normalised values
+GSE33725,GSE33725_p1,gate2,intensity_outlier,pass,
+GSE33725,GSE33725_p1,gate2,pca_outlier_3sd,pass,
+GSE33725,GSE33725_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE339378,GSE339378_p1,gate1,arm_gsms,MANUAL,hand-defined contrast: GSM lists to be set by hand
+GSE343620,GSE343620_p1,gate1,gsm_in_geo,pass,
+GSE343620,GSE343620_p1,gate1,title_match,pass,
+GSE343620,GSE343620_p1,gate1,sex_label,pass,
+GSE343620,GSE343620_p1,gate1,n_per_arm,pass,2 vs 2
+GSE345807,GSE345807_p1,gate1,gsm_in_geo,pass,
+GSE345807,GSE345807_p1,gate1,title_match,pass,
+GSE345807,GSE345807_p1,gate1,sex_label,pass,
+GSE345807,GSE345807_p1,gate1,n_per_arm,pass,4 vs 2
+GSE349751,GSE349751_p1,gate1,gsm_in_geo,pass,
+GSE349751,GSE349751_p1,gate1,title_match,pass,
+GSE349751,GSE349751_p1,gate1,sex_label,pass,
+GSE349751,GSE349751_p1,gate1,n_per_arm,pass,3 vs 3
+GSE351752,GSE351752_p1,gate1,gsm_in_geo,pass,
+GSE351752,GSE351752_p1,gate1,title_match,pass,
+GSE351752,GSE351752_p1,gate1,sex_label,pass,
+GSE351752,GSE351752_p1,gate1,n_per_arm,pass,3 vs 3
+GSE35338,GSE35338_p1,gate1,gsm_in_geo,pass,
+GSE35338,GSE35338_p1,gate1,title_match,pass,
+GSE35338,GSE35338_p1,gate1,sex_label,pass,
+GSE35338,GSE35338_p1,gate1,n_per_arm,pass,5 vs 4
+GSE35338,GSE35338_p1,gate2,scale_consistency,pass,medians within 0.1 log2
+GSE35338,GSE35338_p1,gate2,intensity_outlier,pass,
+GSE35338,GSE35338_p1,gate2,pca_outlier_3sd,pass,
+GSE35338,GSE35338_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE35338,GSE35338_p2,gate1,gsm_in_geo,pass,
+GSE35338,GSE35338_p2,gate1,title_match,pass,
+GSE35338,GSE35338_p2,gate1,sex_label,pass,
+GSE35338,GSE35338_p2,gate1,n_per_arm,pass,6 vs 6
+GSE35338,GSE35338_p2,gate2,scale_consistency,pass,medians within 0.1 log2
+GSE35338,GSE35338_p2,gate2,intensity_outlier,pass,
+GSE35338,GSE35338_p2,gate2,pca_outlier_3sd,pass,
+GSE35338,GSE35338_p2,gate2,sex_genes,pending,needs GPL probe annotation
+GSE35589,GSE35589_p1,gate1,gsm_in_geo,pass,
+GSE35589,GSE35589_p1,gate1,title_match,pass,
+GSE35589,GSE35589_p1,gate1,sex_label,pass,
+GSE35589,GSE35589_p1,gate1,n_per_arm,pass,6 vs 6
+GSE35589,GSE35589_p1,gate2,scale_consistency,pass,medians within 0.2 log2
+GSE35589,GSE35589_p1,gate2,intensity_outlier,flag,GSM871303;GSM871298;GSM871300
+GSE35589,GSE35589_p1,gate2,pca_outlier_3sd,pass,
+GSE35589,GSE35589_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE36010,GSE36010_p1,gate1,gsm_in_geo,pass,
+GSE36010,GSE36010_p1,gate1,title_match,pass,
+GSE36010,GSE36010_p1,gate1,sex_label,pass,
+GSE36010,GSE36010_p1,gate1,n_per_arm,pass,4 vs 4
+GSE36010,GSE36010_p1,gate2,scale_consistency,pass,medians within 0.0 log2
+GSE36010,GSE36010_p1,gate2,intensity_outlier,pass,
+GSE36010,GSE36010_p1,gate2,pca_outlier_3sd,pass,
+GSE36010,GSE36010_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE36010,GSE36010_p2,gate1,gsm_in_geo,pass,
+GSE36010,GSE36010_p2,gate1,title_match,pass,
+GSE36010,GSE36010_p2,gate1,sex_label,pass,
+GSE36010,GSE36010_p2,gate1,n_per_arm,pass,4 vs 4
+GSE36010,GSE36010_p2,gate2,scale_consistency,pass,medians within 0.0 log2
+GSE36010,GSE36010_p2,gate2,intensity_outlier,pass,
+GSE36010,GSE36010_p2,gate2,pca_outlier_3sd,pass,
+GSE36010,GSE36010_p2,gate2,sex_genes,pending,needs GPL probe annotation
+GSE36010,GSE36010_p3,gate1,gsm_in_geo,pass,
+GSE36010,GSE36010_p3,gate1,title_match,pass,
+GSE36010,GSE36010_p3,gate1,sex_label,pass,
+GSE36010,GSE36010_p3,gate1,n_per_arm,pass,4 vs 4
+GSE36010,GSE36010_p3,gate2,scale_consistency,pass,medians within 0.0 log2
+GSE36010,GSE36010_p3,gate2,intensity_outlier,pass,
+GSE36010,GSE36010_p3,gate2,pca_outlier_3sd,pass,
+GSE36010,GSE36010_p3,gate2,sex_genes,pending,needs GPL probe annotation
+GSE36010,GSE36010_p4,gate1,gsm_in_geo,pass,
+GSE36010,GSE36010_p4,gate1,title_match,pass,
+GSE36010,GSE36010_p4,gate1,sex_label,pass,
+GSE36010,GSE36010_p4,gate1,n_per_arm,pass,4 vs 4
+GSE36010,GSE36010_p4,gate2,scale_consistency,pass,medians within 0.0 log2
+GSE36010,GSE36010_p4,gate2,intensity_outlier,flag,GSM879288
+GSE36010,GSE36010_p4,gate2,pca_outlier_3sd,pass,
+GSE36010,GSE36010_p4,gate2,sex_genes,pending,needs GPL probe annotation
+GSE38037,GSE38037_p1,gate1,gsm_in_geo,pass,
+GSE38037,GSE38037_p1,gate1,title_match,pass,
+GSE38037,GSE38037_p1,gate1,sex_label,pass,
+GSE38037,GSE38037_p1,gate1,n_per_arm,pass,4 vs 4
+GSE38037,GSE38037_p1,gate2,scale_consistency,pass,medians within 0.0 log2
+GSE38037,GSE38037_p1,gate2,intensity_outlier,pass,
+GSE38037,GSE38037_p1,gate2,pca_outlier_3sd,pass,
+GSE38037,GSE38037_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE4206,GSE4206_p1,gate1,gsm_in_geo,pass,
+GSE4206,GSE4206_p1,gate1,title_match,pass,
+GSE4206,GSE4206_p1,gate1,sex_label,pass,
+GSE4206,GSE4206_p1,gate1,n_per_arm,pass,4 vs 4
+GSE4206,GSE4206_p1,gate2,scale_consistency,pass,medians within 0.1 log2
+GSE4206,GSE4206_p1,gate2,intensity_outlier,pass,
+GSE4206,GSE4206_p1,gate2,pca_outlier_3sd,pass,
+GSE4206,GSE4206_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE52001,GSE52001_p1,gate1,gsm_in_geo,pass,
+GSE52001,GSE52001_p1,gate1,title_match,pass,
+GSE52001,GSE52001_p1,gate1,sex_label,pass,
+GSE52001,GSE52001_p1,gate1,n_per_arm,pass,3 vs 3
+GSE52001,GSE52001_p1,gate2,scale_consistency,pass,medians within 0.0 log2
+GSE52001,GSE52001_p1,gate2,intensity_outlier,flag,GSM1257057;GSM1257060
+GSE52001,GSE52001_p1,gate2,pca_outlier_3sd,pass,
+GSE52001,GSE52001_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE53737,GSE53737_p1,gate1,gsm_in_geo,pass,
+GSE53737,GSE53737_p1,gate1,title_match,pass,
+GSE53737,GSE53737_p1,gate1,sex_label,pass,
+GSE53737,GSE53737_p1,gate1,n_per_arm,pass,8 vs 10
+GSE53737,GSE53737_p2,gate1,gsm_in_geo,pass,
+GSE53737,GSE53737_p2,gate1,title_match,pass,
+GSE53737,GSE53737_p2,gate1,sex_label,pass,
+GSE53737,GSE53737_p2,gate1,n_per_arm,pass,7 vs 10
+GSE55260,GSE55260_p1,gate1,gsm_in_geo,pass,
+GSE55260,GSE55260_p1,gate1,title_match,pass,
+GSE55260,GSE55260_p1,gate1,sex_label,pass,
+GSE55260,GSE55260_p1,gate1,n_per_arm,pass,4 vs 2
+GSE55260,GSE55260_p1,gate2,scale_consistency,pass,medians within 0.1 log2
+GSE55260,GSE55260_p1,gate2,intensity_outlier,pass,
+GSE55260,GSE55260_p1,gate2,pca_outlier_3sd,pass,
+GSE55260,GSE55260_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE56267,GSE56267_p1,gate1,gsm_in_geo,pass,
+GSE56267,GSE56267_p1,gate1,title_match,pass,
+GSE56267,GSE56267_p1,gate1,sex_label,pass,
+GSE56267,GSE56267_p1,gate1,n_per_arm,pass,7 vs 6
+GSE58720,GSE58720_p1,gate1,gsm_in_geo,pass,
+GSE58720,GSE58720_p1,gate1,title_match,pass,
+GSE58720,GSE58720_p1,gate1,sex_label,pass,
+GSE58720,GSE58720_p1,gate1,n_per_arm,pass,3 vs 3
+GSE58720,GSE58720_p1,gate2,scale_consistency,pass,medians within 0.0 log2
+GSE58720,GSE58720_p1,gate2,intensity_outlier,pass,
+GSE58720,GSE58720_p1,gate2,pca_outlier_3sd,pass,
+GSE58720,GSE58720_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE5902,GSE5902_p1,gate1,arm_gsms,MANUAL,hand-defined contrast: GSM lists to be set by hand
+GSE60820,GSE60820_p1,gate1,gsm_in_geo,pass,
+GSE60820,GSE60820_p1,gate1,title_match,pass,
+GSE60820,GSE60820_p1,gate1,sex_label,pass,
+GSE60820,GSE60820_p1,gate1,n_per_arm,pass,5 vs 5
+GSE60820,GSE60820_p1,gate2,scale_consistency,pass,medians within 0.0 log2
+GSE60820,GSE60820_p1,gate2,intensity_outlier,pass,
+GSE60820,GSE60820_p1,gate2,pca_outlier_3sd,pass,
+GSE60820,GSE60820_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE61616,GSE61616_p1,gate1,gsm_in_geo,pass,
+GSE61616,GSE61616_p1,gate1,title_match,pass,
+GSE61616,GSE61616_p1,gate1,sex_label,pass,
+GSE61616,GSE61616_p1,gate1,n_per_arm,pass,5 vs 5
+GSE61616,GSE61616_p1,gate2,scale_consistency,pass,medians within 0.2 log2
+GSE61616,GSE61616_p1,gate2,intensity_outlier,pass,
+GSE61616,GSE61616_p1,gate2,pca_outlier_3sd,pass,
+GSE61616,GSE61616_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE63,GSE63_p1,gate1,gsm_in_geo,pass,
+GSE63,GSE63_p1,gate1,title_match,pass,
+GSE63,GSE63_p1,gate1,sex_label,pass,
+GSE63,GSE63_p1,gate1,n_per_arm,pass,3 vs 3
+GSE63,GSE63_p1,gate2,scale_consistency,pass,medians within 0.0 log2
+GSE63,GSE63_p1,gate2,intensity_outlier,pass,
+GSE63,GSE63_p1,gate2,pca_outlier_3sd,pass,
+GSE63,GSE63_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE74052,GSE74052_p1,gate1,gsm_in_geo,pass,
+GSE74052,GSE74052_p1,gate1,title_match,pass,
+GSE74052,GSE74052_p1,gate1,sex_label,pass,
+GSE74052,GSE74052_p1,gate1,n_per_arm,pass,4 vs 4
+GSE77986,GSE77986_p1,gate1,gsm_in_geo,pass,
+GSE77986,GSE77986_p1,gate1,title_match,pass,
+GSE77986,GSE77986_p1,gate1,sex_label,pass,
+GSE77986,GSE77986_p1,gate1,n_per_arm,pass,5 vs 3
+GSE77986,GSE77986_p1,gate2,scale_consistency,pass,medians within 0.1 log2
+GSE77986,GSE77986_p1,gate2,intensity_outlier,flag,GSM2064206
+GSE77986,GSE77986_p1,gate2,pca_outlier_3sd,pass,
+GSE77986,GSE77986_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE78731,GSE78731_p1,gate1,gsm_in_geo,pass,
+GSE78731,GSE78731_p1,gate1,title_match,pass,
+GSE78731,GSE78731_p1,gate1,sex_label,pass,
+GSE78731,GSE78731_p1,gate1,n_per_arm,pass,5 vs 5
+GSE78731,GSE78731_p1,gate2,scale_consistency,pass,medians within 0.2 log2
+GSE78731,GSE78731_p1,gate2,intensity_outlier,pass,
+GSE78731,GSE78731_p1,gate2,pca_outlier_3sd,pass,
+GSE78731,GSE78731_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE81302,GSE81302_p1,gate1,gsm_in_geo,pass,
+GSE81302,GSE81302_p1,gate1,title_match,pass,
+GSE81302,GSE81302_p1,gate1,sex_label,pass,
+GSE81302,GSE81302_p1,gate1,n_per_arm,pass,2 vs 2
+GSE81302,GSE81302_p1,gate2,scale_consistency,pass,medians within 0.1 log2
+GSE81302,GSE81302_p1,gate2,intensity_outlier,pass,
+GSE81302,GSE81302_p1,gate2,pca_outlier_3sd,pass,
+GSE81302,GSE81302_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE86941,GSE86941_p2,gate1,gsm_in_geo,pass,
+GSE86941,GSE86941_p2,gate1,title_match,pass,
+GSE86941,GSE86941_p2,gate1,sex_label,pass,
+GSE86941,GSE86941_p2,gate1,n_per_arm,pass,11 vs 7
+GSE93376,GSE93376_p1,gate1,gsm_in_geo,pass,
+GSE93376,GSE93376_p1,gate1,title_match,pass,
+GSE93376,GSE93376_p1,gate1,sex_label,pass,
+GSE93376,GSE93376_p1,gate1,n_per_arm,pass,3 vs 3
+GSE93376,GSE93376_p1,gate2,scale_consistency,pass,medians within 0.0 log2
+GSE93376,GSE93376_p1,gate2,intensity_outlier,pass,
+GSE93376,GSE93376_p1,gate2,pca_outlier_3sd,pass,
+GSE93376,GSE93376_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE9391,GSE9391_p1,gate1,gsm_in_geo,pass,
+GSE9391,GSE9391_p1,gate1,title_match,pass,
+GSE9391,GSE9391_p1,gate1,sex_label,pass,
+GSE9391,GSE9391_p1,gate1,n_per_arm,pass,3 vs 3
+GSE9391,GSE9391_p1,gate2,scale_consistency,pass,raw sample medians differed by 3.0 log2; QC and DE on jointly quantile-normalised values
+GSE9391,GSE9391_p1,gate2,intensity_outlier,pass,
+GSE9391,GSE9391_p1,gate2,pca_outlier_3sd,pass,
+GSE9391,GSE9391_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE95401,GSE95401_p1,gate1,gsm_in_geo,pass,
+GSE95401,GSE95401_p1,gate1,title_match,pass,
+GSE95401,GSE95401_p1,gate1,sex_label,pass,
+GSE95401,GSE95401_p1,gate1,n_per_arm,pass,3 vs 3
+GSE95401,GSE95401_p2,gate1,gsm_in_geo,pass,
+GSE95401,GSE95401_p2,gate1,title_match,pass,
+GSE95401,GSE95401_p2,gate1,sex_label,pass,
+GSE95401,GSE95401_p2,gate1,n_per_arm,pass,3 vs 3
+GSE95401,GSE95401_p3,gate1,gsm_in_geo,pass,
+GSE95401,GSE95401_p3,gate1,title_match,pass,
+GSE95401,GSE95401_p3,gate1,sex_label,pass,
+GSE95401,GSE95401_p3,gate1,n_per_arm,pass,3 vs 3
+GSE97533,GSE97533_p1,gate1,gsm_in_geo,pass,
+GSE97533,GSE97533_p1,gate1,title_match,pass,
+GSE97533,GSE97533_p1,gate1,sex_label,pass,
+GSE97533,GSE97533_p1,gate1,n_per_arm,pass,3 vs 3
+GSE97533,GSE97533_p1,gate2,scale_consistency,pass,medians within 0.0 log2
+GSE97533,GSE97533_p1,gate2,intensity_outlier,flag,GSM2571681
+GSE97533,GSE97533_p1,gate2,pca_outlier_3sd,pass,
+GSE97533,GSE97533_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE97537,GSE97537_p1,gate1,gsm_in_geo,pass,
+GSE97537,GSE97537_p1,gate1,title_match,pass,
+GSE97537,GSE97537_p1,gate1,sex_label,pass,
+GSE97537,GSE97537_p1,gate1,n_per_arm,pass,7 vs 5
+GSE97537,GSE97537_p1,gate2,scale_consistency,pass,medians within 0.0 log2
+GSE97537,GSE97537_p1,gate2,intensity_outlier,flag,GSM2571742
+GSE97537,GSE97537_p1,gate2,pca_outlier_3sd,pass,
+GSE97537,GSE97537_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE99206,GSE99206_p1,gate1,gsm_in_geo,pass,
+GSE99206,GSE99206_p1,gate1,title_match,pass,
+GSE99206,GSE99206_p1,gate1,sex_label,pass,
+GSE99206,GSE99206_p1,gate1,n_per_arm,pass,3 vs 3
+GSE17929,GSE17929_p1,gate2,review_exclusion,DROP,"Arms split across two Affymetrix rat arrays with no shared probes (GPL85 RG_U34A: sham rep1, MCAo rep1+3; GPL341 RAE230A: sham rep2, MCAo rep2+4). Platform is balanced, but each platform has only 1 sham, below the registered n>=2 per arm; cross-platform merging would need probe re-annotation not in the protocol."
+GSE23162,GSE23162_p1,gate2,review_exclusion,DROP,All animals Gpx1-/- (GEO: 'Gpx1 -/- transgenic mouse model'); no wild-type arm (2026-11-16).
+GSE23162,GSE23162_p2,gate2,review_exclusion,DROP,All animals Gpx1-/- (GEO: 'Gpx1 -/- transgenic mouse model'); no wild-type arm (2026-11-16).
+GSE234865,GSE234865_p1,gate2,review_exclusion,DROP,"This series holds only the 2 sham microglia samples; the stroke arm (GSM4217272-4) belongs to another series (GSE141972), so group is completely confounded with series/batch. Not analysable as a within-study contrast."
+GSE32529,GSE32529_p2,gate2,review_exclusion,DROP,"72 h arms contain only preconditioning stimuli (12-min brief ischaemia) or i.p. saline without the 45-min ischaemic challenge; no stroke arm at 72 h (GEO design, 2026-11-16)."
+GSE32529,GSE32529_p4,gate2,review_exclusion,DROP,"72 h arms contain only preconditioning stimuli (12-min brief ischaemia) or i.p. saline without the 45-min ischaemic challenge; no stroke arm at 72 h (GEO design, 2026-11-16)."
+GSE331241,GSE331241_p1,gate2,review_exclusion,DROP,"NanoString targeted panel, not genome-wide (protocol: targeted panels excluded from the primary analysis) (2026-11-16)."
+GSE339378,GSE339378_p1,gate2,review_exclusion,DROP,"One biological sample per condition (Ctrl, MCAO); the three arms are technical splits of the same tissue (Miltenyi/Gentle/Aggressive) -> n=1 per arm, pseudoreplication (2026-11-16)."
+GSE5902,GSE5902_p1,gate2,review_exclusion,DROP,"Two-colour cDNA arrays (2007) failed QC: 1 h arrays have no establishable ratio direction (raw-channel check r=0.30; within-condition sign inconsistency); of the 5 WT 24 h arrays GSM137254 is an outlier (r=-0.21 to the consensus of the others, median -2.4 log2 despite submitter median-centring) and the remaining 4 agree weakly (r 0.09-0.32). Excluded as unreliable (2026-11-16)."
+GSE103782,GSE103782_p1,gate2,columns_to_gsm,pass,12968 genes
+GSE103782,GSE103782_p1,gate2,pca_outlier_3sd,pass,
+GSE103782,GSE103782_p1,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE103782,GSE103782_p1,gate2,n_after_removal,pass,3 vs 3
+GSE104036,GSE104036_p1,gate2,columns_to_gsm,pass,22339 genes
+GSE104036,GSE104036_p1,gate2,library_size,pass,
+GSE104036,GSE104036_p1,gate2,pca_outlier_3sd,pass,
+GSE104036,GSE104036_p1,gate2,sex_genes,pass,
+GSE104036,GSE104036_p1,gate2,n_after_removal,pass,12 vs 3
+GSE104882,GSE104882_p1,gate2,columns_to_gsm,pass,39179 genes
+GSE104882,GSE104882_p1,gate2,library_size,flag,GSM2809404
+GSE104882,GSE104882_p1,gate2,pca_outlier_3sd,pass,
+GSE104882,GSE104882_p1,gate2,sex_genes,pass,
+GSE104882,GSE104882_p1,gate2,n_after_removal,pass,8 vs 3
+GSE112348,GSE112348_p1,gate2,columns_to_gsm,pass,32489 genes
+GSE112348,GSE112348_p1,gate2,pca_outlier_3sd,pass,
+GSE112348,GSE112348_p1,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE112348,GSE112348_p1,gate2,n_after_removal,pass,9 vs 3
+GSE114652,GSE114652_p1,gate2,review_exclusion,DROP,"Only a DESeq2 results table deposited (baseMean, log2FoldChange, lfcSE, stat, pvalue, padj; 51,912 genes); no per-sample values (header re-checked 2026-11-16)."
+GSE116878,GSE116878_p1,gate2,columns_to_gsm,pass,35275 genes
+GSE116878,GSE116878_p1,gate2,library_size,pass,
+GSE116878,GSE116878_p1,gate2,pca_outlier_3sd,pass,
+GSE116878,GSE116878_p1,gate2,sex_genes,pass,
+GSE116878,GSE116878_p1,gate2,n_after_removal,pass,3 vs 3
+GSE116878,GSE116878_p2,gate2,columns_to_gsm,pass,35275 genes
+GSE116878,GSE116878_p2,gate2,library_size,pass,
+GSE116878,GSE116878_p2,gate2,pca_outlier_3sd,pass,
+GSE116878,GSE116878_p2,gate2,sex_genes,pass,
+GSE116878,GSE116878_p2,gate2,n_after_removal,pass,9 vs 3
+GSE116878,GSE116878_p3,gate2,columns_to_gsm,pass,35275 genes
+GSE116878,GSE116878_p3,gate2,library_size,pass,
+GSE116878,GSE116878_p3,gate2,pca_outlier_3sd,pass,
+GSE116878,GSE116878_p3,gate2,sex_genes,pass,
+GSE116878,GSE116878_p3,gate2,n_after_removal,pass,3 vs 3
+GSE122345,GSE122345_p1,gate2,columns_to_gsm,pass,46136 genes
+GSE122345,GSE122345_p1,gate2,library_size,pass,
+GSE122345,GSE122345_p1,gate2,pca_outlier_3sd,pass,
+GSE122345,GSE122345_p1,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE122345,GSE122345_p1,gate2,n_after_removal,pass,4 vs 4
+GSE131193,GSE131193_p1,gate2,columns_to_gsm,pass,17270 genes
+GSE131193,GSE131193_p1,gate2,library_size,pass,
+GSE131193,GSE131193_p1,gate2,pca_outlier_3sd,pass,
+GSE131193,GSE131193_p1,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE131193,GSE131193_p1,gate2,n_after_removal,pass,3 vs 3
+GSE131193,GSE131193_p2,gate2,columns_to_gsm,pass,17270 genes
+GSE131193,GSE131193_p2,gate2,library_size,pass,
+GSE131193,GSE131193_p2,gate2,pca_outlier_3sd,pass,
+GSE131193,GSE131193_p2,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE131193,GSE131193_p2,gate2,n_after_removal,pass,3 vs 3
+GSE131712,GSE131712_p1,gate2,columns_to_gsm,pass,37319 genes
+GSE131712,GSE131712_p1,gate2,pca_outlier_3sd,pass,
+GSE131712,GSE131712_p1,gate2,sex_genes,pass,
+GSE131712,GSE131712_p1,gate2,n_after_removal,pass,6 vs 6
+GSE131712,GSE131712_p2,gate2,columns_to_gsm,pass,37319 genes
+GSE131712,GSE131712_p2,gate2,pca_outlier_3sd,pass,
+GSE131712,GSE131712_p2,gate2,sex_genes,pass,
+GSE131712,GSE131712_p2,gate2,n_after_removal,pass,6 vs 6
+GSE133897,GSE133897_p1,gate2,columns_to_gsm,pass,34820 genes
+GSE133897,GSE133897_p1,gate2,pca_outlier_3sd,pass,
+GSE133897,GSE133897_p1,gate2,sex_genes,pass,
+GSE133897,GSE133897_p1,gate2,n_after_removal,pass,6 vs 3
+GSE133897,GSE133897_p2,gate2,columns_to_gsm,pass,34820 genes
+GSE133897,GSE133897_p2,gate2,pca_outlier_3sd,pass,
+GSE133897,GSE133897_p2,gate2,sex_genes,pass,
+GSE133897,GSE133897_p2,gate2,n_after_removal,pass,6 vs 3
+GSE135981,GSE135981_p1,gate2,columns_to_gsm,pass,24421 genes
+GSE135981,GSE135981_p1,gate2,library_size,flag,GSM4038905;GSM4038902
+GSE135981,GSE135981_p1,gate2,pca_outlier_3sd,pass,
+GSE135981,GSE135981_p1,gate2,sex_genes,pass,
+GSE135981,GSE135981_p1,gate2,n_after_removal,pass,2 vs 3
+GSE136405,GSE136405_p1,gate2,columns_to_gsm,pass,52459 genes
+GSE136405,GSE136405_p1,gate2,pca_outlier_3sd,pass,
+GSE136405,GSE136405_p1,gate2,sex_genes,pass,
+GSE136405,GSE136405_p1,gate2,n_after_removal,pass,3 vs 3
+GSE136852,GSE136852_p3,gate2,columns_to_gsm,pass,50600 genes
+GSE136852,GSE136852_p3,gate2,library_size,pass,
+GSE136852,GSE136852_p3,gate2,pca_outlier_3sd,pass,
+GSE136852,GSE136852_p3,gate2,sex_genes,pass,
+GSE136852,GSE136852_p3,gate2,n_after_removal,pass,4 vs 4
+GSE138805,GSE138805_p1,gate2,columns_to_gsm,pass,53801 genes
+GSE138805,GSE138805_p1,gate2,library_size,pass,
+GSE138805,GSE138805_p1,gate2,pca_outlier_3sd,pass,
+GSE138805,GSE138805_p1,gate2,sex_genes,pass,
+GSE138805,GSE138805_p1,gate2,n_after_removal,pass,3 vs 3
+GSE142152,GSE142152_p1,gate2,review_exclusion,DROP,"Both supplementary files hold only pre-selected gene subsets (iM1 263 genes, cM1 417 genes, ~19 shared) of transformed values, so a genome-wide ipsi-vs-contra test is impossible whatever the 6/23 pairing."
+GSE142361,GSE142361_p1,gate2,columns_to_gsm,pass,23827 genes
+GSE142361,GSE142361_p1,gate2,pca_outlier_3sd,pass,
+GSE142361,GSE142361_p1,gate2,sex_genes,pass,
+GSE142361,GSE142361_p1,gate2,n_after_removal,pass,4 vs 4
+GSE142445,GSE142445_p1,gate2,columns_to_gsm,pass,27933 genes
+GSE142445,GSE142445_p1,gate2,library_size,pass,
+GSE142445,GSE142445_p1,gate2,pca_outlier_3sd,pass,
+GSE142445,GSE142445_p1,gate2,sex_genes,pass,
+GSE142445,GSE142445_p1,gate2,single_cell,pass,"GSM4227434: 5781 cells, nCount 906, nFeature 504, mt 26.4%; GSM4227436: 5031 cells, nCount 1194, nFeature 661, mt 14.2%; GSM4227441: 5827 cells, nCount 862, nFeature 405, mt 35.3%; GSM4227442: 5576 cells, nCount 1534, nFeature 706, mt 24.9%; GSM4227443: 20701 cells, nCount 466, nFeature 260, mt 26.8%"
+GSE142445,GSE142445_p1,gate2,n_after_removal,pass,2 vs 3
+GSE142445,GSE142445_p2,gate2,columns_to_gsm,pass,27933 genes
+GSE142445,GSE142445_p2,gate2,library_size,pass,
+GSE142445,GSE142445_p2,gate2,pca_outlier_3sd,pass,
+GSE142445,GSE142445_p2,gate2,sex_genes,pass,
+GSE142445,GSE142445_p2,gate2,single_cell,pass,"GSM4227438: 1667 cells, nCount 877, nFeature 461, mt 21.0%; GSM4227440: 1913 cells, nCount 1361, nFeature 702, mt 12.4%; GSM4227441: 5827 cells, nCount 862, nFeature 405, mt 35.3%; GSM4227442: 5576 cells, nCount 1534, nFeature 706, mt 24.9%; GSM4227443: 20701 cells, nCount 466, nFeature 260, mt 26.8%"
+GSE142445,GSE142445_p2,gate2,n_after_removal,pass,2 vs 3
+GSE145265,GSE145265_p1,gate2,columns_to_gsm,pass,24421 genes
+GSE145265,GSE145265_p1,gate2,library_size,flag,GSM4310363
+GSE145265,GSE145265_p1,gate2,pca_outlier_3sd,pass,
+GSE145265,GSE145265_p1,gate2,sex_genes,pass,
+GSE145265,GSE145265_p1,gate2,n_after_removal,pass,4 vs 4
+GSE145839,GSE145839_p1,gate2,columns_to_gsm,pass,48709 genes
+GSE145839,GSE145839_p1,gate2,library_size,flag,GSM4337077;GSM4337072
+GSE145839,GSE145839_p1,gate2,pca_outlier_3sd,pass,
+GSE145839,GSE145839_p1,gate2,sex_genes,pass,
+GSE145839,GSE145839_p1,gate2,n_after_removal,pass,3 vs 3
+GSE154098,GSE154098_p1,gate2,columns_to_gsm,pass,32883 genes
+GSE154098,GSE154098_p1,gate2,pca_outlier_3sd,pass,
+GSE154098,GSE154098_p1,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE154098,GSE154098_p1,gate2,n_after_removal,pass,2 vs 3
+GSE155480,GSE155480_p1,gate2,columns_to_gsm,pass,23937 genes
+GSE155480,GSE155480_p1,gate2,pca_outlier_3sd,pass,
+GSE155480,GSE155480_p1,gate2,sex_genes,pass,
+GSE155480,GSE155480_p1,gate2,n_after_removal,pass,3 vs 3
+GSE155480,GSE155480_p2,gate2,columns_to_gsm,pass,23937 genes
+GSE155480,GSE155480_p2,gate2,pca_outlier_3sd,pass,
+GSE155480,GSE155480_p2,gate2,sex_genes,pass,
+GSE155480,GSE155480_p2,gate2,n_after_removal,pass,3 vs 3
+GSE160290,GSE160290_p1,gate2,columns_to_gsm,pass,15269 genes
+GSE160290,GSE160290_p1,gate2,pca_outlier_3sd,pass,
+GSE160290,GSE160290_p1,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE160290,GSE160290_p1,gate2,n_after_removal,pass,3 vs 3
+GSE160500,GSE160500_p1,gate2,columns_to_gsm,pass,21489 genes
+GSE160500,GSE160500_p1,gate2,library_size,flag,GSM4874225
+GSE160500,GSE160500_p1,gate2,pca_outlier_3sd,pass,
+GSE160500,GSE160500_p1,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE160500,GSE160500_p1,gate2,n_after_removal,pass,3 vs 3
+GSE163614,GSE163614_p1,gate2,columns_to_gsm,pass,22714 genes
+GSE163614,GSE163614_p1,gate2,pca_outlier_3sd,pass,
+GSE163614,GSE163614_p1,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE163614,GSE163614_p1,gate2,n_after_removal,pass,3 vs 3
+GSE163752,GSE163752_p1,gate2,columns_to_gsm,pass,24973 genes
+GSE163752,GSE163752_p1,gate2,library_size,flag,GSM4985094;GSM4985097;GSM4985098
+GSE163752,GSE163752_p1,gate2,pca_outlier_3sd,pass,
+GSE163752,GSE163752_p1,gate2,sex_genes,pass,
+GSE163752,GSE163752_p1,gate2,n_after_removal,pass,6 vs 6
+GSE163752,GSE163752_p2,gate2,columns_to_gsm,pass,24973 genes
+GSE163752,GSE163752_p2,gate2,library_size,flag,GSM4985101
+GSE163752,GSE163752_p2,gate2,pca_outlier_3sd,pass,
+GSE163752,GSE163752_p2,gate2,sex_genes,pass,
+GSE163752,GSE163752_p2,gate2,n_after_removal,pass,6 vs 6
+GSE163752,GSE163752_p3,gate2,columns_to_gsm,pass,24973 genes
+GSE163752,GSE163752_p3,gate2,library_size,pass,
+GSE163752,GSE163752_p3,gate2,pca_outlier_3sd,pass,
+GSE163752,GSE163752_p3,gate2,sex_genes,pass,
+GSE163752,GSE163752_p3,gate2,n_after_removal,pass,6 vs 6
+GSE163752,GSE163752_p4,gate2,columns_to_gsm,pass,24973 genes
+GSE163752,GSE163752_p4,gate2,library_size,flag,GSM4985131
+GSE163752,GSE163752_p4,gate2,pca_outlier_3sd,pass,
+GSE163752,GSE163752_p4,gate2,sex_genes,pass,
+GSE163752,GSE163752_p4,gate2,n_after_removal,pass,6 vs 6
+GSE165384,GSE165384_p1,gate2,review_exclusion,DROP,Only group-level readcount_M2/readcount_S2 + log2FC/p/padj for 637 DE genes; no per-sample values (2026-11-16).
+GSE168934,GSE168934_p1,gate2,review_exclusion,DROP,"All animals had stroke (peri-infarct cortex; 'control' = untreated stroke, ISP = drug, Veh = vehicle); no non-stroke comparator (GEO design, 2026-11-16)."
+GSE171097,GSE171097_p1,gate2,columns_to_gsm,pass,51361 genes
+GSE171097,GSE171097_p1,gate2,library_size,pass,
+GSE171097,GSE171097_p1,gate2,pca_outlier_3sd,pass,
+GSE171097,GSE171097_p1,gate2,sex_genes,pass,
+GSE171097,GSE171097_p1,gate2,n_after_removal,pass,2 vs 2
+GSE172456,GSE172456_p1,gate2,columns_to_gsm,pass,14084 genes
+GSE172456,GSE172456_p1,gate2,library_size,pass,
+GSE172456,GSE172456_p1,gate2,pca_outlier_3sd,pass,
+GSE172456,GSE172456_p1,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE172456,GSE172456_p1,gate2,n_after_removal,pass,2 vs 2
+GSE172456,GSE172456_p2,gate2,columns_to_gsm,pass,14084 genes
+GSE172456,GSE172456_p2,gate2,library_size,pass,
+GSE172456,GSE172456_p2,gate2,pca_outlier_3sd,pass,
+GSE172456,GSE172456_p2,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE172456,GSE172456_p2,gate2,n_after_removal,pass,6 vs 2
+GSE172456,GSE172456_p3,gate2,columns_to_gsm,pass,14084 genes
+GSE172456,GSE172456_p3,gate2,library_size,pass,
+GSE172456,GSE172456_p3,gate2,pca_outlier_3sd,pass,
+GSE172456,GSE172456_p3,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE172456,GSE172456_p3,gate2,n_after_removal,pass,4 vs 2
+GSE173544,GSE173544_p1,gate2,columns_to_gsm,pass,46078 genes
+GSE173544,GSE173544_p1,gate2,library_size,flag,GSM5269478
+GSE173544,GSE173544_p1,gate2,pca_outlier_3sd,pass,
+GSE173544,GSE173544_p1,gate2,sex_genes,pass,
+GSE173544,GSE173544_p1,gate2,n_after_removal,pass,3 vs 3
+GSE173714,GSE173714_p1,gate2,columns_to_gsm,pass,46078 genes
+GSE173714,GSE173714_p1,gate2,library_size,pass,
+GSE173714,GSE173714_p1,gate2,pca_outlier_3sd,pass,
+GSE173714,GSE173714_p1,gate2,sex_genes,pass,
+GSE173714,GSE173714_p1,gate2,n_after_removal,pass,5 vs 5
+GSE174438,GSE174438_p1,gate2,columns_to_gsm,pass,53278 genes
+GSE174438,GSE174438_p1,gate2,library_size,pass,
+GSE174438,GSE174438_p1,gate2,pca_outlier_3sd,pass,
+GSE174438,GSE174438_p1,gate2,sex_genes,pass,
+GSE174438,GSE174438_p1,gate2,n_after_removal,pass,8 vs 8
+GSE174574,GSE174574_p1,gate2,columns_to_gsm,pass,27933 genes
+GSE174574,GSE174574_p1,gate2,library_size,pass,
+GSE174574,GSE174574_p1,gate2,pca_outlier_3sd,pass,
+GSE174574,GSE174574_p1,gate2,sex_genes,pass,
+GSE174574,GSE174574_p1,gate2,single_cell,pass,"GSM5319987: 8771 cells, nCount 2391, nFeature 1231, mt 2.4%; GSM5319988: 8540 cells, nCount 2422, nFeature 1257, mt 2.4%; GSM5319989: 9980 cells, nCount 2471, nFeature 1281, mt 2.5%; GSM5319990: 11772 cells, nCount 2982, nFeature 1396, mt 2.4%; GSM5319991: 11361 cells, nCount 2883, nFeature 1365, mt 2.3%; GSM5319992: 8104 cells, nCount 3495, nFeature 1554, mt 2.1%"
+GSE174574,GSE174574_p1,gate2,n_after_removal,pass,3 vs 3
+GSE175504,GSE175504_p1,gate2,columns_to_gsm,pass,53801 genes
+GSE175504,GSE175504_p1,gate2,library_size,pass,
+GSE175504,GSE175504_p1,gate2,pca_outlier_3sd,pass,
+GSE175504,GSE175504_p1,gate2,sex_genes,pass,
+GSE175504,GSE175504_p1,gate2,n_after_removal,pass,3 vs 3
+GSE183439,GSE183439_p1,gate2,columns_to_gsm,pass,31210 genes
+GSE183439,GSE183439_p1,gate2,library_size,flag,GSM5557640
+GSE183439,GSE183439_p1,gate2,pca_outlier_3sd,pass,
+GSE183439,GSE183439_p1,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE183439,GSE183439_p1,gate2,n_after_removal,pass,4 vs 4
+GSE184917,GSE184917_p1,gate2,columns_to_gsm,pass,46983 genes
+GSE184917,GSE184917_p1,gate2,pca_outlier_3sd,pass,
+GSE184917,GSE184917_p1,gate2,sex_genes,pass,
+GSE184917,GSE184917_p1,gate2,n_after_removal,pass,8 vs 4
+GSE190171,GSE190171_p1,gate2,columns_to_gsm,pass,32166 genes
+GSE190171,GSE190171_p1,gate2,library_size,pass,
+GSE190171,GSE190171_p1,gate2,pca_outlier_3sd,pass,
+GSE190171,GSE190171_p1,gate2,sex_genes,pass,
+GSE190171,GSE190171_p1,gate2,n_after_removal,pass,4 vs 5
+GSE191183,GSE191183_p1,gate2,columns_to_gsm,pass,25918 genes
+GSE191183,GSE191183_p1,gate2,library_size,pass,
+GSE191183,GSE191183_p1,gate2,pca_outlier_3sd,pass,
+GSE191183,GSE191183_p1,gate2,sex_genes,pass,
+GSE191183,GSE191183_p1,gate2,n_after_removal,pass,3 vs 3
+GSE191183,GSE191183_p2,gate2,columns_to_gsm,pass,25918 genes
+GSE191183,GSE191183_p2,gate2,library_size,flag,GSM5741245
+GSE191183,GSE191183_p2,gate2,pca_outlier_3sd,pass,
+GSE191183,GSE191183_p2,gate2,sex_genes,pass,
+GSE191183,GSE191183_p2,gate2,n_after_removal,pass,3 vs 3
+GSE194326,GSE194326_p2,gate2,review_exclusion,DROP,all animals restraint-stressed = comorbidity → secondary analysis only (protocol §9.0)
+GSE197341,GSE197341_p1,gate2,columns_to_gsm,pass,20785 genes
+GSE197341,GSE197341_p1,gate2,library_size,flag,GSM5914839
+GSE197341,GSE197341_p1,gate2,pca_outlier_3sd,pass,
+GSE197341,GSE197341_p1,gate2,sex_genes,pass,
+GSE197341,GSE197341_p1,gate2,n_after_removal,pass,4 vs 3
+GSE197341,GSE197341_p2,gate2,columns_to_gsm,pass,20785 genes
+GSE197341,GSE197341_p2,gate2,library_size,flag,GSM5914829
+GSE197341,GSE197341_p2,gate2,pca_outlier_3sd,pass,
+GSE197341,GSE197341_p2,gate2,sex_genes,pass,
+GSE197341,GSE197341_p2,gate2,n_after_removal,pass,10 vs 3
+GSE197731,GSE197731_p1,gate2,columns_to_gsm,pass,20340 genes
+GSE197731,GSE197731_p1,gate2,library_size,pass,
+GSE197731,GSE197731_p1,gate2,pca_outlier_3sd,pass,
+GSE197731,GSE197731_p1,gate2,sex_genes,pass,
+GSE197731,GSE197731_p1,gate2,single_cell,pass,"GSM5929213: 4769 cells, nCount 7201, nFeature 2630, mt 3.1%; GSM5929214: 5344 cells, nCount 10594, nFeature 3054, mt 2.4%; GSM5929217: 4189 cells, nCount 8118, nFeature 2732, mt 3.0%; GSM5929218: 5184 cells, nCount 13139, nFeature 3024, mt 2.8%"
+GSE197731,GSE197731_p1,gate2,n_after_removal,pass,2 vs 2
+GSE199067,GSE199067_p1,gate2,columns_to_gsm,pass,25267 genes
+GSE199067,GSE199067_p1,gate2,library_size,pass,
+GSE199067,GSE199067_p1,gate2,pca_outlier_3sd,pass,
+GSE199067,GSE199067_p1,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE199067,GSE199067_p1,gate2,single_cell,pass,"GSM5963678: 6711 cells, nCount 7034, nFeature 2137, mt 10.5%; GSM5963679: 7478 cells, nCount 7352, nFeature 2166, mt 11.2%; GSM5963680: 8053 cells, nCount 6794, nFeature 2075, mt 10.8%; GSM5963681: 6399 cells, nCount 8239, nFeature 1864, mt 5.8%; GSM5963682: 8649 cells, nCount 6152, nFeature 1651, mt 8.3%; GSM5963683: 6721 cells, nCount 8601, nFeature 2057, mt 7.5%"
+GSE199067,GSE199067_p1,gate2,n_after_removal,pass,3 vs 3
+GSE199819,GSE199819_p1,gate2,columns_to_gsm,pass,60612 genes
+GSE199819,GSE199819_p1,gate2,pca_outlier_3sd,pass,
+GSE199819,GSE199819_p1,gate2,sex_genes,pass,
+GSE199819,GSE199819_p1,gate2,n_after_removal,pass,4 vs 3
+GSE199819,GSE199819_p1,gate2,review_exclusion,DROP,"PI decision 2026-12-01: sensitivity analysis only - patients about 39 y vs controls about 75 y (age and disease differ between arms), no publication, patients labelled 'severe atherosclerosis', sampling time unknown"
+GSE201054,GSE201054_p1,gate2,columns_to_gsm,pass,24419 genes
+GSE201054,GSE201054_p1,gate2,library_size,pass,
+GSE201054,GSE201054_p1,gate2,pca_outlier_3sd,pass,
+GSE201054,GSE201054_p1,gate2,sex_genes,pass,
+GSE201054,GSE201054_p1,gate2,n_after_removal,pass,2 vs 2
+GSE202391,GSE202391_p1,gate2,columns_to_gsm,pass,41390 genes
+GSE202391,GSE202391_p1,gate2,library_size,flag,GSM6116764
+GSE202391,GSE202391_p1,gate2,pca_outlier_3sd,pass,
+GSE202391,GSE202391_p1,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE202391,GSE202391_p1,gate2,n_after_removal,pass,3 vs 3
+GSE202518,GSE202518_p1,gate2,columns_to_gsm,pass,26255 genes
+GSE202518,GSE202518_p1,gate2,pca_outlier_3sd,pass,
+GSE202518,GSE202518_p1,gate2,sex_genes,pass,
+GSE202518,GSE202518_p1,gate2,n_after_removal,pass,12 vs 4
+GSE207034,GSE207034_p1,gate2,columns_to_gsm,pass,55401 genes
+GSE207034,GSE207034_p1,gate2,library_size,pass,
+GSE207034,GSE207034_p1,gate2,pca_outlier_3sd,pass,
+GSE207034,GSE207034_p1,gate2,sex_genes,pass,
+GSE207034,GSE207034_p1,gate2,n_after_removal,pass,3 vs 3
+GSE208605,GSE208605_p1,gate2,columns_to_gsm,pass,25746 genes
+GSE208605,GSE208605_p1,gate2,library_size,flag,GSM6355446;GSM6355447
+GSE208605,GSE208605_p1,gate2,pca_outlier_3sd,pass,
+GSE208605,GSE208605_p1,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE208605,GSE208605_p1,gate2,n_after_removal,pass,4 vs 4
+GSE213177,GSE213177_p1,gate2,columns_to_gsm,pass,14682 genes
+GSE213177,GSE213177_p1,gate2,pca_outlier_3sd,pass,
+GSE213177,GSE213177_p1,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE213177,GSE213177_p1,gate2,n_after_removal,pass,6 vs 6
+GSE220042,GSE220042_p1,gate2,columns_to_gsm,pass,55401 genes
+GSE220042,GSE220042_p1,gate2,library_size,flag,GSM6783850
+GSE220042,GSE220042_p1,gate2,pca_outlier_3sd,pass,
+GSE220042,GSE220042_p1,gate2,sex_genes,pass,
+GSE220042,GSE220042_p1,gate2,n_after_removal,pass,3 vs 3
+GSE221379,GSE221379_p1,gate2,review_exclusion,DROP,"xlsx holds only per-gene log2FC, FC, p and Z-scores (3 sheets); no per-sample values (2026-11-16)."
+GSE223744,GSE223744_p1,gate2,columns_to_gsm,pass,53090 genes
+GSE223744,GSE223744_p1,gate2,pca_outlier_3sd,pass,
+GSE223744,GSE223744_p1,gate2,sex_genes,pass,
+GSE223744,GSE223744_p1,gate2,n_after_removal,pass,4 vs 4
+GSE225110,GSE225110_p1,gate2,columns_to_gsm,pass,54838 genes
+GSE225110,GSE225110_p1,gate2,library_size,pass,
+GSE225110,GSE225110_p1,gate2,pca_outlier_3sd,pass,
+GSE225110,GSE225110_p1,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE225110,GSE225110_p1,gate2,n_after_removal,pass,20 vs 12
+GSE225110,GSE225110_p2,gate2,columns_to_gsm,pass,54838 genes
+GSE225110,GSE225110_p2,gate2,library_size,flag,GSM7039551;GSM7039557
+GSE225110,GSE225110_p2,gate2,pca_outlier_3sd,pass,
+GSE225110,GSE225110_p2,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE225110,GSE225110_p2,gate2,n_after_removal,pass,16 vs 16
+GSE225110,GSE225110_p3,gate2,columns_to_gsm,pass,54838 genes
+GSE225110,GSE225110_p3,gate2,library_size,pass,
+GSE225110,GSE225110_p3,gate2,pca_outlier_3sd,pass,
+GSE225110,GSE225110_p3,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE225110,GSE225110_p3,gate2,n_after_removal,pass,11 vs 9
+GSE225110,GSE225110_p4,gate2,columns_to_gsm,pass,54838 genes
+GSE225110,GSE225110_p4,gate2,pca_outlier_3sd,REMOVE,GSM7039618
+GSE225110,GSE225110_p4,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE225110,GSE225110_p4,gate2,n_after_removal,pass,10 vs 10
+GSE225110,GSE225110_p5,gate2,columns_to_gsm,pass,54838 genes
+GSE225110,GSE225110_p5,gate2,library_size,pass,
+GSE225110,GSE225110_p5,gate2,pca_outlier_3sd,pass,
+GSE225110,GSE225110_p5,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE225110,GSE225110_p5,gate2,n_after_removal,pass,7 vs 6
+GSE225110,GSE225110_p6,gate2,columns_to_gsm,pass,54838 genes
+GSE225110,GSE225110_p6,gate2,library_size,flag,GSM7039501
+GSE225110,GSE225110_p6,gate2,pca_outlier_3sd,pass,
+GSE225110,GSE225110_p6,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE225110,GSE225110_p6,gate2,n_after_removal,pass,6 vs 7
+GSE226897,GSE226897_p1,gate2,columns_to_gsm,pass,18931 genes
+GSE226897,GSE226897_p1,gate2,library_size,flag,GSM7086605
+GSE226897,GSE226897_p1,gate2,pca_outlier_3sd,pass,
+GSE226897,GSE226897_p1,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE226897,GSE226897_p1,gate2,n_after_removal,pass,3 vs 3
+GSE227186,GSE227186_p1,gate2,columns_to_gsm,pass,23134 genes
+GSE227186,GSE227186_p1,gate2,library_size,pass,
+GSE227186,GSE227186_p1,gate2,pca_outlier_3sd,pass,
+GSE227186,GSE227186_p1,gate2,sex_genes,pass,
+GSE227186,GSE227186_p1,gate2,n_after_removal,pass,4 vs 3
+GSE233811,GSE233811_p1,gate2,columns_to_gsm,pass,47075 genes
+GSE233811,GSE233811_p1,gate2,library_size,pass,
+GSE233811,GSE233811_p1,gate2,pca_outlier_3sd,pass,
+GSE233811,GSE233811_p1,gate2,sex_genes,pass,
+GSE233811,GSE233811_p1,gate2,n_after_removal,pass,14 vs 12
+GSE233811,GSE233811_p2,gate2,columns_to_gsm,pass,47075 genes
+GSE233811,GSE233811_p2,gate2,library_size,pass,
+GSE233811,GSE233811_p2,gate2,pca_outlier_3sd,pass,
+GSE233811,GSE233811_p2,gate2,sex_genes,pass,
+GSE233811,GSE233811_p2,gate2,n_after_removal,pass,10 vs 8
+GSE234052,GSE234052_p1,gate2,columns_to_gsm,pass,32285 genes
+GSE234052,GSE234052_p1,gate2,library_size,pass,
+GSE234052,GSE234052_p1,gate2,pca_outlier_3sd,pass,
+GSE234052,GSE234052_p1,gate2,sex_genes,pass,
+GSE234052,GSE234052_p1,gate2,n_after_removal,pass,3 vs 3
+GSE236006,GSE236006_p1,gate2,columns_to_gsm,pass,54532 genes
+GSE236006,GSE236006_p1,gate2,library_size,pass,
+GSE236006,GSE236006_p1,gate2,pca_outlier_3sd,pass,
+GSE236006,GSE236006_p1,gate2,sex_genes,pass,
+GSE236006,GSE236006_p1,gate2,n_after_removal,pass,3 vs 3
+GSE237227,GSE237227_p1,gate2,columns_to_gsm,pass,25124 genes
+GSE237227,GSE237227_p1,gate2,pca_outlier_3sd,pass,
+GSE237227,GSE237227_p1,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE237227,GSE237227_p1,gate2,n_after_removal,pass,3 vs 3
+GSE238125,GSE238125_p1,gate2,columns_to_gsm,pass,15774 genes
+GSE238125,GSE238125_p1,gate2,library_size,pass,
+GSE238125,GSE238125_p1,gate2,pca_outlier_3sd,pass,
+GSE238125,GSE238125_p1,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE238125,GSE238125_p1,gate2,n_after_removal,pass,2 vs 2
+GSE238125,GSE238125_p2,gate2,columns_to_gsm,pass,15774 genes
+GSE238125,GSE238125_p2,gate2,library_size,pass,
+GSE238125,GSE238125_p2,gate2,pca_outlier_3sd,pass,
+GSE238125,GSE238125_p2,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE238125,GSE238125_p2,gate2,n_after_removal,pass,4 vs 2
+GSE238125,GSE238125_p3,gate2,columns_to_gsm,pass,15774 genes
+GSE238125,GSE238125_p3,gate2,library_size,pass,
+GSE238125,GSE238125_p3,gate2,pca_outlier_3sd,pass,
+GSE238125,GSE238125_p3,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE238125,GSE238125_p3,gate2,n_after_removal,pass,4 vs 2
+GSE240368,GSE240368_p1,gate2,columns_to_gsm,pass,14598 genes
+GSE240368,GSE240368_p1,gate2,library_size,pass,
+GSE240368,GSE240368_p1,gate2,pca_outlier_3sd,pass,
+GSE240368,GSE240368_p1,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE240368,GSE240368_p1,gate2,n_after_removal,pass,3 vs 3
+GSE242163,GSE242163_p1,gate2,columns_to_gsm,pass,53801 genes
+GSE242163,GSE242163_p1,gate2,pca_outlier_3sd,pass,
+GSE242163,GSE242163_p1,gate2,sex_genes,pass,
+GSE242163,GSE242163_p1,gate2,n_after_removal,pass,4 vs 4
+GSE244016,GSE244016_p1,gate2,columns_to_gsm,pass,55273 genes
+GSE244016,GSE244016_p1,gate2,library_size,pass,
+GSE244016,GSE244016_p1,gate2,pca_outlier_3sd,pass,
+GSE244016,GSE244016_p1,gate2,sex_genes,pass,
+GSE244016,GSE244016_p1,gate2,n_after_removal,pass,3 vs 3
+GSE244016,GSE244016_p2,gate2,columns_to_gsm,pass,55273 genes
+GSE244016,GSE244016_p2,gate2,library_size,pass,
+GSE244016,GSE244016_p2,gate2,pca_outlier_3sd,REMOVE,GSM7804937
+GSE244016,GSE244016_p2,gate2,sex_genes,pass,
+GSE244016,GSE244016_p2,gate2,n_after_removal,pass,6 vs 5
+GSE245386,GSE245386_p1,gate2,columns_to_gsm,pass,32245 genes
+GSE245386,GSE245386_p1,gate2,library_size,flag,GSM7841724
+GSE245386,GSE245386_p1,gate2,pca_outlier_3sd,pass,
+GSE245386,GSE245386_p1,gate2,sex_genes,pass,
+GSE245386,GSE245386_p1,gate2,single_cell,pass,"GSM7841720: 15699 cells, nCount 4710, nFeature 2151, mt 2.5%; GSM7841721: 10590 cells, nCount 9468, nFeature 3177, mt 2.5%; GSM7841722: 10172 cells, nCount 9426, nFeature 3204, mt 2.4%; GSM7841723: 10606 cells, nCount 10838, nFeature 3461, mt 2.2%; GSM7841724: 13135 cells, nCount 9254, nFeature 3203, mt 2.9%"
+GSE245386,GSE245386_p1,gate2,n_after_removal,pass,2 vs 3
+GSE247102,GSE247102_p1,gate2,columns_to_gsm,pass,31017 genes
+GSE247102,GSE247102_p1,gate2,library_size,pass,
+GSE247102,GSE247102_p1,gate2,pca_outlier_3sd,pass,
+GSE247102,GSE247102_p1,gate2,sex_genes,pass,
+GSE247102,GSE247102_p1,gate2,single_cell,pass,"GSM7883320: 12189 cells, nCount 2151, nFeature 952, mt 4.8%; GSM7883321: 6393 cells, nCount 3988, nFeature 1653, mt 4.4%; GSM7883318: 9097 cells, nCount 1692, nFeature 825, mt 6.4%; GSM7883319: 10853 cells, nCount 1475, nFeature 714, mt 4.1%"
+GSE247102,GSE247102_p1,gate2,n_after_removal,pass,2 vs 2
+GSE248793,GSE248793_p1,gate2,columns_to_gsm,pass,13982 genes
+GSE248793,GSE248793_p1,gate2,pca_outlier_3sd,pass,
+GSE248793,GSE248793_p1,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE248793,GSE248793_p1,gate2,n_after_removal,pass,4 vs 4
+GSE250245,GSE250245_p1,gate2,columns_to_gsm,pass,28370 genes
+GSE250245,GSE250245_p1,gate2,library_size,pass,
+GSE250245,GSE250245_p1,gate2,pca_outlier_3sd,pass,
+GSE250245,GSE250245_p1,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE250245,GSE250245_p1,gate2,single_cell,pass,"GSM7976206: 13138 cells, nCount 3032, nFeature 1523, mt 0.0%; GSM7976207: 13631 cells, nCount 2272, nFeature 1243, mt 0.0%; GSM7976209: 12972 cells, nCount 3180, nFeature 1602, mt 0.0%; GSM7976211: 8774 cells, nCount 2046, nFeature 1327, mt 0.1%"
+GSE250245,GSE250245_p1,gate2,n_after_removal,pass,2 vs 2
+GSE253799,GSE253799_p1,gate2,columns_to_gsm,pass,37893 genes
+GSE253799,GSE253799_p1,gate2,pca_outlier_3sd,pass,
+GSE253799,GSE253799_p1,gate2,sex_genes,pass,
+GSE253799,GSE253799_p1,gate2,n_after_removal,pass,3 vs 3
+GSE254162,GSE254162_p1,gate2,review_exclusion,DROP,"Each arm (2 dpi vs rest) is a single pooled capture of two mice, so there is n = 1 biological sample per arm and no within-dataset test is possible."
+GSE254162,GSE254162_p2,gate2,review_exclusion,DROP,"Each arm (21 dpi vs rest) is a single pooled capture of two mice, so there is n = 1 biological sample per arm and no within-dataset test is possible."
+GSE254162,GSE254162_p3,gate2,review_exclusion,DROP,"Each arm (7 dpi vs rest) is a single pooled capture of two mice, so there is n = 1 biological sample per arm and no within-dataset test is possible."
+GSE260488,GSE260488_p1,gate2,columns_to_gsm,pass,18138 genes
+GSE260488,GSE260488_p1,gate2,library_size,pass,
+GSE260488,GSE260488_p1,gate2,pca_outlier_3sd,pass,
+GSE260488,GSE260488_p1,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE260488,GSE260488_p1,gate2,n_after_removal,pass,3 vs 3
+GSE261494,GSE261494_p1,gate2,columns_to_gsm,pass,32361 genes
+GSE261494,GSE261494_p1,gate2,library_size,pass,
+GSE261494,GSE261494_p1,gate2,pca_outlier_3sd,REMOVE,GSM8145360
+GSE261494,GSE261494_p1,gate2,sex_genes,pass,
+GSE261494,GSE261494_p1,gate2,single_cell,pass,"GSM8145349: 3491 cells, nCount 2929, nFeature 1362, mt 3.6%; GSM8145350: 2215 cells, nCount 3426, nFeature 1551, mt 3.3%; GSM8145351: 3698 cells, nCount 3385, nFeature 1514, mt 3.3%; GSM8145352: 1476 cells, nCount 3760, nFeature 1625, mt 3.1%; GSM8145353: 1919 cells, nCount 4107, nFeature 1712, mt 3.3%; GSM8145354: 3231 cells, nCount 3529, nFeature 1556, mt 3.0%; GSM8145355: 1697 cells, nCount 4569, nFeature 1677, mt 2.3%; GSM8145356: 2630 cells, nCount 4080, nFeature 1550, mt 2.5%; GSM8145357: 5354 cells, nCount 3152, nFeature 1432, mt 3.4%; GSM8145358: 2362 cells, nCount 3894, nFeature 1626, mt 3.6%; GSM8145359: 1684 cells, nCount 4084, nFeature 1578, mt 2.9%; GSM8145360: 2304 cells, nCount 8096, nFeature 2596, mt 3.9%"
+GSE261494,GSE261494_p1,gate2,n_after_removal,pass,7 vs 4
+GSE261613,GSE261613_p1,gate2,columns_to_gsm,pass,33298 genes
+GSE261613,GSE261613_p1,gate2,pca_outlier_3sd,pass,
+GSE261613,GSE261613_p1,gate2,sex_genes,pass,
+GSE261613,GSE261613_p1,gate2,n_after_removal,pass,3 vs 3
+GSE262257,GSE262257_p1,gate2,columns_to_gsm,pass,17268 genes
+GSE262257,GSE262257_p1,gate2,library_size,pass,
+GSE262257,GSE262257_p1,gate2,pca_outlier_3sd,pass,
+GSE262257,GSE262257_p1,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE262257,GSE262257_p1,gate2,n_after_removal,pass,3 vs 3
+GSE263986,GSE263986_p1,gate2,columns_to_gsm,pass,48795 genes
+GSE263986,GSE263986_p1,gate2,library_size,pass,
+GSE263986,GSE263986_p1,gate2,pca_outlier_3sd,pass,
+GSE263986,GSE263986_p1,gate2,sex_genes,pass,
+GSE263986,GSE263986_p1,gate2,n_after_removal,pass,3 vs 5
+GSE263986,GSE263986_p2,gate2,columns_to_gsm,pass,48795 genes
+GSE263986,GSE263986_p2,gate2,library_size,pass,
+GSE263986,GSE263986_p2,gate2,pca_outlier_3sd,pass,
+GSE263986,GSE263986_p2,gate2,sex_genes,pass,
+GSE263986,GSE263986_p2,gate2,n_after_removal,pass,3 vs 5
+GSE263986,GSE263986_p3,gate2,columns_to_gsm,pass,48795 genes
+GSE263986,GSE263986_p3,gate2,library_size,pass,
+GSE263986,GSE263986_p3,gate2,pca_outlier_3sd,pass,
+GSE263986,GSE263986_p3,gate2,sex_genes,pass,
+GSE263986,GSE263986_p3,gate2,n_after_removal,pass,3 vs 5
+GSE263986,GSE263986_p4,gate2,columns_to_gsm,pass,48795 genes
+GSE263986,GSE263986_p4,gate2,library_size,pass,
+GSE263986,GSE263986_p4,gate2,pca_outlier_3sd,pass,
+GSE263986,GSE263986_p4,gate2,sex_genes,pass,
+GSE263986,GSE263986_p4,gate2,n_after_removal,pass,3 vs 5
+GSE265949,GSE265949_p1,gate2,columns_to_gsm,pass,37003 genes
+GSE265949,GSE265949_p1,gate2,library_size,pass,
+GSE265949,GSE265949_p1,gate2,pca_outlier_3sd,pass,
+GSE265949,GSE265949_p1,gate2,sex_genes,pass,
+GSE265949,GSE265949_p1,gate2,n_after_removal,pass,4 vs 4
+GSE267240,GSE267240_p1,gate2,columns_to_gsm,pass,32246 genes
+GSE267240,GSE267240_p1,gate2,library_size,pass,
+GSE267240,GSE267240_p1,gate2,pca_outlier_3sd,pass,
+GSE267240,GSE267240_p1,gate2,sex_genes,pass,
+GSE267240,GSE267240_p1,gate2,single_cell,pass,"GSM8262819: 4562 cells, nCount 5759, nFeature 2410, mt 2.2%; GSM8262820: 5931 cells, nCount 8707, nFeature 2762, mt 4.7%; GSM8262821: 5000 cells, nCount 5653, nFeature 2359, mt 1.3%; GSM8262822: 4944 cells, nCount 8058, nFeature 2684, mt 4.7%"
+GSE267240,GSE267240_p1,gate2,n_after_removal,pass,2 vs 2
+GSE268505,GSE268505_p1,gate2,columns_to_gsm,pass,53465 genes
+GSE268505,GSE268505_p1,gate2,pca_outlier_3sd,pass,
+GSE268505,GSE268505_p1,gate2,sex_genes,pass,
+GSE268505,GSE268505_p1,gate2,n_after_removal,pass,3 vs 3
+GSE269173,GSE269173_p1,gate2,columns_to_gsm,pass,38214 genes
+GSE269173,GSE269173_p1,gate2,library_size,pass,
+GSE269173,GSE269173_p1,gate2,pca_outlier_3sd,pass,
+GSE269173,GSE269173_p1,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE269173,GSE269173_p1,gate2,n_after_removal,pass,3 vs 3
+GSE270766,GSE270766_p1,gate2,columns_to_gsm,pass,119414 genes
+GSE270766,GSE270766_p1,gate2,library_size,pass,
+GSE270766,GSE270766_p1,gate2,pca_outlier_3sd,pass,
+GSE270766,GSE270766_p1,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE270766,GSE270766_p1,gate2,n_after_removal,pass,5 vs 4
+GSE270766,GSE270766_p2,gate2,columns_to_gsm,pass,119414 genes
+GSE270766,GSE270766_p2,gate2,library_size,pass,
+GSE270766,GSE270766_p2,gate2,pca_outlier_3sd,pass,
+GSE270766,GSE270766_p2,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE270766,GSE270766_p2,gate2,n_after_removal,pass,5 vs 4
+GSE270766,GSE270766_p4,gate2,columns_to_gsm,pass,119414 genes
+GSE270766,GSE270766_p4,gate2,library_size,pass,
+GSE270766,GSE270766_p4,gate2,pca_outlier_3sd,pass,
+GSE270766,GSE270766_p4,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE270766,GSE270766_p4,gate2,n_after_removal,pass,3 vs 5
+GSE270958,GSE270958_p1,gate2,review_exclusion,DROP,"Deposited tables contain only genes pre-selected as significant by the authors (4,598 genes); a genome-wide unbiased test is impossible (2026-11-16)."
+GSE272485,GSE272485_p1,gate2,columns_to_gsm,pass,30452 genes
+GSE272485,GSE272485_p1,gate2,library_size,flag,GSM8403323
+GSE272485,GSE272485_p1,gate2,pca_outlier_3sd,pass,
+GSE272485,GSE272485_p1,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE272485,GSE272485_p1,gate2,n_after_removal,pass,11 vs 8
+GSE275939,GSE275939_p1,gate2,review_exclusion,DROP,"n=1 biological sample per arm: paper (PMC11502905) used one 384-well plate per condition ('Three 384-well plates, 1152 cells'), each split into two 192-cell libraries; Library 1/2 are halves of one pooled FACS sort (papain per 5 mice), i.e. technical, not biological, replicates."
+GSE275939,GSE275939_p2,gate2,review_exclusion,DROP,"Same as p1 (one plate per condition, Library 1/2 = technical halves); additionally GEO 'S7d, Library 2' cannot be named: both S7d cell groups carry prefix 'S7d_1' (S7d_1_2_1, S7d_1_2_2)."
+GSE279377,GSE279377_p1,gate2,columns_to_gsm,pass,12610 genes
+GSE279377,GSE279377_p1,gate2,pca_outlier_3sd,pass,
+GSE279377,GSE279377_p1,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE279377,GSE279377_p1,gate2,n_after_removal,pass,3 vs 3
+GSE280846,GSE280846_p1,gate2,columns_to_gsm,pass,18922 genes
+GSE280846,GSE280846_p1,gate2,pca_outlier_3sd,pass,
+GSE280846,GSE280846_p1,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE280846,GSE280846_p1,gate2,n_after_removal,pass,3 vs 3
+GSE280846,GSE280846_p2,gate2,columns_to_gsm,pass,18922 genes
+GSE280846,GSE280846_p2,gate2,pca_outlier_3sd,pass,
+GSE280846,GSE280846_p2,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE280846,GSE280846_p2,gate2,n_after_removal,pass,3 vs 3
+GSE283465,GSE283465_p1,gate2,columns_to_gsm,pass,14640 genes
+GSE283465,GSE283465_p1,gate2,pca_outlier_3sd,pass,
+GSE283465,GSE283465_p1,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE283465,GSE283465_p1,gate2,n_after_removal,pass,3 vs 3
+GSE283465,GSE283465_p2,gate2,columns_to_gsm,pass,14640 genes
+GSE283465,GSE283465_p2,gate2,pca_outlier_3sd,pass,
+GSE283465,GSE283465_p2,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE283465,GSE283465_p2,gate2,n_after_removal,pass,3 vs 3
+GSE283970,GSE283970_p1,gate2,columns_to_gsm,pass,38343 genes
+GSE283970,GSE283970_p1,gate2,pca_outlier_3sd,pass,
+GSE283970,GSE283970_p1,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE283970,GSE283970_p1,gate2,n_after_removal,pass,7 vs 7
+GSE283970,GSE283970_p2,gate2,columns_to_gsm,pass,38343 genes
+GSE283970,GSE283970_p2,gate2,pca_outlier_3sd,pass,
+GSE283970,GSE283970_p2,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE283970,GSE283970_p2,gate2,n_after_removal,pass,7 vs 7
+GSE286075,GSE286075_p1,gate2,columns_to_gsm,pass,57186 genes
+GSE286075,GSE286075_p1,gate2,library_size,pass,
+GSE286075,GSE286075_p1,gate2,pca_outlier_3sd,pass,
+GSE286075,GSE286075_p1,gate2,sex_genes,pass,
+GSE286075,GSE286075_p1,gate2,n_after_removal,pass,3 vs 3
+GSE287142,GSE287142_p1,gate2,columns_to_gsm,pass,57010 genes
+GSE287142,GSE287142_p1,gate2,library_size,pass,
+GSE287142,GSE287142_p1,gate2,pca_outlier_3sd,pass,
+GSE287142,GSE287142_p1,gate2,sex_genes,pass,
+GSE287142,GSE287142_p1,gate2,n_after_removal,pass,3 vs 3
+GSE294912,GSE294912_p1,gate2,columns_to_gsm,pass,33280 genes
+GSE294912,GSE294912_p1,gate2,library_size,pass,
+GSE294912,GSE294912_p1,gate2,pca_outlier_3sd,pass,
+GSE294912,GSE294912_p1,gate2,sex_genes,pass,
+GSE294912,GSE294912_p1,gate2,n_after_removal,pass,3 vs 3
+GSE294912,GSE294912_p2,gate2,columns_to_gsm,pass,33280 genes
+GSE294912,GSE294912_p2,gate2,library_size,flag,GSM8929189
+GSE294912,GSE294912_p2,gate2,pca_outlier_3sd,pass,
+GSE294912,GSE294912_p2,gate2,sex_genes,pass,
+GSE294912,GSE294912_p2,gate2,n_after_removal,pass,4 vs 4
+GSE297583,GSE297583_p1,gate2,columns_to_gsm,pass,41150 genes
+GSE297583,GSE297583_p1,gate2,pca_outlier_3sd,pass,
+GSE297583,GSE297583_p1,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE297583,GSE297583_p1,gate2,n_after_removal,pass,9 vs 3
+GSE297583,GSE297583_p2,gate2,columns_to_gsm,pass,41150 genes
+GSE297583,GSE297583_p2,gate2,pca_outlier_3sd,pass,
+GSE297583,GSE297583_p2,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE297583,GSE297583_p2,gate2,n_after_removal,pass,6 vs 3
+GSE298799,GSE298799_p1,gate2,columns_to_gsm,pass,52636 genes
+GSE298799,GSE298799_p1,gate2,library_size,pass,
+GSE298799,GSE298799_p1,gate2,pca_outlier_3sd,pass,
+GSE298799,GSE298799_p1,gate2,sex_genes,pass,
+GSE298799,GSE298799_p1,gate2,n_after_removal,pass,6 vs 6
+GSE298799,GSE298799_p2,gate2,columns_to_gsm,pass,52636 genes
+GSE298799,GSE298799_p2,gate2,library_size,pass,
+GSE298799,GSE298799_p2,gate2,pca_outlier_3sd,pass,
+GSE298799,GSE298799_p2,gate2,sex_genes,pass,
+GSE298799,GSE298799_p2,gate2,n_after_removal,pass,7 vs 5
+GSE298799,GSE298799_p3,gate2,columns_to_gsm,pass,52636 genes
+GSE298799,GSE298799_p3,gate2,library_size,pass,
+GSE298799,GSE298799_p3,gate2,pca_outlier_3sd,REMOVE,GSM9054017
+GSE298799,GSE298799_p3,gate2,sex_genes,pass,
+GSE298799,GSE298799_p3,gate2,n_after_removal,pass,17 vs 8
+GSE298799,GSE298799_p4,gate2,columns_to_gsm,pass,52636 genes
+GSE298799,GSE298799_p4,gate2,library_size,pass,
+GSE298799,GSE298799_p4,gate2,pca_outlier_3sd,pass,
+GSE298799,GSE298799_p4,gate2,sex_genes,pass,
+GSE298799,GSE298799_p4,gate2,n_after_removal,pass,6 vs 6
+GSE298799,GSE298799_p5,gate2,columns_to_gsm,pass,52636 genes
+GSE298799,GSE298799_p5,gate2,library_size,flag,GSM9023855;GSM9023846
+GSE298799,GSE298799_p5,gate2,pca_outlier_3sd,pass,
+GSE298799,GSE298799_p5,gate2,sex_genes,pass,
+GSE298799,GSE298799_p5,gate2,n_after_removal,pass,8 vs 7
+GSE302342,GSE302342_p1,gate2,columns_to_gsm,pass,46904 genes
+GSE302342,GSE302342_p1,gate2,pca_outlier_3sd,pass,
+GSE302342,GSE302342_p1,gate2,sex_genes,pass,
+GSE302342,GSE302342_p1,gate2,n_after_removal,pass,3 vs 3
+GSE303321,GSE303321_p1,gate2,columns_to_gsm,pass,35275 genes
+GSE303321,GSE303321_p1,gate2,library_size,pass,
+GSE303321,GSE303321_p1,gate2,pca_outlier_3sd,pass,
+GSE303321,GSE303321_p1,gate2,sex_genes,pass,
+GSE303321,GSE303321_p1,gate2,n_after_removal,pass,4 vs 3
+GSE311867,GSE311867_p1,gate2,review_exclusion,DROP,"Both deposited files are significant-DE tables (group MeanTPM, log2FC, p, q; 4,071 and 1,021 genes); raw_counts_All_Samples.txt named in GEO is not on GEO FTP; no per-sample values (2026-11-16)."
+GSE313863,GSE313863_p1,gate2,columns_to_gsm,pass,14317 genes
+GSE313863,GSE313863_p1,gate2,pca_outlier_3sd,pass,
+GSE313863,GSE313863_p1,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE313863,GSE313863_p1,gate2,n_after_removal,pass,6 vs 6
+GSE319066,GSE319066_p1,gate2,columns_to_gsm,pass,31206 genes
+GSE319066,GSE319066_p1,gate2,library_size,pass,
+GSE319066,GSE319066_p1,gate2,pca_outlier_3sd,pass,
+GSE319066,GSE319066_p1,gate2,sex_genes,pass,
+GSE319066,GSE319066_p1,gate2,single_cell,pass,"GSM9509105: 16494 cells, nCount 3782, nFeature 1786, mt 7.1%; GSM9509106: 17431 cells, nCount 3773, nFeature 1776, mt 7.3%; GSM9509107: 16111 cells, nCount 4769, nFeature 2101, mt 6.0%; GSM9509108: 17471 cells, nCount 4367, nFeature 2012, mt 6.5%"
+GSE319066,GSE319066_p1,gate2,n_after_removal,pass,2 vs 2
+GSE319066,GSE319066_p2,gate2,columns_to_gsm,pass,31207 genes
+GSE319066,GSE319066_p2,gate2,library_size,pass,
+GSE319066,GSE319066_p2,gate2,pca_outlier_3sd,pass,
+GSE319066,GSE319066_p2,gate2,sex_genes,pass,
+GSE319066,GSE319066_p2,gate2,single_cell,pass,"GSM9509105: 16494 cells, nCount 3782, nFeature 1786, mt 7.1%; GSM9509106: 17431 cells, nCount 3773, nFeature 1776, mt 7.3%; GSM9509109: 15117 cells, nCount 6020, nFeature 2364, mt 5.2%; GSM9509110: 14778 cells, nCount 6290, nFeature 2432, mt 6.5%"
+GSE319066,GSE319066_p2,gate2,n_after_removal,pass,2 vs 2
+GSE324069,GSE324069_p1,gate2,columns_to_gsm,pass,22888 genes
+GSE324069,GSE324069_p1,gate2,pca_outlier_3sd,pass,
+GSE324069,GSE324069_p1,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE324069,GSE324069_p1,gate2,n_after_removal,pass,3 vs 3
+GSE328360,GSE328360_p1,gate2,columns_to_gsm,pass,39756 genes
+GSE328360,GSE328360_p1,gate2,library_size,flag,GSM9679934
+GSE328360,GSE328360_p1,gate2,pca_outlier_3sd,pass,
+GSE328360,GSE328360_p1,gate2,sex_genes,pass,
+GSE328360,GSE328360_p1,gate2,n_after_removal,pass,4 vs 4
+GSE331114,GSE331114_p1,gate2,columns_to_gsm,pass,36591 genes
+GSE331114,GSE331114_p1,gate2,library_size,pass,
+GSE331114,GSE331114_p1,gate2,pca_outlier_3sd,pass,
+GSE331114,GSE331114_p1,gate2,sex_genes,pass,
+GSE331114,GSE331114_p1,gate2,single_cell,pass,"GSM9739251: 8108 cells, nCount 7988, nFeature 2605, mt 1.3%; GSM9739252: 7503 cells, nCount 4678, nFeature 1881, mt 0.9%; GSM9739253: 12169 cells, nCount 1451, nFeature 865, mt 1.0%; GSM9739254: 2594 cells, nCount 6152, nFeature 2320, mt 2.0%; GSM9739255: 9159 cells, nCount 3320, nFeature 1518, mt 1.4%; GSM9739256: 13805 cells, nCount 3646, nFeature 1864, mt 1.5%; GSM9739257: 8422 cells, nCount 2530, nFeature 1216, mt 1.1%; GSM9739258: 9772 cells, nCount 7570, nFeature 3088, mt 1.5%"
+GSE331114,GSE331114_p1,gate2,n_after_removal,pass,4 vs 4
+GSE332910,GSE332910_p1,gate2,columns_to_gsm,pass,31502 genes
+GSE332910,GSE332910_p1,gate2,library_size,pass,
+GSE332910,GSE332910_p1,gate2,pca_outlier_3sd,pass,
+GSE332910,GSE332910_p1,gate2,sex_genes,pass,
+GSE332910,GSE332910_p1,gate2,single_cell,pass,"GSM9755186: 9420 cells, nCount 3150, nFeature 1558, mt 0.2%; GSM9755188: 9347 cells, nCount 3573, nFeature 1859, mt 0.5%; GSM9755190: 20703 cells, nCount 3233, nFeature 1797, mt 1.0%; GSM9755192: 25095 cells, nCount 3341, nFeature 1650, mt 0.4%; GSM9755194: 21218 cells, nCount 2382, nFeature 1320, mt 0.4%; GSM9755196: 18825 cells, nCount 2859, nFeature 1428, mt 0.5%; GSM9755210: 18445 cells, nCount 2587, nFeature 1486, mt 1.6%; GSM9755212: 23066 cells, nCount 2395, nFeature 1238, mt 0.9%; GSM9755214: 12629 cells, nCount 1307, nFeature 834, mt 1.6%"
+GSE332910,GSE332910_p1,gate2,n_after_removal,pass,6 vs 3
+GSE332910,GSE332910_p2,gate2,columns_to_gsm,pass,31514 genes
+GSE332910,GSE332910_p2,gate2,library_size,pass,
+GSE332910,GSE332910_p2,gate2,pca_outlier_3sd,pass,
+GSE332910,GSE332910_p2,gate2,sex_genes,pass,
+GSE332910,GSE332910_p2,gate2,single_cell,pass,"GSM9755198: 18752 cells, nCount 3492, nFeature 1728, mt 0.5%; GSM9755200: 14160 cells, nCount 1288, nFeature 762, mt 8.1%; GSM9755202: 15162 cells, nCount 2805, nFeature 1468, mt 0.9%; GSM9755204: 10379 cells, nCount 3276, nFeature 1639, mt 0.1%; GSM9755206: 8798 cells, nCount 3262, nFeature 1608, mt 0.3%; GSM9755208: 9712 cells, nCount 3308, nFeature 1637, mt 0.2%; GSM9755210: 18445 cells, nCount 2587, nFeature 1486, mt 1.6%; GSM9755212: 23066 cells, nCount 2395, nFeature 1238, mt 0.9%; GSM9755214: 12629 cells, nCount 1307, nFeature 834, mt 1.6%"
+GSE332910,GSE332910_p2,gate2,n_after_removal,pass,6 vs 3
+GSE335736,GSE335736_p1,gate2,review_exclusion,DROP,Only 50 pre-selected DE genes with per-sample FPKM; no genome-wide per-sample matrix (2026-11-16).
+GSE343620,GSE343620_p1,gate2,columns_to_gsm,pass,24353 genes
+GSE343620,GSE343620_p1,gate2,library_size,pass,
+GSE343620,GSE343620_p1,gate2,pca_outlier_3sd,pass,
+GSE343620,GSE343620_p1,gate2,sex_genes,pass,
+GSE343620,GSE343620_p1,gate2,n_after_removal,pass,2 vs 2
+GSE345807,GSE345807_p1,gate2,columns_to_gsm,pass,30214 genes
+GSE345807,GSE345807_p1,gate2,library_size,pass,
+GSE345807,GSE345807_p1,gate2,pca_outlier_3sd,pass,
+GSE345807,GSE345807_p1,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE345807,GSE345807_p1,gate2,single_cell,pass,"GSM10016727: 4785 cells, nCount 5462, nFeature 2793, mt 0.2%; GSM10016728: 12795 cells, nCount 2613, nFeature 1590, mt 0.4%; GSM10016729: 10957 cells, nCount 3562, nFeature 2084, mt 0.3%; GSM10016730: 14547 cells, nCount 3550, nFeature 2066, mt 0.3%; GSM10016725: 16650 cells, nCount 3865, nFeature 2104, mt 0.3%; GSM10016726: 12284 cells, nCount 4594, nFeature 2389, mt 0.3%"
+GSE345807,GSE345807_p1,gate2,n_after_removal,pass,4 vs 2
+GSE349751,GSE349751_p1,gate2,columns_to_gsm,pass,32285 genes
+GSE349751,GSE349751_p1,gate2,library_size,pass,
+GSE349751,GSE349751_p1,gate2,pca_outlier_3sd,pass,
+GSE349751,GSE349751_p1,gate2,sex_genes,pass,
+GSE349751,GSE349751_p1,gate2,n_after_removal,pass,3 vs 3
+GSE351752,GSE351752_p1,gate2,columns_to_gsm,pass,39454 genes
+GSE351752,GSE351752_p1,gate2,pca_outlier_3sd,pass,
+GSE351752,GSE351752_p1,gate2,sex_genes,pass,
+GSE351752,GSE351752_p1,gate2,n_after_removal,pass,3 vs 3
+GSE53737,GSE53737_p1,gate2,columns_to_gsm,pass,23351 genes
+GSE53737,GSE53737_p1,gate2,pca_outlier_3sd,REMOVE,GSM1299615
+GSE53737,GSE53737_p1,gate2,sex_genes,pass,
+GSE53737,GSE53737_p1,gate2,n_after_removal,pass,7 vs 10
+GSE53737,GSE53737_p2,gate2,columns_to_gsm,pass,23351 genes
+GSE53737,GSE53737_p2,gate2,pca_outlier_3sd,REMOVE,GSM1299608
+GSE53737,GSE53737_p2,gate2,sex_genes,pass,
+GSE53737,GSE53737_p2,gate2,n_after_removal,pass,6 vs 10
+GSE86941,GSE86941_p2,gate2,review_exclusion,DROP,"GEO sample metadata are internally inconsistent (Mg3 labelled CD45high, MO3 CD45low, all 7D MO labelled CD45low, 7D samples labelled '24h MCAO', sham = 'PBS injection'), and the planned stroke arm mixes microglia and monocyte fractions and two time points. Cell population per sample cannot be verified."
+GSE95401,GSE95401_p1,gate2,columns_to_gsm,pass,34590 genes
+GSE95401,GSE95401_p1,gate2,pca_outlier_3sd,pass,
+GSE95401,GSE95401_p1,gate2,sex_genes,pass,
+GSE95401,GSE95401_p1,gate2,n_after_removal,pass,3 vs 3
+GSE95401,GSE95401_p2,gate2,columns_to_gsm,pass,34590 genes
+GSE95401,GSE95401_p2,gate2,pca_outlier_3sd,pass,
+GSE95401,GSE95401_p2,gate2,sex_genes,pass,
+GSE95401,GSE95401_p2,gate2,n_after_removal,pass,3 vs 3
+GSE95401,GSE95401_p3,gate2,columns_to_gsm,pass,34590 genes
+GSE95401,GSE95401_p3,gate2,pca_outlier_3sd,pass,
+GSE95401,GSE95401_p3,gate2,sex_genes,pass,
+GSE95401,GSE95401_p3,gate2,n_after_removal,pass,3 vs 3
+GSE99206,GSE99206_p1,gate2,columns_to_gsm,pass,30404 genes
+GSE99206,GSE99206_p1,gate2,library_size,pass,
+GSE99206,GSE99206_p1,gate2,pca_outlier_3sd,pass,
+GSE99206,GSE99206_p1,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE99206,GSE99206_p1,gate2,n_after_removal,pass,3 vs 3
+GSE137482,GSE137482_p1,gate2,columns_to_gsm,pass,47075 genes
+GSE137482,GSE137482_p1,gate2,library_size,flag,GSM4080053;GSM4080063
+GSE137482,GSE137482_p1,gate2,pca_outlier_3sd,REMOVE,GSM4080053
+GSE137482,GSE137482_p1,gate2,sex_genes,pass,
+GSE137482,GSE137482_p1,gate2,n_after_removal,pass,11 vs 12
+GSE225948,GSE225948_p1,gate2,columns_to_gsm,pass,16623 genes
+GSE225948,GSE225948_p1,gate2,library_size,pass,
+GSE225948,GSE225948_p1,gate2,pca_outlier_3sd,pass,
+GSE225948,GSE225948_p1,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE225948,GSE225948_p1,gate2,single_cell,pass,"GSM7060837: 5701 cells, nCount 676, nFeature 381, mt 0.1%; GSM7060838: 2360 cells, nCount 358, nFeature 272, mt 1.5%; GSM7060839: 4820 cells, nCount 341, nFeature 275, mt 5.3%; GSM7060840: 5456 cells, nCount 664, nFeature 402, mt 1.3%; GSM7060833: 6328 cells, nCount 694, nFeature 428, mt 2.3%; GSM7060834: 4753 cells, nCount 390, nFeature 300, mt 3.9%; GSM7060835: 3144 cells, nCount 601, nFeature 382, mt 1.8%; GSM7060836: 3504 cells, nCount 496, nFeature 354, mt 3.9%"
+GSE225948,GSE225948_p1,gate2,n_after_removal,pass,4 vs 4
+GSE225948,GSE225948_p2,gate2,columns_to_gsm,pass,16623 genes
+GSE225948,GSE225948_p2,gate2,library_size,pass,
+GSE225948,GSE225948_p2,gate2,pca_outlier_3sd,pass,
+GSE225948,GSE225948_p2,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE225948,GSE225948_p2,gate2,single_cell,pass,"GSM7060833: 6328 cells, nCount 694, nFeature 428, mt 2.3%; GSM7060834: 4753 cells, nCount 390, nFeature 300, mt 3.9%; GSM7060835: 3144 cells, nCount 601, nFeature 382, mt 1.8%; GSM7060836: 3504 cells, nCount 496, nFeature 354, mt 3.9%; GSM7060841: 6241 cells, nCount 399, nFeature 302, mt 3.8%; GSM7060842: 4960 cells, nCount 553, nFeature 399, mt 3.5%; GSM7060843: 4442 cells, nCount 493, nFeature 390, mt 3.3%"
+GSE225948,GSE225948_p2,gate2,n_after_removal,pass,3 vs 4
+GSE225948,GSE225948_p3,gate2,columns_to_gsm,pass,27641 genes
+GSE225948,GSE225948_p3,gate2,library_size,pass,
+GSE225948,GSE225948_p3,gate2,pca_outlier_3sd,pass,
+GSE225948,GSE225948_p3,gate2,sex_genes,pass,
+GSE225948,GSE225948_p3,gate2,single_cell,pass,"GSM7060819: 3540 cells, nCount 989, nFeature 668, mt 0.3%; GSM7060820: 3335 cells, nCount 571, nFeature 439, mt 0.3%; GSM7060821: 3457 cells, nCount 1034, nFeature 728, mt 2.8%; GSM7060822: 4491 cells, nCount 925, nFeature 618, mt 2.3%; GSM7060829: 1147 cells, nCount 1045, nFeature 668, mt 2.9%; GSM7060830: 2535 cells, nCount 656, nFeature 473, mt 1.1%; GSM7060831: 1469 cells, nCount 799, nFeature 551, mt 2.4%; GSM7060815: 3465 cells, nCount 638, nFeature 471, mt 0.6%; GSM7060816: 4714 cells, nCount 486, nFeature 383, mt 3.1%; GSM7060817: 3048 cells, nCount 361, nFeature 305, mt 3.0%; GSM7060818: 3802 cells, nCount 321, nFeature 297, mt 2.9%; GSM7060827: 1143 cells, nCount 490, nFeature 365, mt 3.7%; GSM7060828: 3069 cells, nCount 510, nFeature 392, mt 2.6%"
+GSE225948,GSE225948_p3,gate2,n_after_removal,pass,7 vs 6
+GSE225948,GSE225948_p4,gate2,columns_to_gsm,pass,27641 genes
+GSE225948,GSE225948_p4,gate2,library_size,pass,
+GSE225948,GSE225948_p4,gate2,pca_outlier_3sd,pass,
+GSE225948,GSE225948_p4,gate2,sex_genes,pass,
+GSE225948,GSE225948_p4,gate2,single_cell,pass,"GSM7060815: 3465 cells, nCount 638, nFeature 471, mt 0.6%; GSM7060816: 4714 cells, nCount 486, nFeature 383, mt 3.1%; GSM7060817: 3048 cells, nCount 361, nFeature 305, mt 3.0%; GSM7060818: 3802 cells, nCount 321, nFeature 297, mt 2.9%; GSM7060823: 2983 cells, nCount 1363, nFeature 820, mt 0.4%; GSM7060824: 2648 cells, nCount 642, nFeature 474, mt 0.2%; GSM7060825: 2665 cells, nCount 1239, nFeature 785, mt 1.7%; GSM7060826: 5121 cells, nCount 402, nFeature 337, mt 3.4%; GSM7060827: 1143 cells, nCount 490, nFeature 365, mt 3.7%; GSM7060828: 3069 cells, nCount 510, nFeature 392, mt 2.6%; GSM7060832: 2636 cells, nCount 520, nFeature 402, mt 2.9%"
+GSE225948,GSE225948_p4,gate2,n_after_removal,pass,5 vs 6
+GSE246344,GSE246344_p1,gate2,columns_to_gsm,pass,18733 genes
+GSE246344,GSE246344_p1,gate2,pca_outlier_3sd,pass,
+GSE246344,GSE246344_p1,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE246344,GSE246344_p1,gate2,n_after_removal,pass,3 vs 3
+GSE74052,GSE74052_p1,gate2,columns_to_gsm,pass,24229 genes
+GSE74052,GSE74052_p1,gate2,pca_outlier_3sd,pass,
+GSE74052,GSE74052_p1,gate2,sex_genes,pass,
+GSE74052,GSE74052_p1,gate2,n_after_removal,pass,4 vs 4
+GSE28201,GSE28201_p1,gate2,review_exclusion,DROP,"Direct two-colour design (stroke and sham hybridised on the same array, dye-swapped; 2 arrays at 6 h, 2 at 24 h): the group contrast does not apply, n = 4 arrays, and VALUE contains implausible outliers (min -165) (QC review 2026-11-17)."
+GSE9391,GSE9391_p1,gate2,review_exclusion,DROP,"cDNA array (GPL127) with 1,185 genes normalised to two housekeeping genes; 29% zero values; median within-group sample correlation r = 0.31 -> unreliable (QC review 2026-11-17)."
+GSE270766,GSE270766_p4,gate2,review_exclusion,DROP,"QC Gate 3 (pre-specified uniform rule 2026-11-17: median pairwise sample correlation on genes detected in all samples < 0.5): r = 0.296 (1,875 genes detected in all samples)"
+GSE53737,GSE53737_p1,gate2,review_exclusion,DROP,"QC Gate 3 (pre-specified uniform rule 2026-11-17: median pairwise sample correlation on genes detected in all samples < 0.5): r = 0.308 (4,002 genes; sparse RPKM table)"
+GSE53737,GSE53737_p2,gate2,review_exclusion,DROP,"QC Gate 3 (pre-specified uniform rule 2026-11-17: median pairwise sample correlation on genes detected in all samples < 0.5): r = 0.302 (3,463 genes; sparse RPKM table)"
+GSE23160,GSE23160_p1,gate1,gsm_in_geo,pass,
+GSE23160,GSE23160_p1,gate1,title_match,pass,
+GSE23160,GSE23160_p1,gate1,sex_label,pass,
+GSE23160,GSE23160_p1,gate1,n_per_arm,pass,12 vs 4
+GSE23160,GSE23160_p1,gate2,scale_consistency,pass,medians within 0.1 log2
+GSE23160,GSE23160_p1,gate2,intensity_outlier,pass,
+GSE23160,GSE23160_p1,gate2,pca_outlier_3sd,pass,
+GSE23160,GSE23160_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE23160,GSE23160_p1,gate2,n_after_removal,pass,12 vs 4
+GSE23160,GSE23160_p2,gate1,gsm_in_geo,pass,
+GSE23160,GSE23160_p2,gate1,title_match,pass,
+GSE23160,GSE23160_p2,gate1,sex_label,pass,
+GSE23160,GSE23160_p2,gate1,n_per_arm,pass,12 vs 4
+GSE23160,GSE23160_p2,gate2,scale_consistency,pass,medians within 0.1 log2
+GSE23160,GSE23160_p2,gate2,intensity_outlier,flag,GSM570215
+GSE23160,GSE23160_p2,gate2,pca_outlier_3sd,pass,
+GSE23160,GSE23160_p2,gate2,sex_genes,pending,needs GPL probe annotation
+GSE23160,GSE23160_p2,gate2,n_after_removal,pass,12 vs 4
+GSE162955,GSE162955_p1,gate1,gsm_in_geo,pass,
+GSE162955,GSE162955_p1,gate1,title_match,pass,
+GSE162955,GSE162955_p1,gate1,sex_label,pass,
+GSE162955,GSE162955_p1,gate1,n_per_arm,pass,3 vs 3
+GSE162955,GSE162955_p1,gate2,scale_consistency,pass,medians within 0.2 log2
+GSE162955,GSE162955_p1,gate2,intensity_outlier,pass,
+GSE162955,GSE162955_p1,gate2,pca_outlier_3sd,pass,
+GSE162955,GSE162955_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE162955,GSE162955_p1,gate2,n_after_removal,pass,3 vs 3
+GSE58294,GSE58294_p1,gate1,gsm_in_geo,pass,
+GSE58294,GSE58294_p1,gate1,title_match,pass,
+GSE58294,GSE58294_p1,gate1,sex_label,pass,
+GSE58294,GSE58294_p1,gate1,n_per_arm,pass,23 vs 23
+GSE58294,GSE58294_p1,gate2,scale_consistency,pass,medians within 0.4 log2
+GSE58294,GSE58294_p1,gate2,intensity_outlier,flag,GSM1406059;GSM1406065
+GSE58294,GSE58294_p1,gate2,pca_outlier_3sd,pass,
+GSE58294,GSE58294_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE58294,GSE58294_p1,gate2,n_after_removal,pass,23 vs 23
+GSE102541,GSE102541_p1,gate1,gsm_in_geo,pass,
+GSE102541,GSE102541_p1,gate1,title_match,pass,
+GSE102541,GSE102541_p1,gate1,sex_label,pass,
+GSE102541,GSE102541_p1,gate1,n_per_arm,pass,6 vs 3
+GSE102541,GSE102541_p1,gate2,scale_consistency,pass,medians within 0.0 log2
+GSE102541,GSE102541_p1,gate2,intensity_outlier,flag,GSM2740408;GSM2740409
+GSE102541,GSE102541_p1,gate2,pca_outlier_3sd,pass,
+GSE102541,GSE102541_p1,gate2,sex_genes,pending,needs GPL probe annotation
+GSE102541,GSE102541_p1,gate2,n_after_removal,pass,6 vs 3
+GSE140275,GSE140275_p1,gate1,gsm_in_geo,pass,
+GSE140275,GSE140275_p1,gate1,title_match,pass,
+GSE140275,GSE140275_p1,gate1,sex_label,pass,
+GSE140275,GSE140275_p1,gate1,n_per_arm,pass,3 vs 3
+GSE180470,GSE180470_p1,gate1,gsm_in_geo,pass,
+GSE180470,GSE180470_p1,gate1,title_match,pass,
+GSE180470,GSE180470_p1,gate1,sex_label,pass,
+GSE180470,GSE180470_p1,gate1,n_per_arm,pass,3 vs 3
+GSE122709,GSE122709_p1,gate1,gsm_in_geo,pass,
+GSE122709,GSE122709_p1,gate1,title_match,pass,
+GSE122709,GSE122709_p1,gate1,sex_label,pass,
+GSE122709,GSE122709_p1,gate1,n_per_arm,pass,5 vs 5
+GSE122709,GSE122709_p2,gate1,gsm_in_geo,pass,
+GSE122709,GSE122709_p2,gate1,title_match,pass,
+GSE122709,GSE122709_p2,gate1,sex_label,pass,
+GSE122709,GSE122709_p2,gate1,n_per_arm,pass,5 vs 5
+GSE197829,GSE197829_p1,gate1,gsm_in_geo,pass,
+GSE197829,GSE197829_p1,gate1,title_match,pass,
+GSE197829,GSE197829_p1,gate1,sex_label,pass,
+GSE197829,GSE197829_p1,gate1,n_per_arm,pass,6 vs 3
+GSE162955,GSE162955_p2,gate1,gsm_in_geo,pass,
+GSE162955,GSE162955_p2,gate1,title_match,pass,
+GSE162955,GSE162955_p2,gate1,sex_label,pass,
+GSE162955,GSE162955_p2,gate1,n_per_arm,pass,2 vs 2
+GSE162955,GSE162955_p2,gate2,scale_consistency,pass,medians within 0.3 log2
+GSE162955,GSE162955_p2,gate2,intensity_outlier,pass,
+GSE162955,GSE162955_p2,gate2,pca_outlier_3sd,pass,
+GSE162955,GSE162955_p2,gate2,sex_genes,pending,needs GPL probe annotation
+GSE162955,GSE162955_p2,gate2,n_after_removal,pass,2 vs 2
+GSE122709,GSE122709_p1,gate2,columns_to_gsm,pass,54261 genes
+GSE122709,GSE122709_p1,gate2,library_size,pass,
+GSE122709,GSE122709_p1,gate2,pca_outlier_3sd,pass,
+GSE122709,GSE122709_p1,gate2,sex_genes,pass,
+GSE122709,GSE122709_p1,gate2,n_after_removal,pass,5 vs 5
+GSE122709,GSE122709_p2,gate2,columns_to_gsm,pass,54261 genes
+GSE122709,GSE122709_p2,gate2,library_size,pass,
+GSE122709,GSE122709_p2,gate2,pca_outlier_3sd,pass,
+GSE122709,GSE122709_p2,gate2,sex_genes,pass,
+GSE122709,GSE122709_p2,gate2,n_after_removal,pass,5 vs 5
+GSE140275,GSE140275_p1,gate2,columns_to_gsm,pass,19659 genes
+GSE140275,GSE140275_p1,gate2,pca_outlier_3sd,pass,
+GSE140275,GSE140275_p1,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE140275,GSE140275_p1,gate2,n_after_removal,pass,3 vs 3
+GSE180470,GSE180470_p1,gate2,columns_to_gsm,pass,24566 genes
+GSE180470,GSE180470_p1,gate2,pca_outlier_3sd,pass,
+GSE180470,GSE180470_p1,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE180470,GSE180470_p1,gate2,n_after_removal,pass,3 vs 3
+GSE197829,GSE197829_p1,gate2,columns_to_gsm,pass,19890 genes
+GSE197829,GSE197829_p1,gate2,library_size,flag,GSM5931002
+GSE197829,GSE197829_p1,gate2,pca_outlier_3sd,pass,
+GSE197829,GSE197829_p1,gate2,sex_genes,,no Xist/Y-gene rows in this file
+GSE197829,GSE197829_p1,gate2,n_after_removal,pass,6 vs 3

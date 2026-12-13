@@ -1,0 +1,47 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM8403321	Intact brain tissue, ad libitum diet, sample 83	Rattus norvegicus	naive_control					brain				none			
+GSM8403322	Intact brain tissue, ad libitum diet, sample 84	Rattus norvegicus	naive_control					brain				none			
+GSM8403323	Intact brain tissue, ad libitum diet, sample 85	Rattus norvegicus	naive_control					brain				none			
+GSM8403324	Intact brain tissue, ad libitum diet, sample 86	Rattus norvegicus	naive_control					brain				none			
+GSM8403325	Intact brain tissue, ad libitum diet, sample 87	Rattus norvegicus	naive_control					brain				none			
+GSM8403326	Intact brain tissue, ad libitum diet, sample 88	Rattus norvegicus	naive_control					brain				none			
+GSM8403327	Intact brain tissue, ad libitum diet, sample 89	Rattus norvegicus	naive_control					brain				none			
+GSM8403328	Intact brain tissue, ad libitum diet, sample 90	Rattus norvegicus	naive_control					brain				none			
+GSM8403329	Intact brain tissue, ketogenic diet, sample 45	Rattus norvegicus	naive_control					brain				ketogenic diet			
+GSM8403330	Intact brain tissue, ketogenic diet, sample 47	Rattus norvegicus	naive_control					brain				ketogenic diet			
+GSM8403331	Intact brain tissue, ketogenic diet, sample 49	Rattus norvegicus	naive_control					brain				ketogenic diet			
+GSM8403332	Intact brain tissue, ketogenic diet, sample 51	Rattus norvegicus	naive_control					brain				ketogenic diet			
+GSM8403333	Intact brain tissue, ketogenic diet, sample 53	Rattus norvegicus	naive_control					brain				ketogenic diet			
+GSM8403334	Intact brain tissue, ketogenic diet, sample 55	Rattus norvegicus	naive_control					brain				ketogenic diet			
+GSM8403335	Intact brain tissue, ketogenic diet, sample 57	Rattus norvegicus	naive_control					brain				ketogenic diet			
+GSM8403336	Intact brain tissue, ketogenic diet, sample 59	Rattus norvegicus	naive_control					brain				ketogenic diet			
+GSM8403337	Brain tissue after MCAO, ad libitum diet, sample 61	Rattus norvegicus	stroke					brain				none			title/source hints at an intervention: check
+GSM8403338	Brain tissue after MCAO, ad libitum diet, sample 62	Rattus norvegicus	stroke					brain				none			title/source hints at an intervention: check
+GSM8403339	Brain tissue after MCAO, ad libitum diet, sample 64	Rattus norvegicus	stroke					brain				none			title/source hints at an intervention: check
+GSM8403340	Brain tissue after MCAO, ad libitum diet, sample 65	Rattus norvegicus	stroke					brain				none			title/source hints at an intervention: check
+GSM8403341	Brain tissue after MCAO, ad libitum diet, sample 66	Rattus norvegicus	stroke					brain				none			title/source hints at an intervention: check
+GSM8403342	Brain tissue after MCAO, ad libitum diet, sample 67	Rattus norvegicus	stroke					brain				none			title/source hints at an intervention: check
+GSM8403343	Brain tissue after MCAO, ad libitum diet, sample 69	Rattus norvegicus	stroke					brain				none			title/source hints at an intervention: check
+GSM8403344	Brain tissue after MCAO, ad libitum diet, sample 70	Rattus norvegicus	stroke					brain				none			title/source hints at an intervention: check
+GSM8403345	Brain tissue after MCAO, ad libitum diet, sample 71	Rattus norvegicus	stroke					brain				none			title/source hints at an intervention: check
+GSM8403346	Brain tissue after MCAO, ad libitum diet, sample 78	Rattus norvegicus	stroke					brain				none			title/source hints at an intervention: check
+GSM8403347	Brain tissue after MCAO, ad libitum diet, sample 82	Rattus norvegicus	stroke					brain				none			title/source hints at an intervention: check
+GSM8403348	Brain tissue after MCAO, ketogenic diet, sample 11	Rattus norvegicus	stroke					brain				ketogenic diet			title/source hints at an intervention: check
+GSM8403349	Brain tissue after MCAO, ketogenic diet, sample 13	Rattus norvegicus	stroke					brain				ketogenic diet			title/source hints at an intervention: check
+GSM8403350	Brain tissue after MCAO, ketogenic diet, sample 15	Rattus norvegicus	stroke					brain				ketogenic diet			title/source hints at an intervention: check
+GSM8403351	Brain tissue after MCAO, ketogenic diet, sample 19	Rattus norvegicus	stroke					brain				ketogenic diet			title/source hints at an intervention: check
+GSM8403352	Brain tissue after MCAO, ketogenic diet, sample 21	Rattus norvegicus	stroke					brain				ketogenic diet			title/source hints at an intervention: check
+GSM8403353	Brain tissue after MCAO, ketogenic diet, sample 23	Rattus norvegicus	stroke					brain				ketogenic diet			title/source hints at an intervention: check
+GSM8403354	Brain tissue after MCAO, ketogenic diet, sample 25	Rattus norvegicus	stroke					brain				ketogenic diet			title/source hints at an intervention: check
+GSM8403355	Brain tissue after MCAO, ketogenic diet, sample 27	Rattus norvegicus	stroke					brain				ketogenic diet			title/source hints at an intervention: check
+GSM8403356	Brain tissue after MCAO, ketogenic diet, sample 29	Rattus norvegicus	stroke					brain				ketogenic diet			title/source hints at an intervention: check
+GSM8403357	Brain tissue after MCAO, ketogenic diet, sample 31	Rattus norvegicus	stroke					brain				ketogenic diet			title/source hints at an intervention: check
+GSM8403358	Brain tissue after MCAO, ketogenic diet, sample 33	Rattus norvegicus	stroke					brain				ketogenic diet			title/source hints at an intervention: check
+GSM8403359	Brain tissue after MCAO, ketogenic diet, sample 37	Rattus norvegicus	stroke					brain				ketogenic diet			title/source hints at an intervention: check
+GSM8403360	Brain tissue after MCAO, ketogenic diet, sample 39	Rattus norvegicus	stroke					brain				ketogenic diet			title/source hints at an intervention: check
+GSM8403361	Brain tissue after MCAO, ketogenic diet, sample 3	Rattus norvegicus	stroke					brain				ketogenic diet			title/source hints at an intervention: check
+GSM8403362	Brain tissue after MCAO, ketogenic diet, sample 41	Rattus norvegicus	stroke					brain				ketogenic diet			title/source hints at an intervention: check
+GSM8403363	Brain tissue after MCAO, ketogenic diet, sample 43	Rattus norvegicus	stroke					brain				ketogenic diet			title/source hints at an intervention: check
+GSM8403364	Brain tissue after MCAO, ketogenic diet, sample 5	Rattus norvegicus	stroke					brain				ketogenic diet			title/source hints at an intervention: check
+GSM8403365	Brain tissue after MCAO, ketogenic diet, sample 7	Rattus norvegicus	stroke					brain				ketogenic diet			title/source hints at an intervention: check
+GSM8403366	Brain tissue after MCAO, ketogenic diet, sample 9	Rattus norvegicus	stroke					brain				ketogenic diet			title/source hints at an intervention: check

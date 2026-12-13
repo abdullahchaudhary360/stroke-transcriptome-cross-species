@@ -1,0 +1,18 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM2204	Control #1	Mus musculus	naive_control					brain							'Control' undescribed (sham or naive)
+GSM2205	Control #2	Mus musculus	naive_control					brain							'Control' undescribed (sham or naive)
+GSM2206	Control #3	Mus musculus	naive_control					brain							'Control' undescribed (sham or naive)
+GSM2207	AEOL 10150 control #1	Mus musculus	naive_control					brain				AEOL			
+GSM2208	AEOL 10150 control #2	Mus musculus	naive_control					brain				AEOL			
+GSM2209	AEOL 10150 control #3	Mus musculus	naive_control					brain				AEOL			
+GSM2210	Ischemia-reperfusion #1	Mus musculus	stroke					brain							
+GSM2211	Ischemia-reperfusion #2	Mus musculus	stroke					brain							
+GSM2212	Ischemia-reperfusion #3	Mus musculus	stroke					brain							
+GSM2213	Ischemia-reperfusion with AEOL 10150 #1	Mus musculus	stroke					brain				AEOL			
+GSM2214	Ischemia-reperfusion with AEOL 10150 #2	Mus musculus	stroke					brain				AEOL			
+GSM2215	Ischemia-reperfusion with AEOL 10150 #3	Mus musculus	stroke					brain				AEOL			
+GSM2216	Ischemia-reperfusion with AEOL 10150 #4	Mus musculus	stroke					brain				AEOL			
+GSM2217	Ischemia-reperfusion with AEOL 10150 #12	Mus musculus	stroke					brain				AEOL			
+GSM2218	Ischemia-reperfusion with AEOL 10150 #13	Mus musculus	stroke					brain				AEOL			
+GSM2219	Ischemia-reperfusion with AEOL 10150 #14	Mus musculus	stroke					brain				AEOL			
+GSM2220	Ischemia-reperfusion with AEOL 10150 #16	Mus musculus	stroke					brain				AEOL			

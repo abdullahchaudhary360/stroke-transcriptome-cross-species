@@ -1,0 +1,13 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM5963666	MCAO1 [LS1]	Rattus norvegicus	stroke					brain			post natal day 21				
+GSM5963667	MCAO2 [LS2]	Rattus norvegicus	stroke					brain			post natal day 21				
+GSM5963668	MCAO3 [LS3]	Rattus norvegicus	stroke					brain			post natal day 21				
+GSM5963669	Control1 [LN1]	Rattus norvegicus	sham					brain			post natal day 21				
+GSM5963670	Control2 [LN2]	Rattus norvegicus	sham					brain			post natal day 21				
+GSM5963671	Control3 [LN3]	Rattus norvegicus	sham					brain			post natal day 21				
+GSM5963672	PI1 [PS1]	Rattus norvegicus	stroke					brain			post natal day 21				
+GSM5963673	PI2 [PS2]	Rattus norvegicus	stroke					brain			post natal day 21				
+GSM5963674	PI3 [PS3]	Rattus norvegicus	stroke					brain			post natal day 21				
+GSM5963675	Control4 [PN1]	Rattus norvegicus	sham					brain			post natal day 21				
+GSM5963676	Control5 [PN2]	Rattus norvegicus	sham					brain			post natal day 21				
+GSM5963677	Control6 [PN3]	Rattus norvegicus	sham					brain			post natal day 21				

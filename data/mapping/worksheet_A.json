@@ -1,0 +1,3571 @@
+{
+"GSE114652_p1": {
+"acc": "GSE114652",
+"note": "only non-standard supplementary files: check they hold per-sample values (not DE results only), else SRA reads",
+"stroke": [
+"GSM3146517",
+"GSM3146518",
+"GSM3146519"
+],
+"control": [
+"GSM3146515",
+"GSM3146516"
+],
+"files": {
+"GSE114652_trim9_sham_stroke.txt.gz": [
+"baseMean"
+]
+},
+"gsm": {
+"GSM3146517": {
+"title": "stroke1",
+"group": "stroke",
+"desc": [
+"trim9_sham_stroke.txt",
+"C57BL/6J mice"
+]
+},
+"GSM3146518": {
+"title": "stroke2",
+"group": "stroke",
+"desc": [
+"trim9_sham_stroke.txt",
+"C57BL/6J mice"
+]
+},
+"GSM3146519": {
+"title": "stroke3",
+"group": "stroke",
+"desc": [
+"trim9_sham_stroke.txt",
+"C57BL/6J mice"
+]
+},
+"GSM3146515": {
+"title": "sham1",
+"group": "sham",
+"desc": [
+"trim9_sham_stroke.txt",
+"C57BL/6J mice"
+]
+},
+"GSM3146516": {
+"title": "sham2",
+"group": "sham",
+"desc": [
+"trim9_sham_stroke.txt",
+"C57BL/6J mice"
+]
+}
+}
+},
+"GSE116878_p1": {
+"acc": "GSE116878",
+"note": "processed counts",
+"stroke": [
+"GSM3263256",
+"GSM3263257",
+"GSM3263258"
+],
+"control": [
+"GSM3263244",
+"GSM3263245",
+"GSM3263246"
+],
+"files": {
+"GSE116878_Readcount.xlsx": [
+"IFStroke_1",
+"IFStroke_2",
+"IFStroke_3",
+"IFStroke_4",
+"IFStroke_5",
+"IFStroke_6",
+"IFStroke_7",
+"IFStroke_8",
+"IFStroke_9",
+"IFStroke_10",
+"IFStroke_11",
+"IFStroke_12",
+"IFStroke_13",
+"IFStroke_14",
+"IFStroke_15",
+"IFStroke_16",
+"IFStroke_17",
+"IFStroke_18",
+"IFStroke_19",
+"IFStroke_20",
+"IFStroke_21",
+"IFStroke_22",
+"IFStroke_23",
+"IFStroke_24",
+"IFStroke_25",
+"IFStroke_26",
+"IFStroke_27",
+"IFStroke_28",
+"IFStroke_29",
+"IFStroke_30",
+"IFStroke_31",
+"IFStroke_32",
+"IFStroke_33",
+"IFStroke_34",
+"IFStroke_35",
+"IFStroke_36",
+"IFStroke_37",
+"IFStroke_38",
+"IFStroke_39",
+"IFStroke_40",
+"IFStroke_41",
+"IFStroke_42",
+"IFStroke_43",
+"IFStroke_44",
+"IFStroke_45",
+"IFStroke_46",
+"IFStroke_47",
+"IFStroke_48",
+"IFStroke_49",
+"IFStroke_50",
+"IFStroke_51",
+"IFStroke_52",
+"IFStroke_53",
+"IFStroke_54",
+"IFStroke_55",
+"IFStroke_56",
+"IFStroke_57",
+"IFStroke_58",
+"IFStroke_59",
+"IFStroke_60"
+]
+},
+"gsm": {
+"GSM3263256": {
+"title": "ISConly_AL_rep1",
+"group": "stroke",
+"desc": [
+"IFStroke_13",
+"Brain"
+]
+},
+"GSM3263257": {
+"title": "ISConly_AL_rep2",
+"group": "stroke",
+"desc": [
+"IFStroke_14",
+"Brain"
+]
+},
+"GSM3263258": {
+"title": "ISConly_AL_rep3",
+"group": "stroke",
+"desc": [
+"IFStroke_15",
+"Brain"
+]
+},
+"GSM3263244": {
+"title": "Sham_AL_rep1",
+"group": "sham",
+"desc": [
+"IFStroke_01",
+"Brain"
+]
+},
+"GSM3263245": {
+"title": "Sham_AL_rep2",
+"group": "sham",
+"desc": [
+"IFStroke_02",
+"Brain"
+]
+},
+"GSM3263246": {
+"title": "Sham_AL_rep3",
+"group": "sham",
+"desc": [
+"IFStroke_03",
+"Brain"
+]
+}
+}
+},
+"GSE116878_p2": {
+"acc": "GSE116878",
+"note": "processed counts",
+"stroke": [
+"GSM3263268",
+"GSM3263269",
+"GSM3263270",
+"GSM3263280",
+"GSM3263281",
+"GSM3263282",
+"GSM3263292",
+"GSM3263293",
+"GSM3263294"
+],
+"control": [
+"GSM3263244",
+"GSM3263245",
+"GSM3263246"
+],
+"files": {
+"GSE116878_Readcount.xlsx": [
+"IFStroke_1",
+"IFStroke_2",
+"IFStroke_3",
+"IFStroke_4",
+"IFStroke_5",
+"IFStroke_6",
+"IFStroke_7",
+"IFStroke_8",
+"IFStroke_9",
+"IFStroke_10",
+"IFStroke_11",
+"IFStroke_12",
+"IFStroke_13",
+"IFStroke_14",
+"IFStroke_15",
+"IFStroke_16",
+"IFStroke_17",
+"IFStroke_18",
+"IFStroke_19",
+"IFStroke_20",
+"IFStroke_21",
+"IFStroke_22",
+"IFStroke_23",
+"IFStroke_24",
+"IFStroke_25",
+"IFStroke_26",
+"IFStroke_27",
+"IFStroke_28",
+"IFStroke_29",
+"IFStroke_30",
+"IFStroke_31",
+"IFStroke_32",
+"IFStroke_33",
+"IFStroke_34",
+"IFStroke_35",
+"IFStroke_36",
+"IFStroke_37",
+"IFStroke_38",
+"IFStroke_39",
+"IFStroke_40",
+"IFStroke_41",
+"IFStroke_42",
+"IFStroke_43",
+"IFStroke_44",
+"IFStroke_45",
+"IFStroke_46",
+"IFStroke_47",
+"IFStroke_48",
+"IFStroke_49",
+"IFStroke_50",
+"IFStroke_51",
+"IFStroke_52",
+"IFStroke_53",
+"IFStroke_54",
+"IFStroke_55",
+"IFStroke_56",
+"IFStroke_57",
+"IFStroke_58",
+"IFStroke_59",
+"IFStroke_60"
+]
+},
+"gsm": {
+"GSM3263268": {
+"title": "IR03h_AL_rep1",
+"group": "stroke",
+"desc": [
+"IFStroke_25",
+"Brain"
+]
+},
+"GSM3263269": {
+"title": "IR03h_AL_rep2",
+"group": "stroke",
+"desc": [
+"IFStroke_26",
+"Brain"
+]
+},
+"GSM3263270": {
+"title": "IR03h_AL_rep3",
+"group": "stroke",
+"desc": [
+"IFStroke_27",
+"Brain"
+]
+},
+"GSM3263280": {
+"title": "IR12h_AL_rep1",
+"group": "stroke",
+"desc": [
+"IFStroke_37",
+"Brain"
+]
+},
+"GSM3263281": {
+"title": "IR12h_AL_rep2",
+"group": "stroke",
+"desc": [
+"IFStroke_38",
+"Brain"
+]
+},
+"GSM3263282": {
+"title": "IR12h_AL_rep3",
+"group": "stroke",
+"desc": [
+"IFStroke_39",
+"Brain"
+]
+},
+"GSM3263292": {
+"title": "IR24h_AL_rep1",
+"group": "stroke",
+"desc": [
+"IFStroke_49",
+"Brain"
+]
+},
+"GSM3263293": {
+"title": "IR24h_AL_rep2",
+"group": "stroke",
+"desc": [
+"IFStroke_50",
+"Brain"
+]
+},
+"GSM3263294": {
+"title": "IR24h_AL_rep3",
+"group": "stroke",
+"desc": [
+"IFStroke_51",
+"Brain"
+]
+},
+"GSM3263244": {
+"title": "Sham_AL_rep1",
+"group": "sham",
+"desc": [
+"IFStroke_01",
+"Brain"
+]
+},
+"GSM3263245": {
+"title": "Sham_AL_rep2",
+"group": "sham",
+"desc": [
+"IFStroke_02",
+"Brain"
+]
+},
+"GSM3263246": {
+"title": "Sham_AL_rep3",
+"group": "sham",
+"desc": [
+"IFStroke_03",
+"Brain"
+]
+}
+}
+},
+"GSE116878_p3": {
+"acc": "GSE116878",
+"note": "processed counts",
+"stroke": [
+"GSM3263304",
+"GSM3263305",
+"GSM3263306"
+],
+"control": [
+"GSM3263244",
+"GSM3263245",
+"GSM3263246"
+],
+"files": {
+"GSE116878_Readcount.xlsx": [
+"IFStroke_1",
+"IFStroke_2",
+"IFStroke_3",
+"IFStroke_4",
+"IFStroke_5",
+"IFStroke_6",
+"IFStroke_7",
+"IFStroke_8",
+"IFStroke_9",
+"IFStroke_10",
+"IFStroke_11",
+"IFStroke_12",
+"IFStroke_13",
+"IFStroke_14",
+"IFStroke_15",
+"IFStroke_16",
+"IFStroke_17",
+"IFStroke_18",
+"IFStroke_19",
+"IFStroke_20",
+"IFStroke_21",
+"IFStroke_22",
+"IFStroke_23",
+"IFStroke_24",
+"IFStroke_25",
+"IFStroke_26",
+"IFStroke_27",
+"IFStroke_28",
+"IFStroke_29",
+"IFStroke_30",
+"IFStroke_31",
+"IFStroke_32",
+"IFStroke_33",
+"IFStroke_34",
+"IFStroke_35",
+"IFStroke_36",
+"IFStroke_37",
+"IFStroke_38",
+"IFStroke_39",
+"IFStroke_40",
+"IFStroke_41",
+"IFStroke_42",
+"IFStroke_43",
+"IFStroke_44",
+"IFStroke_45",
+"IFStroke_46",
+"IFStroke_47",
+"IFStroke_48",
+"IFStroke_49",
+"IFStroke_50",
+"IFStroke_51",
+"IFStroke_52",
+"IFStroke_53",
+"IFStroke_54",
+"IFStroke_55",
+"IFStroke_56",
+"IFStroke_57",
+"IFStroke_58",
+"IFStroke_59",
+"IFStroke_60"
+]
+},
+"gsm": {
+"GSM3263304": {
+"title": "IR72h_AL_rep1",
+"group": "stroke",
+"desc": [
+"IFStroke_61",
+"Brain"
+]
+},
+"GSM3263305": {
+"title": "IR72h_AL_rep2",
+"group": "stroke",
+"desc": [
+"IFStroke_62",
+"Brain"
+]
+},
+"GSM3263306": {
+"title": "IR72h_AL_rep3",
+"group": "stroke",
+"desc": [
+"IFStroke_63",
+"Brain"
+]
+},
+"GSM3263244": {
+"title": "Sham_AL_rep1",
+"group": "sham",
+"desc": [
+"IFStroke_01",
+"Brain"
+]
+},
+"GSM3263245": {
+"title": "Sham_AL_rep2",
+"group": "sham",
+"desc": [
+"IFStroke_02",
+"Brain"
+]
+},
+"GSM3263246": {
+"title": "Sham_AL_rep3",
+"group": "sham",
+"desc": [
+"IFStroke_03",
+"Brain"
+]
+}
+}
+},
+"GSE122345_p1": {
+"acc": "GSE122345",
+"note": "only non-standard supplementary files: check they hold per-sample values (not DE results only), else SRA reads",
+"stroke": [
+"GSM3464399",
+"GSM3464405",
+"GSM3464407",
+"GSM3464413"
+],
+"control": [
+"GSM3464400",
+"GSM3464406",
+"GSM3464408",
+"GSM3464414"
+],
+"files": {
+"GSE122345_chronic_stressed_ipsi_vs_chronic_stressed_contra.xlsx": [
+"Read_count_B1",
+"Read_count_B2",
+"Read_count_C1",
+"Read_count_C2",
+"Read_count_F1",
+"Read_count_F2",
+"Read_count_G1",
+"Read_count_G2"
+],
+"GSE122345_control_contra_vs_chronic_stressed_contra.xlsx": [
+"Read_count_A2",
+"Read_count_B2",
+"Read_count_C2",
+"Read_count_D2",
+"Read_count_E2",
+"Read_count_F2",
+"Read_count_G2",
+"Read_count_H2"
+],
+"GSE122345_control_ipsi_vs_control_contra.xlsx": [
+"Read_count_A1",
+"Read_count_A2",
+"Read_count_D1",
+"Read_count_D2",
+"Read_count_E1",
+"Read_count_E2",
+"Read_count_H1",
+"Read_count_H2"
+]
+},
+"gsm": {
+"GSM3464399": {
+"title": "A1_control ipsilateral",
+"group": "stroke",
+"desc": [
+"control_ipsi_vs._control_contra.xlsx",
+"brain endothelial cells"
+]
+},
+"GSM3464405": {
+"title": "D1_control ipsilateral",
+"group": "stroke",
+"desc": [
+"control_ipsi_vs._control_contra.xlsx",
+"brain endothelial cells"
+]
+},
+"GSM3464407": {
+"title": "E1_control ipsilateral",
+"group": "stroke",
+"desc": [
+"control_ipsi_vs._control_contra.xlsx",
+"brain endothelial cells"
+]
+},
+"GSM3464413": {
+"title": "H1_control ipsilateral",
+"group": "stroke",
+"desc": [
+"control_ipsi_vs._control_contra.xlsx",
+"brain endothelial cells"
+]
+},
+"GSM3464400": {
+"title": "A2_control contralateral",
+"group": "stroke",
+"desc": [
+"control_ipsi_vs._control_contra.xlsx",
+"brain endothelial cells"
+]
+},
+"GSM3464406": {
+"title": "D2_control contralateral",
+"group": "stroke",
+"desc": [
+"control_ipsi_vs._control_contra.xlsx",
+"brain endothelial cells"
+]
+},
+"GSM3464408": {
+"title": "E2_control contralateral",
+"group": "stroke",
+"desc": [
+"control_ipsi_vs._control_contra.xlsx",
+"brain endothelial cells"
+]
+},
+"GSM3464414": {
+"title": "H2_control contralateral",
+"group": "stroke",
+"desc": [
+"control_ipsi_vs._control_contra.xlsx",
+"brain endothelial cells"
+]
+}
+}
+},
+"GSE131193_p1": {
+"acc": "GSE131193",
+"note": "processed counts",
+"stroke": [
+"GSM3767319",
+"GSM3767321",
+"GSM3767323"
+],
+"control": [
+"GSM3767307",
+"GSM3767309",
+"GSM3767311"
+],
+"files": {
+"GSE131193_counts.matrix.norm_anno.txt.gz": [
+"Ensembl start",
+"Ensembl stop",
+"Sham-1d-contralateral_1",
+"Sham-1d-contralateral_2",
+"Sham-1d-contralateral_3",
+"Stroke-1d-contralateral_1",
+"Stroke-1d-contralateral_2",
+"Stroke-1d-contralateral_3",
+"Sham-1d-ipsilateral_1",
+"Sham-1d-ipsilateral_2",
+"Sham-1d-ipsilateral_3",
+"Stroke-1d-ipsilateral_1",
+"Stroke-1d-ipsilateral_2",
+"Stroke-1d-ipsilateral_3",
+"Sham-7d-contralateral_1",
+"Sham-7d-contralateral_2",
+"Sham-7d-contralateral_3",
+"Stroke-7d-contralateral_1",
+"Stroke-7d-contralateral_2",
+"Stroke-7d-contralateral_3",
+"Sham-7d-ipsilateral_1",
+"Sham-7d-ipsilateral_2",
+"Sham-7d-ipsilateral_3",
+"Stroke-7d-ipsilateral_1",
+"Stroke-7d-ipsilateral_2",
+"Stroke-7d-ipsilateral_3"
+]
+},
+"gsm": {
+"GSM3767319": {
+"title": "tMCAO_1d_1_ipsilateral",
+"group": "stroke",
+"desc": [
+"Kavi_tMCAO_1d_1_ipsilateral",
+"tMCAO_1d_ipsilateral"
+]
+},
+"GSM3767321": {
+"title": "tMCAO_1d_2_ipsilateral",
+"group": "stroke",
+"desc": [
+"Kavi_tMCAO_1d_2_ipsilateral",
+"tMCAO_1d_ipsilateral"
+]
+},
+"GSM3767323": {
+"title": "tMCAO_1d_3_ipsilateral",
+"group": "stroke",
+"desc": [
+"Kavi_tMCAO_1d_3_ipsilateral",
+"tMCAO_1d_ipsilateral"
+]
+},
+"GSM3767307": {
+"title": "sham_1d_1_ipsilateral",
+"group": "sham",
+"desc": [
+"Kavi_sham_1d_1_ipsilateral",
+"sham_1d_ipsilateral"
+]
+},
+"GSM3767309": {
+"title": "sham_1d_2_ipsilateral",
+"group": "sham",
+"desc": [
+"Kavi_sham_1d_2_ipsilateral",
+"sham_1d_ipsilateral"
+]
+},
+"GSM3767311": {
+"title": "sham_1d_3_ipsilateral",
+"group": "sham",
+"desc": [
+"Kavi_sham_1d_3_ipsilateral",
+"sham_1d_ipsilateral"
+]
+}
+}
+},
+"GSE131193_p2": {
+"acc": "GSE131193",
+"note": "processed counts",
+"stroke": [
+"GSM3767325",
+"GSM3767327",
+"GSM3767329"
+],
+"control": [
+"GSM3767313",
+"GSM3767315",
+"GSM3767317"
+],
+"files": {
+"GSE131193_counts.matrix.norm_anno.txt.gz": [
+"Ensembl start",
+"Ensembl stop",
+"Sham-1d-contralateral_1",
+"Sham-1d-contralateral_2",
+"Sham-1d-contralateral_3",
+"Stroke-1d-contralateral_1",
+"Stroke-1d-contralateral_2",
+"Stroke-1d-contralateral_3",
+"Sham-1d-ipsilateral_1",
+"Sham-1d-ipsilateral_2",
+"Sham-1d-ipsilateral_3",
+"Stroke-1d-ipsilateral_1",
+"Stroke-1d-ipsilateral_2",
+"Stroke-1d-ipsilateral_3",
+"Sham-7d-contralateral_1",
+"Sham-7d-contralateral_2",
+"Sham-7d-contralateral_3",
+"Stroke-7d-contralateral_1",
+"Stroke-7d-contralateral_2",
+"Stroke-7d-contralateral_3",
+"Sham-7d-ipsilateral_1",
+"Sham-7d-ipsilateral_2",
+"Sham-7d-ipsilateral_3",
+"Stroke-7d-ipsilateral_1",
+"Stroke-7d-ipsilateral_2",
+"Stroke-7d-ipsilateral_3"
+]
+},
+"gsm": {
+"GSM3767325": {
+"title": "tMCAO_7d_1_ipsilateral",
+"group": "stroke",
+"desc": [
+"Kavi_tMCAO_7d_1_ipsilateral",
+"tMCAO_7d_ipsilateral"
+]
+},
+"GSM3767327": {
+"title": "tMCAO_7d_2_ipsilateral",
+"group": "stroke",
+"desc": [
+"Kavi_tMCAO_7d_2_ipsilateral",
+"tMCAO_7d_ipsilateral"
+]
+},
+"GSM3767329": {
+"title": "tMCAO_7d_3_ipsilateral",
+"group": "stroke",
+"desc": [
+"Kavi_tMCAO_7d_3_ipsilateral",
+"tMCAO_7d_ipsilateral"
+]
+},
+"GSM3767313": {
+"title": "sham_7d_1_ipsilateral",
+"group": "sham",
+"desc": [
+"Kavi_sham_7d_1_ipsilateral",
+"sham_7d_ipsilateral"
+]
+},
+"GSM3767315": {
+"title": "sham_7d_2_ipsilateral",
+"group": "sham",
+"desc": [
+"Kavi_sham_7d_2_ipsilateral",
+"sham_7d_ipsilateral"
+]
+},
+"GSM3767317": {
+"title": "sham_7d_3_ipsilateral",
+"group": "sham",
+"desc": [
+"Kavi_sham_7d_3_ipsilateral",
+"sham_7d_ipsilateral"
+]
+}
+}
+},
+"GSE135981_p1": {
+"acc": "GSE135981",
+"note": "processed counts",
+"stroke": [
+"GSM4038904",
+"GSM4038905"
+],
+"control": [
+"GSM4038901",
+"GSM4038902",
+"GSM4038903"
+],
+"files": {
+"GSE135981_geo_counts.txt.gz": [
+"bam/S27G-1.bam",
+"bam/S27G-3.bam",
+"bam/S27N-1.bam",
+"bam/S27N-2.bam",
+"bam/W-1.bam",
+"bam/W-2.bam",
+"bam/W-3.bam"
+]
+},
+"gsm": {
+"GSM4038904": {
+"title": "control virus-infected stroke, rep 1",
+"group": "stroke",
+"desc": [
+"S27G-1",
+"control virus-infected stroke, rep 1"
+]
+},
+"GSM4038905": {
+"title": "control virus-infected stroke, rep 2",
+"group": "stroke",
+"desc": [
+"S27G-3",
+"control virus-infected stroke, rep 2"
+]
+},
+"GSM4038901": {
+"title": "no stroke healthy mouse, rep 1",
+"group": "naive_control",
+"desc": [
+"W-1",
+"no stroke healthy mouse, rep 1"
+]
+},
+"GSM4038902": {
+"title": "no stroke healthy mouse, rep 2",
+"group": "naive_control",
+"desc": [
+"W-2",
+"no stroke healthy mouse, rep 2"
+]
+},
+"GSM4038903": {
+"title": "no stroke healthy mouse, rep 3",
+"group": "naive_control",
+"desc": [
+"W-3",
+"no stroke healthy mouse, rep 3"
+]
+}
+}
+},
+"GSE142152_p1": {
+"acc": "GSE142152",
+"note": "only non-standard supplementary files: check they hold per-sample values (not DE results only), else SRA reads",
+"stroke": [
+"GSM4221551",
+"GSM4221552",
+"GSM4221553",
+"GSM4221554",
+"GSM4221555",
+"GSM4221556",
+"GSM4221557",
+"GSM4221558"
+],
+"control": [
+"GSM4221559",
+"GSM4221560",
+"GSM4221561",
+"GSM4221562",
+"GSM4221563",
+"GSM4221564",
+"GSM4221565",
+"GSM4221566"
+],
+"files": {
+"GSE142152_cM1.txt.gz": [
+"17",
+"19",
+"6",
+"20",
+"28",
+"21",
+"23",
+"29"
+],
+"GSE142152_iM1.txt.gz": [
+"17",
+"19",
+"23",
+"20",
+"28",
+"21",
+"6",
+"29"
+]
+},
+"gsm": {
+"GSM4221551": {
+"title": "iM1 non-recoverd (ID in manuscript: 17)",
+"group": "stroke",
+"desc": [
+"Primary motor cortex transcriptome",
+"SP4.1.3.iM1_no_recovery",
+"RNA from ipsilesional primary motor cortex"
+]
+},
+"GSM4221552": {
+"title": "iM1 non-recoverd (ID in manuscript: 19)",
+"group": "stroke",
+"desc": [
+"Primary motor cortex transcriptome",
+"SP4.3.2.iM1_no_recovery",
+"RNA from ipsilesional primary motor cortex"
+]
+},
+"GSM4221553": {
+"title": "iM1 recoverd (ID in manuscript: 23)",
+"group": "stroke",
+"desc": [
+"Primary motor cortex transcriptome",
+"SP4.4.2.iM1_spon_recovery",
+"RNA from ipsilesional primary motor cortex"
+]
+},
+"GSM4221554": {
+"title": "iM1 non-recoverd (ID in manuscript: 20)",
+"group": "stroke",
+"desc": [
+"Primary motor cortex transcriptome",
+"SP4.3.3.iM1_no_recovery",
+"RNA from ipsilesional primary motor cortex"
+]
+},
+"GSM4221555": {
+"title": "iM1 recoverd (ID in manuscript: 28)",
+"group": "stroke",
+"desc": [
+"Primary motor cortex transcriptome",
+"SP4.6.2.iM1_spon_recovery",
+"RNA from ipsilesional primary motor cortex"
+]
+},
+"GSM4221556": {
+"title": "iM1 non-recoverd (ID in manuscript: 21)",
+"group": "stroke",
+"desc": [
+"Primary motor cortex transcriptome",
+"SP4.3.4.iM1_no_recovery",
+"RNA from ipsilesional primary motor cortex"
+]
+},
+"GSM4221557": {
+"title": "iM1 recoverd (ID in manuscript: 6)",
+"group": "stroke",
+"desc": [
+"Primary motor cortex transcriptome",
+"SP2.7.1.iM1_spon_recovery",
+"RNA from ipsilesional primary motor cortex"
+]
+},
+"GSM4221558": {
+"title": "iM1 non-recoverd (ID in manuscript: 29)",
+"group": "stroke",
+"desc": [
+"Primary motor cortex transcriptome",
+"SP4.6.3.iM1_no_recovery",
+"RNA from ipsilesional primary motor cortex"
+]
+},
+"GSM4221559": {
+"title": "cM1 non-recoverd (ID in manuscript: 17)",
+"group": "stroke",
+"desc": [
+"Primary motor cortex transcriptome",
+"SP4.1.3.cM1_no_recovery",
+"RNA from contralesional primary motor cortex"
+]
+},
+"GSM4221560": {
+"title": "cM1 non-recoverd (ID in manuscript: 19)",
+"group": "stroke",
+"desc": [
+"Primary motor cortex transcriptome",
+"SP4.3.2.cM1_no_recovery",
+"RNA from contralesional primary motor cortex"
+]
+},
+"GSM4221561": {
+"title": "cM1 recoverd (ID in manuscript: 6)",
+"group": "stroke",
+"desc": [
+"Primary motor cortex transcriptome",
+"SP4.4.2.cM1_spon_recovery",
+"RNA from contralesional primary motor cortex"
+]
+},
+"GSM4221562": {
+"title": "cM1 non-recoverd (ID in manuscript: 20)",
+"group": "stroke",
+"desc": [
+"Primary motor cortex transcriptome",
+"SP4.3.3.cM1_no_recovery",
+"RNA from contralesional primary motor cortex"
+]
+},
+"GSM4221563": {
+"title": "cM1 recoverd (ID in manuscript: 28)",
+"group": "stroke",
+"desc": [
+"Primary motor cortex transcriptome",
+"SP4.6.2.cM1_spon_recovery",
+"RNA from contralesional primary motor cortex"
+]
+},
+"GSM4221564": {
+"title": "cM1 non-recoverd (ID in manuscript: 21)",
+"group": "stroke",
+"desc": [
+"Primary motor cortex transcriptome",
+"SP4.3.4.cM1_no_recovery",
+"RNA from contralesional primary motor cortex"
+]
+},
+"GSM4221565": {
+"title": "cM1 recoverd (ID in manuscript: 23)",
+"group": "stroke",
+"desc": [
+"Primary motor cortex transcriptome",
+"SP2.7.1.cM1_spon_recovery",
+"RNA from contralesional primary motor cortex"
+]
+},
+"GSM4221566": {
+"title": "cM1 non-recoverd (ID in manuscript: 29)",
+"group": "stroke",
+"desc": [
+"Primary motor cortex transcriptome",
+"SP4.6.3.cM1_no_recovery",
+"RNA from contralesional primary motor cortex"
+]
+}
+}
+},
+"GSE142445_p1": {
+"acc": "GSE142445",
+"note": "RAW tar (per-sample matrices)",
+"stroke": [
+"GSM4227434",
+"GSM4227436"
+],
+"control": [
+"GSM4227441",
+"GSM4227442",
+"GSM4227443"
+],
+"files": {
+"GSE142445_RAW.tar": [
+"TAR:GSM4227433_S1_filtered_gene_bc_matrices.tar.gz",
+"TAR:GSM4227434_S2_filtered_gene_bc_matrices.tar.gz",
+"TAR:GSM4227435_S3_filtered_gene_bc_matrices.tar.gz",
+"TAR:GSM4227436_S4_filtered_gene_bc_matrices.tar.gz",
+"TAR:GSM4227437_S5_filtered_gene_bc_matrices.tar.gz",
+"TAR:GSM4227438_S6_filtered_gene_bc_matrices.tar.gz",
+"TAR:GSM4227439_S7_filtered_gene_bc_matrices.tar.gz",
+"TAR:GSM4227440_S8_filtered_gene_bc_matrices.tar.gz",
+"TAR:GSM4227441_S9_filtered_gene_bc_matrices.tar.gz",
+"TAR:GSM4227442_S10_filtered_gene_bc_matrices.tar.gz",
+"TAR:GSM4227443_S11_filtered_gene_bc_matrices.tar.gz"
+]
+},
+"gsm": {
+"GSM4227434": {
+"title": "4hr_ipsilateral",
+"group": "stroke",
+"desc": [
+"fastq_sample_2",
+"brain"
+]
+},
+"GSM4227436": {
+"title": "1d_ipsilateral",
+"group": "stroke",
+"desc": [
+"fastq_sample_4",
+"brain"
+]
+},
+"GSM4227441": {
+"title": "uninjured_1",
+"group": "naive_control",
+"desc": [
+"fastq_sample_9_CTX",
+"brain"
+]
+},
+"GSM4227442": {
+"title": "uninjured_2",
+"group": "naive_control",
+"desc": [
+"fastq_sample_10_mCTX",
+"brain"
+]
+},
+"GSM4227443": {
+"title": "uninjured_3",
+"group": "naive_control",
+"desc": [
+"fastq_sample_11_fCTX",
+"brain"
+]
+}
+}
+},
+"GSE154098_p1": {
+"acc": "GSE154098",
+"note": "processed table, normalised values only (no counts)",
+"stroke": [
+"GSM4663894",
+"GSM4663895",
+"GSM4663896",
+"GSM4663897",
+"GSM4663898",
+"GSM4663899"
+],
+"control": [
+"GSM4663900",
+"GSM4663901",
+"GSM4663902"
+],
+"files": {
+"GSE154098_gene_all_fpkm.txt.gz": [
+"FPKM.DSZ_3B",
+"FPKM.DSZ_6B",
+"FPKM.DSZ_7A",
+"FPKM.JHJY_4B",
+"FPKM.JHJY_5B",
+"FPKM.JJY_9A",
+"FPKM.NJY_6A",
+"FPKM.NJY_7A",
+"FPKM.s100_JY_3A"
+]
+},
+"gsm": {
+"GSM4663894": {
+"title": "Middle cerebral artery occlusion in rats_3B",
+"group": "stroke",
+"desc": [
+"Brain tissue"
+]
+},
+"GSM4663895": {
+"title": "Middle cerebral artery occlusion in rats_6B",
+"group": "stroke",
+"desc": [
+"Brain tissue"
+]
+},
+"GSM4663896": {
+"title": "Middle cerebral artery occlusion in rats_7A",
+"group": "stroke",
+"desc": [
+"Brain tissue"
+]
+},
+"GSM4663897": {
+"title": "Panax notoginseng for MCAO in rats_3A",
+"group": "stroke",
+"desc": [
+"Brain tissue"
+]
+},
+"GSM4663898": {
+"title": "Panax notoginseng for MCAO in rats_6A",
+"group": "stroke",
+"desc": [
+"Brain tissue"
+]
+},
+"GSM4663899": {
+"title": "Panax notoginseng for MCAO in rats_7A",
+"group": "stroke",
+"desc": [
+"Brain tissue"
+]
+},
+"GSM4663900": {
+"title": "Sham operation group rats_4B",
+"group": "sham",
+"desc": [
+"Brain tissue"
+]
+},
+"GSM4663901": {
+"title": "Sham operation group rats_5B",
+"group": "sham",
+"desc": [
+"Brain tissue"
+]
+},
+"GSM4663902": {
+"title": "Sham operation group rats_9A",
+"group": "sham",
+"desc": [
+"Brain tissue"
+]
+}
+}
+},
+"GSE160500_p1": {
+"acc": "GSE160500",
+"note": "processed counts",
+"stroke": [
+"GSM4874225",
+"GSM4874226",
+"GSM4874227"
+],
+"control": [
+"GSM4874222",
+"GSM4874223",
+"GSM4874224"
+],
+"files": {
+"GSE160500_all.sample.gene.count.fpkm.txt.gz": [
+"S_5.count",
+"S_8.count",
+"S_9.count",
+"M_4.count",
+"M_6.count",
+"M_10.count",
+"CT_3.count",
+"CT_4.count",
+"CT_10.count",
+"S_5_FPKM",
+"S_8_FPKM",
+"S_9_FPKM",
+"M_4_FPKM",
+"M_6_FPKM",
+"M_10_FPKM",
+"CT_3_FPKM",
+"CT_4_FPKM",
+"CT_10_FPKM"
+]
+},
+"gsm": {
+"GSM4874225": {
+"title": "IR_1",
+"group": "stroke",
+"desc": [
+"M4",
+"brain"
+]
+},
+"GSM4874226": {
+"title": "IR_2",
+"group": "stroke",
+"desc": [
+"M6",
+"brain"
+]
+},
+"GSM4874227": {
+"title": "IR_3",
+"group": "stroke",
+"desc": [
+"M10",
+"brain"
+]
+},
+"GSM4874222": {
+"title": "sham_1",
+"group": "sham",
+"desc": [
+"CT3",
+"brain"
+]
+},
+"GSM4874223": {
+"title": "sham_2",
+"group": "sham",
+"desc": [
+"CT4",
+"brain"
+]
+},
+"GSM4874224": {
+"title": "sham_3",
+"group": "sham",
+"desc": [
+"CT10",
+"brain"
+]
+}
+}
+},
+"GSE165384_p1": {
+"acc": "GSE165384",
+"note": "processed table, normalised values only (no counts)",
+"stroke": [
+"GSM5032611",
+"GSM5032612",
+"GSM5032613"
+],
+"control": [
+"GSM5032614",
+"GSM5032615",
+"GSM5032616"
+],
+"files": {
+"GSE165384_Cerebral_ischemia_2_h_expressionprofile.txt.gz": [
+"readcount_M2",
+"readcount_S2",
+"log2FoldChange",
+"pval",
+"padj"
+]
+},
+"gsm": {
+"GSM5032611": {
+"title": "Cerebral Ischemia 2 h_rep1",
+"group": "stroke",
+"desc": [
+"Hippocampus"
+]
+},
+"GSM5032612": {
+"title": "Cerebral Ischemia 2 h_rep2",
+"group": "stroke",
+"desc": [
+"Hippocampus"
+]
+},
+"GSM5032613": {
+"title": "Cerebral Ischemia 2 h_rep3",
+"group": "stroke",
+"desc": [
+"Hippocampus"
+]
+},
+"GSM5032614": {
+"title": "Sham 2 h_rep1",
+"group": "sham",
+"desc": [
+"Hippocampus"
+]
+},
+"GSM5032615": {
+"title": "Sham 2 h_rep2",
+"group": "sham",
+"desc": [
+"Hippocampus"
+]
+},
+"GSM5032616": {
+"title": "Sham 2 h_rep3",
+"group": "sham",
+"desc": [
+"Hippocampus"
+]
+}
+}
+},
+"GSE171097_p1": {
+"acc": "GSE171097",
+"note": "processed counts",
+"stroke": [
+"GSM5218720",
+"GSM5218721"
+],
+"control": [
+"GSM5218722",
+"GSM5218723"
+],
+"files": {
+"GSE171097_Tregs-Count.csv.gz": [
+"Blood_S1_S12",
+"Blood_S2_S13",
+"Blood_M1_S6",
+"Blood_M2_S7",
+"Brain_2_S4",
+"Brain_1_S5"
+]
+},
+"gsm": {
+"GSM5218720": {
+"title": "tMCAO blood 1",
+"group": "stroke",
+"desc": [
+"Treg"
+]
+},
+"GSM5218721": {
+"title": "tMCAO blood 2",
+"group": "stroke",
+"desc": [
+"Treg"
+]
+},
+"GSM5218722": {
+"title": "sham blood 1",
+"group": "sham",
+"desc": [
+"Treg"
+]
+},
+"GSM5218723": {
+"title": "sham blood 2",
+"group": "sham",
+"desc": [
+"Treg"
+]
+}
+}
+},
+"GSE172456_p1": {
+"acc": "GSE172456",
+"note": "processed counts",
+"stroke": [
+"GSM5257097",
+"GSM5257098"
+],
+"control": [
+"GSM5257095",
+"GSM5257096"
+],
+"files": {
+"GSE172456_Raw_gene_counts_matrix.csv.gz": [
+"ShamM1",
+"ShamM2",
+"D1M1",
+"D1M2",
+"D3M1",
+"D3M2",
+"D7M1",
+"D7M2",
+"D21M1",
+"D21M2",
+"D60M1",
+"D60M2",
+"D90M1",
+"D90M2"
+]
+},
+"gsm": {
+"GSM5257097": {
+"title": "Microglia day1 rep1",
+"group": "stroke",
+"desc": [
+"Microglia"
+]
+},
+"GSM5257098": {
+"title": "Microglia day1 rep2",
+"group": "stroke",
+"desc": [
+"Microglia"
+]
+},
+"GSM5257095": {
+"title": "Microglia Sham rep1",
+"group": "sham",
+"desc": [
+"Microglia"
+]
+},
+"GSM5257096": {
+"title": "Microglia Sham rep2",
+"group": "sham",
+"desc": [
+"Microglia"
+]
+}
+}
+},
+"GSE172456_p2": {
+"acc": "GSE172456",
+"note": "processed counts",
+"stroke": [
+"GSM5257103",
+"GSM5257104",
+"GSM5257105",
+"GSM5257106",
+"GSM5257107",
+"GSM5257108"
+],
+"control": [
+"GSM5257095",
+"GSM5257096"
+],
+"files": {
+"GSE172456_Raw_gene_counts_matrix.csv.gz": [
+"ShamM1",
+"ShamM2",
+"D1M1",
+"D1M2",
+"D3M1",
+"D3M2",
+"D7M1",
+"D7M2",
+"D21M1",
+"D21M2",
+"D60M1",
+"D60M2",
+"D90M1",
+"D90M2"
+]
+},
+"gsm": {
+"GSM5257103": {
+"title": "Microglia day21 rep1",
+"group": "stroke",
+"desc": [
+"Microglia"
+]
+},
+"GSM5257104": {
+"title": "Microglia day21 rep2",
+"group": "stroke",
+"desc": [
+"Microglia"
+]
+},
+"GSM5257105": {
+"title": "Microglia day60 rep1",
+"group": "stroke",
+"desc": [
+"Microglia"
+]
+},
+"GSM5257106": {
+"title": "Microglia day60 rep2",
+"group": "stroke",
+"desc": [
+"Microglia"
+]
+},
+"GSM5257107": {
+"title": "Microglia day90 rep1",
+"group": "stroke",
+"desc": [
+"Microglia"
+]
+},
+"GSM5257108": {
+"title": "Microglia day90 rep2",
+"group": "stroke",
+"desc": [
+"Microglia"
+]
+},
+"GSM5257095": {
+"title": "Microglia Sham rep1",
+"group": "sham",
+"desc": [
+"Microglia"
+]
+},
+"GSM5257096": {
+"title": "Microglia Sham rep2",
+"group": "sham",
+"desc": [
+"Microglia"
+]
+}
+}
+},
+"GSE172456_p3": {
+"acc": "GSE172456",
+"note": "processed counts",
+"stroke": [
+"GSM5257099",
+"GSM5257100",
+"GSM5257101",
+"GSM5257102"
+],
+"control": [
+"GSM5257095",
+"GSM5257096"
+],
+"files": {
+"GSE172456_Raw_gene_counts_matrix.csv.gz": [
+"ShamM1",
+"ShamM2",
+"D1M1",
+"D1M2",
+"D3M1",
+"D3M2",
+"D7M1",
+"D7M2",
+"D21M1",
+"D21M2",
+"D60M1",
+"D60M2",
+"D90M1",
+"D90M2"
+]
+},
+"gsm": {
+"GSM5257099": {
+"title": "Microglia day3 rep1",
+"group": "stroke",
+"desc": [
+"Microglia"
+]
+},
+"GSM5257100": {
+"title": "Microglia day3 rep2",
+"group": "stroke",
+"desc": [
+"Microglia"
+]
+},
+"GSM5257101": {
+"title": "Microglia day7 rep1",
+"group": "stroke",
+"desc": [
+"Microglia"
+]
+},
+"GSM5257102": {
+"title": "Microglia day7 rep2",
+"group": "stroke",
+"desc": [
+"Microglia"
+]
+},
+"GSM5257095": {
+"title": "Microglia Sham rep1",
+"group": "sham",
+"desc": [
+"Microglia"
+]
+},
+"GSM5257096": {
+"title": "Microglia Sham rep2",
+"group": "sham",
+"desc": [
+"Microglia"
+]
+}
+}
+},
+"GSE175504_p1": {
+"acc": "GSE175504",
+"note": "processed counts",
+"stroke": [
+"GSM5335571",
+"GSM5335573",
+"GSM5335577"
+],
+"control": [
+"GSM5335570",
+"GSM5335572",
+"GSM5335576"
+],
+"files": {
+"GSE175504_Raw_Counts_All_samples.xlsx": [
+"231_WT_CL",
+"233_WT_CL",
+"276_WT_CL",
+"231_WT_IL",
+"233_WT_IL",
+"276_WT_IL",
+"208_KO_CL",
+"272_KO_CL",
+"278_KO_CL",
+"208_KO_IL",
+"272_KO_IL",
+"278_KO_IL"
+]
+},
+"gsm": {
+"GSM5335571": {
+"title": "WT_IL rep1",
+"group": "stroke",
+"desc": [
+"microglial cells"
+]
+},
+"GSM5335573": {
+"title": "WT_IL rep2",
+"group": "stroke",
+"desc": [
+"microglial cells"
+]
+},
+"GSM5335577": {
+"title": "WT_IL rep3",
+"group": "stroke",
+"desc": [
+"microglial cells"
+]
+},
+"GSM5335570": {
+"title": "WT_CL rep1",
+"group": "stroke",
+"desc": [
+"microglial cells"
+]
+},
+"GSM5335572": {
+"title": "WT_CL rep2",
+"group": "stroke",
+"desc": [
+"microglial cells"
+]
+},
+"GSM5335576": {
+"title": "WT_CL rep3",
+"group": "stroke",
+"desc": [
+"microglial cells"
+]
+}
+}
+},
+"GSE183439_p1": {
+"acc": "GSE183439",
+"note": "only non-standard supplementary files: check they hold per-sample values (not DE results only), else SRA reads",
+"stroke": [
+"GSM5557640",
+"GSM5557641",
+"GSM5557642",
+"GSM5557643"
+],
+"control": [
+"GSM5557636",
+"GSM5557637",
+"GSM5557638",
+"GSM5557639"
+],
+"files": {
+"GSE183439_ref_ont_gene_full_table.txt.gz": [
+"0",
+"0.1",
+"0.2",
+"0.3",
+"0.4",
+"0.5",
+"0.6",
+"0.7",
+"0.8",
+"0.9",
+"0.10",
+"0.11",
+"0.12",
+"0.13",
+"0.14",
+"0.15",
+"0.16",
+"0.17",
+"0.18",
+"0.19",
+"0.20",
+"0.21",
+"0.22",
+"0.23"
+]
+},
+"gsm": {
+"GSM5557640": {
+"title": "B1_Ischemia 6 h + Veh_rep1",
+"group": "stroke",
+"desc": [
+"ONT_BMK210602-AK229-01O0005-01",
+"Ischemia 6 h + Veh_brain tissue"
+]
+},
+"GSM5557641": {
+"title": "B2_Ischemia 6 h + Veh_rep2",
+"group": "stroke",
+"desc": [
+"ONT_BMK210602-AK229-01O0006-01",
+"Ischemia 6 h + Veh_brain tissue"
+]
+},
+"GSM5557642": {
+"title": "B3_Ischemia 6 h + Veh_rep3",
+"group": "stroke",
+"desc": [
+"ONT_BMK210602-AK229-01O0007-01",
+"Ischemia 6 h + Veh_brain tissue"
+]
+},
+"GSM5557643": {
+"title": "B4_Ischemia 6 h + Veh_rep4",
+"group": "stroke",
+"desc": [
+"ONT_BMK210602-AK229-01O0008-01",
+"Ischemia 6 h + Veh_brain tissue"
+]
+},
+"GSM5557636": {
+"title": "A1_Sham_rep 1",
+"group": "sham",
+"desc": [
+"ONT_BMK210602-AK229-01O0001-01",
+"Sham_brain tissue"
+]
+},
+"GSM5557637": {
+"title": "A2_Sham_rep 2",
+"group": "sham",
+"desc": [
+"ONT_BMK210602-AK229-01O0002-01",
+"Sham_brain tissue"
+]
+},
+"GSM5557638": {
+"title": "A3_Sham_rep 3",
+"group": "sham",
+"desc": [
+"ONT_BMK210602-AK229-01O0003-01",
+"Sham_brain tissue"
+]
+},
+"GSM5557639": {
+"title": "A4_Sham_rep 4",
+"group": "sham",
+"desc": [
+"ONT_BMK210602-AK229-01O0004-01",
+"Sham_brain tissue"
+]
+}
+}
+},
+"GSE190171_p1": {
+"acc": "GSE190171",
+"note": "processed counts",
+"stroke": [
+"GSM5717614",
+"GSM5717615",
+"GSM5717616",
+"GSM5717617"
+],
+"control": [
+"GSM5717621",
+"GSM5717622",
+"GSM5717623",
+"GSM5717624",
+"GSM5717625"
+],
+"files": {
+"GSE190171_genes.rawcount.anno.xlsx": [
+"postischemic_ctrl_#1",
+"postischemic_ctrl_#2",
+"postischemic_ctrl_#3",
+"postischemic_ctrl_#4",
+"sham_ctrl_#1_R1.fq.gz",
+"sham_ctrl_#2_R1.fq.gz",
+"sham_ctrl_#3_R1.fq.gz",
+"sham_ctrl_#4_R1.fq.gz",
+"sham_ctrl_#5_R1.fq.gz",
+"postischemic_cKO_#1",
+"postischemic_cKO_#2",
+"postischemic_cKO_#3",
+"postischemic_cKO_#4",
+"sham_cKO_#1",
+"sham_cKO_#2",
+"sham_cKO_#3"
+]
+},
+"gsm": {
+"GSM5717614": {
+"title": "brain single cells, postischemic_ctrl_1",
+"group": "stroke",
+"desc": [
+"postischemic Vdrf/f mice"
+]
+},
+"GSM5717615": {
+"title": "brain single cells, postischemic_ctrl_2",
+"group": "stroke",
+"desc": [
+"postischemic Vdrf/f mice"
+]
+},
+"GSM5717616": {
+"title": "brain single cells, postischemic_ctrl_3",
+"group": "stroke",
+"desc": [
+"postischemic Vdrf/f mice"
+]
+},
+"GSM5717617": {
+"title": "brain single cells, postischemic_ctrl_4",
+"group": "stroke",
+"desc": [
+"postischemic Vdrf/f mice"
+]
+},
+"GSM5717621": {
+"title": "brain single cells, sham_ctrl_1",
+"group": "sham",
+"desc": [
+"sham Vdrf/f mice"
+]
+},
+"GSM5717622": {
+"title": "brain single cells, sham_ctrl_2",
+"group": "sham",
+"desc": [
+"sham Vdrf/f mice"
+]
+},
+"GSM5717623": {
+"title": "brain single cells, sham_ctrl_3",
+"group": "sham",
+"desc": [
+"sham Vdrf/f mice"
+]
+},
+"GSM5717624": {
+"title": "brain single cells, sham_ctrl_4",
+"group": "sham",
+"desc": [
+"sham Vdrf/f mice"
+]
+},
+"GSM5717625": {
+"title": "brain single cells, sham_ctrl_5",
+"group": "sham",
+"desc": [
+"sham Vdrf/f mice"
+]
+}
+}
+},
+"GSE194326_p2": {
+"acc": "GSE194326",
+"note": "only non-standard supplementary files: check they hold per-sample values (not DE results only), else SRA reads",
+"stroke": [
+"GSM5833514",
+"GSM5833515",
+"GSM5833520"
+],
+"control": [
+"GSM5833516",
+"GSM5833517"
+],
+"files": {
+"GSE194326_HDAC3_inhibitor_vs_NaCl.txt.gz": [
+"H3i_1.1",
+"H3i_2.1",
+"Nacl_1.1",
+"NaCl_2.1",
+"H3i",
+"NaCl",
+"log2FoldChange",
+"pvalue",
+"padj",
+"gene_chr",
+"gene_start",
+"gene_end",
+"gene_length",
+"H3i_1_count",
+"H3i_2_count",
+"Nacl_1_count",
+"NaCl_2_count",
+"H3i_1_fpkm",
+"H3i_2_fpkm",
+"Nacl_1_fpkm",
+"NaCl_2_fpkm"
+],
+"GSE194326_PTS_+_RS_vs_RS.txt.gz": [
+"A1PR_count",
+"A2PR_count",
+"B1RS_count",
+"B2RS_count",
+"A1PR_fpkm",
+"A2PR_fpkm",
+"B1RS_fpkm",
+"B2RS_fpkm",
+"gene_chr",
+"gene_start",
+"gene_end",
+"gene_length"
+]
+},
+"gsm": {
+"GSM5833514": {
+"title": "PTS + RS rep1 [A1PR]",
+"group": "stroke",
+"desc": [
+"PTS + RS vs RS.txt",
+"Brain"
+]
+},
+"GSM5833515": {
+"title": "PTS + RS rep2 [A2PR]",
+"group": "stroke",
+"desc": [
+"PTS + RS vs RS.txt",
+"Brain"
+]
+},
+"GSM5833520": {
+"title": "NaCl treatment rep1 [Nacl_1]",
+"group": "stroke",
+"desc": [
+"HDAC3 inhibitor vs NaCl.txt",
+"Brain"
+]
+},
+"GSM5833516": {
+"title": "RS rep1 [B1RS]",
+"group": "naive_control",
+"desc": [
+"PTS + RS vs RS.txt",
+"Brain"
+]
+},
+"GSM5833517": {
+"title": "RS rep2 [B2RS]",
+"group": "naive_control",
+"desc": [
+"PTS + RS vs RS.txt",
+"Brain"
+]
+}
+}
+},
+"GSE197341_p1": {
+"acc": "GSE197341",
+"note": "processed table, normalised values only (no counts)",
+"stroke": [
+"GSM5914839",
+"GSM5914840",
+"GSM5914841",
+"GSM5914842"
+],
+"control": [
+"GSM5914826",
+"GSM5914827",
+"GSM5914828"
+],
+"files": {
+"GSE197341_expression_matrix.mtx.gz": [
+"<unreadable>"
+]
+},
+"gsm": {
+"GSM5914839": {
+"title": "Cerebral cortex, dMCAO, d28, rep1",
+"group": "stroke",
+"desc": [
+"single nucleus RNA seq",
+"brain"
+]
+},
+"GSM5914840": {
+"title": "Cerebral cortex, dMCAO, d28, rep2",
+"group": "stroke",
+"desc": [
+"single nucleus RNA seq",
+"brain"
+]
+},
+"GSM5914841": {
+"title": "Cerebral cortex, dMCAO, d28, rep3",
+"group": "stroke",
+"desc": [
+"single nucleus RNA seq",
+"brain"
+]
+},
+"GSM5914842": {
+"title": "Cerebral cortex, dMCAO, d28, rep4",
+"group": "stroke",
+"desc": [
+"single nucleus RNA seq",
+"brain"
+]
+},
+"GSM5914826": {
+"title": "Cerebral cortex, sham, rep1",
+"group": "sham",
+"desc": [
+"single nucleus RNA seq",
+"brain"
+]
+},
+"GSM5914827": {
+"title": "Cerebral cortex, sham, rep2",
+"group": "sham",
+"desc": [
+"single nucleus RNA seq",
+"brain"
+]
+},
+"GSM5914828": {
+"title": "Cerebral cortex, sham, rep3",
+"group": "sham",
+"desc": [
+"single nucleus RNA seq",
+"brain"
+]
+}
+}
+},
+"GSE197341_p2": {
+"acc": "GSE197341",
+"note": "processed table, normalised values only (no counts)",
+"stroke": [
+"GSM5914829",
+"GSM5914830",
+"GSM5914831",
+"GSM5914832",
+"GSM5914833",
+"GSM5914834",
+"GSM5914835",
+"GSM5914836",
+"GSM5914837",
+"GSM5914838"
+],
+"control": [
+"GSM5914826",
+"GSM5914827",
+"GSM5914828"
+],
+"files": {
+"GSE197341_expression_matrix.mtx.gz": [
+"<unreadable>"
+]
+},
+"gsm": {
+"GSM5914829": {
+"title": "Cerebral cortex, dMCAO, d3, rep1",
+"group": "stroke",
+"desc": [
+"single nucleus RNA seq",
+"brain"
+]
+},
+"GSM5914830": {
+"title": "Cerebral cortex, dMCAO, d3, rep2",
+"group": "stroke",
+"desc": [
+"single nucleus RNA seq",
+"brain"
+]
+},
+"GSM5914831": {
+"title": "Cerebral cortex, dMCAO, d3, rep3",
+"group": "stroke",
+"desc": [
+"single nucleus RNA seq",
+"brain"
+]
+},
+"GSM5914832": {
+"title": "Cerebral cortex, dMCAO, d7, rep1",
+"group": "stroke",
+"desc": [
+"single nucleus RNA seq",
+"brain"
+]
+},
+"GSM5914833": {
+"title": "Cerebral cortex, dMCAO, d7, rep2",
+"group": "stroke",
+"desc": [
+"single nucleus RNA seq",
+"brain"
+]
+},
+"GSM5914834": {
+"title": "Cerebral cortex, dMCAO, d7, rep3",
+"group": "stroke",
+"desc": [
+"single nucleus RNA seq",
+"brain"
+]
+},
+"GSM5914835": {
+"title": "Cerebral cortex, dMCAO, d7, rep4",
+"group": "stroke",
+"desc": [
+"single nucleus RNA seq",
+"brain"
+]
+},
+"GSM5914836": {
+"title": "Cerebral cortex, dMCAO, d14, rep1",
+"group": "stroke",
+"desc": [
+"single nucleus RNA seq",
+"brain"
+]
+},
+"GSM5914837": {
+"title": "Cerebral cortex, dMCAO, d14, rep2",
+"group": "stroke",
+"desc": [
+"single nucleus RNA seq",
+"brain"
+]
+},
+"GSM5914838": {
+"title": "Cerebral cortex, dMCAO, d14, rep3",
+"group": "stroke",
+"desc": [
+"single nucleus RNA seq",
+"brain"
+]
+},
+"GSM5914826": {
+"title": "Cerebral cortex, sham, rep1",
+"group": "sham",
+"desc": [
+"single nucleus RNA seq",
+"brain"
+]
+},
+"GSM5914827": {
+"title": "Cerebral cortex, sham, rep2",
+"group": "sham",
+"desc": [
+"single nucleus RNA seq",
+"brain"
+]
+},
+"GSM5914828": {
+"title": "Cerebral cortex, sham, rep3",
+"group": "sham",
+"desc": [
+"single nucleus RNA seq",
+"brain"
+]
+}
+}
+},
+"GSE199066_p1": {
+"acc": "GSE199066",
+"note": "processed counts",
+"stroke": [
+"GSM5963666",
+"GSM5963667",
+"GSM5963668",
+"GSM5963672",
+"GSM5963673",
+"GSM5963674"
+],
+"control": [
+"GSM5963669",
+"GSM5963670",
+"GSM5963671",
+"GSM5963675",
+"GSM5963676",
+"GSM5963677"
+],
+"files": {
+"GSE199066_All.counts.exp.txt.gz": [
+"LN1",
+"LN2",
+"LN3",
+"LS1",
+"LS2",
+"LS4",
+"PN1",
+"PN2",
+"PN3",
+"PS1",
+"PS2",
+"PS3"
+]
+},
+"gsm": {
+"GSM5963666": {
+"title": "MCAO1 [LS1]",
+"group": "stroke",
+"desc": [
+"Brain"
+]
+},
+"GSM5963667": {
+"title": "MCAO2 [LS2]",
+"group": "stroke",
+"desc": [
+"Brain"
+]
+},
+"GSM5963668": {
+"title": "MCAO3 [LS3]",
+"group": "stroke",
+"desc": [
+"Brain"
+]
+},
+"GSM5963672": {
+"title": "PI1 [PS1]",
+"group": "stroke",
+"desc": [
+"Brain"
+]
+},
+"GSM5963673": {
+"title": "PI2 [PS2]",
+"group": "stroke",
+"desc": [
+"Brain"
+]
+},
+"GSM5963674": {
+"title": "PI3 [PS3]",
+"group": "stroke",
+"desc": [
+"Brain"
+]
+},
+"GSM5963669": {
+"title": "Control1 [LN1]",
+"group": "sham",
+"desc": [
+"Brain"
+]
+},
+"GSM5963670": {
+"title": "Control2 [LN2]",
+"group": "sham",
+"desc": [
+"Brain"
+]
+},
+"GSM5963671": {
+"title": "Control3 [LN3]",
+"group": "sham",
+"desc": [
+"Brain"
+]
+},
+"GSM5963675": {
+"title": "Control4 [PN1]",
+"group": "sham",
+"desc": [
+"Brain"
+]
+},
+"GSM5963676": {
+"title": "Control5 [PN2]",
+"group": "sham",
+"desc": [
+"Brain"
+]
+},
+"GSM5963677": {
+"title": "Control6 [PN3]",
+"group": "sham",
+"desc": [
+"Brain"
+]
+}
+}
+},
+"GSE201054_p1": {
+"acc": "GSE201054",
+"note": "processed counts",
+"stroke": [
+"GSM6049684",
+"GSM6049685"
+],
+"control": [
+"GSM6049686",
+"GSM6049687"
+],
+"files": {
+"GSE201054_Count_data.xlsx": [
+"Sham Blood N1",
+"Sham Blood N2",
+"MCAO Blood N1",
+"MCAO Blood N2",
+"MCAO Brain N1",
+"MCAO Brain N2"
+]
+},
+"gsm": {
+"GSM6049684": {
+"title": "WT tMCAO blood 1",
+"group": "stroke",
+"desc": [
+"tMCAO model",
+"CD8+TRLs"
+]
+},
+"GSM6049685": {
+"title": "WT tMCAO blood 2",
+"group": "stroke",
+"desc": [
+"tMCAO model",
+"CD8+TRLs"
+]
+},
+"GSM6049686": {
+"title": "WT sham blood 1",
+"group": "sham",
+"desc": [
+"Sham model",
+"CD8+TRLs"
+]
+},
+"GSM6049687": {
+"title": "WT sham blood 2",
+"group": "sham",
+"desc": [
+"Sham model",
+"CD8+TRLs"
+]
+}
+}
+},
+"GSE202391_p1": {
+"acc": "GSE202391",
+"note": "only non-standard supplementary files: check they hold per-sample values (not DE results only), else SRA reads",
+"stroke": [
+"GSM6116758",
+"GSM6116760",
+"GSM6116761"
+],
+"control": [
+"GSM6116763",
+"GSM6116764",
+"GSM6116766"
+],
+"files": {
+"GSE202391_gene.description.txt.gz": [
+"chromosome",
+"start",
+"end",
+"length",
+"IR24_1_readcount",
+"IR24_2_readcount",
+"IR24_3_readcount",
+"Sham_1_readcount",
+"Sham_2_readcount",
+"Sham_3_readcount",
+"IR24_1_fpkm",
+"IR24_2_fpkm",
+"IR24_3_fpkm",
+"Sham_1_fpkm",
+"Sham_2_fpkm",
+"Sham_3_fpkm",
+"IR24_group_fpkm",
+"sham_group_fpkm",
+"IR24_readcount(IR24vssham)",
+"sham_readcount(IR24vssham)"
+],
+"GSE202391_gene.fasta.gz": [
+"<unreadable>"
+]
+},
+"gsm": {
+"GSM6116758": {
+"title": "Ischemia 1.5 h Reperfusion 24 h (IR24) _rep1",
+"group": "stroke",
+"desc": [
+"Hippocampus"
+]
+},
+"GSM6116760": {
+"title": "Ischemia 1.5 h Reperfusion 24 h (IR24) _rep2",
+"group": "stroke",
+"desc": [
+"Hippocampus"
+]
+},
+"GSM6116761": {
+"title": "Ischemia 1.5 h Reperfusion 24 h (IR24) _rep3",
+"group": "stroke",
+"desc": [
+"Hippocampus"
+]
+},
+"GSM6116763": {
+"title": "Sham _rep1",
+"group": "sham",
+"desc": [
+"Hippocampus"
+]
+},
+"GSM6116764": {
+"title": "Sham _rep2",
+"group": "sham",
+"desc": [
+"Hippocampus"
+]
+},
+"GSM6116766": {
+"title": "Sham _rep3",
+"group": "sham",
+"desc": [
+"Hippocampus"
+]
+}
+}
+},
+"GSE207034_p1": {
+"acc": "GSE207034",
+"note": "processed table, normalised values only (no counts)",
+"stroke": [
+"GSM6268640",
+"GSM6268641",
+"GSM6268642"
+],
+"control": [
+"GSM6268637",
+"GSM6268638",
+"GSM6268639"
+],
+"files": {
+"GSE207034_genes_fpkm_expression.txt.gz": [
+"start",
+"end",
+"FPKM.PT1",
+"FPKM.PT2",
+"FPKM.PT3",
+"FPKM.Pushen1",
+"FPKM.Pushen2",
+"FPKM.Pushen3",
+"FPKM.Sham1",
+"FPKM.Sham2",
+"FPKM.Sham3",
+"count.PT1",
+"count.PT2",
+"count.PT3",
+"count.Pushen1",
+"count.Pushen2",
+"count.Pushen3",
+"count.Sham1",
+"count.Sham2",
+"count.Sham3"
+]
+},
+"gsm": {
+"GSM6268640": {
+"title": "PT1，Day28",
+"group": "stroke",
+"desc": [
+"brain"
+]
+},
+"GSM6268641": {
+"title": "PT2，Day28",
+"group": "stroke",
+"desc": [
+"brain"
+]
+},
+"GSM6268642": {
+"title": "PT3，Day28",
+"group": "stroke",
+"desc": [
+"brain"
+]
+},
+"GSM6268637": {
+"title": "Sham1，Day28",
+"group": "sham",
+"desc": [
+"brain"
+]
+},
+"GSM6268638": {
+"title": "Sham2，Day28",
+"group": "sham",
+"desc": [
+"brain"
+]
+},
+"GSM6268639": {
+"title": "Sham3，Day28",
+"group": "sham",
+"desc": [
+"brain"
+]
+}
+}
+},
+"GSE211253_p1": {
+"acc": "GSE211253",
+"note": "only non-standard supplementary files: check they hold per-sample values (not DE results only), else SRA reads",
+"stroke": [
+"GSM6459991",
+"GSM6459992",
+"GSM6459993",
+"GSM6459994"
+],
+"control": [
+"GSM6459987",
+"GSM6459988",
+"GSM6459989",
+"GSM6459990"
+],
+"files": {
+"GSE211253_Matrix.txt.gz": [
+"MCAO1",
+"MCAO2",
+"MCAO3",
+"MCAO4",
+"EA1",
+"EA2",
+"EA3",
+"EA4",
+"Sham1",
+"Sham2",
+"Sham3"
+]
+},
+"gsm": {
+"GSM6459991": {
+"title": "Model1",
+"group": "stroke",
+"desc": [
+"Brain tissue"
+]
+},
+"GSM6459992": {
+"title": "Model2",
+"group": "stroke",
+"desc": [
+"Brain tissue"
+]
+},
+"GSM6459993": {
+"title": "Model3",
+"group": "stroke",
+"desc": [
+"Brain tissue"
+]
+},
+"GSM6459994": {
+"title": "Model4",
+"group": "stroke",
+"desc": [
+"Brain tissue"
+]
+},
+"GSM6459987": {
+"title": "Control1",
+"group": "naive_control",
+"desc": [
+"Brain tissue"
+]
+},
+"GSM6459988": {
+"title": "Control2",
+"group": "naive_control",
+"desc": [
+"Brain tissue"
+]
+},
+"GSM6459989": {
+"title": "Control3",
+"group": "naive_control",
+"desc": [
+"Brain tissue"
+]
+},
+"GSM6459990": {
+"title": "Control4",
+"group": "naive_control",
+"desc": [
+"Brain tissue"
+]
+}
+}
+},
+"GSE221379_p1": {
+"acc": "GSE221379",
+"note": "only non-standard supplementary files: check they hold per-sample values (not DE results only), else SRA reads",
+"stroke": [
+"GSM6862211",
+"GSM6862212",
+"GSM6862213",
+"GSM6862214"
+],
+"control": [
+"GSM6862207",
+"GSM6862208",
+"GSM6862209",
+"GSM6862210"
+],
+"files": {
+"GSE221379_ProcessedDataFile_Log2FC_Z-Scores.xlsx": []
+},
+"gsm": {
+"GSM6862211": {
+"title": "tMCAO5",
+"group": "stroke",
+"desc": [
+"brain"
+]
+},
+"GSM6862212": {
+"title": "tMCAO6",
+"group": "stroke",
+"desc": [
+"brain"
+]
+},
+"GSM6862213": {
+"title": "tMCAO7",
+"group": "stroke",
+"desc": [
+"brain"
+]
+},
+"GSM6862214": {
+"title": "tMCAO8",
+"group": "stroke",
+"desc": [
+"brain"
+]
+},
+"GSM6862207": {
+"title": "SHAM1",
+"group": "sham",
+"desc": [
+"brain"
+]
+},
+"GSM6862208": {
+"title": "SHAM2",
+"group": "sham",
+"desc": [
+"brain"
+]
+},
+"GSM6862209": {
+"title": "SHAM3",
+"group": "sham",
+"desc": [
+"brain"
+]
+},
+"GSM6862210": {
+"title": "SHAM4",
+"group": "sham",
+"desc": [
+"brain"
+]
+}
+}
+},
+"GSE225110_p4": {
+"acc": "GSE225110",
+"note": "RAW tar (per-sample files; no counts table)",
+"stroke": [
+"GSM7039581",
+"GSM7039584",
+"GSM7039586",
+"GSM7039587",
+"GSM7039591",
+"GSM7039595",
+"GSM7039597",
+"GSM7039603",
+"GSM7039607",
+"GSM7039611",
+"GSM7039616",
+"GSM7039618"
+],
+"control": [
+"GSM7039577",
+"GSM7039579",
+"GSM7039601",
+"GSM7039602",
+"GSM7039604",
+"GSM7039608",
+"GSM7039612",
+"GSM7039614",
+"GSM7039615",
+"GSM7039617"
+],
+"files": {
+"GSE225110_RAW.tar": [
+"TAR:GSM7039487_110_IP.genes.results.gz",
+"TAR:GSM7039488_111_IP.genes.results.gz",
+"TAR:GSM7039489_114_IP.genes.results.gz",
+"TAR:GSM7039490_133_IP.genes.results.gz",
+"TAR:GSM7039491_157_Input.genes.results.gz",
+"TAR:GSM7039492_157_IP.genes.results.gz",
+"TAR:GSM7039493_159_IP.genes.results.gz",
+"TAR:GSM7039494_161_IP.genes.results.gz",
+"TAR:GSM7039495_182_Input.genes.results.gz",
+"TAR:GSM7039496_182_IP.genes.results.gz",
+"TAR:GSM7039497_183_IP.genes.results.gz",
+"TAR:GSM7039498_184_IP.genes.results.gz",
+"TAR:GSM7039499_191_IP.genes.results.gz",
+"TAR:GSM7039500_193_IP.genes.results.gz",
+"TAR:GSM7039501_196_Input.genes.results.gz",
+"TAR:GSM7039502_196_IP.genes.results.gz",
+"TAR:GSM7039503_198_IP.genes.results.gz",
+"TAR:GSM7039504_202_IP.genes.results.gz",
+"TAR:GSM7039505_203_IP.genes.results.gz",
+"TAR:GSM7039506_222_Input.genes.results.gz",
+"TAR:GSM7039507_222_IP.genes.results.gz",
+"TAR:GSM7039508_223_Input.genes.results.gz",
+"TAR:GSM7039509_223_IP.genes.results.gz",
+"TAR:GSM7039510_228_IP.genes.results.gz",
+"TAR:GSM7039511_230_IP.genes.results.gz",
+"TAR:GSM7039512_277_IP.genes.results.gz",
+"TAR:GSM7039513_287_IP.genes.results.gz",
+"TAR:GSM7039514_288_IP.genes.results.gz",
+"TAR:GSM7039515_289_IP.genes.results.gz",
+"TAR:GSM7039516_300_IP.genes.results.gz",
+"TAR:GSM7039517_305_Input.genes.results.gz",
+"TAR:GSM7039518_305_IP.genes.results.gz",
+"TAR:GSM7039519_306_IP.genes.results.gz",
+"TAR:GSM7039520_311_IP.genes.results.gz",
+"TAR:GSM7039521_317_IP.genes.results.gz",
+"TAR:GSM7039522_326_IP.genes.results.gz",
+"TAR:GSM7039523_331_Input.genes.results.gz",
+"TAR:GSM7039524_331_IP.genes.results.gz",
+"TAR:GSM7039525_338_IP.genes.results.gz",
+"TAR:GSM7039526_350_IP.genes.results.gz"
+]
+},
+"gsm": {
+"GSM7039581": {
+"title": "Microglia IP, male, stroke, 3 days (IP_107)",
+"group": "stroke",
+"desc": [
+"Brain"
+]
+},
+"GSM7039584": {
+"title": "Microglia IP, female, stroke, 3 days (IP_110)",
+"group": "stroke",
+"desc": [
+"Brain"
+]
+},
+"GSM7039586": {
+"title": "Microglia IP, male, stroke, 3 days (IP_149)",
+"group": "stroke",
+"desc": [
+"Brain"
+]
+},
+"GSM7039587": {
+"title": "Microglia IP, female, stroke, 3 days (IP_151)",
+"group": "stroke",
+"desc": [
+"Brain"
+]
+},
+"GSM7039591": {
+"title": "Microglia IP, female, stroke, 3 days (IP_182)",
+"group": "stroke",
+"desc": [
+"Brain"
+]
+},
+"GSM7039595": {
+"title": "Microglia IP, male, stroke, 3 days (IP_196)",
+"group": "stroke",
+"desc": [
+"Brain"
+]
+},
+"GSM7039597": {
+"title": "Microglia IP, female, stroke, 3 days (IP_210)",
+"group": "stroke",
+"desc": [
+"Brain"
+]
+},
+"GSM7039603": {
+"title": "Microglia IP, male, stroke, 3 days (IP_221)",
+"group": "stroke",
+"desc": [
+"Brain"
+]
+},
+"GSM7039607": {
+"title": "Microglia IP, female, stroke, 3 days (IP_241)",
+"group": "stroke",
+"desc": [
+"Brain"
+]
+},
+"GSM7039611": {
+"title": "Microglia IP, male, stroke, 3 days (IP_252)",
+"group": "stroke",
+"desc": [
+"Brain"
+]
+},
+"GSM7039616": {
+"title": "Microglia IP, female, stroke, 3 days (IP_93)",
+"group": "stroke",
+"desc": [
+"Brain"
+]
+},
+"GSM7039618": {
+"title": "Microglia IP, male, stroke, 3 days (IP_98)",
+"group": "stroke",
+"desc": [
+"Brain"
+]
+},
+"GSM7039577": {
+"title": "Microglia IP, female, sham, 3 days (IP_100)",
+"group": "sham",
+"desc": [
+"Brain"
+]
+},
+"GSM7039579": {
+"title": "Microglia IP, male, sham, 3 days (IP_104)",
+"group": "sham",
+"desc": [
+"Brain"
+]
+},
+"GSM7039601": {
+"title": "Microglia IP, female, sham, 3 days (IP_218)",
+"group": "sham",
+"desc": [
+"Brain"
+]
+},
+"GSM7039602": {
+"title": "Microglia IP, female, sham, 3 days (IP_219)",
+"group": "sham",
+"desc": [
+"Brain"
+]
+},
+"GSM7039604": {
+"title": "Microglia IP, male, sham, 3 days (IP_223)",
+"group": "sham",
+"desc": [
+"Brain"
+]
+},
+"GSM7039608": {
+"title": "Microglia IP, female, sham, 3 days (IP_243)",
+"group": "sham",
+"desc": [
+"Brain"
+]
+},
+"GSM7039612": {
+"title": "Microglia IP, male, sham, 3 days (IP_253)",
+"group": "sham",
+"desc": [
+"Brain"
+]
+},
+"GSM7039614": {
+"title": "Microglia IP, female, sham, 3 days (IP_88)",
+"group": "sham",
+"desc": [
+"Brain"
+]
+},
+"GSM7039615": {
+"title": "Microglia IP, male, sham, 3 days (IP_91)",
+"group": "sham",
+"desc": [
+"Brain"
+]
+},
+"GSM7039617": {
+"title": "Microglia IP, male, sham, 3 days (IP_97)",
+"group": "sham",
+"desc": [
+"Brain"
+]
+}
+}
+},
+"GSE225948_p1": {
+"acc": "GSE225948",
+"note": "RAW tar (per-sample matrices)",
+"stroke": [
+"GSM7060837",
+"GSM7060838",
+"GSM7060839",
+"GSM7060840"
+],
+"control": [
+"GSM7060833",
+"GSM7060834",
+"GSM7060835",
+"GSM7060836"
+],
+"files": {
+"GSE225948_RAW.tar": [
+"TAR:GSM7060815_Brain_GR180716_counts.csv.gz",
+"TAR:GSM7060815_Brain_GR180716_metadata.csv.gz",
+"TAR:GSM7060816_Brain_GR181128_counts.csv.gz",
+"TAR:GSM7060816_Brain_GR181128_metadata.csv.gz",
+"TAR:GSM7060817_Brain_GR181212_counts.csv.gz",
+"TAR:GSM7060817_Brain_GR181212_metadata.csv.gz",
+"TAR:GSM7060818_Brain_GR190110_counts.csv.gz",
+"TAR:GSM7060818_Brain_GR190110_metadata.csv.gz",
+"TAR:GSM7060819_Brain_GR180426_counts.csv.gz",
+"TAR:GSM7060819_Brain_GR180426_metadata.csv.gz",
+"TAR:GSM7060820_Brain_GR180614_counts.csv.gz",
+"TAR:GSM7060820_Brain_GR180614_metadata.csv.gz",
+"TAR:GSM7060821_Brain_GR180919_counts.csv.gz",
+"TAR:GSM7060821_Brain_GR180919_metadata.csv.gz",
+"TAR:GSM7060822_Brain_GR181024_counts.csv.gz",
+"TAR:GSM7060822_Brain_GR181024_metadata.csv.gz",
+"TAR:GSM7060823_Brain_GR180125_counts.csv.gz",
+"TAR:GSM7060823_Brain_GR180125_metadata.csv.gz",
+"TAR:GSM7060824_Brain_GR180613_counts.csv.gz",
+"TAR:GSM7060824_Brain_GR180613_metadata.csv.gz",
+"TAR:GSM7060825_Brain_GR180905_counts.csv.gz",
+"TAR:GSM7060825_Brain_GR180905_metadata.csv.gz",
+"TAR:GSM7060826_Brain_GR181114_counts.csv.gz",
+"TAR:GSM7060826_Brain_GR181114_metadata.csv.gz",
+"TAR:GSM7060827_Brain_aged_GR210708_counts.csv.gz",
+"TAR:GSM7060827_Brain_aged_GR210708_metadata.csv.gz",
+"TAR:GSM7060828_Brain_aged_GR200728_counts.csv.gz",
+"TAR:GSM7060828_Brain_aged_GR200728_metadata.csv.gz",
+"TAR:GSM7060829_Brain_aged_GR200723_counts.csv.gz",
+"TAR:GSM7060829_Brain_aged_GR200723_metadata.csv.gz",
+"TAR:GSM7060830_Brain_aged_GR200716_counts.csv.gz",
+"TAR:GSM7060830_Brain_aged_GR200716_metadata.csv.gz",
+"TAR:GSM7060831_Brain_aged_GR210225_counts.csv.gz",
+"TAR:GSM7060831_Brain_aged_GR210225_metadata.csv.gz",
+"TAR:GSM7060832_Brain_aged_GR200812_counts.csv.gz",
+"TAR:GSM7060832_Brain_aged_GR200812_metadata.csv.gz",
+"TAR:GSM7060833_Blood_GR18110701_counts.csv.gz",
+"TAR:GSM7060833_Blood_GR18110701_metadata.csv.gz",
+"TAR:GSM7060834_Blood_GR18121901_counts.csv.gz",
+"TAR:GSM7060834_Blood_GR18121901_metadata.csv.gz"
+]
+},
+"gsm": {
+"GSM7060837": {
+"title": "peripheral blood young Stroke Day 2 replicate1 (male)",
+"group": "stroke",
+"desc": [
+"Drop-seq",
+"peripheral blood"
+]
+},
+"GSM7060838": {
+"title": "peripheral blood young Stroke Day 2 replicate2 (male)",
+"group": "stroke",
+"desc": [
+"Drop-seq",
+"peripheral blood"
+]
+},
+"GSM7060839": {
+"title": "peripheral blood young Stroke Day 2 replicate3 (male)",
+"group": "stroke",
+"desc": [
+"Drop-seq",
+"peripheral blood"
+]
+},
+"GSM7060840": {
+"title": "peripheral blood young Stroke Day 2 replicate4 (male)",
+"group": "stroke",
+"desc": [
+"Drop-seq",
+"peripheral blood"
+]
+},
+"GSM7060833": {
+"title": "peripheral blood young Sham Day 2 replicate1 (male)",
+"group": "sham",
+"desc": [
+"Drop-seq",
+"peripheral blood"
+]
+},
+"GSM7060834": {
+"title": "peripheral blood young Sham Day 2 replicate2 (male)",
+"group": "sham",
+"desc": [
+"Drop-seq",
+"peripheral blood"
+]
+},
+"GSM7060835": {
+"title": "peripheral blood young Sham Day 2 replicate3 (male)",
+"group": "sham",
+"desc": [
+"Drop-seq",
+"peripheral blood"
+]
+},
+"GSM7060836": {
+"title": "peripheral blood young Sham Day 2 replicate4 (male)",
+"group": "sham",
+"desc": [
+"Drop-seq",
+"peripheral blood"
+]
+}
+}
+},
+"GSE225948_p3": {
+"acc": "GSE225948",
+"note": "RAW tar (per-sample matrices)",
+"stroke": [
+"GSM7060819",
+"GSM7060820",
+"GSM7060821",
+"GSM7060822",
+"GSM7060829",
+"GSM7060830",
+"GSM7060831"
+],
+"control": [
+"GSM7060815",
+"GSM7060816",
+"GSM7060817",
+"GSM7060818",
+"GSM7060827",
+"GSM7060828"
+],
+"files": {
+"GSE225948_RAW.tar": [
+"TAR:GSM7060815_Brain_GR180716_counts.csv.gz",
+"TAR:GSM7060815_Brain_GR180716_metadata.csv.gz",
+"TAR:GSM7060816_Brain_GR181128_counts.csv.gz",
+"TAR:GSM7060816_Brain_GR181128_metadata.csv.gz",
+"TAR:GSM7060817_Brain_GR181212_counts.csv.gz",
+"TAR:GSM7060817_Brain_GR181212_metadata.csv.gz",
+"TAR:GSM7060818_Brain_GR190110_counts.csv.gz",
+"TAR:GSM7060818_Brain_GR190110_metadata.csv.gz",
+"TAR:GSM7060819_Brain_GR180426_counts.csv.gz",
+"TAR:GSM7060819_Brain_GR180426_metadata.csv.gz",
+"TAR:GSM7060820_Brain_GR180614_counts.csv.gz",
+"TAR:GSM7060820_Brain_GR180614_metadata.csv.gz",
+"TAR:GSM7060821_Brain_GR180919_counts.csv.gz",
+"TAR:GSM7060821_Brain_GR180919_metadata.csv.gz",
+"TAR:GSM7060822_Brain_GR181024_counts.csv.gz",
+"TAR:GSM7060822_Brain_GR181024_metadata.csv.gz",
+"TAR:GSM7060823_Brain_GR180125_counts.csv.gz",
+"TAR:GSM7060823_Brain_GR180125_metadata.csv.gz",
+"TAR:GSM7060824_Brain_GR180613_counts.csv.gz",
+"TAR:GSM7060824_Brain_GR180613_metadata.csv.gz",
+"TAR:GSM7060825_Brain_GR180905_counts.csv.gz",
+"TAR:GSM7060825_Brain_GR180905_metadata.csv.gz",
+"TAR:GSM7060826_Brain_GR181114_counts.csv.gz",
+"TAR:GSM7060826_Brain_GR181114_metadata.csv.gz",
+"TAR:GSM7060827_Brain_aged_GR210708_counts.csv.gz",
+"TAR:GSM7060827_Brain_aged_GR210708_metadata.csv.gz",
+"TAR:GSM7060828_Brain_aged_GR200728_counts.csv.gz",
+"TAR:GSM7060828_Brain_aged_GR200728_metadata.csv.gz",
+"TAR:GSM7060829_Brain_aged_GR200723_counts.csv.gz",
+"TAR:GSM7060829_Brain_aged_GR200723_metadata.csv.gz",
+"TAR:GSM7060830_Brain_aged_GR200716_counts.csv.gz",
+"TAR:GSM7060830_Brain_aged_GR200716_metadata.csv.gz",
+"TAR:GSM7060831_Brain_aged_GR210225_counts.csv.gz",
+"TAR:GSM7060831_Brain_aged_GR210225_metadata.csv.gz",
+"TAR:GSM7060832_Brain_aged_GR200812_counts.csv.gz",
+"TAR:GSM7060832_Brain_aged_GR200812_metadata.csv.gz",
+"TAR:GSM7060833_Blood_GR18110701_counts.csv.gz",
+"TAR:GSM7060833_Blood_GR18110701_metadata.csv.gz",
+"TAR:GSM7060834_Blood_GR18121901_counts.csv.gz",
+"TAR:GSM7060834_Blood_GR18121901_metadata.csv.gz"
+]
+},
+"gsm": {
+"GSM7060819": {
+"title": "brain young Stroke Day 2 replicate1 (male)",
+"group": "stroke",
+"desc": [
+"Drop-seq",
+"brain"
+]
+},
+"GSM7060820": {
+"title": "brain young Stroke Day 2 replicate2 (male)",
+"group": "stroke",
+"desc": [
+"Drop-seq",
+"brain"
+]
+},
+"GSM7060821": {
+"title": "brain young Stroke Day 2 replicate3 (male)",
+"group": "stroke",
+"desc": [
+"Drop-seq",
+"brain"
+]
+},
+"GSM7060822": {
+"title": "brain young Stroke Day 2 replicate4 (male)",
+"group": "stroke",
+"desc": [
+"Drop-seq",
+"brain"
+]
+},
+"GSM7060829": {
+"title": "brain aged Stroke Day 2 replicate1 (male)",
+"group": "stroke",
+"desc": [
+"Drop-seq",
+"brain"
+]
+},
+"GSM7060830": {
+"title": "brain aged Stroke Day 2 replicate1 (female)",
+"group": "stroke",
+"desc": [
+"Drop-seq",
+"brain"
+]
+},
+"GSM7060831": {
+"title": "brain aged Stroke Day 2 replicate2 (female)",
+"group": "stroke",
+"desc": [
+"Drop-seq",
+"brain"
+]
+},
+"GSM7060815": {
+"title": "brain young Sham Day 2 replicate1 (male)",
+"group": "sham",
+"desc": [
+"Drop-seq",
+"brain"
+]
+},
+"GSM7060816": {
+"title": "brain young Sham Day 2 replicate2 (male)",
+"group": "sham",
+"desc": [
+"Drop-seq",
+"brain"
+]
+},
+"GSM7060817": {
+"title": "brain young Sham Day 2 replicate3 (male)",
+"group": "sham",
+"desc": [
+"Drop-seq",
+"brain"
+]
+},
+"GSM7060818": {
+"title": "brain young Sham Day 2 replicate4 (male)",
+"group": "sham",
+"desc": [
+"Drop-seq",
+"brain"
+]
+},
+"GSM7060827": {
+"title": "brain aged Sham Day 2 replicate1 (male)",
+"group": "sham",
+"desc": [
+"Drop-seq",
+"brain"
+]
+},
+"GSM7060828": {
+"title": "brain aged Sham Day 2 replicate1 (female)",
+"group": "sham",
+"desc": [
+"Drop-seq",
+"brain"
+]
+}
+}
+},
+"GSE226897_p1": {
+"acc": "GSE226897",
+"note": "only non-standard supplementary files: check they hold per-sample values (not DE results only), else SRA reads",
+"stroke": [
+"GSM7086603",
+"GSM7086604",
+"GSM7086605"
+],
+"control": [
+"GSM7086600",
+"GSM7086601",
+"GSM7086602"
+],
+"files": {
+"GSE226897_Processed_data.txt.gz": [
+"CK1",
+"CK2",
+"CK3",
+"JA1",
+"JA2",
+"JA4",
+"JU3",
+"JU5",
+"JU6",
+"M1",
+"M3",
+"M6",
+"UA2",
+"UA4",
+"UA5",
+"CK1",
+"CK2",
+"CK3",
+"JA1",
+"JA2",
+"JA4",
+"JU2",
+"JU3",
+"JU5",
+"JU6",
+"M1",
+"M3",
+"M6",
+"UA2",
+"UA4",
+"UA5",
+"gene_Dbxref"
+]
+},
+"gsm": {
+"GSM7086603": {
+"title": "MCAO mice, vehicle, rep1 [M1]",
+"group": "stroke",
+"desc": [
+"M1",
+"brain"
+]
+},
+"GSM7086604": {
+"title": "MCAO mice, vehicle, rep2 [M3]",
+"group": "stroke",
+"desc": [
+"M3",
+"brain"
+]
+},
+"GSM7086605": {
+"title": "MCAO mice, vehicle, rep3 [M6]",
+"group": "stroke",
+"desc": [
+"M6",
+"brain"
+]
+},
+"GSM7086600": {
+"title": "MCAO mice, sham, rep1 [CK1]",
+"group": "sham",
+"desc": [
+"CK1",
+"brain"
+]
+},
+"GSM7086601": {
+"title": "MCAO mice, sham, rep2 [CK2]",
+"group": "sham",
+"desc": [
+"CK2",
+"brain"
+]
+},
+"GSM7086602": {
+"title": "MCAO mice, sham, rep3 [CK3]",
+"group": "sham",
+"desc": [
+"CK3",
+"brain"
+]
+}
+}
+},
+"GSE227186_p1": {
+"acc": "GSE227186",
+"note": "only non-standard supplementary files: check they hold per-sample values (not DE results only), else SRA reads",
+"stroke": [
+"GSM7092898",
+"GSM7092899",
+"GSM7092900",
+"GSM7092901"
+],
+"control": [
+"GSM7092891",
+"GSM7092892",
+"GSM7092893"
+],
+"files": {
+"GSE227186_Sham_MG_CON.txt.gz": [
+"C141_count",
+"C150_count",
+"C166_count",
+"C141_FPKM",
+"C150_FPKM",
+"C166_FPKM",
+"Sham_MG_CON"
+],
+"GSE227186_Sham_MG_DE.txt.gz": [
+"C145_count",
+"C146_count",
+"C162_count",
+"C168_count",
+"C145_FPKM",
+"C146_FPKM",
+"C162_FPKM",
+"C168_FPKM",
+"Sham_MG_DE_FPKM"
+],
+"GSE227186_tMCAO_MG_CON.txt.gz": [
+"C155_count",
+"C169_count",
+"C98_count",
+"C165_count",
+"C155_FPKM",
+"C169_FPKM",
+"C98_FPKM",
+"C165_FPKM",
+"tMCAO_MG_CON"
+],
+"GSE227186_tMCAO_MG_DE.txt.gz": [
+"C142_count",
+"C148_count",
+"C142_FPKM",
+"C148_FPKM",
+"tMCAO_MG_DE_FPKM"
+]
+},
+"gsm": {
+"GSM7092898": {
+"title": "tMCAO_MG_CON_1 [C155]",
+"group": "stroke",
+"desc": [
+"tMCAO_MG_CON.txt",
+"brain"
+]
+},
+"GSM7092899": {
+"title": "tMCAO_MG_CON_2 [C165]",
+"group": "stroke",
+"desc": [
+"tMCAO_MG_CON.txt",
+"brain"
+]
+},
+"GSM7092900": {
+"title": "tMCAO_MG_CON_3 [C169]",
+"group": "stroke",
+"desc": [
+"tMCAO_MG_CON.txt",
+"brain"
+]
+},
+"GSM7092901": {
+"title": "tMCAO_MG_CON_4 [C98]",
+"group": "stroke",
+"desc": [
+"tMCAO_MG_CON.txt",
+"brain"
+]
+},
+"GSM7092891": {
+"title": "sham_MG_CON_1 [C141]",
+"group": "sham",
+"desc": [
+"sham_MG_CON.txt",
+"brain"
+]
+},
+"GSM7092892": {
+"title": "sham_MG_CON_2 [C150]",
+"group": "sham",
+"desc": [
+"sham_MG_CON.txt",
+"brain"
+]
+},
+"GSM7092893": {
+"title": "sham_MG_CON_3 [C166]",
+"group": "sham",
+"desc": [
+"sham_MG_CON.txt",
+"brain"
+]
+}
+}
+},
+"GSE234052_p1": {
+"acc": "GSE234052",
+"note": "single-cell matrices/objects",
+"stroke": [
+"GSM7442825",
+"GSM7442827",
+"GSM7442829"
+],
+"control": [
+"GSM7442823",
+"GSM7442826",
+"GSM7442828"
+],
+"files": {
+"GSE234052_barcodes.tsv.gz": [
+"<unreadable>"
+],
+"GSE234052_matrix.mtx.gz": [
+"<unreadable>"
+]
+},
+"gsm": {
+"GSM7442825": {
+"title": "IPSI 1h",
+"group": "stroke",
+"desc": [
+"S2, Chromium™ Single Cell 3' GEM, Library & Gel Bead Kit v3 single index",
+"brain"
+]
+},
+"GSM7442827": {
+"title": "IPSI 12h",
+"group": "stroke",
+"desc": [
+"S2, Chromium™ Single Cell 3' GEM, Library & Gel Bead Kit v3.1 dual index",
+"brain"
+]
+},
+"GSM7442829": {
+"title": "IPSI 24h",
+"group": "stroke",
+"desc": [
+"high output 150 cycle kit, Chromium™ Single Cell 3' GEM, Library & Gel Bead Kit v3 single index",
+"brain"
+]
+},
+"GSM7442823": {
+"title": "Contra 1h",
+"group": "stroke",
+"desc": [
+"S2, Chromium™ Single Cell 3' GEM, Library & Gel Bead Kit v3 single index",
+"brain"
+]
+},
+"GSM7442826": {
+"title": "Contra 12h",
+"group": "stroke",
+"desc": [
+"S2, Chromium™ Single Cell 3' GEM, Library & Gel Bead Kit v3.1 dual index",
+"brain"
+]
+},
+"GSM7442828": {
+"title": "Contra 24h",
+"group": "stroke",
+"desc": [
+"high output 150 cycle kit, Chromium™ Single Cell 3' GEM, Library & Gel Bead Kit v3 single index",
+"brain"
+]
+}
+}
+}
+}

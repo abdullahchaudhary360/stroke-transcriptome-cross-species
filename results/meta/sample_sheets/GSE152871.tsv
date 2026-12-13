@@ -1,0 +1,7 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM4628256	microglia_without PGC-1α_rep 1	Mus musculus	stroke					brain		male	10w		without PGC-1{alpha} overexpression	Microglia	
+GSM4628257	microglia_without PGC-1α_rep 2	Mus musculus	stroke					brain		male	10w		without PGC-1{alpha} overexpression	Microglia	
+GSM4628258	microglia_without PGC-1α_rep 3	Mus musculus	stroke					brain		male	10w		without PGC-1{alpha} overexpression	Microglia	
+GSM4628259	microglia_with PGC-1α_rep 1	Mus musculus	stroke					brain		male	10w		PGC-1{alpha} overexpression	Microglia	
+GSM4628260	microglia_with PGC-1α_rep 2	Mus musculus	stroke					brain		male	10w		PGC-1{alpha} overexpression	Microglia	
+GSM4628261	microglia_with PGC-1α_rep 3	Mus musculus	stroke					brain		male	10w		PGC-1{alpha} overexpression	Microglia	

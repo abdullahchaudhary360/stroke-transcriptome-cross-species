@@ -1,0 +1,9 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM3819665	Control 1	Rattus norvegicus	naive_control	PBS for 3 days	72	subacute	subacute	brain			postnatal day 1-2	vehicle		Primary oligodendrocyte progenitor cell (OPC)	
+GSM3819666	Control 2	Rattus norvegicus	naive_control	PBS for 3 days	72	subacute	subacute	brain			postnatal day 1-2	vehicle		Primary oligodendrocyte progenitor cell (OPC)	
+GSM3819667	Control 3	Rattus norvegicus	naive_control	PBS for 3 days	72	subacute	subacute	brain			postnatal day 1-2	vehicle		Primary oligodendrocyte progenitor cell (OPC)	
+GSM3819668	Control 4	Rattus norvegicus	naive_control	PBS for 3 days	72	subacute	subacute	brain			postnatal day 1-2	vehicle		Primary oligodendrocyte progenitor cell (OPC)	
+GSM3819669	IL4 1	Rattus norvegicus		IL-4 (20 ng/mL) for 3 days	72	subacute	subacute	brain			postnatal day 1-2	IL-4 (20 ng/mL) for 3 days		Primary oligodendrocyte progenitor cell (OPC)	
+GSM3819670	IL4 2	Rattus norvegicus		IL-4 (20 ng/mL) for 3 days	72	subacute	subacute	brain			postnatal day 1-2	IL-4 (20 ng/mL) for 3 days		Primary oligodendrocyte progenitor cell (OPC)	
+GSM3819671	IL4 3	Rattus norvegicus		IL-4 (20 ng/mL) for 3 days	72	subacute	subacute	brain			postnatal day 1-2	IL-4 (20 ng/mL) for 3 days		Primary oligodendrocyte progenitor cell (OPC)	
+GSM3819672	IL4 4	Rattus norvegicus		IL-4 (20 ng/mL) for 3 days	72	subacute	subacute	brain			postnatal day 1-2	IL-4 (20 ng/mL) for 3 days		Primary oligodendrocyte progenitor cell (OPC)	

@@ -1,0 +1,21 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM5277265	WT_veh_peri_infarct_rep1	Mus musculus	stroke	7 weeks	1176	chronic	chronic	brain	peri-infarct		18 months	vehicle			
+GSM5277266	WT_veh_peri_infarct_rep2	Mus musculus	stroke	7 weeks	1176	chronic	chronic	brain	peri-infarct		18 months	vehicle			
+GSM5277267	WT_veh_peri_infarct_rep3	Mus musculus	stroke	7 weeks	1176	chronic	chronic	brain	peri-infarct		18 months	vehicle			
+GSM5277268	WT_veh_peri_infarct_rep4	Mus musculus	stroke	7 weeks	1176	chronic	chronic	brain	peri-infarct		18 months	vehicle			
+GSM5277269	WT_veh_peri_infarct_rep5	Mus musculus	stroke	7 weeks	1176	chronic	chronic	brain	peri-infarct		18 months	vehicle			
+GSM5277270	WT_veh_contra_rep1	Mus musculus	stroke	7 weeks	1176	chronic	chronic	brain	contralateral hemisphere		18 months	vehicle			contralateral tissue of stroke animal (inferred)
+GSM5277271	WT_veh_contra_rep2	Mus musculus	stroke	7 weeks	1176	chronic	chronic	brain	contralateral hemisphere		18 months	vehicle			contralateral tissue of stroke animal (inferred)
+GSM5277272	WT_veh_contra_rep3	Mus musculus	stroke	7 weeks	1176	chronic	chronic	brain	contralateral hemisphere		18 months	vehicle			contralateral tissue of stroke animal (inferred)
+GSM5277273	WT_veh_contra_rep4	Mus musculus	stroke	7 weeks	1176	chronic	chronic	brain	contralateral hemisphere		18 months	vehicle			contralateral tissue of stroke animal (inferred)
+GSM5277274	WT_veh_contra_rep5	Mus musculus	stroke	7 weeks	1176	chronic	chronic	brain	contralateral hemisphere		18 months	vehicle			contralateral tissue of stroke animal (inferred)
+GSM5277275	WT_cyclo_peri_infarct_rep1	Mus musculus	stroke	7 weeks	1176	chronic	chronic	brain	peri-infarct		18 months	HPBCD			
+GSM5277276	WT_cyclo_peri_infarct_rep2	Mus musculus	stroke	7 weeks	1176	chronic	chronic	brain	peri-infarct		18 months	HPBCD			
+GSM5277277	WT_cyclo_peri_infarct_rep3	Mus musculus	stroke	7 weeks	1176	chronic	chronic	brain	peri-infarct		18 months	HPBCD			
+GSM5277278	WT_cyclo_peri_infarct_rep4	Mus musculus	stroke	7 weeks	1176	chronic	chronic	brain	peri-infarct		18 months	HPBCD			
+GSM5277279	WT_cyclo_peri_infarct_rep5	Mus musculus	stroke	7 weeks	1176	chronic	chronic	brain	peri-infarct		18 months	HPBCD			
+GSM5277280	WT_cyclo_contra_rep1	Mus musculus	stroke	7 weeks	1176	chronic	chronic	brain	contralateral hemisphere		18 months	HPBCD			contralateral tissue of stroke animal (inferred)
+GSM5277281	WT_cyclo_contra_rep2	Mus musculus	stroke	7 weeks	1176	chronic	chronic	brain	contralateral hemisphere		18 months	HPBCD			contralateral tissue of stroke animal (inferred)
+GSM5277282	WT_cyclo_contra_rep3	Mus musculus	stroke	7 weeks	1176	chronic	chronic	brain	contralateral hemisphere		18 months	HPBCD			contralateral tissue of stroke animal (inferred)
+GSM5277283	WT_cyclo_contra_rep4	Mus musculus	stroke	7 weeks	1176	chronic	chronic	brain	contralateral hemisphere		18 months	HPBCD			contralateral tissue of stroke animal (inferred)
+GSM5277284	WT_cyclo_contra_rep5	Mus musculus	stroke	7 weeks	1176	chronic	chronic	brain	contralateral hemisphere		18 months	HPBCD			contralateral tissue of stroke animal (inferred)

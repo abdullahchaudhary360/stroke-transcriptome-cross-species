@@ -1,0 +1,12 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM2788272	sham RPF, replicate 1	Mus musculus	sham	n/a				brain	cortex		7-8 weeks				
+GSM2788273	sham RPF, replicate 2	Mus musculus	sham	n/a				brain	cortex		7-8 weeks				
+GSM2788274	sham RPF, replicate 5	Mus musculus	sham	n/a				brain	cortex		7-8 weeks				
+GSM2788275	MCAO contralateral RPF, replicate 1	Mus musculus	stroke	3hr	3	acute	acute	brain	contralateral cortex		7-8 weeks				contralateral tissue of stroke animal
+GSM2788276	MCAO contralateral RPF, replicate 4	Mus musculus	stroke	3hr	3	acute	acute	brain	contralateral cortex		7-8 weeks				contralateral tissue of stroke animal
+GSM2788277	MCAO contralateral RPF, replicate 5	Mus musculus	stroke	3hr	3	acute	acute	brain	contralateral cortex		7-8 weeks				contralateral tissue of stroke animal
+GSM2788278	MCAO contralateral RPF, replicate 6	Mus musculus	stroke	3hr	3	acute	acute	brain	contralateral cortex		7-8 weeks				contralateral tissue of stroke animal
+GSM2788279	MCAO ipsilateral RPF, replicate 2	Mus musculus	stroke	3hr	3	acute	acute	brain	contralateral cortex		7-8 weeks				contralateral tissue of stroke animal; SIDE CONFLICT title=ipsilateral characteristics=contralateral
+GSM2788280	MCAO ipsilateral RPF, replicate 4	Mus musculus	stroke	3hr	3	acute	acute	brain	contralateral cortex		7-8 weeks				contralateral tissue of stroke animal; SIDE CONFLICT title=ipsilateral characteristics=contralateral
+GSM2788281	MCAO ipsilateral RPF, replicate 5	Mus musculus	stroke	3hr	3	acute	acute	brain	contralateral cortex		7-8 weeks				contralateral tissue of stroke animal; SIDE CONFLICT title=ipsilateral characteristics=contralateral
+GSM2788282	MCAO ipsilateral RPF, replicate 6	Mus musculus	stroke	3hr	3	acute	acute	brain	contralateral cortex		7-8 weeks				contralateral tissue of stroke animal; SIDE CONFLICT title=ipsilateral characteristics=contralateral

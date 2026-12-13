@@ -1,0 +1,18 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM4932656	2_F36C: MCA_nonoperated_control	Rattus norvegicus	naive_control					brain		female					
+GSM4932657	20_F26C: MCA_nonoperated_control	Rattus norvegicus	naive_control					brain		female					
+GSM4932658	13_F16C: MCA_nonoperated_control	Rattus norvegicus	naive_control					brain		female					
+GSM4932659	15_F22C: MCA_nonoperated_control	Rattus norvegicus	naive_control					brain		female					
+GSM4932660	3_F21C: MCA_nonoperated_control	Rattus norvegicus	naive_control					brain		female					
+GSM4932661	4_F4C: MCA_nonoperated_control	Rattus norvegicus	naive_control					brain		female					
+GSM4932662	12_F12L: MCA_tMCAO_nonoccluded_3hrs	Rattus norvegicus	stroke	12_F12L: MCA_tMCAO_nonoccluded_3hrs	3	acute	acute	brain		female					
+GSM4932663	1_F15L: MCA_tMCAO_nonoccluded_3hrs	Rattus norvegicus	stroke	1_F15L: MCA_tMCAO_nonoccluded_3hrs	3	acute	acute	brain		female					
+GSM4932664	9_F33L: MCA_tMCAO_nonoccluded_3hrs	Rattus norvegicus	stroke	9_F33L: MCA_tMCAO_nonoccluded_3hrs	3	acute	acute	brain		female					
+GSM4932665	6_F10L: MCA_tMCAO_nonoccluded_3hrs	Rattus norvegicus	stroke	6_F10L: MCA_tMCAO_nonoccluded_3hrs	3	acute	acute	brain		female					
+GSM4932666	16_F8L: MCA_tMCAO_nonoccluded_3hrs	Rattus norvegicus	stroke	16_F8L: MCA_tMCAO_nonoccluded_3hrs	3	acute	acute	brain		female					
+GSM4932667	18_F19L: MCA_tMCAO_nonoccluded_3hrs	Rattus norvegicus	stroke	18_F19L: MCA_tMCAO_nonoccluded_3hrs	3	acute	acute	brain		female					
+GSM4932668	19_F12R: MCA_tMCAO_occluded_3hrs	Rattus norvegicus	stroke	19_F12R: MCA_tMCAO_occluded_3hrs	3	acute	acute	brain		female					
+GSM4932669	8_F10R: MCA_tMCAO_occluded_3hrs	Rattus norvegicus	stroke	8_F10R: MCA_tMCAO_occluded_3hrs	3	acute	acute	brain		female					
+GSM4932670	14_F8R: MCA_tMCAO_occluded_3hrs	Rattus norvegicus	stroke	14_F8R: MCA_tMCAO_occluded_3hrs	3	acute	acute	brain		female					
+GSM4932671	10_F15R: MCA_tMCAO_occluded_3hrs	Rattus norvegicus	stroke	10_F15R: MCA_tMCAO_occluded_3hrs	3	acute	acute	brain		female					
+GSM4932672	7_F33R: MCA_tMCAO_occluded_3hrs	Rattus norvegicus	stroke	7_F33R: MCA_tMCAO_occluded_3hrs	3	acute	acute	brain		female					

@@ -1,0 +1,7 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM8292111	S1	Mus musculus	sham					brain		male		none			
+GSM8292112	S2	Mus musculus	sham					brain		male		none			
+GSM8292113	S3	Mus musculus	sham					brain		male		none			
+GSM8292114	S4	Mus musculus	stroke					brain		male		none			
+GSM8292115	S5	Mus musculus	stroke					brain		male		none			
+GSM8292116	S6	Mus musculus	stroke					brain		male		none			

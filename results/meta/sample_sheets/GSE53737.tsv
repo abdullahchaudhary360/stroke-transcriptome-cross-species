@@ -1,0 +1,26 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM1299605	15d2	Mus musculus	stroke					brain			Day 15			Oligodendrocyte	
+GSM1299606	15d3	Mus musculus	stroke					brain			Day 15			Oligodendrocyte	
+GSM1299607	15d5	Mus musculus	stroke					brain			Day 15			Oligodendrocyte	
+GSM1299608	15d6	Mus musculus	stroke					brain			Day 15			Oligodendrocyte	
+GSM1299609	15d7	Mus musculus	stroke					brain			Day 15			Oligodendrocyte	
+GSM1299610	15d8	Mus musculus	stroke					brain			Day 15			Oligodendrocyte	
+GSM1299611	15d9	Mus musculus	stroke					brain			Day 15			Oligodendrocyte	
+GSM1299612	5d1	Mus musculus	stroke					brain			Day 5			Oligodendrocyte	
+GSM1299613	5d3	Mus musculus	stroke					brain			Day 5			Oligodendrocyte	
+GSM1299614	5d4	Mus musculus	stroke					brain			Day 5			Oligodendrocyte	
+GSM1299615	5d6	Mus musculus	stroke					brain			Day 5			Oligodendrocyte	
+GSM1299616	5d7	Mus musculus	stroke					brain			Day 5			Oligodendrocyte	
+GSM1299617	5d8	Mus musculus	stroke					brain			Day 5			Oligodendrocyte	
+GSM1299618	5d9	Mus musculus	stroke					brain			Day 5			Oligodendrocyte	
+GSM1299619	5d10	Mus musculus	stroke					brain			Day 5			Oligodendrocyte	
+GSM1299620	Ctrl1	Mus musculus	naive_control					brain			Control			Oligodendrocyte	
+GSM1299621	Ctrl2	Mus musculus	naive_control					brain			Control			Oligodendrocyte	
+GSM1299622	Ctrl3	Mus musculus	naive_control					brain			Control			Oligodendrocyte	
+GSM1299623	Ctrl4	Mus musculus	naive_control					brain			Control			Oligodendrocyte	
+GSM1299624	Ctrl5	Mus musculus	naive_control					brain			Control			Oligodendrocyte	
+GSM1299625	Ctrl6	Mus musculus	naive_control					brain			Control			Oligodendrocyte	
+GSM1299626	Ctrl7	Mus musculus	naive_control					brain			Control			Oligodendrocyte	
+GSM1299627	Ctrl8	Mus musculus	naive_control					brain			Control			Oligodendrocyte	
+GSM1299628	Ctrl9	Mus musculus	naive_control					brain			Control			Oligodendrocyte	
+GSM1299629	Ctrl10	Mus musculus	naive_control					brain			Control			Oligodendrocyte	

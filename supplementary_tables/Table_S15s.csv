@@ -1,0 +1,6 @@
+gene,agents,n_agents,database_supported,outcome_class,also_positive,Mus_musculus_log2fc,Mus_musculus_fdr,Rattus_norvegicus_log2fc,Rattus_norvegicus_fdr,Homo_sapiens_log2fc,Homo_sapiens_fdr,rodent_robust,human_same_sign,changed_any_rodent,mouse_acute_fdr05,mouse_subacute_fdr05,mouse_chronic_fdr05
+TUBA1C,colchicine,1,True,failed,False,1.327405228714811,6.122195276368715e-14,1.173233018901482,0.001324931529336561,-0.007191252441917862,0.9914393459122132,True,False,True,True,True,False
+GABRG1,clomethiazole; diazepam; midazolam,3,True,failed,False,-0.3879009387373254,2.886832822718534e-05,-0.3206876796512331,0.00183167650037354,0.09433032782050595,0.6597171266119723,True,False,True,True,True,False
+CSF3R,G-CSF (filgrastim; AX200),1,True,failed,False,0.4522208654574886,0.0004409785316008284,1.329807831137978,0.0001249894922867262,-0.09085644512827507,0.9255603846557969,True,False,True,False,True,False
+S1PR1,fingolimod,1,True,other,False,-0.1620090054395986,0.01671400259630808,-0.2598508146168237,0.04669990880666443,0.285579194016178,0.7734197177471156,True,False,True,False,False,False
+PARP1,JPI-289 (amelparib),1,True,other,False,0.07233667487640041,0.03318197418483913,0.1813325836029515,0.02056640498186927,-0.01606283158393175,0.9827227035335071,True,False,True,False,True,False

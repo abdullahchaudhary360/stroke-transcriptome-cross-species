@@ -1,0 +1,17 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM2074816	Normal control without MCAo #1	Rattus norvegicus	naive_control	Brain tissue after 72 hours post-MCAo	72	subacute	subacute	brain				none			
+GSM2074817	Normal control without MCAo #2	Rattus norvegicus	naive_control	Brain tissue after 72 hours post-MCAo	72	subacute	subacute	brain				none			
+GSM2074818	Normal control without MCAo #3	Rattus norvegicus	naive_control	Brain tissue after 72 hours post-MCAo	72	subacute	subacute	brain				none			
+GSM2074819	Normal control without MCAo #4	Rattus norvegicus	naive_control	Brain tissue after 72 hours post-MCAo	72	subacute	subacute	brain				none			
+GSM2074820	Normal control without MCAo #5	Rattus norvegicus	naive_control	Brain tissue after 72 hours post-MCAo	72	subacute	subacute	brain				none			
+GSM2074821	MCAo model treated with saline #1	Rattus norvegicus	stroke	Brain tissue after 72 hours post-MCAo	72	subacute	subacute	brain				vehicle			
+GSM2074822	MCAo model treated with saline #2	Rattus norvegicus	stroke	Brain tissue after 72 hours post-MCAo	72	subacute	subacute	brain				vehicle			
+GSM2074823	MCAo model treated with saline #3	Rattus norvegicus	stroke	Brain tissue after 72 hours post-MCAo	72	subacute	subacute	brain				vehicle			
+GSM2074824	MCAo model treated with saline #4	Rattus norvegicus	stroke	Brain tissue after 72 hours post-MCAo	72	subacute	subacute	brain				vehicle			
+GSM2074825	MCAo model treated with saline #5	Rattus norvegicus	stroke	Brain tissue after 72 hours post-MCAo	72	subacute	subacute	brain				vehicle			
+GSM2074826	MCAo model treated with IV-hUMSC #5	Rattus norvegicus	stroke	Brain tissue after 72 hours post-MCAo	72	subacute	subacute	brain				Treatment with IV-hUMSC			
+GSM2074827	MCAo model treated with IV-hUMSC #6	Rattus norvegicus	stroke	Brain tissue after 72 hours post-MCAo	72	subacute	subacute	brain				Treatment with IV-hUMSC			
+GSM2074828	MCAo model treated with IV-hUMSC #7	Rattus norvegicus	stroke	Brain tissue after 72 hours post-MCAo	72	subacute	subacute	brain				Treatment with IV-hUMSC			
+GSM2074829	MCAo model treated with IV-hUMSC #8	Rattus norvegicus	stroke	Brain tissue after 72 hours post-MCAo	72	subacute	subacute	brain				Treatment with IV-hUMSC			
+GSM2074830	MCAo model treated with IV-hUMSC #9	Rattus norvegicus	stroke	Brain tissue after 72 hours post-MCAo	72	subacute	subacute	brain				Treatment with IV-hUMSC			
+GSM2074831	MCAo model treated with IV-hUMSC #10	Rattus norvegicus	stroke	Brain tissue after 72 hours post-MCAo	72	subacute	subacute	brain				Treatment with IV-hUMSC			

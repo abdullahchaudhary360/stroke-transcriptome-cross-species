@@ -1,0 +1,9 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM921648	Control+Saline (Cy3) x Control+PACAP (Cy5) Pooled 1 at 6 h	Mus musculus	sham	Control+Saline (Cy3) x Control+PACAP (Cy5) Pooled 1 at 6 h	6	acute	acute	brain		male	8-12 weeks	1 µl of saline (0.9% NaCl)			
+GSM921650	Control+Saline (Cy5) x Control+PACAP (Cy3) Pooled 2 at 6h	Mus musculus	sham	Control+Saline (Cy5) x Control+PACAP (Cy3) Pooled 2 at 6h	6	acute	acute	brain		male	8-12 weeks	PACAP38 (1 µl containing 1 pmol)			
+GSM921653	PMCAO control (Cy3) x PMCAO+PACAP (Cy5) Pooled 1 at 6 h	Mus musculus		PMCAO control (Cy3) x PMCAO+PACAP (Cy5) Pooled 1 at 6 h	6	acute	acute	brain		male	8-12 weeks	1 µl of saline (0.9% NaCl)			
+GSM921654	PMCAO control (Cy5) x PMCAO+PACAP (Cy3) Pooled 2 at 6 h	Mus musculus		PMCAO control (Cy5) x PMCAO+PACAP (Cy3) Pooled 2 at 6 h	6	acute	acute	brain		male	8-12 weeks	PACAP38 (1 µl containing 1 pmol)			
+GSM921655	Control+Saline (Cy3) x Control+PACAP (Cy5) Pooled 1 at 24 h	Mus musculus	sham	Control+Saline (Cy3) x Control+PACAP (Cy5) Pooled 1 at 24 h	24	acute	acute	brain		male	8-12 weeks	1 µl of saline (0.9% NaCl)			
+GSM921656	Control+Saline (Cy5) x Control+PACAP (Cy3) Pooled 2 at 24 h	Mus musculus	sham	Control+Saline (Cy5) x Control+PACAP (Cy3) Pooled 2 at 24 h	24	acute	acute	brain		male	8-12 weeks	PACAP38 (1 µl containing 1 pmol)			
+GSM921657	PMCAO control (Cy3) x PMCAO+PACAP (Cy5) Pooled 1 at 24 h	Mus musculus		PMCAO control (Cy3) x PMCAO+PACAP (Cy5) Pooled 1 at 24 h	24	acute	acute	brain		male	8-12 weeks	1 µl of saline (0.9% NaCl)			
+GSM921658	PMCAO control (Cy5) x PMCAO+PACAP (Cy3) Pooled 2 at 24 h	Mus musculus		PMCAO control (Cy5) x PMCAO+PACAP (Cy3) Pooled 2 at 24 h	24	acute	acute	brain		male	8-12 weeks	PACAP38 (1 µl containing 1 pmol)			

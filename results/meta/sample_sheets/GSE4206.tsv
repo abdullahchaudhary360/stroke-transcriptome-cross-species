@@ -1,0 +1,9 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM95952	1_P1_A	Rattus norvegicus	sham								7 weeks				
+GSM95953	1_P2_A	Rattus norvegicus	sham								7 weeks				
+GSM95954	2_P1_A	Rattus norvegicus	stroke								7 weeks				
+GSM95955	2_P2_A	Rattus norvegicus	stroke								7 weeks				
+GSM95956	3_P1_A	Rattus norvegicus	sham								7 weeks				
+GSM95957	3_P2_A	Rattus norvegicus	sham								7 weeks				
+GSM95958	4_P1_A	Rattus norvegicus	stroke								7 weeks				
+GSM95959	4_P2_A	Rattus norvegicus	stroke								7 weeks				

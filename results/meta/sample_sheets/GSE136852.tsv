@@ -1,0 +1,17 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM4059741	CX3CR1 CTL	Mus musculus	naive_control					brain		male	13-14 week old			CX3CR1+ microglia	
+GSM4059742	CX3CR1 15 CTL	Mus musculus	naive_control					brain		male	13-14 week old			CX3CR1+ microglia	
+GSM4059743	CX3CR1 16 CTL	Mus musculus	naive_control					brain		male	13-14 week old			CX3CR1+ microglia	
+GSM4059744	CX3CR1 17 CTL	Mus musculus	naive_control					brain		male	13-14 week old			CX3CR1+ microglia	
+GSM4059745	CX3CR1 11 IPSI	Mus musculus	stroke					brain	ipsilateral hemisphere	male	13-14 week old			CX3CR1+ microglia	
+GSM4059746	CX3CR1 13 IPSI	Mus musculus	stroke					brain	ipsilateral hemisphere	male	13-14 week old			CX3CR1+ microglia	
+GSM4059747	CX3CR1 14 IPSI	Mus musculus	stroke					brain	ipsilateral hemisphere	male	13-14 week old			CX3CR1+ microglia	
+GSM4059748	CX3CR1 4 IPSI	Mus musculus	stroke					brain	ipsilateral hemisphere	male	13-14 week old			CX3CR1+ microglia	
+GSM4059749	EYFP 11 Ipsi	Mus musculus	stroke					brain	ipsilateral hemisphere	male	13-14 week old			CD11c-eYFP+	
+GSM4059750	EYFP #19	Mus musculus	stroke					brain	ipsilateral hemisphere	male	13-14 week old			CD11c-eYFP+	
+GSM4059751	D04	Mus musculus	stroke	D04	96	subacute	subacute	brain	ipsilateral hemisphere	male	13-14 week old			CD11c-eYFP+	
+GSM4059752	E05	Mus musculus	stroke					brain	ipsilateral hemisphere	male	13-14 week old			CD11c-eYFP+	
+GSM4059753	EYFP 12 Sp	Mus musculus						spleen		male	13-14 week old			CD11c-eYFP+	
+GSM4059754	EYFP 13 Sp	Mus musculus						spleen		male	13-14 week old			CD11c-eYFP+	
+GSM4059755	EYFP 14 Sp	Mus musculus						spleen		male	13-14 week old			CD11c-eYFP+	
+GSM4059756	EYFP 11 Sp	Mus musculus						spleen		male	13-14 week old			CD11c-eYFP+	

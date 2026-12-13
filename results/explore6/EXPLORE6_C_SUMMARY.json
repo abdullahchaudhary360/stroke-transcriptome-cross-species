@@ -1,0 +1,138 @@
+{
+ "hand_labels_applied": false,
+ "cells_before_qc": 58528,
+ "cells_after_qc": 58333,
+ "n_clusters": 33,
+ "cell_types": {
+  "Endothelial": 26222,
+  "Microglia": 10982,
+  "Ependymal/choroid": 6219,
+  "Macrophage/monocyte": 4576,
+  "Pericyte/SMC": 3954,
+  "Astrocyte": 3393,
+  "Oligodendrocyte": 1566,
+  "Neutrophil": 697,
+  "Fibroblast": 402,
+  "T/NK cell": 309,
+  "B cell": 13
+ },
+ "composition": {
+  "sham_pct": {
+   "Astrocyte": 3.89,
+   "B cell": 0.04,
+   "Endothelial": 52.14,
+   "Ependymal/choroid": 5.73,
+   "Fibroblast": 0.74,
+   "Macrophage/monocyte": 4.83,
+   "Microglia": 24.07,
+   "Neutrophil": 0.55,
+   "Oligodendrocyte": 2.0,
+   "Pericyte/SMC": 5.68,
+   "T/NK cell": 0.33
+  },
+  "MCAO_pct": {
+   "Astrocyte": 7.5,
+   "B cell": 0.01,
+   "Endothelial": 38.57,
+   "Ependymal/choroid": 15.06,
+   "Fibroblast": 0.63,
+   "Macrophage/monocyte": 10.47,
+   "Microglia": 14.27,
+   "Neutrophil": 1.77,
+   "Oligodendrocyte": 3.3,
+   "Pericyte/SMC": 7.73,
+   "T/NK cell": 0.7
+  }
+ },
+ "core_genes_mapped": 3321,
+ "top_cell_type": {
+  "core up": {
+   "Microglia": 22.9,
+   "Endothelial": 19.4,
+   "Neutrophil": 17.9,
+   "Macrophage/monocyte": 16.8,
+   "Pericyte/SMC": 7.5,
+   "Astrocyte": 6.3,
+   "Oligodendrocyte": 5.8,
+   "Ependymal/choroid": 3.4
+  },
+  "core down": {
+   "Microglia": 5.7,
+   "Endothelial": 11.7,
+   "Neutrophil": 3.2,
+   "Macrophage/monocyte": 0.8,
+   "Pericyte/SMC": 13.8,
+   "Astrocyte": 35.1,
+   "Oligodendrocyte": 20.8,
+   "Ependymal/choroid": 8.8
+  },
+  "all expressed genes": {
+   "Microglia": 14.2,
+   "Endothelial": 17.0,
+   "Neutrophil": 7.6,
+   "Macrophage/monocyte": 7.3,
+   "Pericyte/SMC": 12.3,
+   "Astrocyte": 19.9,
+   "Oligodendrocyte": 12.5,
+   "Ependymal/choroid": 9.3
+  }
+ },
+ "decomposition": {
+  "n": {
+   "down": 304.0,
+   "up": 516.0
+  },
+  "median_total": {
+   "down": -0.644,
+   "up": 0.778
+  },
+  "median_composition": {
+   "down": -0.147,
+   "up": -0.08
+  },
+  "median_within": {
+   "down": -0.529,
+   "up": 0.851
+  },
+  "pct_mostly_composition": {
+   "down": 14.145,
+   "up": 12.984
+  },
+  "pct_same_sign_as_bulk_meta": {
+   "down": 93.421,
+   "up": 83.915
+  }
+ },
+ "astro_reactive_score": {
+  "MCAO1": 0.119,
+  "MCAO2": 0.124,
+  "MCAO3": 0.137,
+  "sham1": -0.11,
+  "sham2": -0.083,
+  "sham3": -0.098
+ },
+ "eight_genes_top_type": {
+  "Timp1": "Pericyte/SMC",
+  "Lcn2": "Neutrophil",
+  "Atf3": "Microglia",
+  "Maff": "Endothelial",
+  "Cebpa": "Microglia",
+  "Myc": "Microglia",
+  "Relb": "Endothelial",
+  "Cd44": "Neutrophil"
+ },
+ "types_used_for_top": [
+  "Astrocyte",
+  "Endothelial",
+  "Ependymal/choroid",
+  "Macrophage/monocyte",
+  "Microglia",
+  "Neutrophil",
+  "Oligodendrocyte",
+  "Pericyte/SMC"
+ ],
+ "versions": {
+  "scanpy": "1.12.6",
+  "anndata": "0.13.5"
+ }
+}

@@ -1,0 +1,7 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM1332752	young.PN.3d	Rattus norvegicus	stroke	3 days	72	subacute	subacute	brain	peri-infarct	male	3 to 4 months				
+GSM1332753	aged.PN.3d	Rattus norvegicus	stroke	3 days	72	subacute	subacute	brain	peri-infarct	male	19 to 20 months				
+GSM1332754	young.PN.14d	Rattus norvegicus	stroke	14 days	336	chronic	subacute	brain	peri-infarct	male	3 to 4 months				
+GSM1332755	aged.PN.14d	Rattus norvegicus	stroke	14 days	336	chronic	subacute	brain	peri-infarct	male	19 to 20 months				
+GSM1332756	young.naive	Rattus norvegicus	naive_control	0 days	0	acute	acute	brain		male	3 to 5 months				
+GSM1332757	aged.naive	Rattus norvegicus	naive_control	0 days	0	acute	acute	brain		male	18 to 20 months				

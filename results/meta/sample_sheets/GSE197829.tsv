@@ -1,0 +1,10 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM5931000	small-artery occlusion ischemic stroke patient 1	Homo sapiens	stroke					blood							
+GSM5931001	small-artery occlusion ischemic stroke patient 2	Homo sapiens	stroke					blood							
+GSM5931002	small-artery occlusion ischemic stroke patient 3	Homo sapiens	stroke					blood							
+GSM5931003	large-artery atherosclerotic ischemic stroke patient 1	Homo sapiens	stroke					blood							
+GSM5931004	large-artery atherosclerotic ischemic stroke patient 2	Homo sapiens	stroke					blood							
+GSM5931005	large-artery atherosclerotic ischemic stroke patient 3	Homo sapiens	stroke					blood							
+GSM5931006	healthy individual 1	Homo sapiens	healthy_control					blood							
+GSM5931007	healthy individual 2	Homo sapiens	healthy_control					blood							
+GSM5931008	healthy individual 3	Homo sapiens	healthy_control					blood							

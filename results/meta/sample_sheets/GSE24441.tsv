@@ -1,0 +1,21 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM602228	Sprouting Vs NonSprouting, aged, day7_rep1 752_7	Rattus norvegicus	stroke	Day 7	168	subacute	subacute	brain						Sprouting neuron	
+GSM602229	Sprouting Vs NonSprouting, aged, day7_rep1_dye swap 752_7s	Rattus norvegicus	stroke	Day 7	168	subacute	subacute	brain						Non-Sprouting neuron	
+GSM602230	Sprouting Vs NonSprouting, aged, day7_rep2 754_7	Rattus norvegicus	stroke	Day 7	168	subacute	subacute	brain						Sprouting neuron	
+GSM602231	Sprouting Vs NonSprouting, aged, day7_rep2_dye swap 754_7s	Rattus norvegicus	stroke	Day 7	168	subacute	subacute	brain						Non-Sprouting neuron	
+GSM602232	Sprouting Vs NonSprouting, aged, day7_rep3 756_7	Rattus norvegicus	stroke	Day 7	168	subacute	subacute	brain						Sprouting neuron	
+GSM602233	Sprouting Vs NonSprouting, aged, day7_rep3_dye swap 756_7s	Rattus norvegicus	stroke	Day 7	168	subacute	subacute	brain						Non-Sprouting neuron	
+GSM602234	Sprouting Vs NonSprouting, aged, day7_rep4 757_7	Rattus norvegicus	stroke	Day 7	168	subacute	subacute	brain						Sprouting neuron	
+GSM602235	Sprouting Vs NonSprouting, aged, day7_rep4_dye swap 757_7s	Rattus norvegicus	stroke	Day 7	168	subacute	subacute	brain						Non-Sprouting neuron	
+GSM602236	Sprouting Vs NonSprouting, aged, day7_rep5 758_7	Rattus norvegicus	stroke	Day 7	168	subacute	subacute	brain						Sprouting neuron	
+GSM602237	Sprouting Vs NonSprouting, aged, day7_rep5_dye swap 758_7s	Rattus norvegicus	stroke	Day 7	168	subacute	subacute	brain						Non-Sprouting neuron	
+GSM602238	Sprouting Vs NonSprouting, aged, day21_rep1 749_21	Rattus norvegicus	stroke	Day 21	504	chronic	chronic	brain						Sprouting neuron	
+GSM602239	Sprouting Vs NonSprouting, aged, day21_rep1_dye swap 749_21s	Rattus norvegicus	stroke	Day 21	504	chronic	chronic	brain						Non-Sprouting neuron	
+GSM602240	Sprouting Vs NonSprouting, aged, day21_rep2 746_21	Rattus norvegicus	stroke	Day 21	504	chronic	chronic	brain						Sprouting neuron	
+GSM602241	Sprouting Vs NonSprouting, aged, day21_rep2_dye swap 746_21s	Rattus norvegicus	stroke	Day 21	504	chronic	chronic	brain						Non-Sprouting neuron	
+GSM602242	Sprouting Vs NonSprouting, aged, day21_rep3 747_21	Rattus norvegicus	stroke	Day 21	504	chronic	chronic	brain						Sprouting neuron	
+GSM602243	Sprouting Vs NonSprouting, aged, day21_rep3_dye swap 747_21s	Rattus norvegicus	stroke	Day 21	504	chronic	chronic	brain						Non-Sprouting neuron	
+GSM602244	Sprouting Vs NonSprouting, aged, day21_rep4 742_21	Rattus norvegicus	stroke	Day 21	504	chronic	chronic	brain						Sprouting neuron	
+GSM602245	Sprouting Vs NonSprouting, aged, day21_rep4_dye swap 742_21s	Rattus norvegicus	stroke	Day 21	504	chronic	chronic	brain						Non-Sprouting neuron	
+GSM602246	Sprouting Vs NonSprouting, aged, day21_rep5 744_21	Rattus norvegicus	stroke	Day 21	504	chronic	chronic	brain						Sprouting neuron	
+GSM602247	Sprouting Vs NonSprouting, aged, day21_rep5_dye swap 744_21s	Rattus norvegicus	stroke	Day 21	504	chronic	chronic	brain						Non-Sprouting neuron	

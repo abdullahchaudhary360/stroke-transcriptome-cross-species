@@ -1,0 +1,13 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM6586052	BS2-1	Mus musculus	stroke	2 day of ischemic injury in brain	48	subacute	acute	other organ				none			
+GSM6586053	BS2-2	Mus musculus	stroke	2 day of ischemic injury in brain	48	subacute	acute	other organ				none			
+GSM6586054	BS2-3	Mus musculus	stroke	2 day of ischemic injury in brain	48	subacute	acute	other organ				none			
+GSM6586055	BS6-1	Mus musculus	stroke	6 day of ischemic injury in brain	144	subacute	subacute	other organ				none			
+GSM6586056	BS6-2	Mus musculus	stroke	6 day of ischemic injury in brain	144	subacute	subacute	other organ				none			
+GSM6586057	BS6-3	Mus musculus	stroke	6 day of ischemic injury in brain	144	subacute	subacute	other organ				none			
+GSM6586058	SB2-1	Mus musculus	stroke	2 day of ischemic injury in skull	48	subacute	acute	brain	cortex			none			
+GSM6586059	SB2-2	Mus musculus	stroke	2 day of ischemic injury in skull	48	subacute	acute	brain	cortex			none			
+GSM6586060	SB2-3	Mus musculus	stroke	2 day of ischemic injury in skull	48	subacute	acute	brain	cortex			none			
+GSM6586061	SB4-1	Mus musculus	stroke	4 day of ischemic injury in skull	96	subacute	subacute	brain	cortex			none			
+GSM6586062	SB4-2	Mus musculus	stroke	4 day of ischemic injury in skull	96	subacute	subacute	brain	cortex			none			
+GSM6586063	SB4-3	Mus musculus	stroke	4 day of ischemic injury in skull	96	subacute	subacute	brain	cortex			none			

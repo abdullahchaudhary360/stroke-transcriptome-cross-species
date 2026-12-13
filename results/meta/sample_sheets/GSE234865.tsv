@@ -1,0 +1,3 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM7476034	WT sham microglia 1	Mus musculus	sham					brain				none		microglia	
+GSM7476035	WT sham microglia 2	Mus musculus	sham					brain				none		microglia	

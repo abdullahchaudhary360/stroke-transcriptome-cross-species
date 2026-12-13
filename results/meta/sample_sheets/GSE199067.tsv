@@ -1,0 +1,7 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM5963678	NC1 [scRNA-seq]	Rattus norvegicus	sham					brain			post natal day 21				
+GSM5963679	NC2 [scRNA-seq]	Rattus norvegicus	sham					brain			post natal day 21				
+GSM5963680	NC3 [scRNA-seq]	Rattus norvegicus	sham					brain			post natal day 21				
+GSM5963681	PI1 [scRNA-seq]	Rattus norvegicus	stroke					brain			post natal day 21				
+GSM5963682	PI2 [scRNA-seq]	Rattus norvegicus	stroke					brain			post natal day 21				
+GSM5963683	PI3 [scRNA-seq]	Rattus norvegicus	stroke					brain			post natal day 21				

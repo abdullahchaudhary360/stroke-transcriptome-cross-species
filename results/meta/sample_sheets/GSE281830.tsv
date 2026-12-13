@@ -1,0 +1,4 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM8630741	S, sc-RNA and sn-RNA seq	Rattus norvegicus	sham					brain				none		brain tissues	
+GSM8630742	M,sc-RNA and sn-RNA seq	Rattus norvegicus	stroke					brain				none		brain tissues	
+GSM8630743	M_L,sc-RNA and sn-RNA seq	Rattus norvegicus	stroke					brain				ischemia/reperfusion in combination with left internal jugular vein occlusion		brain tissues	

@@ -1,0 +1,3 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM6267077	Macrophage, ischemic brain of Foxp3Egfp mice, rep1, scRNAseq	Mus musculus	stroke					brain			6-8 weeks old			Macrophage	
+GSM6267078	Macrophage, ischemic brain of Foxp3Egfp mice, rep2, scRNAseq	Mus musculus	stroke					brain			6-8 weeks old			Macrophage	

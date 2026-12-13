@@ -1,0 +1,17 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM9615619	C57BL6_Naive_rep1	Mus musculus	naive_control					brain		male	8 weeks				
+GSM9615620	C57BL6_Naive_rep2	Mus musculus	naive_control					brain		male	8 weeks				
+GSM9615621	C57BL6_Naive_rep3	Mus musculus	naive_control					brain		male	8 weeks				
+GSM9615622	C57BL6_Naive_rep4	Mus musculus	naive_control					brain		male	8 weeks				
+GSM9615623	TNFko_Naive_rep1	Mus musculus	naive_control					brain		male	8 weeks		TNFko		
+GSM9615624	TNFko_Naive_rep2	Mus musculus	naive_control					brain		male	8 weeks		TNFko		
+GSM9615625	TNFko_Naive_rep3	Mus musculus	naive_control					brain		male	8 weeks		TNFko		
+GSM9615626	TNFko_Naive_rep4	Mus musculus	naive_control					brain		male	8 weeks		TNFko		
+GSM9615627	C57BL6_24h_rep1	Mus musculus	stroke	C57BL6_24h_rep1	24	acute	acute	brain		male	8 weeks				
+GSM9615628	C57BL6_24h_rep2	Mus musculus	stroke	C57BL6_24h_rep2	24	acute	acute	brain		male	8 weeks				
+GSM9615629	C57BL6_24h_rep3	Mus musculus	stroke	C57BL6_24h_rep3	24	acute	acute	brain		male	8 weeks				
+GSM9615630	C57BL6_24h_rep4	Mus musculus	stroke	C57BL6_24h_rep4	24	acute	acute	brain		male	8 weeks				
+GSM9615631	TNFko_24h_rep1	Mus musculus	stroke	TNFko_24h_rep1	24	acute	acute	brain		male	8 weeks		TNFko		
+GSM9615632	TNFko_24h_rep2	Mus musculus	stroke	TNFko_24h_rep2	24	acute	acute	brain		male	8 weeks		TNFko		
+GSM9615633	TNFko_24h_rep3	Mus musculus	stroke	TNFko_24h_rep3	24	acute	acute	brain		male	8 weeks		TNFko		
+GSM9615634	TNFko_24h_rep4	Mus musculus	stroke	TNFko_24h_rep4	24	acute	acute	brain		male	8 weeks		TNFko		

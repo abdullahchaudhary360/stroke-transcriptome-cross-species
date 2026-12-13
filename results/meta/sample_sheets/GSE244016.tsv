@@ -1,0 +1,25 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM7804917	Uninjured sham-irradiated cortex, rep 1	Mus musculus	sham					brain	cortex			none			
+GSM7804918	Uninjured sham-irradiated cortex, rep 2	Mus musculus	sham					brain	cortex			none			
+GSM7804919	Uninjured sham-irradiated cortex, rep 3	Mus musculus	sham					brain	cortex			none			
+GSM7804920	Uninjured X-ray-irradiated cortex, rep 1	Mus musculus	naive_control					brain	cortex			none			
+GSM7804921	Uninjured X-ray-irradiated cortex, rep 2	Mus musculus	naive_control					brain	cortex			none			
+GSM7804922	Uninjured X-ray-irradiated cortex, rep 3	Mus musculus	naive_control					brain	cortex			none			
+GSM7804923	Day 1 post-stroke, sham-irradiated cortex, rep 2	Mus musculus	sham	Day 1 post-stroke, sham-irradiated cortex, rep 2	24	acute	acute	brain	cortex			none			
+GSM7804924	Day 1 post-stroke, sham-irradiated cortex, rep 3	Mus musculus	sham	Day 1 post-stroke, sham-irradiated cortex, rep 3	24	acute	acute	brain	cortex			none			
+GSM7804925	Day 1 post-stroke, sham-irradiated cortex, rep 5	Mus musculus	sham	Day 1 post-stroke, sham-irradiated cortex, rep 5	24	acute	acute	brain	cortex			none			
+GSM7804926	Day 1 post-stroke, X-ray-irradiated cortex, rep 1	Mus musculus	stroke	Day 1 post-stroke, X-ray-irradiated cortex, rep 1	24	acute	acute	brain	cortex			none			
+GSM7804927	Day 1 post-stroke, X-ray-irradiated cortex, rep 3	Mus musculus	stroke	Day 1 post-stroke, X-ray-irradiated cortex, rep 3	24	acute	acute	brain	cortex			none			
+GSM7804928	Day 1 post-stroke, X-ray-irradiated cortex, rep 4	Mus musculus	stroke	Day 1 post-stroke, X-ray-irradiated cortex, rep 4	24	acute	acute	brain	cortex			none			
+GSM7804929	Day 3 post-stroke, sham-irradiated cortex, rep 1	Mus musculus	sham	Day 3 post-stroke, sham-irradiated cortex, rep 1	72	subacute	subacute	brain	cortex			none			
+GSM7804930	Day 3 post-stroke, sham-irradiated cortex, rep 2	Mus musculus	sham	Day 3 post-stroke, sham-irradiated cortex, rep 2	72	subacute	subacute	brain	cortex			none			
+GSM7804931	Day 3 post-stroke, sham-irradiated cortex, rep 3	Mus musculus	sham	Day 3 post-stroke, sham-irradiated cortex, rep 3	72	subacute	subacute	brain	cortex			none			
+GSM7804932	Day 3 post-stroke, X-ray-irradiated cortex, rep 2	Mus musculus	stroke	Day 3 post-stroke, X-ray-irradiated cortex, rep 2	72	subacute	subacute	brain	cortex			none			
+GSM7804933	Day 3 post-stroke, X-ray-irradiated cortex, rep 4	Mus musculus	stroke	Day 3 post-stroke, X-ray-irradiated cortex, rep 4	72	subacute	subacute	brain	cortex			none			
+GSM7804934	Day 3 post-stroke, X-ray-irradiated cortex, rep 5	Mus musculus	stroke	Day 3 post-stroke, X-ray-irradiated cortex, rep 5	72	subacute	subacute	brain	cortex			none			
+GSM7804935	Day 7 post-stroke, sham-irradiated cortex, rep 3	Mus musculus	sham	Day 7 post-stroke, sham-irradiated cortex, rep 3	168	subacute	subacute	brain	cortex			none			
+GSM7804936	Day 7 post-stroke, sham-irradiated cortex, rep 4	Mus musculus	sham	Day 7 post-stroke, sham-irradiated cortex, rep 4	168	subacute	subacute	brain	cortex			none			
+GSM7804937	Day 7 post-stroke, sham-irradiated cortex, rep 5	Mus musculus	sham	Day 7 post-stroke, sham-irradiated cortex, rep 5	168	subacute	subacute	brain	cortex			none			
+GSM7804938	Day 7 post-stroke, X-ray-irradiated cortex, rep 1	Mus musculus	stroke	Day 7 post-stroke, X-ray-irradiated cortex, rep 1	168	subacute	subacute	brain	cortex			none			
+GSM7804939	Day 7 post-stroke, X-ray-irradiated cortex, rep 4	Mus musculus	stroke	Day 7 post-stroke, X-ray-irradiated cortex, rep 4	168	subacute	subacute	brain	cortex			none			
+GSM7804940	Day 7 post-stroke, X-ray-irradiated cortex, rep 5	Mus musculus	stroke	Day 7 post-stroke, X-ray-irradiated cortex, rep 5	168	subacute	subacute	brain	cortex			none			

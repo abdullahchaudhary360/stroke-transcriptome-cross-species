@@ -1,0 +1,10 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM5137647	B1	Mus musculus						brain	cortex	male					
+GSM5137648	B2	Mus musculus						brain	cortex	male					
+GSM5137649	B3	Mus musculus						brain	cortex	male					
+GSM5137650	C1	Mus musculus		C3H-37_male	3	acute	acute	brain	cortex	male			C3H/HeJ		
+GSM5137651	C2	Mus musculus		C3H-38_male	3	acute	acute	brain	cortex	male			C3H/HeJ		
+GSM5137652	C3	Mus musculus		C3H-39_male	3	acute	acute	brain	cortex	male			C3H/HeJ		
+GSM5137653	W1	Mus musculus						brain	cortex	male			WSB/EiJ		
+GSM5137654	W2	Mus musculus						brain	cortex	male			WSB/EiJ		
+GSM5137655	W3	Mus musculus						brain	cortex	male			WSB/EiJ		

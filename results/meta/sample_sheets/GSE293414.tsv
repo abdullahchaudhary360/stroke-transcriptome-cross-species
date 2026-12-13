@@ -1,0 +1,7 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM8881819	wt1	Mus musculus						brain						Primary microglia and peritoneal macrophages	
+GSM8881820	wt2	Mus musculus						brain						Primary microglia and peritoneal macrophages	
+GSM8881821	wt3	Mus musculus						brain						Primary microglia and peritoneal macrophages	
+GSM8881822	ko1	Mus musculus						brain						Primary microglia and peritoneal macrophages	
+GSM8881823	ko2	Mus musculus						brain						Primary microglia and peritoneal macrophages	
+GSM8881824	ko3	Mus musculus						brain						Primary microglia and peritoneal macrophages	

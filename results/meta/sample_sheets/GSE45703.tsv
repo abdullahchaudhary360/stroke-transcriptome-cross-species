@@ -1,0 +1,5 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM1112074	PN_wt_sham	Mus musculus	sham					brain			6 weeks	none			
+GSM1112075	PN_wt_treat	Mus musculus						brain			6 weeks	PTZ			
+GSM1112076	PN_ko_sham	Mus musculus	sham					brain			6 weeks	none	Tau -/-		
+GSM1112077	PN_ko_treat	Mus musculus						brain			6 weeks	PTZ	Tau -/-		

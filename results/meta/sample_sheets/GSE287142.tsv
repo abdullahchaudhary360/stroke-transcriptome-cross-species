@@ -1,0 +1,19 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM8739593	MF, young, vehicle, biol rep 1	Mus musculus	naive_control	Day3	72	subacute	subacute	brain		male	2-4 months old	vehicle		microglia/macrophages	
+GSM8739594	MF, young, vehicle, biol rep 2	Mus musculus	naive_control	Day3	72	subacute	subacute	brain		male	2-4 months old	vehicle		microglia/macrophages	
+GSM8739595	MF, young, vehicle, biol rep 3	Mus musculus	naive_control	Day3	72	subacute	subacute	brain		male	2-4 months old	vehicle		microglia/macrophages	
+GSM8739596	MF, young, BEX, biol rep 1	Mus musculus	naive_control	Day3	72	subacute	subacute	brain		male	2-4 months old	bexarotene		microglia/macrophages	
+GSM8739597	MF, young, BEX, biol rep 2	Mus musculus	naive_control	Day3	72	subacute	subacute	brain		male	2-4 months old	bexarotene		microglia/macrophages	
+GSM8739598	MF, young, BEX, biol rep 3	Mus musculus	naive_control	Day3	72	subacute	subacute	brain		male	2-4 months old	bexarotene		microglia/macrophages	
+GSM8739599	MF, aged, vehicle, biol rep 1	Mus musculus	naive_control	Day3	72	subacute	subacute	brain		male	18-20 months old	vehicle		microglia/macrophages	
+GSM8739600	MF, aged, vehicle, biol rep 2	Mus musculus	naive_control	Day3	72	subacute	subacute	brain		male	18-20 months old	vehicle		microglia/macrophages	
+GSM8739601	MF, aged, vehicle, biol rep 3	Mus musculus	naive_control	Day3	72	subacute	subacute	brain		male	18-20 months old	vehicle		microglia/macrophages	
+GSM8739602	MF, aged, BEX, biol rep 1	Mus musculus	naive_control	Day3	72	subacute	subacute	brain		male	18-20 months old	bexarotene		microglia/macrophages	
+GSM8739603	MF, aged, BEX, biol rep 2	Mus musculus	naive_control	Day3	72	subacute	subacute	brain		male	18-20 months old	bexarotene		microglia/macrophages	
+GSM8739604	MF, aged, BEX, biol rep 3	Mus musculus	naive_control	Day3	72	subacute	subacute	brain		male	18-20 months old	bexarotene		microglia/macrophages	
+GSM8739605	MF, aged, stroked, vehicle, biol rep 1	Mus musculus	stroke	Day3	72	subacute	subacute	brain		male	18-20 months old	vehicle		microglia/macrophages	
+GSM8739606	MF, aged, stroked, vehicle, biol rep 2	Mus musculus	stroke	Day3	72	subacute	subacute	brain		male	18-20 months old	vehicle		microglia/macrophages	
+GSM8739607	MF, aged, stroked, vehicle, biol rep 3	Mus musculus	stroke	Day3	72	subacute	subacute	brain		male	18-20 months old	vehicle		microglia/macrophages	
+GSM8739608	MF, aged, stroked, BEX, biol rep 1	Mus musculus	stroke	Day3	72	subacute	subacute	brain		male	18-20 months old	bexarotene		microglia/macrophages	
+GSM8739609	MF, aged, stroked, BEX, biol rep 2	Mus musculus	stroke	Day3	72	subacute	subacute	brain		male	18-20 months old	bexarotene		microglia/macrophages	
+GSM8739610	MF, aged, stroked, BEX, biol rep 3	Mus musculus	stroke	Day3	72	subacute	subacute	brain		male	18-20 months old	bexarotene		microglia/macrophages	

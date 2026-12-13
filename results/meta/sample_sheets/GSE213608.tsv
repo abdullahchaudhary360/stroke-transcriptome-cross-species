@@ -1,0 +1,7 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM6589718	Vehicle 1	Mus musculus	stroke					brain	peri-infarct			vehicle			
+GSM6589719	Vehicle 2	Mus musculus	stroke					brain	peri-infarct			vehicle			
+GSM6589720	Vehicle 3	Mus musculus	stroke					brain	peri-infarct			vehicle			
+GSM6589721	Gs 1	Mus musculus	stroke					brain	peri-infarct			MCAO-Gelsevirine (10 mg/kg)			
+GSM6589722	Gs 2	Mus musculus	stroke					brain	peri-infarct			MCAO-Gelsevirine (10 mg/kg)			
+GSM6589723	Gs 3	Mus musculus	stroke					brain	peri-infarct			MCAO-Gelsevirine (10 mg/kg)			

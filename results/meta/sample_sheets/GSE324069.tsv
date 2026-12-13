@@ -1,0 +1,10 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM9567731	T1	Rattus norvegicus	stroke					brain				astaxanthin 45 mg/kg			
+GSM9567732	T2	Rattus norvegicus	stroke					brain				astaxanthin 45 mg/kg			
+GSM9567733	T3	Rattus norvegicus	stroke					brain				astaxanthin 45 mg/kg			
+GSM9567734	C1	Rattus norvegicus	sham					brain				none			
+GSM9567735	C3	Rattus norvegicus	sham					brain				none			
+GSM9567736	C5	Rattus norvegicus	sham					brain				none			
+GSM9567737	M1	Rattus norvegicus	stroke					brain				none			
+GSM9567738	M3	Rattus norvegicus	stroke					brain				none			
+GSM9567739	M4	Rattus norvegicus	stroke					brain				none			

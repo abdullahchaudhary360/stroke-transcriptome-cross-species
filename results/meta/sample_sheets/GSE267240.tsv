@@ -1,0 +1,5 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM8262819	Female microglia, Sham, Day 3	Mus musculus	sham	Female microglia, Sham, Day 3	72	subacute	subacute	brain		female		none		microglial cells	
+GSM8262820	Female microglia, pMCAO, Day 3	Mus musculus	stroke	Female microglia, pMCAO, Day 3	72	subacute	subacute	brain		female		none		microglial cells	
+GSM8262821	Male microglia, Sham, Day 3	Mus musculus	sham	Male microglia, Sham, Day 3	72	subacute	subacute	brain		male		none		microglial cells	
+GSM8262822	Male microglia, pMCAO, Day 3	Mus musculus	stroke	Male microglia, pMCAO, Day 3	72	subacute	subacute	brain		male		none		microglial cells	

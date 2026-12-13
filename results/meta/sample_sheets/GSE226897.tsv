@@ -1,0 +1,16 @@
+gsm	title	species	group	timepoint	timepoint_h	phase	phase_osf	tissue	region	sex	age	treatment	genotype	cell_type	notes
+GSM7086600	MCAO mice, sham, rep1 [CK1]	Mus musculus	sham					brain				none			
+GSM7086601	MCAO mice, sham, rep2 [CK2]	Mus musculus	sham					brain				none			
+GSM7086602	MCAO mice, sham, rep3 [CK3]	Mus musculus	sham					brain				none			
+GSM7086603	MCAO mice, vehicle, rep1 [M1]	Mus musculus	stroke					brain				vehicle			
+GSM7086604	MCAO mice, vehicle, rep2 [M3]	Mus musculus	stroke					brain				vehicle			
+GSM7086605	MCAO mice, vehicle, rep3 [M6]	Mus musculus	stroke					brain				vehicle			
+GSM7086606	MCAO mice, JA, rep1 [JA1]	Mus musculus	stroke					brain				JA			
+GSM7086607	MCAO mice, JA, rep2 [JA2]	Mus musculus	stroke					brain				JA			
+GSM7086608	MCAO mice, JA, rep3 [JA4]	Mus musculus	stroke					brain				JA			
+GSM7086609	MCAO mice, UA, rep1 [UA2]	Mus musculus	stroke					brain				UA			
+GSM7086610	MCAO mice, UA, rep2 [UA4]	Mus musculus	stroke					brain				UA			
+GSM7086611	MCAO mice, UA, rep3 [UA5]	Mus musculus	stroke					brain				UA			
+GSM7086612	MCAO mice, JU, rep1 [JU3]	Mus musculus	stroke					brain				JU			
+GSM7086613	MCAO mice, JU, rep2 [JU5]	Mus musculus	stroke					brain				JU			
+GSM7086614	MCAO mice, JU, rep3 [JU6]	Mus musculus	stroke					brain				JU			
