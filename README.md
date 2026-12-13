@@ -41,7 +41,7 @@ env/bin/python figure_code/build_figs_v11.py results out --amend3 results/amend3
 Figure 1a needs Google Chrome to turn the drawing into a PDF.
 
 ## Full run from the archives
-The raw data are public (GEO, ArrayExpress; accessions in `supplementary_tables/Table_S1.csv`). The differential-expression table of every comparison is in the Zenodo record. The scripts expect one analysis folder (`research-data`) with `P1-GEO/` (downloads), `annotation/` (Ensembl 116 homologies) and `meta/` (from `results/meta`). Scripts use the date-stamped names of the original run.
+The raw data are public (GEO, ArrayExpress; accessions in `supplementary_tables/Table_S1.csv`). The differential-expression table of every comparison is in the Zenodo record (data: https://doi.org/10.5281/zenodo.25167529; archived code: https://doi.org/10.5281/zenodo.25167458). The scripts expect one analysis folder (`research-data`) with `P1-GEO/` (downloads), `annotation/` (Ensembl 116 homologies) and `meta/` (from `results/meta`). Scripts use the date-stamped names of the original run.
 
 ## Gene-level data
 Columns of `results/genemap/LONG_*.tsv.gz`: comparison, species, human gene symbol (one-to-one orthologue, Ensembl 116), log2 fold change (stroke minus control), standard error, p-value, mean expression, number of stroke and control samples.
